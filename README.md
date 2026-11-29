@@ -46,3 +46,13 @@ python -m http.server -d public 8000    # preview at http://localhost:8000
 
 Summaries marked *rules* are extracted automatically from abstracts; always
 check the original source.
+
+## Deleting items (owner)
+
+Every card has a 🗑 button. After confirmation the card is hidden at once in
+that browser and the page dispatches `.github/workflows/delete.yml`, which
+removes the item from `data/archive/`, records it in `data/state.json`
+(`deleted`, `deleted_titles`) so it is never collected again, rebuilds and
+redeploys. The browser needs a fine-grained token for this repository with
+**Actions: read and write**; it is asked for once and kept only in that
+browser's localStorage. Visitors without a token cannot delete anything.

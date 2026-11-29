@@ -165,6 +165,8 @@ def process(raw: list[dict], cfg: dict, authors: list[dict], state: dict) -> lis
     stars = state.setdefault("repo_stars", {})
     day = iso(today())
     kept: dict[str, dict] = {}
+    deleted = state.setdefault("deleted", {})
+    deleted_titles = state.setdefault("deleted_titles", {})
 
     for it in raw:
         if not it.get("title"):
@@ -172,6 +174,8 @@ def process(raw: list[dict], cfg: dict, authors: list[dict], state: dict) -> lis
         key = it.get("doi") or it["url"]
         iid = item_id(it["kind"] if it["kind"] in ("repo", "conference") else "", key, day if it["kind"] in ("repo", "conference") else "")
         nt = norm_title(it["title"])
+        if iid in deleted or nt in deleted_titles:   # removed by the owner on the site
+            continue
         if it["kind"] in ("paper", "preprint", "special-issue", "cfp", "news", "tool"):
             if iid in seen or nt in seen_titles:
                 continue
@@ -336,6 +340,40 @@ def ingest() -> int:
     return n + len(add)
 
 
+# ------------------------------------------------------------------ owner deletions
+ID_RE = re.compile(r"^[0-9a-f]{16}$")
+
+
+def delete(ids: list[str]) -> int:
+    """Remove items (by id) from the archive and the Claude queue; never re-add them."""
+    ids = {i for i in ids if ID_RE.match(i)}
+    if not ids:
+        return 0
+    state = read_json(STATE, {})
+    gone = 0
+    for path in all_archive_files():
+        items = read_json(path, [])
+        keep = []
+        for it in items:
+            if it["id"] in ids:
+                state.setdefault("deleted", {})[it["id"]] = iso(today())
+                state.setdefault("deleted_titles", {})[norm_title(it["title"])] = iso(today())
+                gone += 1
+            else:
+                keep.append(it)
+        if len(keep) != len(items):
+            write_json(path, keep)
+    for i in ids:  # also block ids not (yet) in the archive
+        state.setdefault("deleted", {}).setdefault(i, iso(today()))
+        state.setdefault("seen", {}).setdefault(i, iso(today()))
+    q = read_json(QUEUE, {"items": []})
+    q["items"] = [x for x in q["items"] if x["id"] not in ids]
+    write_json(QUEUE, q)
+    write_json(STATE, state)
+    print(f"deleted {gone} of {len(ids)} requested items")
+    return gone
+
+
 # ------------------------------------------------------------------ topic suggestions
 STOP = set("""a an the of and or in on for to with by from at as is are was were be been this that these those we our
 their its into via using based new study results show shows approach method methods model models paper work high low
@@ -369,11 +407,16 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--build", action="store_true", help="only rebuild the site")
     ap.add_argument("--ingest", action="store_true", help="merge Claude output, then rebuild")
+    ap.add_argument("--delete", metavar="IDS", help="comma-separated item ids to remove, then rebuild")
     args = ap.parse_args()
 
     from .build import build
 
     if args.build:
+        build()
+        return
+    if args.delete is not None:
+        delete([s.strip() for s in args.delete.split(",")])
         build()
         return
     if args.ingest:

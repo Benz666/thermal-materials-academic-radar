@@ -24,6 +24,83 @@
   // ---------- theme toggle (per-viewer convenience only)
   const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } },
                   set(k, v) { try { localStorage.setItem(k, v); } catch { /* ignore */ } } };
+  // ---------- owner deletions
+  // A deleted card is hidden at once (remembered in this browser) and a GitHub
+  // workflow removes it from the archive. Needs a fine-grained token with
+  // "Actions: read and write" on this repository, kept only in localStorage.
+  const REPO = "Benz666/thermal-materials-academic-radar";
+  const DEL_KEY = "tmar-deleted", TOKEN_KEY = "tmar-gh-token";
+  const readDeleted = () => { try { return JSON.parse(store.get(DEL_KEY) || "{}"); } catch { return {}; } };
+  const deleted = readDeleted();            // id -> {t: ms, sent: ms}
+  const saveDeleted = () => store.set(DEL_KEY, JSON.stringify(deleted));
+  let sendTimer = null;
+  async function dispatchDeletes(ids) {
+    const token = store.get(TOKEN_KEY);
+    if (!token || !ids.length) return false;
+    const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/delete.yml/dispatches`, {
+      method: "POST",
+      headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
+      body: JSON.stringify({ ref: "main", inputs: { ids: ids.join(",") } }),
+    }).catch(() => null);
+    if (r && r.status === 204) {
+      ids.forEach((id) => { if (deleted[id]) deleted[id].sent = Date.now(); });
+      saveDeleted();
+      toast(`Removal of ${ids.length} item${ids.length > 1 ? "s" : ""} sent — the archive updates in 1–2 minutes.`);
+      return true;
+    }
+    if (r && (r.status === 401 || r.status === 403 || r.status === 404)) {
+      store.set(TOKEN_KEY, "");
+      toast("GitHub refused the token (needs Actions: read and write on this repository). It was cleared; delete again to enter a new one.", true);
+    } else toast("Could not reach GitHub. The card stays hidden here; the removal is retried on the next visit.", true);
+    return false;
+  }
+  // batch several deletions made within a few seconds into one workflow run
+  const queueSend = () => { clearTimeout(sendTimer); sendTimer = setTimeout(() =>
+    dispatchDeletes(Object.keys(deleted).filter((id) => !deleted[id].sent)), 4000); };
+  function toast(msg, bad = false) {
+    let t = document.getElementById("toast");
+    if (!t) { t = document.createElement("div"); t.id = "toast"; t.setAttribute("role", "status"); document.body.appendChild(t); }
+    t.textContent = msg; t.className = bad ? "show bad" : "show";
+    clearTimeout(t._h); t._h = setTimeout(() => { t.className = ""; }, 6000);
+  }
+  function confirmDelete(it) {
+    return new Promise((resolve) => {
+      const d = document.createElement("dialog");
+      d.className = "confirm";
+      const needToken = !store.get(TOKEN_KEY);
+      d.innerHTML = `<form method="dialog">
+        <h2>Delete this item?</h2>
+        <p class="item-title">${esc(it.title)}</p>
+        <p>It disappears from the site now and is removed from the archive for good; it will not be collected again. This cannot be undone.</p>
+        ${needToken ? `<label>GitHub token <small>(fine-grained, this repository only, Actions: read and write; stored only in this browser)</small>
+          <input type="password" name="token" autocomplete="off" required placeholder="github_pat_…"></label>` : ""}
+        <div class="actions"><button class="btn ghost" value="cancel" formnovalidate>Cancel</button>
+          <button class="btn danger" value="ok">Delete</button></div></form>`;
+      document.body.appendChild(d);
+      d.addEventListener("close", () => {
+        const ok = d.returnValue === "ok";
+        if (ok && needToken) store.set(TOKEN_KEY, d.querySelector("input[name=token]").value.trim());
+        d.remove();
+        resolve(ok);
+      });
+      d.addEventListener("click", (e) => { if (e.target === d) d.close("cancel"); });
+      d.showModal();
+    });
+  }
+  async function deleteItem(it, el) {
+    if (!(await confirmDelete(it))) return;
+    deleted[it.id] = { t: Date.now() };
+    saveDeleted();
+    el.remove();
+    if (dlg.open) dlg.close();
+    applyFilters();
+    queueSend();
+  }
+  // forget entries older than 30 days; resend removals that were never confirmed
+  for (const [id, v] of Object.entries(deleted)) if (Date.now() - v.t > 30 * 864e5) delete deleted[id];
+  saveDeleted();
+  if (Object.values(deleted).some((v) => !v.sent)) queueSend();
+
   const saved = store.get("tmar-theme");
   if (saved) document.documentElement.dataset.theme = saved;
   document.querySelector(".theme-toggle")?.addEventListener("click", () => {
@@ -56,9 +133,10 @@
     const c1 = th[0] ? color(th[0]) : "var(--main)";
     const c2 = th[1] ? color(th[1]) : "var(--accent)";
     const extra = it.kind === "repo" ? ` · ★ ${it.stars ?? ""}${it.star_delta ? ` (+${it.star_delta})` : ""}` : "";
-    const el = document.createElement("button");
-    el.type = "button";
+    const el = document.createElement("div");
     el.className = "card";
+    el.tabIndex = 0;
+    el.setAttribute("role", "button");
     el.style.setProperty("--c1", c1);
     el.style.setProperty("--c2", c2);
     el.dataset.themes = th.join(" ");
@@ -76,7 +154,16 @@
       <h3>${esc(it.title)}</h3>
       <p>${esc(it.venue || "")}${esc(extra)}</p>
       <p>${esc(it.summary?.what || "")}</p>`;
+    const del = document.createElement("button");
+    del.type = "button";
+    del.className = "del";
+    del.title = "Delete this item";
+    del.setAttribute("aria-label", "Delete this item");
+    del.textContent = "🗑";
+    del.addEventListener("click", (e) => { e.stopPropagation(); deleteItem(it, el); });
+    el.appendChild(del);
     el.addEventListener("click", () => openDetail(it));
+    el.addEventListener("keydown", (e) => { if (e.target === el && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openDetail(it); } });
     return el;
   }
 
@@ -176,7 +263,7 @@
         const load = async () => {
           if (loaded) return;
           loaded = true;
-          const items = (await getJSON(`data/${cat}/${m.month}.json`)) || [];
+          const items = ((await getJSON(`data/${cat}/${m.month}.json`)) || []).filter((it) => !deleted[it.id]);
           const weeks = {};
           items.forEach((it) => (weeks[monday(it.first_seen)] ||= []).push(it));
           Object.keys(weeks).sort().reverse().forEach((wk) => {
@@ -232,6 +319,7 @@
       const months = (await getJSON(`data/${cat}/index.json`)) || [];
       let items = [];
       for (const m of months.slice(0, 2)) items = items.concat((await getJSON(`data/${cat}/${m.month}.json`)) || []);
+      items = items.filter((i) => !deleted[i.id]);
       const week = items.filter((i) => i.first_seen >= wk);
       const top = (week.length ? week : items).slice().sort((a, b) => b.score - a.score).slice(0, 6);
       const p = document.createElement("div");

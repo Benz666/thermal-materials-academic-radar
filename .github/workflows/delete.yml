@@ -1,0 +1,61 @@
+name: Delete items
+
+# Dispatched from the site (owner only: needs a token with Actions write).
+# Removes the given item ids from the archive, remembers them so they are never
+# re-added, rebuilds and redeploys.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Comma-separated item ids (16 hex characters each)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: radar            # same group as the daily run: never edit data concurrently
+  cancel-in-progress: false
+
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Validate ids
+        env:
+          IDS: ${{ inputs.ids }}
+        run: |
+          echo "$IDS" | grep -Eq '^[0-9a-f]{16}(,[0-9a-f]{16})*$' || { echo "invalid ids"; exit 1; }
+      - name: Delete and rebuild
+        env:
+          IDS: ${{ inputs.ids }}
+        run: python -m radar.run --delete "$IDS"
+      - name: Commit data
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Delete items from the site"
+          git pull --rebase --autostash origin main
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 90
+      - if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
