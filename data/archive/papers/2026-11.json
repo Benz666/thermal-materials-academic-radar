@@ -129,52 +129,6 @@
   "watched": []
  },
  {
-  "abstract": "ABSTRACT Altermagnets combine zero net magnetization with momentum‐dependent spin splitting, yet materials exhibiting sizable spin splitting remain scarce. Herein, a high‐throughput discovery workflow is presented that integrates diffusion‐based crystal generation with targeted screening and first‐principles validation to identify new altermagnet candidates beyond existing databases. Starting from 51 200 generated structures, candidates are downselected using an artificial intelligence‐based classifier, composition filters, novelty and uniqueness checks, and a symmetry‐compatibility test. The altermagnetic ground state is then validated through density functional theory (DFT)+ total energy comparisons among competing magnetic configurations. This workflow yields eight new altermagnets and their spin splittings are quantified and benchmarked against 90 known altermagnets from MAGNDATA, identifying () and () as particularly strong candidates. Thermodynamic stability and tolerance‐robust novelty assessments suggest that the final candidates include (meta)stable and potentially synthesizable phases. Phonon and elastic‐stiffness calculations further support dynamical and mechanical stability for most of the candidates. These results demonstrate that integrating generative models with targeted screening and DFT validation enables efficient discovery of nontrivial altermagnets.",
-  "authors": [
-   "Jiwon Choi",
-   "Yuhyun Cha",
-   "Yoon‐Gu Kang",
-   "Ze‐Feng Gao",
-   "Zhong‐Yi Lu",
-   "Claudio Zeni",
-   "Myung Joon Han"
-  ],
-  "cat": "papers",
-  "doi": "10.1002/adma.75804",
-  "first_seen": "2026-11-28",
-  "focus": "computational",
-  "id": "2b544e8a19813dcb",
-  "kind": "paper",
-  "kw_score": 8,
-  "matched": [
-   "phonon",
-   "benchmark",
-   "DFT",
-   "workflow",
-   "database",
-   "materials"
-  ],
-  "mytools": [],
-  "published": "2026-11-28",
-  "relevance": 2,
-  "score": 5,
-  "source": "Crossref",
-  "summary": {
-   "by": "claude",
-   "how": "Generated structures are filtered by an AI classifier, composition filters, novelty/uniqueness checks and a symmetry-compatibility test. DFT+U total energy comparisons validate the magnetic ground state, and phonon and elastic calculations check dynamical and mechanical stability.",
-   "impact": "Low-to-moderate relevance. It is a magnetism topic, but the generative-model plus first-principles validation pipeline with phonon stability checks is an example of an automated workflow, which relates to agentic/automated lattice-dynamics workflows and MLPhonon.",
-   "what": "A high-throughput workflow combining diffusion-based crystal generation, AI-classifier screening and DFT validation to find altermagnets. From 51,200 generated structures it yields eight new altermagnet candidates, benchmarked against 90 known ones from MAGNDATA.",
-   "why": "Altermagnets with sizable spin splitting are scarce, and existing databases hold few candidates."
-  },
-  "themes": [
-   "atomistic"
-  ],
-  "title": "AI‐Based Generative Search for New Altermagnetic Candidates With Large Spin Splitting",
-  "url": "https://doi.org/10.1002/adma.75804",
-  "venue": "Advanced Materials",
-  "watched": []
- },
- {
   "abstract": "Germanium telluride (GeTe) is a promising lead-free thermoelectric material for intermediate-temperature power generation because of its intrinsically favorable electronic structure and strong anharmonicity. However, its performance is limited by excessive hole concentrations associated with Ge vacancies, the temperature-dependent rhombohedral-to-cubic phase transition, and the trade-off between electrical and thermal transport. This review summarizes recent advances in GeTe-based thermoelectrics from the perspectives of carrier modulation, electronic-band engineering, phonon transport engineering, device fabrication, and service reliability, with dedicated sections on n-type GeTe and thin films. We first discuss the structural, electronic, and phononic origins of the thermoelectric properties of GeTe. We then compare strategies for optimizing carrier concentration and carrier mobility and for enhancing the density-of-states effective mass. We analyze approaches to suppressing lattice thermal conductivity through defect engineering, phase-interface engineering, and nanostructural engineering. Moreover, particular attention is given to improving the conversion efficiency of GeTe thermoelectric devices and to service reliability. Finally, we discuss the remaining challenges, including coupled electron-phonon optimization, long-term service stability, n-type GeTe optimization, and highly efficient thermoelectric devices. This review aims to provide guidance for optimizing the material properties, enhancing the mechanical reliability, and advancing device-level applications of GeTe materials, thereby promoting the commercialization of GeTe thermoelectric materials.",
   "authors": [
    "Song Li",
