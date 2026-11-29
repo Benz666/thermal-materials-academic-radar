@@ -1,0 +1,110 @@
+{
+ "summaries": {
+  "2927e6d4d7ce792b": {
+   "what": "Benchmarks five foundation MLIPs as shipped (incl. MatterSim, SevenNet-0, MACE-MP-0, CHGNet) on 20 harmonically unstable, thermally stabilised systems (cubic perovskites, bcc metals, fluorites). MatterSim and SevenNet-0 score 19/19 harmonically; MACE-MP-0 and CHGNet flatten the bcc Zr and Hf instabilities.",
+   "why": "Foundation MLIPs are benchmarked mainly on harmonic phonons, but harmonic correctness does not certify finite-temperature stability calls. A default SSCHA cross-check is also shown not to be a reliable certificate.",
+   "how": "A single-mode quantum SCHA screen at 300 K, converged stochastic SCHA (SSCHA) on 77 label-unstable non-bcc units, PBE comparisons and pre-registered fine-tuning toward PBE (which corrected neither). A multi-mode SSCHA test on BaTiO3 with MACE-MP-0 at 100 K puts the free energy at the screen's M-point minimum, 46 ± 2 meV per 40 atoms above the cubic point.",
+   "impact": "Directly relevant to the MLIP failure-mode interests and the MACE-based work (InGaAs, MLPhonon). It is a caution for BaTiO3 and SrTiO3 projects that anharmonic/finite-temperature stability from foundation MLIPs needs explicit checks, and the SSCHA-vs-screen comparison is a useful methodological reference.",
+   "relevance": 5
+  },
+  "6f7005f1f4131c2e": {
+   "what": "DFT plus semiclassical Boltzmann transport study of electronic and thermoelectric properties of InN, GaN, AlN and BN monolayers under -7% to +7% biaxial strain, with SOC. Reports a maximum ZT of 1.14 for InN under 5% compressive strain and strain-induced indirect-to-direct gap transitions.",
+   "why": "Group-III nitride monolayers are candidates for nanoelectronic, optoelectronic and thermoelectric uses because of tunable electronic properties.",
+   "how": "PBE and HSE06 band structures with and without spin-orbit coupling, then semiclassical Boltzmann transport for Seebeck coefficient, power factor and ZT versus strain.",
+   "impact": "Low relevance. It concerns electronic transport of 2D nitrides, not phonon thermal transport; only loosely related to the GaN/AlGaN HEMT project.",
+   "relevance": 2
+  },
+  "edfec63463f22ffa": {
+   "what": "First-principles comparison of electron-phonon coupling and electronic transport in the 1T and 2H phases of Sc2OH2 MOene. The 1T phase has a 3.5-fold smaller coupling constant (0.08 vs 0.28) and better transport coefficients.",
+   "why": "Understanding how electron-phonon coupling differs between competing phases of a new 2D material family, and giving a quick guideline for estimating coupling strength.",
+   "how": "Boltzmann transport with electron-phonon scattering from 100-1000 K, separating the roles of electron states, phonon states and coupling matrix elements; the electron DOS at the Fermi level is identified as the main factor.",
+   "impact": "Low relevance. It treats electrical and electronic thermal conductivity, not lattice thermal transport, in a 2D metal-like system; at most a reference for electron-phonon workflows.",
+   "relevance": 2
+  },
+  "c328c72d1ecc821f": {
+   "what": "Experimental comparison of thermal resistance of AlGaN/GaN/AlN HEMTs grown on SiC versus AlN substrates, from DC and pulsed IV measurements. AlN-substrate devices show 25% lower thermal resistance.",
+   "why": "To see how substrate choice affects self-heating of GaN HEMTs, given that SiC has the higher substrate thermal conductivity.",
+   "how": "Thermal resistance extracted from the saturated current in DC and pulsed IV measurements. The reduction is attributed to lower AlN-buffer dislocation density (<10^4 cm^-2), less boundary phonon scattering and no significant thermal boundary resistance at the buffer/substrate interface.",
+   "impact": "Experimental, but a useful benchmark for the GaN/AlGaN HEMT multiscale thermal modeling project: it gives device-level evidence that dislocations and interface boundary resistance matter, which relates to the GaN/Al2O3 interface and dislocation-core work. The abstract gives only the stated attribution, not a mechanism computation.",
+   "relevance": 3
+  },
+  "1604dab3654ef78e": {
+   "what": "WIEN2k DFT study of mechanical, electronic, magnetic, optical and thermoelectric properties of the spinels BeGd2S4 and BeGd2Se4. Phonon dispersions show no imaginary frequencies and AIMD is stable.",
+   "why": "Spinel chalcogenides are of interest for thermoelectric and optoelectronic applications.",
+   "how": "GGA-PBEsol structures and formation enthalpies, TB-mBJ band gaps (1.67 and 1.22 eV), phonon dispersion and AIMD stability checks.",
+   "impact": "Low relevance. A routine property-screening DFT study; phonons are used only for stability checks, with no thermal transport analysis.",
+   "relevance": 1
+  },
+  "9aa894adf5545c65": {
+   "what": "Hierarchical screen-and-refine workflow combining unbiased automated high-throughput adsorption sampling with an atomistic foundation model to study H2S on amorphous silica, forsterite and pristine/defective MgO. Computed DFT-level IR spectra for MLIP-refined minima reproduce the position, ordering and qualitative shape of experimental features.",
+   "why": "The configurational space of reactive oxide surfaces is too large for exhaustive first-principles sampling.",
+   "how": "A foundation model explores configurations, minima are refined, then DFT IR spectra are computed and compared with in situ IR spectroscopy.",
+   "impact": "Not about thermal transport, but the foundation-MLIP screening followed by DFT refinement is a transferable workflow pattern for automated sampling (e.g. interface or defect configurations in the GaN/Al2O3 and dislocation-core projects).",
+   "relevance": 3
+  },
+  "075570099b12879c": {
+   "what": "DFT study of BAs/Janus-MoSeTe and BAs/MoTeSe van der Waals heterostructures, including Se and Te vacancies. Pristine systems are type-II with direct interlayer gaps of 1.24 and 0.91 eV and estimated photovoltaic efficiency of about 25%.",
+   "why": "Janus TMDs provide out-of-plane polarisation fields that may enhance charge separation in heterostructures.",
+   "how": "DFT for structure, band alignment, optics, deformation-potential mobilities and hydrogen adsorption free energies; phonon spectra and formation energies are used for stability.",
+   "impact": "Low relevance. Boron arsenide appears only as a partner layer for photocatalytic/photovoltaic properties; no thermal transport is studied.",
+   "relevance": 1
+  },
+  "86641497f82d6b55": {
+   "what": "WIEN2k first-principles study of the double perovskite Ba2InMoO6 under biaxial strain: elastic, ferromagnetic (half-metallic), thermoelectric and thermodynamic properties.",
+   "why": "Strain in oxide double perovskites tunes electronic and magnetic properties relevant to spintronics and energy harvesting.",
+   "how": "TB-mBJ band gap, semiclassical Boltzmann transport, elastic constants and quasi-harmonic-type thermodynamics (Cp and Cv approach the Dulong-Petit limit at high temperature).",
+   "impact": "Low relevance. A property-screening study with no lattice thermal conductivity or MLIP content.",
+   "relevance": 1
+  },
+  "4eb44d2036f8a423": {
+   "what": "CederGroupHub/chgnet: a pretrained universal neural network potential for charge-informed atomistic modeling (graph neural network, force field).",
+   "why": "To provide a ready-to-use universal MLIP that includes charge information.",
+   "how": "Open-source Python repository with a pretrained model; details beyond the repository description are not stated.",
+   "impact": "CHGNet is one of the foundation MLIPs benchmarked in today's finite-temperature stability paper, where it flattens bcc Zr and Hf instabilities. It is a candidate baseline alongside MACE for comparisons in the InGaAs and GaN projects. Not a new release as such.",
+   "relevance": 3
+  },
+  "04c03eca426d07aa": {
+   "what": "A GitHub repository described as an Ansys Fluent CFD solver for Windows, with meshing, turbulence, multiphase and heat-transfer workflows.",
+   "why": "Not stated; the description reads as promotional.",
+   "how": "Listed as a Rust repository with many unrelated tags; no technical detail given.",
+   "impact": "Low relevance. Looks like a spam-style repository around a commercial product, not a genuine research code.",
+   "relevance": 1
+  },
+  "23f74039726031e2": {
+   "what": "khavernathy/mcmd: a C++ Monte Carlo and molecular dynamics simulation package.",
+   "why": "Not stated in the abstract.",
+   "how": "C++ code with tags for NVT, polarization, PDB and XYZ formats and periodic systems.",
+   "impact": "Low relevance. A general MC/MD package that does not target phonon transport or MLIPs; LAMMPS already covers the reader's MD needs.",
+   "relevance": 1
+  },
+  "20ab7b808985099d": {
+   "what": "ls1-MarDyn: a massively parallel molecular dynamics code for large systems, aimed at thermodynamics and nanofluidics, with a focus on performance and extensibility.",
+   "why": "To simulate large molecular systems efficiently on parallel hardware.",
+   "how": "C++ code using AutoPas; further details not stated.",
+   "impact": "Low relevance. Focused on fluids and nanofluidics rather than solid-state phonon transport; the HPC design could be of passing interest.",
+   "relevance": 1
+  },
+  "f38f562f94195436": {
+   "what": "ASME InterPACK 2026 (San Diego, Oct 26-29, 2026) website was updated; the technical session schedule is announced. The conference covers electronics packaging, heterogeneous integration and thermal management.",
+   "why": "Flagship ASME EPPD forum for packaging and integration of electronic and photonic microsystems.",
+   "how": "In-person event; no deadline was found on the page. The 2026 edition has already taken place.",
+   "impact": "Good venue for electronics thermal management and industry networking relevant to the GaN HEMT thermal modeling work. Watch for the 2027 call; nothing to submit to now.",
+   "relevance": 2
+  },
+  "f599137f65576d37": {
+   "what": "SEMI-THERM 2027 (43rd Annual Symposium, March 15-18, 2027, San Jose, California) website updated, with a Call for Papers link and a submission option for technical papers or presentation abstracts.",
+   "why": "Global community for semiconductor and electronics thermal management.",
+   "how": "Paper or presentation abstract submission; the deadline is not stated in the provided excerpt.",
+   "impact": "Industry-heavy thermal modeling venue that fits the GaN/AlGaN HEMT multiscale thermal modeling project and industry networking. Check the call for papers for the abstract deadline, which may be close or passed.",
+   "relevance": 3
+  },
+  "4d04730267a86e90": {
+   "what": "ASME IMECE 2026 (Vancouver, Canada, Nov 8-12, 2026) website updated; the technical session schedule is announced.",
+   "why": "Large ASME congress spanning mechanical engineering disciplines, including heat transfer tracks.",
+   "how": "In-person event; the excerpt shows a Submit Abstract link but no deadline. The 2026 event dates have already passed.",
+   "impact": "Possible venue for nano/micro-scale heat transfer work from the HEMT or interface projects in a future year. Not Notre Dame-specific, and the event is outside the US this time. Nothing actionable now.",
+   "relevance": 1
+  }
+ },
+ "new_items": []
+}

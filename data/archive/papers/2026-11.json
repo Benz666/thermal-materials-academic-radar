@@ -1,5 +1,366 @@
 [
  {
+  "abstract": "Janus transition-metal dichalcogenide monolayers offer intrinsic out-of-plane polarisation fields that, when combined with a suitable partner layer, can enhance charge separation in van der Waals heterostructures. Here we use density functional theory to investigate the structural, electronic, optical, and photocatalytic properties of BAs/Janus-MoSeTe (H-I) and BAs/Janus-MoTeSe (H-II) heterostructures, including the effects of Se and Te chalcogen vacancies. Phonon spectra and negative formation energies confirm the dynamic and thermodynamic stability of both systems. The pristine heterostructures adopt type-II band alignments with direct interlayer band gaps of 1.24 eV (H-I) and 0.91 eV (H-II); introducing vacancies converts these to indirect gaps and narrows the interlayer band gap. Within the type-II charge-transfer pathway imposed by the interfacial field, the band edges do not straddle the water redox potentials, and the calculated hydrogen adsorption free energies (ΔGH* ≈ 1 eV) further indicate weak hydrogen binding on the pristine surfaces, so that further surface engineering is needed to achieve competitive catalytic kinetics. H-II exhibits electron mobilities of up to ∼104 cm2 V-1 s-1 within deformation-potential theory, and Se vacancies produce larger band offsets than Te vacancies, consistent with more effective spatial separation of photoexcited carriers. Optical absorption spans the visible and ultraviolet regions, with heterostructure formation broadening the spectral response relative to the constituent monolayers. The estimated power conversion efficiencies of approximately 25%, calculated within a Shockley-Queisser-type framework, place these systems among the most promising 2D heterostructures for photovoltaic energy conversion.",
+  "authors": [
+   "Bibi Hanifa",
+   "Azeem Ghulam Nabi",
+   "Aman Ur-Rehman",
+   "Devis Di Tommaso"
+  ],
+  "cat": "papers",
+  "doi": "10.1039/d6cp03340g",
+  "first_seen": "2026-11-29",
+  "focus": "computational",
+  "id": "075570099b12879c",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "phonon",
+   "heterostructure",
+   "interlayer",
+   "vacanc"
+  ],
+  "mytools": [],
+  "published": "2026-11-25",
+  "relevance": 1,
+  "score": 1,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "DFT for structure, band alignment, optics, deformation-potential mobilities and hydrogen adsorption free energies; phonon spectra and formation energies are used for stability.",
+   "impact": "Low relevance. Boron arsenide appears only as a partner layer for photocatalytic/photovoltaic properties; no thermal transport is studied.",
+   "what": "DFT study of BAs/Janus-MoSeTe and BAs/MoTeSe van der Waals heterostructures, including Se and Te vacancies. Pristine systems are type-II with direct interlayer gaps of 1.24 and 0.91 eV and estimated photovoltaic efficiency of about 25%.",
+   "why": "Janus TMDs provide out-of-plane polarisation fields that may enhance charge separation in heterostructures."
+  },
+  "themes": [
+   "interface"
+  ],
+  "title": "Two-dimensional van der Waals heterostructures of BAs/MoSeTe and BAs/MoTeSe for photocatalytic and photovoltaic applications",
+  "url": "https://doi.org/10.1039/d6cp03340g",
+  "venue": "Physical Chemistry Chemical Physics",
+  "watched": []
+ },
+ {
+  "abstract": "The biaxial strain in oxide-based double perovskites provides significant insight into their electronic and magnetic properties, showing their potential for spintronic applications. A first-principles study of the mechanical, ferromagnetic, thermoelectric and thermodynamic properties of the double perovskite Ba2InMoO6 has been conducted using the WIEN2K simulation package. The structural properties are illustrated via lattice parameters, ground-state energies and optimized curves. The computed values of the elastic constants (C 11, C 12 and C 44) verify the crystal rigidity, mechanical stability and elastic behaviour, as well as the bonding nature, of the materials. A Pugh's ratio greater than 1.75, a positive Cauchy pressure, and a Poisson's ratio greater than the critical value of 0.26 confirm the ductility of the studied compound. Furthermore, the ferromagnetic phase exhibits an integer total magnetic moment, with the Mo atom contributing predominantly to the net moment. The half-metallic performance of Ba2InMoO6 is revealed by its bandgap calculated using the TB-mBJ approximation, which makes it an appropriate candidate for spintronic applications. The thermoelectric transport coefficients calculated based on the semi-classical Boltzmann transport model show that n-type conductivity is dominant and the Seebeck coefficient is significant, indicating the good transport behavior of the electrons and possible practicality of Ba2InMoO6 in thermoelectric energy harvesting. In the calculations of the thermodynamic properties, both C p and C v approach the classical Dulong-Petit limit at higher temperatures.",
+  "authors": [
+   "Syed Tauseef Hussain Shah",
+   "Asif Hussain",
+   "Badriah S. Almutairi",
+   "M. Naziruddin Khan",
+   "Sadia Nazir"
+  ],
+  "cat": "papers",
+  "doi": "10.1039/d6ra09635b",
+  "first_seen": "2026-11-29",
+  "focus": "computational",
+  "id": "86641497f82d6b55",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "thermoelectric",
+   "first-principles",
+   "simulation",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-11-25",
+  "relevance": 1,
+  "score": 1,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "TB-mBJ band gap, semiclassical Boltzmann transport, elastic constants and quasi-harmonic-type thermodynamics (Cp and Cv approach the Dulong-Petit limit at high temperature).",
+   "impact": "Low relevance. A property-screening study with no lattice thermal conductivity or MLIP content.",
+   "what": "WIEN2k first-principles study of the double perovskite Ba2InMoO6 under biaxial strain: elastic, ferromagnetic (half-metallic), thermoelectric and thermodynamic properties.",
+   "why": "Strain in oxide double perovskites tunes electronic and magnetic properties relevant to spintronics and energy harvesting."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Strain-tuned mechanical, ferromagnetic, thermoelectric and pressure-induced thermodynamic properties of the double perovskite Ba 2 InMoO 6 for energy-harvesting purposes",
+  "url": "https://doi.org/10.1039/d6ra09635b",
+  "venue": "RSC Advances",
+  "watched": []
+ },
+ {
+  "abstract": "Understanding the intricate interactions between hydrogen sulphide (H2S) and complex metal oxides is of paramount interest for both advancing industrial catalysis, such as H2S conversion to H2, and fundamental perspectives, such as unravelling the role of refractory interstellar dust in the sulphur depletion problem or in prebiotic catalysis. In both settings, the chemistry is governed by the high-surface-area, structurally heterogeneous terminations that dominate at the nanoscale, including facets of differing stability, steps, and point defects; however, the vast configurational space of these chemically diverse and reactive interfaces makes exhaustive first-principles sampling prohibitively expensive. In this work, we address this challenge by integrating unbiased, automated high-throughput adsorption sampling with readily available atomistic foundation models in a hierarchical screen-and-refine workflow. We systematically investigate H2S adsorption across three prototypical refractory oxide materials: amorphous silica, forsterite (Mg2SiO4), and pristine and defective MgO. A state-of-the-art foundation model was used to explore, without chemical bias, the configurational space of H2S-surface interactions, revealing a broad range of surface phenomena, transitioning from non-covalent, hydrogen-bonded physisorption on hydroxylated silica to dissociative adsorption on Mg2SiO4 facets and highly reactive Schottky divacancy pairs in MgO. The resulting atomistic datasets are assessed against experimental in situ infrared (IR) spectroscopy. Our multiconfigurational compound IR spectra, computed at the density functional theory level for a set of machine-learning potential refined minima, reproduce the position, ordering and qualitative shape of the experimental features,…",
+  "authors": [
+   "Eric Mates‐Torres",
+   "Lorenzo Mino",
+   "Guillermo Escolano Casado",
+   "Nadia Balucani",
+   "Albert Rimola",
+   "Albert Rimola"
+  ],
+  "cat": "papers",
+  "doi": "10.1039/d6nr02993k",
+  "first_seen": "2026-11-29",
+  "focus": "computational",
+  "id": "9aa894adf5545c65",
+  "kind": "paper",
+  "kw_score": 8,
+  "matched": [
+   "amorphous",
+   "transferab",
+   "first-principles",
+   "high-throughput",
+   "workflow",
+   "atomistic",
+   "materials",
+   "chemistry"
+  ],
+  "mytools": [],
+  "published": "2026-11-26",
+  "relevance": 3,
+  "score": 8,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "A foundation model explores configurations, minima are refined, then DFT IR spectra are computed and compared with in situ IR spectroscopy.",
+   "impact": "Not about thermal transport, but the foundation-MLIP screening followed by DFT refinement is a transferable workflow pattern for automated sampling (e.g. interface or defect configurations in the GaN/Al2O3 and dislocation-core projects).",
+   "what": "Hierarchical screen-and-refine workflow combining unbiased automated high-throughput adsorption sampling with an atomistic foundation model to study H2S on amorphous silica, forsterite and pristine/defective MgO. Computed DFT-level IR spectra for MLIP-refined minima reproduce the position, ordering and qualitative shape of experimental features.",
+   "why": "The configurational space of reactive oxide surfaces is too large for exhaustive first-principles sampling."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Fate of hydrogen sulphide on refractory oxide nanoparticles via foundation model-accelerated atomistic modelling and in situ spectroscopy",
+  "url": "https://doi.org/10.1039/d6nr02993k",
+  "venue": "Nanoscale",
+  "watched": []
+ },
+ {
+  "abstract": "The application of spinel chalcogenides in thermoelectricity and optoelectronics has generated great academic interest in recent times. In this work, DFT-based WIEN2k code is used to study the mechanical, electronic, ferro-magnetic, optical, and thermoelectric properties of BeGd2(S/Se)4 spinels. Using GGA-PBEsol approximation, crystal structures and thermodynamically stable ground states of the compounds are found using energy-volume optimization and formation enthalpy (ΔH f). In addition, phonon dispersion plot having no imaginary frequency and stable AIMD simulation with constant mean value indicate both spinels are dynamically and thermally stable in the cubic phase. The mechanical properties, which include Poisson's ratio & Pugh's criterion, show that the studied compounds have a ductile nature. According to the calculated electronic band structure, using the TB-mBJ method, it is revealed that both the compounds are direct bandgap semiconductors, where BeGd2S4 has a bandgap of 1.67 eV while that of BeGd2Se4 is 1.22 eV. Optical and transport analyses of the compounds show that these compounds have good performance potential in optoelectronics and thermoelectrics applications. On a wider scale, the bandgaps indicate suitability of the compounds in photovoltaic applications.",
+  "authors": [
+   "Naveed Ahmad Noor",
+   "Muhammad Aslam Khan",
+   "Sohail Mumtaz",
+   "Mohd Taukeer Khan",
+   "Rabia Iqbal",
+   "Hosam O. Elansary"
+  ],
+  "cat": "papers",
+  "doi": "10.1039/d6ra07918k",
+  "first_seen": "2026-11-29",
+  "focus": "computational",
+  "id": "1604dab3654ef78e",
+  "kind": "paper",
+  "kw_score": 9,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "semiconductor",
+   "DFT",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-11-25",
+  "relevance": 1,
+  "score": 3,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "GGA-PBEsol structures and formation enthalpies, TB-mBJ band gaps (1.67 and 1.22 eV), phonon dispersion and AIMD stability checks.",
+   "impact": "Low relevance. A routine property-screening DFT study; phonons are used only for stability checks, with no thermal transport analysis.",
+   "what": "WIEN2k DFT study of mechanical, electronic, magnetic, optical and thermoelectric properties of the spinels BeGd2S4 and BeGd2Se4. Phonon dispersions show no imaginary frequencies and AIMD is stable.",
+   "why": "Spinel chalcogenides are of interest for thermoelectric and optoelectronic applications."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Spin-polarized analysis of electronic, magnetic, photo-catalytic and thermoelectric characteristics of stable spinels BeGd 2 (S/Se) 4 for energy conversion applications",
+  "url": "https://doi.org/10.1039/d6ra07918k",
+  "venue": "RSC Advances",
+  "watched": []
+ },
+ {
+  "abstract": "In this article we compare the thermal resistance (R TH) of AlGaN/GaN/aluminum nitride (AlN) high electron mobility transistors (HEMTs) grown on either silicon carbide (SiC) or AlN substrates. DC and pulsed IV measurements were carried out to evaluate the R TH, extracted from the saturated current. The AlN‐substrate based HEMTs showed a 25% lower R TH as compared to their SiC‐substrate based counterparts despite the higher SiC substrate thermal conductivity. The reduced R TH is attributed to a lower AlN‐buffer dislocation density (<10 4 cm −2), less boundary phonon scattering and the absence of a significant thermal boundary resistance at the interface between buffer and substrate for the AlN‐on‐AlN devices.",
+  "authors": [
+   "Lorenzo Modica",
+   "Houssam Halhoul",
+   "Frank Brunner",
+   "Nicolò Zagni",
+   "Alessandro Chini",
+   "Oliver Hilt"
+  ],
+  "cat": "papers",
+  "doi": "10.1002/pssa.70609",
+  "first_seen": "2026-11-29",
+  "focus": "experimental",
+  "id": "c328c72d1ecc821f",
+  "kind": "paper",
+  "kw_score": 10,
+  "matched": [
+   "phonon",
+   "HEMTs",
+   "GaN",
+   "AlGaN",
+   "AlN",
+   "SiC",
+   "transistor",
+   "substrate",
+   "dislocation",
+   "interface",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-11-26",
+  "relevance": 3,
+  "score": 10,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Thermal resistance extracted from the saturated current in DC and pulsed IV measurements. The reduction is attributed to lower AlN-buffer dislocation density (<10^4 cm^-2), less boundary phonon scattering and no significant thermal boundary resistance at the buffer/substrate interface.",
+   "impact": "Experimental, but a useful benchmark for the GaN/AlGaN HEMT multiscale thermal modeling project: it gives device-level evidence that dislocations and interface boundary resistance matter, which relates to the GaN/Al2O3 interface and dislocation-core work. The abstract gives only the stated attribution, not a mechanism computation.",
+   "what": "Experimental comparison of thermal resistance of AlGaN/GaN/AlN HEMTs grown on SiC versus AlN substrates, from DC and pulsed IV measurements. AlN-substrate devices show 25% lower thermal resistance.",
+   "why": "To see how substrate choice affects self-heating of GaN HEMTs, given that SiC has the higher substrate thermal conductivity."
+  },
+  "themes": [
+   "device",
+   "interface"
+  ],
+  "title": "Thermal Resistance Analysis of AlGaN/GaN/AlN High Electron Mobility Transistors Based on SiC and AlN Substrates",
+  "url": "https://doi.org/10.1002/pssa.70609",
+  "venue": "physica status solidi (a)",
+  "watched": []
+ },
+ {
+  "abstract": "Group-III nitride monolayers (XN; X = In, Ga, Al, and B) are promising candidates for nanoelectronic, optoelectronic, and thermoelectric applications because of their tunable electronic properties, thermal stability, and favorable carrier transport characteristics. Here, density functional theory combined with semiclassical Boltzmann transport calculations is utilized to investigate the electronic and thermoelectric properties of XN monolayers under biaxial strain ranging from -7% to +7%. The effect of spin-orbit coupling (SOC) on the electronic band dispersion is also considered to assess the influence of relativistic interactions. At the relaxed state, InN, GaN, AlN, and BN show indirect bandgaps of 0.62, 2.27, 2.87, and 4.69 eV, respectively, within the PBE functional. The corresponding HSE06 bandgaps increase to 1.89, 3.69, 3.56, and 4.80 eV. Inclusion of SOC decreases the PBE bandgaps to 0.58, 1.98, 2.63, and 4.47 eV, corresponding to reductions of 6.5%, 12.8%, 8.4%, and 4.7%, respectively. The SOC effect is therefore more evident in InN and GaN than in AlN and BN. Applying biaxial strain produces substantial changes in the band structures. Indirect-to-direct bandgap transitions occur in InN, GaN, and BN at specific strain levels, whereas AlN remains indirect over the entire strain range. In addition, sufficiently large tensile strain drives InN from a semiconducting to a metallic state. The changes in the electronic bands are also reflected in the thermoelectric properties. At 300 K, InN reaches a Seebeck coefficient of 1578 µV K-1, while a maximum ZT of 1.14 is obtained under 5% compressive strain. The calculated maximum power factors are 1.70 × 1012, 81.7 × 1012, 166 × 1012, and 92.3 × 1012 W K-2 m-1 s-1 for InN, GaN, AlN, and BN, respectively. Compared with…",
+  "authors": [
+   "Tamanna Tanvin Tanha",
+   "A. S. M. Jannatul Islam",
+   "Imam Hussain",
+   "Durjoy Sarkar Dhrubo"
+  ],
+  "cat": "papers",
+  "doi": "10.1039/d6ra08216e",
+  "first_seen": "2026-11-29",
+  "focus": "computational",
+  "id": "6f7005f1f4131c2e",
+  "kind": "paper",
+  "kw_score": 11,
+  "matched": [
+   "thermoelectric",
+   "GaN",
+   "AlN",
+   "strain",
+   "first-principles",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-11-26",
+  "relevance": 2,
+  "score": 8,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "PBE and HSE06 band structures with and without spin-orbit coupling, then semiclassical Boltzmann transport for Seebeck coefficient, power factor and ZT versus strain.",
+   "impact": "Low relevance. It concerns electronic transport of 2D nitrides, not phonon thermal transport; only loosely related to the GaN/AlGaN HEMT project.",
+   "what": "DFT plus semiclassical Boltzmann transport study of electronic and thermoelectric properties of InN, GaN, AlN and BN monolayers under -7% to +7% biaxial strain, with SOC. Reports a maximum ZT of 1.14 for InN under 5% compressive strain and strain-induced indirect-to-direct gap transitions.",
+   "why": "Group-III nitride monolayers are candidates for nanoelectronic, optoelectronic and thermoelectric uses because of tunable electronic properties."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Strain-mediated bandgap tuning and thermoelectric enhancement in monolayer group-III nitrides: a first-principles Boltzmann transport study",
+  "url": "https://doi.org/10.1039/d6ra08216e",
+  "venue": "RSC Advances",
+  "watched": []
+ },
+ {
+  "abstract": "Transition metal oxides (MOenes), newly added members of the two-dimensional (2D) materials family, possess rich structural diversity. Here, we present a comparative first-principles study of the electronic transport behavior of Sc2OH2 MOene in its two competing phases: the centrosymmetric 1T phase and the non-centrosymmetric 2H phase. By solving the Boltzmann transport equation using electron-phonon (e-ph) scattering terms, we quantitatively evaluate the electrical conductivity and electronic thermal conductivity of Sc2OH2 over a wide temperature range of 100-1000 K. Our calculations reveal that, compared to the 2H phase, the 1T phase exhibits markedly superior transport coefficients arising from a 3.5-fold smaller e-ph coupling constant (λ1T ≈ 0.08 vs. λ2H ≈ 0.28) and a significantly longer electron relaxation time. By disentangling the roles of electron states, phonon states, and the e-ph coupling matrix elements, we identify the electron density of states (DOS) at the Fermi level as the main factor responsible for the 3.5-fold difference in the e-ph coupling constant between the 1T and 2H phases. Furthermore, the transport properties of the 1T phase demonstrate better robustness against Fermi level shifts, a desirable feature for device applications. These findings provide a practical guideline for rapidly estimating the e-ph interaction strength in multi-phase 2D materials, without the need for exhaustive calculations.",
+  "authors": [
+   "Binyuan Zhang",
+   "Jingyi Fan",
+   "Wei‐Jiang Gong",
+   "Yisong Zheng"
+  ],
+  "cat": "papers",
+  "doi": "10.1039/d6cp03983a",
+  "first_seen": "2026-11-29",
+  "focus": "computational",
+  "id": "edfec63463f22ffa",
+  "kind": "paper",
+  "kw_score": 11,
+  "matched": [
+   "phonon",
+   "robustness",
+   "oxide",
+   "electron-phonon",
+   "first-principles",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-11-25",
+  "relevance": 2,
+  "score": 8,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Boltzmann transport with electron-phonon scattering from 100-1000 K, separating the roles of electron states, phonon states and coupling matrix elements; the electron DOS at the Fermi level is identified as the main factor.",
+   "impact": "Low relevance. It treats electrical and electronic thermal conductivity, not lattice thermal transport, in a 2D metal-like system; at most a reference for electron-phonon workflows.",
+   "what": "First-principles comparison of electron-phonon coupling and electronic transport in the 1T and 2H phases of Sc2OH2 MOene. The 1T phase has a 3.5-fold smaller coupling constant (0.08 vs 0.28) and better transport coefficients.",
+   "why": "Understanding how electron-phonon coupling differs between competing phases of a new 2D material family, and giving a quick guideline for estimating coupling strength."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Electron–phonon coupling and electronic transport in the two competing phases of Sc 2 OH 2 MOene: the dominant role of the electronic density of states",
+  "url": "https://doi.org/10.1039/d6cp03983a",
+  "venue": "Physical Chemistry Chemical Physics",
+  "watched": []
+ },
+ {
+  "abstract": "Foundation machine-learning interatomic potentials (MLIPs) are benchmarked mainly on harmonic phonons, yet cubic perovskites, bcc metals and fluorites are harmonically unstable and thermally stabilised. We test five, as shipped, using 20 systems. Harmonically, MatterSim and SevenNet-0 score 19/19; MACE-MP-0 and CHGNet flatten the bcc Zr and Hf instabilities. A single-mode quantum self-consistent harmonic approximation (SCHA) screen shows that harmonic correctness does not certify the finite-temperature calls made with a model: at 300 K, 17 harmonically correct units are mis-called against 4 the other way (7-24 under other conventions), which is insignificant when system-clustered (p = 0.15). PBE on the screen's coordinates corrects eight (BaTiO3 and KNbO3), but PBE at its own lattice, which is 0.3-0.8% smaller, errs alike on the modes profiled, and the pre-registered fine-tuning toward PBE corrected neither. Converged, replicated stochastic SCHA (SSCHA), by its default symmetric-point Hessian, calls 27 of 77 label-unstable non-bcc units stable (seven unresolved), all of which are oxide perovskites (23/73 without four size-untested SrTiO3 units); on the same energies, the screen, which moves one mode with the rest frozen, finds a lower displaced minimum in 15 of them. A pre-registered multi-mode SSCHA test of one (BaTiO3, MACE-MP-0, 100 K) puts the free energy at the screen's minimum, a zone-boundary M-point displacement, 46 ± 2 meV per 40 atoms above the cubic point: on this unit, the two methods differ through mode coupling, not through where the curvature is read. Fluorite false-stables vanish. On ferroelectric perovskites at T ≤ 300 K, the screen recovers 14/22 [0.43, 0.80], mostly through zone-boundary modes, against 4/22 [0.07, 0.39] for converged SSCHA (paired,…",
+  "authors": [
+   "Frank Cai"
+  ],
+  "cat": "papers",
+  "doi": "10.1039/d6ra06452c",
+  "first_seen": "2026-11-29",
+  "focus": "computational",
+  "id": "2927e6d4d7ce792b",
+  "kind": "paper",
+  "kw_score": 26,
+  "matched": [
+   "phonon",
+   "MACE",
+   "CHGNet",
+   "SevenNet",
+   "MatterSim",
+   "fine-tun",
+   "benchmark",
+   "SrTiO3",
+   "BaTiO3",
+   "oxide",
+   "harmonic",
+   "MLIP"
+  ],
+  "mytools": [
+   "MACE"
+  ],
+  "published": "2026-11-25",
+  "relevance": 5,
+  "score": 32,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "A single-mode quantum SCHA screen at 300 K, converged stochastic SCHA (SSCHA) on 77 label-unstable non-bcc units, PBE comparisons and pre-registered fine-tuning toward PBE (which corrected neither). A multi-mode SSCHA test on BaTiO3 with MACE-MP-0 at 100 K puts the free energy at the screen's M-point minimum, 46 ± 2 meV per 40 atoms above the cubic point.",
+   "impact": "Directly relevant to the MLIP failure-mode interests and the MACE-based work (InGaAs, MLPhonon). It is a caution for BaTiO3 and SrTiO3 projects that anharmonic/finite-temperature stability from foundation MLIPs needs explicit checks, and the SSCHA-vs-screen comparison is a useful methodological reference.",
+   "what": "Benchmarks five foundation MLIPs as shipped (incl. MatterSim, SevenNet-0, MACE-MP-0, CHGNet) on 20 harmonically unstable, thermally stabilised systems (cubic perovskites, bcc metals, fluorites). MatterSim and SevenNet-0 score 19/19 harmonically; MACE-MP-0 and CHGNet flatten the bcc Zr and Hf instabilities.",
+   "why": "Foundation MLIPs are benchmarked mainly on harmonic phonons, but harmonic correctness does not certify finite-temperature stability calls. A default SSCHA cross-check is also shown not to be a reliable certificate."
+  },
+  "themes": [
+   "mlip",
+   "interface"
+  ],
+  "title": "Neither harmonic benchmarks nor a default SSCHA cross-check certifies a foundation machine-learning interatomic potential for finite-temperature dynamic stability",
+  "url": "https://doi.org/10.1039/d6ra06452c",
+  "venue": "RSC Advances",
+  "watched": []
+ },
+ {
   "abstract": "ABSTRACT Spatial confinement of thermal fields is essential for deterministic phase engineering and on‐chip materials processing. Conventional Joule‐heating approaches, however, generate two‐dimensional (2D) temperature distributions lacking spatial selectivity. Here, we report a one‐dimensional (1D) electrothermal platform based on aligned carbon nanotube (CNT) bundle arrays. The bundles act as parallel line‐shaped Joule heaters that produce programmable, stripe‐like thermal fields with strong lateral confinement. These heaters feature rapid thermal response, robust stability at high temperatures, and sustained operation above 1000°C. Combined with electrothermal simulations, we establish a quantitative design map that correlates bundle spacing and applied voltage with spatial temperature profiles, defining an operational window for selective thermal activation. Using monolayer 2H‐MoTe 2 as a model system, we demonstrate spatially confined 2H‐to‐1T′ phase transitions precisely aligned with CNT‐defined hot zones, forming phase stripes with sub‐micrometer widths (average: 565 ± 209 nm; minimum: 211 nm). Our results establish aligned CNT bundle arrays as a versatile platform for 1D thermal patterning and deterministic phase engineering in low‐dimensional electronic systems.",
   "authors": [
    "Baini Li",
@@ -42,95 +403,6 @@
   "title": "One‐Dimensional Phase Patterning on Atomic‐Layer Semiconductors via Carbon Nanotube Joule Heating",
   "url": "https://doi.org/10.1002/adma.75858",
   "venue": "Advanced Materials",
-  "watched": []
- },
- {
-  "abstract": "β - Ga 2 O 3 is an ultra-wide-bandgap semiconductor whose high critical breakdown field (∼8 MV cm −1) and large Baliga figure of merit make it attractive for next-generation power electronics and solar-blind ultraviolet optoelectronics. While n-type conductivity is now routinely achieved through group-IV donors and emerging dopants such as tantalum and niobium, reliable p-type conductivity remains an unresolved, fundamental challenge that continues to limit bipolar device architectures. This review synthesises the structural polymorphism, electronic band structure, and intrinsic point-defect physics of β - Ga 2 O 3, before examining why its strongly localised, oxygen-2p-derived valence band drives self-trapped hole formation, large hole effective masses, and native-donor compensation that together suppress acceptor activation. We evaluate single-element acceptor dopants (N, Mg, Zn, Cd, Cu, Se, P), co-doping and defect-complex strategies (e.g. N– V Ga, Mg–P), compensation engineering, and emerging valence-band-engineering approaches based on cation alloying (Bi, Rh) and polarisation-induced two-dimensional hole gases. The β - Ga 2 O 3 p-type problem is placed in the context of GaN, where a hydrogen-mediated compensation strategy succeeded despite a comparably deep acceptor, and ZnO, a wide-bandgap oxide semiconductor whose own p-type problem remains similarly unresolved—tracing both materials’ difficulty to a common O-2p-derived valence-band localisation. Representative device applications—photodetectors, LEDs, high-power rectifiers, gas sensors, and neuromorphic elements—are reviewed alongside the heterojunction architectures that currently offer the most practical route to bipolar functionality. We conclude that practical p-type β - Ga 2 O 3 will likely require the…",
-  "authors": [
-   "Tista Roy Roy",
-   "Pallab Banerji"
-  ],
-  "cat": "papers",
-  "doi": "10.1088/1361-6463/aec274",
-  "first_seen": "2026-11-28",
-  "focus": "mixed",
-  "id": "9ddd0b556b428201",
-  "kind": "paper",
-  "kw_score": 7,
-  "matched": [
-   "wide-bandgap",
-   "GaN",
-   "semiconductor",
-   "first-principles",
-   "materials",
-   "physics"
-  ],
-  "mytools": [],
-  "published": "2026-11-26",
-  "relevance": 2,
-  "score": 4,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "Literature synthesis of first-principles defect theory and device applications (photodetectors, LEDs, rectifiers, gas sensors, heterojunctions).",
-   "impact": "Low relevance to thermal transport. It covers a wide-bandgap power semiconductor related to the GaN device work, and the GaN comparison is context for power electronics, but it has no phonon or thermal content in the abstract.",
-   "what": "Review of p-type β-Ga2O3 covering polymorphism, band structure, intrinsic point defects, self-trapped holes, acceptor dopants (N, Mg, Zn, Cd, Cu, Se, P), co-doping and valence-band engineering, with comparison to GaN and ZnO.",
-   "why": "Reliable p-type conductivity in Ga2O3 is unresolved and limits bipolar devices. The review traces the difficulty to localised O-2p-derived valence bands."
-  },
-  "themes": [
-   "device"
-  ],
-  "title": "Towards p-type β -Ga 2 O 3: a review of structural, electronic, and defect physics from first-principles theory to device applications",
-  "url": "https://doi.org/10.1088/1361-6463/aec274",
-  "venue": "Journal of Physics D Applied Physics",
-  "watched": []
- },
- {
-  "abstract": "Germanium telluride (GeTe) is a promising lead-free thermoelectric material for intermediate-temperature power generation because of its intrinsically favorable electronic structure and strong anharmonicity. However, its performance is limited by excessive hole concentrations associated with Ge vacancies, the temperature-dependent rhombohedral-to-cubic phase transition, and the trade-off between electrical and thermal transport. This review summarizes recent advances in GeTe-based thermoelectrics from the perspectives of carrier modulation, electronic-band engineering, phonon transport engineering, device fabrication, and service reliability, with dedicated sections on n-type GeTe and thin films. We first discuss the structural, electronic, and phononic origins of the thermoelectric properties of GeTe. We then compare strategies for optimizing carrier concentration and carrier mobility and for enhancing the density-of-states effective mass. We analyze approaches to suppressing lattice thermal conductivity through defect engineering, phase-interface engineering, and nanostructural engineering. Moreover, particular attention is given to improving the conversion efficiency of GeTe thermoelectric devices and to service reliability. Finally, we discuss the remaining challenges, including coupled electron-phonon optimization, long-term service stability, n-type GeTe optimization, and highly efficient thermoelectric devices. This review aims to provide guidance for optimizing the material properties, enhancing the mechanical reliability, and advancing device-level applications of GeTe materials, thereby promoting the commercialization of GeTe thermoelectric materials.",
-  "authors": [
-   "Song Li",
-   "Yang Geng",
-   "Hang Xu",
-   "Qi Zhang",
-   "Guodong Tang"
-  ],
-  "cat": "papers",
-  "doi": "10.20517/energyz.2026.39",
-  "first_seen": "2026-11-28",
-  "focus": "experimental",
-  "id": "131fc70407b683d0",
-  "kind": "paper",
-  "kw_score": 9,
-  "matched": [
-   "thermoelectric",
-   "phonon",
-   "anharmonic",
-   "reliability",
-   "interface",
-   "vacanc",
-   "electron-phonon",
-   "thermal",
-   "materials"
-  ],
-  "mytools": [],
-  "published": "2026-11-26",
-  "relevance": 2,
-  "score": 6,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "Literature review that compares strategies for carrier concentration, mobility and effective mass, and for suppressing lattice thermal conductivity through defect, phase-interface and nanostructure engineering.",
-   "impact": "Low relevance. It is an experimental-leaning review. It is useful at most as background on anharmonicity and defect/interface phonon scattering, which a computational study of lattice dynamics could reference. It does not map to a specific project.",
-   "what": "Review of GeTe-based thermoelectrics covering carrier modulation, band engineering, phonon transport engineering, devices and service reliability, with sections on n-type GeTe and thin films.",
-   "why": "GeTe is a lead-free thermoelectric with strong anharmonicity, but its performance is limited by high hole concentration from Ge vacancies, the rhombohedral-to-cubic phase transition, and the electrical/thermal transport trade-off."
-  },
-  "themes": [
-   "phonon",
-   "atomistic"
-  ],
-  "title": "Review of GeTe thermoelectric materials: recent progress, challenges and prospects",
-  "url": "https://doi.org/10.20517/energyz.2026.39",
-  "venue": "Energy Z",
   "watched": []
  },
  {
@@ -178,6 +450,47 @@
   "title": "Multiscale DFT-SCAPS-1D and explainable machine learning framework for optimizing lead-free A 3 BiBr 3 perovskite-derived solar cells",
   "url": "https://doi.org/10.1039/d6ra07527d",
   "venue": "RSC Advances",
+  "watched": []
+ },
+ {
+  "abstract": "β - Ga 2 O 3 is an ultra-wide-bandgap semiconductor whose high critical breakdown field (∼8 MV cm −1) and large Baliga figure of merit make it attractive for next-generation power electronics and solar-blind ultraviolet optoelectronics. While n-type conductivity is now routinely achieved through group-IV donors and emerging dopants such as tantalum and niobium, reliable p-type conductivity remains an unresolved, fundamental challenge that continues to limit bipolar device architectures. This review synthesises the structural polymorphism, electronic band structure, and intrinsic point-defect physics of β - Ga 2 O 3, before examining why its strongly localised, oxygen-2p-derived valence band drives self-trapped hole formation, large hole effective masses, and native-donor compensation that together suppress acceptor activation. We evaluate single-element acceptor dopants (N, Mg, Zn, Cd, Cu, Se, P), co-doping and defect-complex strategies (e.g. N– V Ga, Mg–P), compensation engineering, and emerging valence-band-engineering approaches based on cation alloying (Bi, Rh) and polarisation-induced two-dimensional hole gases. The β - Ga 2 O 3 p-type problem is placed in the context of GaN, where a hydrogen-mediated compensation strategy succeeded despite a comparably deep acceptor, and ZnO, a wide-bandgap oxide semiconductor whose own p-type problem remains similarly unresolved—tracing both materials’ difficulty to a common O-2p-derived valence-band localisation. Representative device applications—photodetectors, LEDs, high-power rectifiers, gas sensors, and neuromorphic elements—are reviewed alongside the heterojunction architectures that currently offer the most practical route to bipolar functionality. We conclude that practical p-type β - Ga 2 O 3 will likely require the…",
+  "authors": [
+   "Tista Roy Roy",
+   "Pallab Banerji"
+  ],
+  "cat": "papers",
+  "doi": "10.1088/1361-6463/aec274",
+  "first_seen": "2026-11-28",
+  "focus": "mixed",
+  "id": "9ddd0b556b428201",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "wide-bandgap",
+   "GaN",
+   "semiconductor",
+   "first-principles",
+   "materials",
+   "physics"
+  ],
+  "mytools": [],
+  "published": "2026-11-26",
+  "relevance": 2,
+  "score": 4,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Literature synthesis of first-principles defect theory and device applications (photodetectors, LEDs, rectifiers, gas sensors, heterojunctions).",
+   "impact": "Low relevance to thermal transport. It covers a wide-bandgap power semiconductor related to the GaN device work, and the GaN comparison is context for power electronics, but it has no phonon or thermal content in the abstract.",
+   "what": "Review of p-type β-Ga2O3 covering polymorphism, band structure, intrinsic point defects, self-trapped holes, acceptor dopants (N, Mg, Zn, Cd, Cu, Se, P), co-doping and valence-band engineering, with comparison to GaN and ZnO.",
+   "why": "Reliable p-type conductivity in Ga2O3 is unresolved and limits bipolar devices. The review traces the difficulty to localised O-2p-derived valence bands."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Towards p-type β -Ga 2 O 3: a review of structural, electronic, and defect physics from first-principles theory to device applications",
+  "url": "https://doi.org/10.1088/1361-6463/aec274",
+  "venue": "Journal of Physics D Applied Physics",
   "watched": []
  },
  {
@@ -272,6 +585,54 @@
   "title": "Work‐Function‐Guided Nanoheterointerface Engineering for Decoupling Electron–Phonon Transport in n‐Type AgBiSe 2 Thermoelectrics",
   "url": "https://doi.org/10.1002/rar2.70720",
   "venue": "Rare Metals",
+  "watched": []
+ },
+ {
+  "abstract": "Germanium telluride (GeTe) is a promising lead-free thermoelectric material for intermediate-temperature power generation because of its intrinsically favorable electronic structure and strong anharmonicity. However, its performance is limited by excessive hole concentrations associated with Ge vacancies, the temperature-dependent rhombohedral-to-cubic phase transition, and the trade-off between electrical and thermal transport. This review summarizes recent advances in GeTe-based thermoelectrics from the perspectives of carrier modulation, electronic-band engineering, phonon transport engineering, device fabrication, and service reliability, with dedicated sections on n-type GeTe and thin films. We first discuss the structural, electronic, and phononic origins of the thermoelectric properties of GeTe. We then compare strategies for optimizing carrier concentration and carrier mobility and for enhancing the density-of-states effective mass. We analyze approaches to suppressing lattice thermal conductivity through defect engineering, phase-interface engineering, and nanostructural engineering. Moreover, particular attention is given to improving the conversion efficiency of GeTe thermoelectric devices and to service reliability. Finally, we discuss the remaining challenges, including coupled electron-phonon optimization, long-term service stability, n-type GeTe optimization, and highly efficient thermoelectric devices. This review aims to provide guidance for optimizing the material properties, enhancing the mechanical reliability, and advancing device-level applications of GeTe materials, thereby promoting the commercialization of GeTe thermoelectric materials.",
+  "authors": [
+   "Song Li",
+   "Yang Geng",
+   "Hang Xu",
+   "Qi Zhang",
+   "Guodong Tang"
+  ],
+  "cat": "papers",
+  "doi": "10.20517/energyz.2026.39",
+  "first_seen": "2026-11-28",
+  "focus": "experimental",
+  "id": "131fc70407b683d0",
+  "kind": "paper",
+  "kw_score": 9,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "anharmonic",
+   "reliability",
+   "interface",
+   "vacanc",
+   "electron-phonon",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-11-26",
+  "relevance": 2,
+  "score": 6,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Literature review that compares strategies for carrier concentration, mobility and effective mass, and for suppressing lattice thermal conductivity through defect, phase-interface and nanostructure engineering.",
+   "impact": "Low relevance. It is an experimental-leaning review. It is useful at most as background on anharmonicity and defect/interface phonon scattering, which a computational study of lattice dynamics could reference. It does not map to a specific project.",
+   "what": "Review of GeTe-based thermoelectrics covering carrier modulation, band engineering, phonon transport engineering, devices and service reliability, with sections on n-type GeTe and thin films.",
+   "why": "GeTe is a lead-free thermoelectric with strong anharmonicity, but its performance is limited by high hole concentration from Ge vacancies, the rhombohedral-to-cubic phase transition, and the electrical/thermal transport trade-off."
+  },
+  "themes": [
+   "phonon",
+   "atomistic"
+  ],
+  "title": "Review of GeTe thermoelectric materials: recent progress, challenges and prospects",
+  "url": "https://doi.org/10.20517/energyz.2026.39",
+  "venue": "Energy Z",
   "watched": []
  },
  {

@@ -1,5 +1,163 @@
 [
  {
+  "abstract": "ls1-MarDyn is a massively parallel Molecular Dynamics (MD) code for large systems. Its main target is the simulation of thermodynamics and nanofluidics. ls1-MarDyn is designed with a focus on performance and easy extensibility. Topics: autopas, ls1-mardyn, molecular-dynamics, molecular-dynamics-simulation, nanofluidics, scientific-computing, simulation.",
+  "authors": [
+   "ls1mardyn"
+  ],
+  "cat": "industry",
+  "created": "2018-10-14",
+  "doi": "",
+  "first_seen": "2026-11-29",
+  "focus": "",
+  "id": "20ab7b808985099d",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "simulation",
+   "scientific"
+  ],
+  "mytools": [],
+  "published": "2026-11-25",
+  "relevance": 1,
+  "score": -4,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 33,
+  "summary": {
+   "by": "claude",
+   "how": "C++ code using AutoPas; further details not stated.",
+   "impact": "Low relevance. Focused on fluids and nanofluidics rather than solid-state phonon transport; the HPC design could be of passing interest.",
+   "what": "ls1-MarDyn: a massively parallel molecular dynamics code for large systems, aimed at thermodynamics and nanofluidics, with a focus on performance and extensibility.",
+   "why": "To simulate large molecular systems efficiently on parallel hardware."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "ls1mardyn/ls1-mardyn",
+  "url": "https://github.com/ls1mardyn/ls1-mardyn",
+  "venue": "GitHub · C++",
+  "watched": []
+ },
+ {
+  "abstract": "Monte Carlo and Molecular Dynamics Simulation Package Topics: atomic, chemistry, crystal, crystal-structure, gas-dynamics, gas-model, molecular-dynamics, molecular-dynamics-simulation, molecular-simulation, molecules, monte-carlo, monte-carlo-simulation, monte-carlo-simulations, nvt, pdb, periodicity, physics, physics-simulation, polarization, xyz.",
+  "authors": [
+   "khavernathy"
+  ],
+  "cat": "industry",
+  "created": "2017-02-25",
+  "doi": "",
+  "first_seen": "2026-11-29",
+  "focus": "",
+  "id": "23f74039726031e2",
+  "kind": "repo",
+  "kw_score": 3,
+  "matched": [
+   "simulation",
+   "chemistry",
+   "physics"
+  ],
+  "mytools": [],
+  "published": "2026-11-28",
+  "relevance": 1,
+  "score": -3,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 95,
+  "summary": {
+   "by": "claude",
+   "how": "C++ code with tags for NVT, polarization, PDB and XYZ formats and periodic systems.",
+   "impact": "Low relevance. A general MC/MD package that does not target phonon transport or MLIPs; LAMMPS already covers the reader's MD needs.",
+   "what": "khavernathy/mcmd: a C++ Monte Carlo and molecular dynamics simulation package.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "khavernathy/mcmd",
+  "url": "https://github.com/khavernathy/mcmd",
+  "venue": "GitHub · C++",
+  "watched": []
+ },
+ {
+  "abstract": "Ansys Fluent: CFD simulation and fluid dynamics solver for Windows 10/11, with meshing workflows, turbulence modeling, multiphase flow, and heat transfer analysis for aerospace and automotive engineers. Topics: ansys, ansys-2025, ansys-act, ansys-apdl, ansys-cad, ansys-cfd, ansys-cfx, ansys-fluent, ansys-free, ansys-model, ansys-post, ansys-setup, fluent, fluent-api, fluent-bit, fluent-ui, fluentbit, fluentd, fluenttheme, fluentui.",
+  "authors": [
+   "ProxyHawkApp"
+  ],
+  "cat": "industry",
+  "created": "2026-11-25",
+  "doi": "",
+  "first_seen": "2026-11-29",
+  "focus": "",
+  "id": "04c03eca426d07aa",
+  "kind": "repo",
+  "kw_score": 4,
+  "matched": [
+   "CFD",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-11-28",
+  "relevance": 1,
+  "score": -2,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 32,
+  "summary": {
+   "by": "claude",
+   "how": "Listed as a Rust repository with many unrelated tags; no technical detail given.",
+   "impact": "Low relevance. Looks like a spam-style repository around a commercial product, not a genuine research code.",
+   "what": "A GitHub repository described as an Ansys Fluent CFD solver for Windows, with meshing, turbulence, multiphase and heat-transfer workflows.",
+   "why": "Not stated; the description reads as promotional."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "ProxyHawkApp/ansys-fluent",
+  "url": "https://github.com/ProxyHawkApp/ansys-fluent",
+  "venue": "GitHub · Rust",
+  "watched": []
+ },
+ {
+  "abstract": "Pretrained universal neural network potential for charge-informed atomistic modeling https://chgnet.lbl.gov Topics: atomistic-simulations, charge-distribution, charge-transport, computational-materials-science, force-fields, graph-neural-networks, machine-learning.",
+  "authors": [
+   "CederGroupHub"
+  ],
+  "cat": "industry",
+  "created": "2023-02-24",
+  "doi": "",
+  "first_seen": "2026-11-29",
+  "focus": "",
+  "id": "4eb44d2036f8a423",
+  "kind": "repo",
+  "kw_score": 5,
+  "matched": [
+   "atomistic",
+   "simulation",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-11-29",
+  "relevance": 3,
+  "score": 5,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 414,
+  "summary": {
+   "by": "claude",
+   "how": "Open-source Python repository with a pretrained model; details beyond the repository description are not stated.",
+   "impact": "CHGNet is one of the foundation MLIPs benchmarked in today's finite-temperature stability paper, where it flattens bcc Zr and Hf instabilities. It is a candidate baseline alongside MACE for comparisons in the InGaAs and GaN projects. Not a new release as such.",
+   "what": "CederGroupHub/chgnet: a pretrained universal neural network potential for charge-informed atomistic modeling (graph neural network, force field).",
+   "why": "To provide a ready-to-use universal MLIP that includes charge information."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "CederGroupHub/chgnet",
+  "url": "https://github.com/CederGroupHub/chgnet",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
   "abstract": "Package to perform automatic bonding analysis with the program Lobster in the field of computational materials science and quantum chemistry Topics: chemical-bonding, computational-chemistry, computational-materials-science, materials-informatics, plotting, python.",
   "authors": [
    "DigiMatChem"
