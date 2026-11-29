@@ -86,49 +86,6 @@
   "watched": []
  },
  {
-  "abstract": "Fuel cell-powered hybrid-electric aircraft and electric Vertical Take-Off and Landing (eVTOL) systems are emerging as promising solutions for sustainable aviation due to their potential for low-emission and high-efficiency propulsion. However, integrating multiple onboard energy sources, including hydrogen fuel cells, batteries, and distributed electric propulsion systems, introduces significant challenges for energy management, onboard power distribution, and the integration of aerospace power electronics. This paper reviews energy management strategies and power distribution architectures for fuel cell-powered hybrid-electric aircraft and eVTOL systems. Various propulsion configurations, including series, parallel, turboelectric, and fuel-cell hybrid-electric architectures for regional aircraft, unmanned aerial vehicles (UAVs), and urban air mobility platforms, are examined. Energy management approaches, including rule-based, optimization-based, predictive, and intelligent control methods, are evaluated with emphasis on hydrogen consumption, system reliability, component degradation, and mission adaptability. Particular attention is given to aerospace power electronics, including high-voltage DC power distribution, bidirectional DC/DC converters, electric propulsion drives, and wide-bandgap semiconductor technologies such as silicon carbide (SiC) and gallium nitride (GaN) for lightweight, high-power-density operation. Challenges related to hydrogen storage, thermal management, fault tolerance, safety, and certification are also discussed. Finally, critical research gaps and future directions toward intelligent, reliable, and certification-oriented onboard electrical power systems for next-generation hybrid-electric aviation are identified.",
-  "authors": [
-   "Bolanle Tolulope Abe",
-   "Sunday Adeleke Salimon",
-   "Jacobus Andries Jordaan",
-   "Agha Francis Nnachi"
-  ],
-  "cat": "papers",
-  "doi": "10.37394/232016.2026.21.35",
-  "first_seen": "2026-11-28",
-  "focus": "",
-  "id": "690c557b74ed57cf",
-  "kind": "paper",
-  "kw_score": 7,
-  "matched": [
-   "wide-bandgap",
-   "GaN",
-   "SiC",
-   "semiconductor",
-   "reliability",
-   "thermal"
-  ],
-  "mytools": [],
-  "published": "2026-11-26",
-  "relevance": 1,
-  "score": 1,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "Literature review of propulsion configurations and control approaches (rule-based, optimization-based, predictive, intelligent), covering high-voltage DC distribution, DC/DC converters, drives, thermal management and certification.",
-   "impact": "Low relevance. It is a system-level review. It only gives industry context on SiC/GaN adoption and thermal management needs in aerospace power electronics, which may be useful background for industry jobs but does not touch the modeling projects.",
-   "what": "Review of energy management strategies and power distribution architectures for fuel cell-powered hybrid-electric aircraft and eVTOLs, including aerospace power electronics with SiC and GaN.",
-   "why": "Integrating hydrogen fuel cells, batteries and distributed electric propulsion creates challenges for energy management, power distribution and power electronics integration."
-  },
-  "themes": [
-   "device"
-  ],
-  "title": "Aerospace Power Electronics, Energy Management and Power Distribution Architectures for Fuel Cell-Powered Hybrid-Electric Aircraft and eVTOLs: A Review",
-  "url": "https://doi.org/10.37394/232016.2026.21.35",
-  "venue": "WSEAS TRANSACTIONS ON POWER SYSTEMS",
-  "watched": []
- },
- {
   "abstract": "Germanium telluride (GeTe) is a promising lead-free thermoelectric material for intermediate-temperature power generation because of its intrinsically favorable electronic structure and strong anharmonicity. However, its performance is limited by excessive hole concentrations associated with Ge vacancies, the temperature-dependent rhombohedral-to-cubic phase transition, and the trade-off between electrical and thermal transport. This review summarizes recent advances in GeTe-based thermoelectrics from the perspectives of carrier modulation, electronic-band engineering, phonon transport engineering, device fabrication, and service reliability, with dedicated sections on n-type GeTe and thin films. We first discuss the structural, electronic, and phononic origins of the thermoelectric properties of GeTe. We then compare strategies for optimizing carrier concentration and carrier mobility and for enhancing the density-of-states effective mass. We analyze approaches to suppressing lattice thermal conductivity through defect engineering, phase-interface engineering, and nanostructural engineering. Moreover, particular attention is given to improving the conversion efficiency of GeTe thermoelectric devices and to service reliability. Finally, we discuss the remaining challenges, including coupled electron-phonon optimization, long-term service stability, n-type GeTe optimization, and highly efficient thermoelectric devices. This review aims to provide guidance for optimizing the material properties, enhancing the mechanical reliability, and advancing device-level applications of GeTe materials, thereby promoting the commercialization of GeTe thermoelectric materials.",
   "authors": [
    "Song Li",
