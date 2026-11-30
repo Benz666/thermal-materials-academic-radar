@@ -1,5 +1,113 @@
 [
  {
+  "abstract": "Device/package thermal modeling, cooling; strong industry attendance (Intel, AMD, Meta, NVIDIA). No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "ASME InterPACK",
+  "doi": "",
+  "first_seen": "2026-11-30",
+  "fit": "submit",
+  "focus": "",
+  "id": "219abd0572fd6ec0",
+  "kind": "conference",
+  "kw_score": 4,
+  "matched": [
+   "cooling",
+   "thermal"
+  ],
+  "mytools": [],
+  "page_excerpt": "2026 InterPACK® Conference & Exhibition | October 2026 Skip to content ASME International® Authors/Organizers LOGIN Menu The International Technical Conference on Packaging and Integration of Electronic and Photonic Microsystems In-Person Event San Diego Marriott Mission Valley San Diego, California October 26–29, 2026 Need Help? Register Now Technical Session Schedule Announced Get a detailed overview of the sessions and presentations taking place at InterPACK 2026 in San Diego, CA. View Technical Sessions InterPACK 2026 InterPACK is the leading global forum for cutting‑edge research, development, manufacturing, and applications in electronics packaging and heterogeneous integration. As the flagship conference of the ASME Electronic and Photonic Packaging Division (EPPD), InterPACK brings together the full systems ecosystem — from advanced materials and thermal management to next‑generation computing architectures and intelligent, connected devices. The program spans Heterogeneous Integration, Servers of the Future, Edge and Cloud Computing, Internet of Things, Additive and Printed Electronics, Flexible and Wearable Electronics, Photonics and Optics, Power Electronics, Energy Conversion and Storage, and Autonomous, Hybrid, and Electric Vehicles. InterPACK's international community is one of its greatest strengths. The conference fosters meaningful collaboration among industry leaders, academic researchers, national laboratories, funding agencies, start‑ups, and entrepreneurs",
+  "published": "2026-11-30",
+  "relevance": 2,
+  "score": 1,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "In-person event; no deadlines found on the page. The 2026 edition has already taken place, so this is only a site update.",
+   "impact": "Relevant for electronics-cooling industry networking and for the GaN HEMT thermal project; worth watching for the 2027 call, but nothing to submit now.",
+   "what": "ASME InterPACK 2026 page updated: San Diego, October 26–29, 2026, with the technical session schedule announced. Covers heterogeneous integration, power electronics and thermal management.",
+   "why": "Flagship ASME EPPD conference on electronics packaging and integration."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "ASME InterPACK — website updated",
+  "url": "https://event.asme.org/InterPACK",
+  "venue": "Electronic packaging & thermal management",
+  "watched": []
+ },
+ {
+  "abstract": "Industry-heavy thermal modeling and cooling symposium; good for job networking. No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "SEMI-THERM",
+  "doi": "",
+  "first_seen": "2026-11-30",
+  "fit": "submit",
+  "focus": "",
+  "id": "0f36219f2c8530ba",
+  "kind": "conference",
+  "kw_score": 4,
+  "matched": [
+   "cooling",
+   "thermal"
+  ],
+  "mytools": [],
+  "page_excerpt": "SEMI-THERM | Thermal Engineering top of page 43rd Annual Symposium March 15 - 18, 2027 San Jose, California Attend, Exhibit or Sponsor - Join SEMI-THERM 2027 Global thermal community SEMI-THERM is a global community dedicated to advancing the science and practice of electronics thermal management. We connect engineers, researchers, students, and technology leaders through technical exchange, collaboration, and professional development. Learn More ANNUAL SYMPOSIUM The SEMI-THERM Symposium & Exhibition brings together the global thermal management community to explore the latest advances in semiconductor and electronics cooling. Through technical presentations, workshops, exhibits, and networking, industry professionals, researchers, and students connect to share knowledge, solve challenges, and drive innovation. ​ \u0000​ View 2027 Exhibitors Event Registration Submit a technical paper or presentation abstract Learn More Call for Papers Explore thermal innovations and connect with industry leaders Learn More Attend Showcase your latest thermal solutions Learn More Exhibit Support innovation and connect with the global thermal management community. Learn More Sponsor 2027 Sponsors Industry partners enabling technical exchange, education, and innovation. Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futures Thermal Futures Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futures Thermal Futures Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futur",
+  "published": "2026-11-30",
+  "relevance": 3,
+  "score": 4,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "Technical paper or presentation abstract submission via the site; no deadline sentence was found in the excerpt.",
+   "impact": "Good fit for the GaN/AlGaN HEMT multiscale thermal modeling project and for industry networking; check the call for the abstract deadline soon.",
+   "what": "SEMI-THERM 43 website updated: March 15–18, 2027, San Jose, CA, with a Call for Papers link and 2027 exhibitors listed.",
+   "why": "Global electronics thermal-management community symposium."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "SEMI-THERM — website updated",
+  "url": "https://www.semi-therm.org/",
+  "venue": "Semiconductor thermal measurement, modeling & management",
+  "watched": []
+ },
+ {
+  "abstract": "Original research and review articles on AI, machine learning and data-driven modeling for functional materials, including multiscale modeling, AI agents for materials research, scientific foundation models, physics-informed ML and machine-learned interatomic potentials. Submit via Editorial Manager with article type 'VSI: AI for Functional Materials Design'.",
+  "authors": [],
+  "cat": "conferences",
+  "deadline": "2027-05-31",
+  "doi": "",
+  "first_seen": "2026-11-30",
+  "id": "e95b9b477a7373b6",
+  "kind": "special-issue",
+  "matched": [
+   "multiscale",
+   "materials",
+   "physics",
+   "scientific",
+   "agent"
+  ],
+  "published": "2026-11-30",
+  "score": 4,
+  "source": "Claude web search",
+  "summary": {
+   "by": "claude",
+   "how": "Submit by 31 May 2027 through Editorial Manager (article type VSI: AI for Functional Materials Design); editorial office screening, then at least two reviewers.",
+   "impact": "Fits the MLPhonon / MLIP-to-BTE workflow and agent-for-simulation interests; worth considering for a methods paper. Note KeAi is not on the usual publisher list and the journal's standing is unchecked.",
+   "what": "Open call for papers on AI and ML for functional materials design, explicitly listing MLIPs, multiscale modeling and AI agents.",
+   "why": "To collect work on generative design, physics-informed ML and autonomous materials research."
+  },
+  "themes": [],
+  "title": "Special Issue on AI for Functional Materials Design",
+  "url": "https://www.keaipublishing.com/en/journals/chemphysmater/call-for-papers/special-issue-on-ai-for-functional-materials-design/",
+  "venue": "ChemPhysMater (KeAi)",
+  "watched": []
+ },
+ {
   "abstract": "Large ASME venue with nano/micro-scale heat transfer tracks; abstracts usually due Feb–Mar. Deadline-related text on the page: Submit Abstract Technical Session Schedule Announced Get a detailed preview of the sessions and presentations taking place at IMECE 2026 in Vancouver, Canada.",
   "always": true,
   "authors": [],

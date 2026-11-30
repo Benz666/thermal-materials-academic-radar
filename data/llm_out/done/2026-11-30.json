@@ -1,0 +1,104 @@
+{
+ "summaries": {
+  "b5036afb2bcb2cb6": {
+   "what": "MD, phonon BTE with 2nd/3rd-order force constants, and DynaPhoPy temperature-renormalized phonon analysis are used to study vibrational properties and lattice thermal conductivity of UO₂ from 300 K to 2700 K.",
+   "why": "Predicting nuclear-fuel behavior at reactor temperatures requires understanding vibrational stability and thermal transport above the Debye temperature.",
+   "how": "Lattice thermal conductivity from IFCs agrees with earlier theory; convergence is tested against q-mesh, displacement amplitude and MD trajectory length. At 2700 K strong softening and linewidth broadening appear in low-energy optical branches.",
+   "impact": "Relevant methodologically: the MD-based temperature-renormalized phonon workflow and convergence tests parallel MLPhonon and the lattice-dynamics pipelines for InGaAs and BAs. Material itself is outside current projects.",
+   "relevance": 3
+  },
+  "b968ca430a6a2325": {
+   "what": "Electrothermal co-characterization of a high-power GaN HEMT with embedded near-junction microchannel cooling.",
+   "why": "Not stated in the abstract.",
+   "how": "Not stated in the abstract.",
+   "impact": "Topically close to the GaN/AlGaN HEMT multiscale thermal modeling project and to electronics-cooling industry trends, but it appears device-level and experimental; the measured data could be a benchmark for device-scale self-heating models. Abstract is missing, so check the full paper.",
+   "relevance": 2
+  },
+  "cfa88f2b4cdd86a3": {
+   "what": "Allegro equivariant MLIPs are pretrained at the least-converged DFT setting (16,000 configurations) and fine-tuned across plane-wave cutoff and k-point convergence levels for ten periodic systems (Allegro-TL).",
+   "why": "Numerical convergence is an underexplored source of fidelity variation in MLIPs, and high-convergence reference DFT is expensive.",
+   "how": "One-step or staged full-parameter fine-tuning often reaches ~1 meV/atom energy RMSE with single-digit target-level configurations; compared against an affine baseline and a Δ-learning model. Lower average errors do not guarantee robustness, as rare high-force failures can remain.",
+   "impact": "Directly relevant to MLIP data efficiency and failure modes: useful for cheap-to-expensive DFT fine-tuning in the InGaAs, BAs and GaN/AlGaN MLIP pipelines, and the rare high-force failure warning matters for phonon/κ accuracy.",
+   "relevance": 4
+  },
+  "53e4a1c0fa9471b1": {
+   "what": "DFT study of the electride superconductor Nb5Ir3N at 0–20 GPa: elastic, electronic, optical properties and phonon-based stability, plus pressure dependence of electron-phonon coupling and Tc.",
+   "why": "Superconducting electrides are of interest for their multifunctionality.",
+   "how": "DFT with equations of state, elastic constants, phonon spectra, band structure with and without spin-orbit coupling, and Debye temperature.",
+   "impact": "Low relevance: no thermal transport or MLIP content for the reader's projects.",
+   "relevance": 1
+  },
+  "211dd4346ef7d0fa": {
+   "what": "DFT and transport calculations on monolayer Al₂I₂S₂: 1.75 eV bandgap, anisotropic lattice thermal conductivity of 1.5 and 2.32 W/mK (x, y) at 900 K, and maximum ZT up to 2.9 (p-type, y).",
+   "why": "2D materials are promising for optical and thermoelectric applications.",
+   "how": "First-principles band structure and Boltzmann transport for electronic and lattice contributions.",
+   "impact": "Low relevance: a standard first-principles κ/thermoelectric screening of a 2D material, not tied to the current projects beyond routine BTE practice.",
+   "relevance": 2
+  },
+  "493ef3ddd4819474": {
+   "what": "DFT plus CGCNN study of how Si vacancies and 3d transition-metal doping alter gas adsorption (H2S, NH3, NO2) and electronic, magnetic, optical, thermoelectric and mechanical properties of silicene quantum dots.",
+   "why": "Defect and dopant engineering could tune sensing and optoelectronic behavior.",
+   "how": "DFT adsorption and electronic-structure calculations, with CGCNN predicting mechanical trends checked by DFT deformation energy. Ni doping with a Si vacancy raised the NO2 adsorption energy from -0.61 to -2.11 eV.",
+   "impact": "Low relevance: gas-sensing focus with no phonon transport or MLIP content.",
+   "relevance": 1
+  },
+  "4cfcc3c6cd09b39e": {
+   "what": "Asymmetric plasma activation ((O2+NH3) on GaN, (O2+H2O) on SiC) for GaN/SiC heterogeneous bonding, guided by DFT adsorption calculations; chip-scale bonding gives ~4.7 MPa tensile strength and ~95% bonded area, wafer-scale ~87%.",
+   "why": "Epitaxial growth and surface-activated bonding are limited by lattice mismatch and vacuum requirements.",
+   "how": "DFT guided surface functionalization, bonding after 200 °C annealing for 12 h, surface analysis and reliability tests. Thermal interface conductance is not stated in the abstract.",
+   "impact": "Mostly experimental bonding work, but GaN/SiC integration matters for HEMT thermal management; the interface chemistry could inform interfacial thermal conductance modeling in the GaN/AlGaN and GaN/Al₂O₃ projects.",
+   "relevance": 2
+  },
+  "6dbc1620146fdbe6": {
+   "what": "phonopy release v4.12.0 (merge of release PR #1135). Release notes are not detailed in the provided text.",
+   "why": "Not stated in the abstract.",
+   "how": "Not stated in the abstract.",
+   "impact": "phonopy is a core tool for the MLPhonon, InGaAs and BAs lattice-dynamics workflows; check the changelog before upgrading environments.",
+   "relevance": 4
+  },
+  "142a43f920ca7397": {
+   "what": "phono3py release v4.12.0 (merge of release PR #677). Release notes are not detailed in the provided text.",
+   "why": "Not stated in the abstract.",
+   "how": "Not stated in the abstract.",
+   "impact": "phono3py underlies the anharmonic κ calculations in the reader's MLIP-to-BTE pipelines; check the changelog for changes affecting reproducibility, and for compatibility with phonopy 4.12.0.",
+   "relevance": 4
+  },
+  "7aae40dff9614b14": {
+   "what": "A GitHub repository described as an Ansys Fluent CFD solver download for Windows, with generic topic tags.",
+   "why": "Not stated.",
+   "how": "Not stated; the description is keyword-stuffed and the repository looks like a likely low-quality or malicious download page.",
+   "impact": "Low relevance; avoid downloading.",
+   "relevance": 1
+  },
+  "219abd0572fd6ec0": {
+   "what": "ASME InterPACK 2026 page updated: San Diego, October 26–29, 2026, with the technical session schedule announced. Covers heterogeneous integration, power electronics and thermal management.",
+   "why": "Flagship ASME EPPD conference on electronics packaging and integration.",
+   "how": "In-person event; no deadlines found on the page. The 2026 edition has already taken place, so this is only a site update.",
+   "impact": "Relevant for electronics-cooling industry networking and for the GaN HEMT thermal project; worth watching for the 2027 call, but nothing to submit now.",
+   "relevance": 2
+  },
+  "0f36219f2c8530ba": {
+   "what": "SEMI-THERM 43 website updated: March 15–18, 2027, San Jose, CA, with a Call for Papers link and 2027 exhibitors listed.",
+   "why": "Global electronics thermal-management community symposium.",
+   "how": "Technical paper or presentation abstract submission via the site; no deadline sentence was found in the excerpt.",
+   "impact": "Good fit for the GaN/AlGaN HEMT multiscale thermal modeling project and for industry networking; check the call for the abstract deadline soon.",
+   "relevance": 3
+  }
+ },
+ "new_items": [
+  {
+   "kind": "special-issue",
+   "title": "Special Issue on AI for Functional Materials Design",
+   "url": "https://www.keaipublishing.com/en/journals/chemphysmater/call-for-papers/special-issue-on-ai-for-functional-materials-design/",
+   "venue": "ChemPhysMater (KeAi)",
+   "deadline": "2027-05-31",
+   "abstract": "Original research and review articles on AI, machine learning and data-driven modeling for functional materials, including multiscale modeling, AI agents for materials research, scientific foundation models, physics-informed ML and machine-learned interatomic potentials. Submit via Editorial Manager with article type 'VSI: AI for Functional Materials Design'.",
+   "summary": {
+    "what": "Open call for papers on AI and ML for functional materials design, explicitly listing MLIPs, multiscale modeling and AI agents.",
+    "why": "To collect work on generative design, physics-informed ML and autonomous materials research.",
+    "how": "Submit by 31 May 2027 through Editorial Manager (article type VSI: AI for Functional Materials Design); editorial office screening, then at least two reviewers.",
+    "impact": "Fits the MLPhonon / MLIP-to-BTE workflow and agent-for-simulation interests; worth considering for a methods paper. Note KeAi is not on the usual publisher list and the journal's standing is unchecked."
+   }
+  }
+ ]
+}

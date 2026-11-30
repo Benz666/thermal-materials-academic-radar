@@ -1,96 +1,92 @@
 {
  "candidates": [
   {
-   "count": 24,
+   "count": 22,
    "term": "interatomic potentials"
   },
   {
-   "count": 14,
-   "term": "theory dft"
+   "count": 17,
+   "term": "thermoelectric properties"
   },
   {
-   "count": 12,
-   "term": "first-principles calculations"
+   "count": 11,
+   "term": "dynamics simulations"
   },
   {
-   "count": 10,
+   "count": 8,
+   "term": "thermoelectric performance"
+  },
+  {
+   "count": 8,
    "term": "transport properties"
   },
   {
    "count": 8,
+   "term": "not only"
+  },
+  {
+   "count": 7,
    "term": "electronic structure"
   },
   {
-   "count": 8,
-   "term": "lone pair"
-  },
-  {
-   "count": 8,
-   "term": "thermoelectric materials"
-  },
-  {
-   "count": 8,
-   "term": "algan gan"
+   "count": 7,
+   "term": "mev atom"
   },
   {
    "count": 7,
-   "term": "thermoelectric performance"
+   "term": "phonon softening"
   },
   {
    "count": 7,
-   "term": "room temperature"
+   "term": "thermoelectric transport"
   },
   {
    "count": 7,
-   "term": "cu diamond"
+   "term": "first-principles calculations"
   },
   {
    "count": 6,
-   "term": "adsorption energies"
+   "term": "free energy"
   },
   {
    "count": 6,
-   "term": "dynamics simulations"
+   "term": "thermoelectric devices"
   },
   {
    "count": 6,
-   "term": "band gap"
+   "term": "heat capacity"
   },
   {
    "count": 6,
-   "term": "electric field"
-  },
-  {
-   "count": 6,
-   "term": "boson peaks"
-  },
-  {
-   "count": 6,
-   "term": "force fields"
+   "term": "quantum metric"
   },
   {
    "count": 5,
-   "term": "la mgs"
+   "term": "band structure"
   },
   {
    "count": 5,
-   "term": "ti zr"
+   "term": "theory dft"
   },
   {
    "count": 5,
-   "term": "zr hf"
+   "term": "mechanical properties"
   },
   {
    "count": 5,
-   "term": "electronic band"
+   "term": "thermal properties"
   },
   {
    "count": 5,
-   "term": "charge transfer"
+   "term": "calculations reveal"
   },
   {
    "count": 5,
-   "term": "electron-phonon coupling"
+   "term": "fermi level"
+  },
+  {
+   "count": 5,
+   "term": "does not"
   },
   {
    "count": 5,
@@ -98,68 +94,72 @@
   },
   {
    "count": 5,
-   "term": "thin films"
+   "term": "electron phonon"
   },
   {
    "count": 5,
-   "term": "heat capacity"
+   "term": "electronic transport"
   },
   {
    "count": 5,
-   "term": "crystal structure"
+   "term": "design principles"
   },
   {
    "count": 5,
-   "term": "electrical properties"
+   "term": "thermoelectric materials"
   },
   {
    "count": 5,
-   "term": "gan algan"
+   "term": "phonon modes"
   },
   {
    "count": 5,
-   "term": "temperature dependence"
+   "term": "initio molecular"
+  },
+  {
+   "count": 5,
+   "term": "mev angstrom"
+  },
+  {
+   "count": 5,
+   "term": "per cent"
+  },
+  {
+   "count": 5,
+   "term": "nir sensing"
+  },
+  {
+   "count": 5,
+   "term": "la mgs"
   },
   {
    "count": 4,
-   "term": "transport theory"
+   "term": "transport calculations"
   },
   {
    "count": 4,
-   "term": "thermoelectric properties"
+   "term": "gas adsorption"
   },
   {
    "count": 4,
-   "term": "la cds"
+   "term": "magnetic moments"
   },
   {
    "count": 4,
-   "term": "ev atom"
+   "term": "electronic magnetic"
   },
   {
    "count": 4,
-   "term": "power loss"
+   "term": "plasma activation"
   },
   {
    "count": 4,
-   "term": "thermal stability"
+   "term": "interface engineering"
   },
   {
    "count": 4,
-   "term": "thermoelectric applications"
-  },
-  {
-   "count": 4,
-   "term": "lattice anharmonicity"
-  },
-  {
-   "count": 4,
-   "term": "increasing temperature"
-  },
-  {
-   "count": 4,
-   "term": "thermoelectric figure"
+   "term": "phonon spectra"
   }
  ],
- "week_of": "2026-11-23"
+ "week_of": "2026-11-30"
 }

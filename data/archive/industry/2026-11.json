@@ -1,5 +1,106 @@
 [
  {
+  "abstract": "Ansys Fluent: CFD simulation and fluid dynamics solver for Windows 10/11, with meshing workflows, turbulence modeling, multiphase flow, and heat transfer analysis for aerospace and automotive engineers. Topics: ansys, ansys-2025, ansys-act, ansys-apdl, ansys-cad, ansys-cfd, ansys-cfx, ansys-fluent, ansys-free, ansys-model, ansys-post, ansys-setup, fluent, fluent-api, fluent-bit, fluent-ui, fluentbit, fluentd, fluenttheme, fluentui.",
+  "authors": [
+   "ProxyHawkApp"
+  ],
+  "cat": "industry",
+  "created": "2026-11-25",
+  "doi": "",
+  "first_seen": "2026-11-30",
+  "focus": "",
+  "id": "7aae40dff9614b14",
+  "kind": "repo",
+  "kw_score": 4,
+  "matched": [
+   "CFD",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-11-28",
+  "relevance": 1,
+  "score": -2,
+  "source": "GitHub search",
+  "star_delta": 82,
+  "stars": 114,
+  "summary": {
+   "by": "claude",
+   "how": "Not stated; the description is keyword-stuffed and the repository looks like a likely low-quality or malicious download page.",
+   "impact": "Low relevance; avoid downloading.",
+   "what": "A GitHub repository described as an Ansys Fluent CFD solver download for Windows, with generic topic tags.",
+   "why": "Not stated."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "ProxyHawkApp/ansys-fluent",
+  "url": "https://github.com/ProxyHawkApp/ansys-fluent",
+  "venue": "GitHub · Rust",
+  "watched": []
+ },
+ {
+  "abstract": "Release v4.12.0",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-11-30",
+  "focus": "",
+  "id": "6dbc1620146fdbe6",
+  "kind": "tool",
+  "kw_score": 6,
+  "matched": [],
+  "mytools": [
+   "phonopy / phono3py"
+  ],
+  "published": "2026-11-30",
+  "relevance": 4,
+  "score": 9,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract.",
+   "impact": "phonopy is a core tool for the MLPhonon, InGaAs and BAs lattice-dynamics workflows; check the changelog before upgrading environments.",
+   "what": "phonopy release v4.12.0 (merge of release PR #1135). Release notes are not detailed in the provided text.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [],
+  "title": "Merge pull request #1135 from phonopy/release-v4.12.0",
+  "url": "https://github.com/phonopy/phonopy/releases/tag/v4.12.0",
+  "venue": "phonopy",
+  "watched": []
+ },
+ {
+  "abstract": "Release v4.12.0",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-11-30",
+  "focus": "",
+  "id": "142a43f920ca7397",
+  "kind": "tool",
+  "kw_score": 6,
+  "matched": [],
+  "mytools": [
+   "phonopy / phono3py"
+  ],
+  "published": "2026-11-30",
+  "relevance": 4,
+  "score": 9,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract.",
+   "impact": "phono3py underlies the anharmonic κ calculations in the reader's MLIP-to-BTE pipelines; check the changelog for changes affecting reproducibility, and for compatibility with phonopy 4.12.0.",
+   "what": "phono3py release v4.12.0 (merge of release PR #677). Release notes are not detailed in the provided text.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [],
+  "title": "phono3py Merge pull request #677 from phonopy/release-v4.12.0",
+  "url": "https://github.com/phonopy/phono3py/releases/tag/v4.12.0",
+  "venue": "phono3py",
+  "watched": []
+ },
+ {
   "abstract": "ls1-MarDyn is a massively parallel Molecular Dynamics (MD) code for large systems. Its main target is the simulation of thermodynamics and nanofluidics. ls1-MarDyn is designed with a focus on performance and easy extensibility. Topics: autopas, ls1-mardyn, molecular-dynamics, molecular-dynamics-simulation, nanofluidics, scientific-computing, simulation.",
   "authors": [
    "ls1mardyn"

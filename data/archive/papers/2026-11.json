@@ -1,5 +1,309 @@
 [
  {
+  "abstract": "Two‐dimensional (2D) materials have been widely developed due to their unique and promising optical and thermoelectric properties. Here, we utilized density functional theory to calculate the structural stability, electronic, and thermoelectric properties of the anisotropic material. The evaluated band structure confirms that monolayer Al 2 I 2 S 2 is a semiconductor with bandgap of 1.75 eV. We found Al 2 I 2 S 2 exhibits anisotropic lattice thermal conductivity of 1.5 W/mK in the x ‐axis and 2.32 W/mK in the y ‐axis at 900 K. The thermoelectric properties were systematically examined through evaluating detailed transport calculations. The thermoelectric performance of p type and n type 2D Al 2 I 2 S 2 also demonstrates pronounced anisotropy, resulting in maximum ZT value of 1.3 and 2.9 for p type in x and y direction, respectively, and for n‐type it attains a value of 0.6 and 1.1 in x ‐and y ‐directions, respectively, at 900 K. This suggests that the 2D Al 2 I 2 S 2 material is a highly suitable candidate for high‐temperature TE applications.",
+  "authors": [
+   "Bhavya Janghel",
+   "B.K. Sahoo",
+   "Sapan Mohan Saini"
+  ],
+  "cat": "papers",
+  "doi": "10.1002/pssb.70373",
+  "first_seen": "2026-11-30",
+  "focus": "computational",
+  "id": "211dd4346ef7d0fa",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "thermoelectric",
+   "semiconductor",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-11-28",
+  "relevance": 2,
+  "score": 4,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "First-principles band structure and Boltzmann transport for electronic and lattice contributions.",
+   "impact": "Low relevance: a standard first-principles κ/thermoelectric screening of a 2D material, not tied to the current projects beyond routine BTE practice.",
+   "what": "DFT and transport calculations on monolayer Al₂I₂S₂: 1.75 eV bandgap, anisotropic lattice thermal conductivity of 1.5 and 2.32 W/mK (x, y) at 900 K, and maximum ZT up to 2.9 (p-type, y).",
+   "why": "2D materials are promising for optical and thermoelectric applications."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Anisotropy‐Driven High Thermoelectric Performance in 2D Al 2 I 2 S 2",
+  "url": "https://doi.org/10.1002/pssb.70373",
+  "venue": "physica status solidi (b)",
+  "watched": []
+ },
+ {
+  "abstract": "The effects of Si vacancies and 3d transition-metal doping on gas adsorption and the multifunctional properties of silicene quantum dots (SiQDs) were investigated using density functional theory (DFT) and machine learning. Among H2S, NH3, and NO2, NO2 exhibited the strongest adsorption on pristine SiQD. Ni doping combined with a Si vacancy enhanced the adsorption energy from -0.61 to -2.11 eV, accompanied by increased charge transfer to NO2. Defects and Ni doping also modified the electronic structure, magnetic moments, and polarization-dependent optical response. Thermoelectric properties exhibited substantial variations with chemical potential. CGCNN predictions revealed configuration-dependent mechanical trends, which were further examined through DFT deformation-energy calculations. These findings demonstrate that defect and dopant engineering can effectively tune gas adsorption and the electronic, magnetic, optical, thermoelectric, and mechanical properties of SiQDs, highlighting their potential for gas-sensing and optoelectronic applications.",
+  "authors": [
+   "Huynh Thi Phuong Thuy",
+   "Thong Nguyen‐Minh Le",
+   "Nguyễn Thanh Tùng",
+   "Hoàng Văn Ngọc"
+  ],
+  "cat": "papers",
+  "doi": "10.1039/d6ra10433a",
+  "first_seen": "2026-11-30",
+  "focus": "computational",
+  "id": "493ef3ddd4819474",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "thermoelectric",
+   "DFT"
+  ],
+  "mytools": [],
+  "published": "2026-11-27",
+  "relevance": 1,
+  "score": 1,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "DFT adsorption and electronic-structure calculations, with CGCNN predicting mechanical trends checked by DFT deformation energy. Ni doping with a Si vacancy raised the NO2 adsorption energy from -0.61 to -2.11 eV.",
+   "impact": "Low relevance: gas-sensing focus with no phonon transport or MLIP content.",
+   "what": "DFT plus CGCNN study of how Si vacancies and 3d transition-metal doping alter gas adsorption (H2S, NH3, NO2) and electronic, magnetic, optical, thermoelectric and mechanical properties of silicene quantum dots.",
+   "why": "Defect and dopant engineering could tune sensing and optoelectronic behavior."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Effect of defects and 3d transition-metal doping on gas adsorption in 2D silicene quantum dots: a combined DFT and machine-learning approach",
+  "url": "https://doi.org/10.1039/d6ra10433a",
+  "venue": "RSC Advances",
+  "watched": []
+ },
+ {
+  "abstract": "GaN/SiC heterogeneous integration is highly desirable for advanced wide‐bandgap semiconductor devices owing to the complementary electrical and thermal properties of the two materials. However, conventional approaches such as epitaxial growth and surface‐activated bonding (SAB) are limited by lattice mismatch and stringent vacuum requirements. Plasma‐assisted bonding offers a promising alternative, yet conventional symmetric plasma activation cannot effectively accommodate the distinct surface characteristics of nitride and carbide materials. Herein, an asymmetric plasma activation strategy is proposed for chemically selective interface engineering of GaN and SiC. Density functional theory (DFT) calculations reveal preferential adsorption of amino groups on GaN and hydroxyl groups on SiC, guiding the application of (O 2 + NH 3) plasma on GaN and (O 2 + H 2 O) plasma on SiC. Surface analyses support the predicted selective functionalization. After annealing at 200°C for 12 h, chip‐scale bonding achieves a tensile strength of approximately 4.7 MPa and a bonded‐area fraction of approximately 95%, while wafer‐scale bonding between 2‐inch GaN and 4‐inch SiC wafers achieve an effective bonded area of approximately 87%. Reliability tests and interfacial characterization indicate enhanced interfacial consolidation under the investigated conditions. This work provides an effective route for chemically selective plasma activation and robust heterogeneous integration of wide‐bandgap semiconductors.",
+  "authors": [
+   "Erni Shao",
+   "Yan Ma",
+   "Yufei Bai",
+   "Guining Yu",
+   "Ruobing Zeng",
+   "Yanhong Tian",
+   "Tadatomo Suga",
+   "Chenxi Wang"
+  ],
+  "cat": "papers",
+  "doi": "10.1002/admt.71503",
+  "first_seen": "2026-11-30",
+  "focus": "mixed",
+  "id": "4cfcc3c6cd09b39e",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "GaN",
+   "SiC",
+   "semiconductor",
+   "reliability",
+   "interface",
+   "DFT",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-11-27",
+  "relevance": 2,
+  "score": 4,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "DFT guided surface functionalization, bonding after 200 °C annealing for 12 h, surface analysis and reliability tests. Thermal interface conductance is not stated in the abstract.",
+   "impact": "Mostly experimental bonding work, but GaN/SiC integration matters for HEMT thermal management; the interface chemistry could inform interfacial thermal conductance modeling in the GaN/AlGaN and GaN/Al₂O₃ projects.",
+   "what": "Asymmetric plasma activation ((O2+NH3) on GaN, (O2+H2O) on SiC) for GaN/SiC heterogeneous bonding, guided by DFT adsorption calculations; chip-scale bonding gives ~4.7 MPa tensile strength and ~95% bonded area, wafer-scale ~87%.",
+   "why": "Epitaxial growth and surface-activated bonding are limited by lattice mismatch and vacuum requirements."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Asymmetric Plasma Activation for Chemically Selective GaN/SiC Heterogeneous Bonding",
+  "url": "https://doi.org/10.1002/admt.71503",
+  "venue": "Advanced Materials Technologies",
+  "watched": []
+ },
+ {
+  "abstract": "The discovery and study of superconducting electrides have opened new avenues in condensed matter physics, driven by their intriguing multifunctionality. This work investigates the ternary nitride superconductor Nb5Ir3N under pressures ranging from 0 to 20 GPa via the density functional theory. Estimated structural parameters agree well with the available data, confirming their reliability and supporting the validity of the analysis. Well-converged Birch-Murnaghan equations of state and negative formation enthalpy, together with evaluated elastic constants and phonon spectra, confirm the stability of Nb5Ir3N over the entire pressure range. Pressure-dependent elastic parameters are investigated. The compound is categorized as ductile. Elastic anisotropy factors indicate that Nb5Ir3N remains anisotropic, with the degree of anisotropy decreasing as pressure increases. Electronic band structure and density of states are calculated with and without spin-orbit coupling to investigate its influence on the band structure. Calculated optical response reveals substantial intraband contributions in the low-energy region, intense ultraviolet absorption, and strong reflectivity. Pressure-induced superconducting features are discussed qualitatively. A subtle pressure-dependent increase in the Debye temperature, Coulomb pseudopotential, and phonon spectrum, along with a decrease in the density of states at the Fermi level, contributes to the reduction in the electron-phonon coupling constant and the superconducting transition temperature of Nb5Ir3N.",
+  "authors": [
+   "M.A.H. Shah",
+   "J. H. Abir",
+   "S. H. Naqib"
+  ],
+  "cat": "papers",
+  "doi": "10.1039/d6ra09060e",
+  "first_seen": "2026-11-30",
+  "focus": "computational",
+  "id": "53e4a1c0fa9471b1",
+  "kind": "paper",
+  "kw_score": 8,
+  "matched": [
+   "phonon",
+   "reliability",
+   "electron-phonon",
+   "physics"
+  ],
+  "mytools": [],
+  "published": "2026-11-27",
+  "relevance": 1,
+  "score": 2,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "DFT with equations of state, elastic constants, phonon spectra, band structure with and without spin-orbit coupling, and Debye temperature.",
+   "impact": "Low relevance: no thermal transport or MLIP content for the reader's projects.",
+   "what": "DFT study of the electride superconductor Nb5Ir3N at 0–20 GPa: elastic, electronic, optical properties and phonon-based stability, plus pressure dependence of electron-phonon coupling and Tc.",
+   "why": "Superconducting electrides are of interest for their multifunctionality."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Modelled properties of the nitrogen-based electride superconductor Nb 5 Ir 3 N under pressure",
+  "url": "https://doi.org/10.1039/d6ra09060e",
+  "venue": "RSC Advances",
+  "watched": []
+ },
+ {
+  "abstract": "Abstract Numerical convergence is an underexplored source of fidelity variation in machine-learning interatomic potentials for periodic systems, for which reference calculations with high plane-wave cutoffs and dense Brillouin-zone sampling remain computationally expensive. We pretrain material-specific Allegro models on 16,000 configurations at the least-converged setting and fine-tune them across numerical-convergence levels for ten periodic systems spanning diverse bonding, electronic, and structural characteristics. One-step or staged full-parameter fine-tuning often reaches energy root-mean-square errors near 1 meV atom–1 with single-digit numbers of target-level configurations within the sampled configurational domains. One-step adaptation is generally sufficient for cutoff refinement, whereas an intermediate level is most beneficial for larger k-point changes. An energy-only affine baseline and an Allegro-based Δ model trained jointly on paired energy and force residuals further show that narrower and smoother convergence gaps can sometimes be corrected more target-label-efficiently than wider ones. Unlike the Allegro-based Δ-learning implementation considered here, Allegro-TL yields a standalone target-level energy–force potential without requiring a lower-level DFT calculation at inference, so the main computational leverage arises from reducing the number of expensive high-convergence labels. Scans over low-, medium-, and high-convergence training-set sizes further show that minimizing the number of high-convergence labels does not necessarily minimize the combined estimated single-point-equivalent DFT training-label cost. Crucially, lower average target-level errors do not by themselves guarantee robustness: rare high-force failures can remain nearly…",
+  "authors": [
+   "Yunmao Wang",
+   "Xianbo Jin",
+   "Bing Huang"
+  ],
+  "cat": "papers",
+  "doi": "10.1021/acs.jctc.6c01566",
+  "first_seen": "2026-11-30",
+  "focus": "computational",
+  "id": "cfa88f2b4cdd86a3",
+  "kind": "paper",
+  "kw_score": 11,
+  "matched": [
+   "phonon",
+   "Allegro",
+   "fine-tun",
+   "robustness",
+   "reliability",
+   "DFT",
+   "plane-wave",
+   "simulation"
+  ],
+  "mytools": [
+   "NequIP / Allegro"
+  ],
+  "published": "2026-11-30",
+  "relevance": 4,
+  "score": 14,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "One-step or staged full-parameter fine-tuning often reaches ~1 meV/atom energy RMSE with single-digit target-level configurations; compared against an affine baseline and a Δ-learning model. Lower average errors do not guarantee robustness, as rare high-force failures can remain.",
+   "impact": "Directly relevant to MLIP data efficiency and failure modes: useful for cheap-to-expensive DFT fine-tuning in the InGaAs, BAs and GaN/AlGaN MLIP pipelines, and the rare high-force failure warning matters for phonon/κ accuracy.",
+   "what": "Allegro equivariant MLIPs are pretrained at the least-converged DFT setting (16,000 configurations) and fine-tuned across plane-wave cutoff and k-point convergence levels for ten periodic systems (Allegro-TL).",
+   "why": "Numerical convergence is an underexplored source of fidelity variation in MLIPs, and high-convergence reference DFT is expensive."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Transfer Learning of Equivariant Interatomic Potentials across Numerical Fidelity Levels in Periodic DFT",
+  "url": "https://doi.org/10.1021/acs.jctc.6c01566",
+  "venue": "Journal of Chemical Theory and Computation",
+  "watched": []
+ },
+ {
+  "abstract": "Understanding vibrational stability and thermal transport in uranium dioxide (UO₂) above the Debye temperature is critical for predicting nuclear fuel behavior under reactor operating conditions. In this work, the temperature-dependent vibrational properties and lattice thermal conductivity of UO₂ are investigated using molecular dynamics (MD) simulations, phonon Boltzmann transport equation (BTE) calculations, and temperature-renormalized phonon analysis based on DynaPhoPy. The lattice thermal conductivity is calculated using second- and third-order interatomic force constants and shows good agreement with previous theoretical results. To ensure numerical reliability, explicit convergence tests with respect to q-point mesh, atomic displacement amplitude, and MD trajectory length are performed. At low temperature (300 K), the renormalized phonon spectrum remains close to the harmonic limit, indicating long-lived phonon quasiparticles. At high temperature (2700 K), substantial phonon softening and linewidth broadening are observed, particularly in low-energy optical branches, reflecting strong anharmonic scattering and reduced phonon coherence. These temperature-induced spectral changes are consistent with the progressive degradation of lattice thermal conductivity. The results provide quantitative insight into the role of anharmonic phonon interactions in governing high-temperature lattice dynamics and thermal transport in UO₂.",
+  "authors": [
+   "Samira Sheykhi",
+   "Mahmoud Payami"
+  ],
+  "cat": "papers",
+  "doi": "10.24200/jonra.2026.2060.1247",
+  "first_seen": "2026-11-30",
+  "focus": "computational",
+  "id": "b5036afb2bcb2cb6",
+  "kind": "paper",
+  "kw_score": 13,
+  "matched": [
+   "phonon",
+   "anharmonic",
+   "BTE",
+   "softening",
+   "harmonic",
+   "thermal",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2027-06-01",
+  "relevance": 3,
+  "score": 13,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Lattice thermal conductivity from IFCs agrees with earlier theory; convergence is tested against q-mesh, displacement amplitude and MD trajectory length. At 2700 K strong softening and linewidth broadening appear in low-energy optical branches.",
+   "impact": "Relevant methodologically: the MD-based temperature-renormalized phonon workflow and convergence tests parallel MLPhonon and the lattice-dynamics pipelines for InGaAs and BAs. Material itself is outside current projects.",
+   "what": "MD, phonon BTE with 2nd/3rd-order force constants, and DynaPhoPy temperature-renormalized phonon analysis are used to study vibrational properties and lattice thermal conductivity of UO₂ from 300 K to 2700 K.",
+   "why": "Predicting nuclear-fuel behavior at reactor temperatures requires understanding vibrational stability and thermal transport above the Debye temperature."
+  },
+  "themes": [
+   "bte",
+   "mlip"
+  ],
+  "title": "Anharmonic Phonon Renormalization and Temperature-Dependent Vibrational Properties of UO₂",
+  "url": "https://doi.org/10.24200/jonra.2026.2060.1247",
+  "venue": "Journal of Nuclear Research and Applications",
+  "watched": []
+ },
+ {
+  "abstract": "",
+  "authors": [
+   "Yu He",
+   "Mengkai Jia",
+   "Shuhui Liang",
+   "Xiaoji Ding",
+   "Wenlu Niu",
+   "Qiang Li",
+   "Jiaqi Li"
+  ],
+  "cat": "papers",
+  "doi": "10.1016/j.icheatmasstransfer.2026.113229",
+  "first_seen": "2026-11-30",
+  "focus": "",
+  "id": "b968ca430a6a2325",
+  "kind": "paper",
+  "kw_score": 13,
+  "matched": [
+   "near-junction",
+   "HEMT",
+   "microchannel",
+   "GaN",
+   "electrothermal",
+   "electro-thermal",
+   "cooling"
+  ],
+  "mytools": [],
+  "published": "2026-11-28",
+  "relevance": 2,
+  "score": 10,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract.",
+   "impact": "Topically close to the GaN/AlGaN HEMT multiscale thermal modeling project and to electronics-cooling industry trends, but it appears device-level and experimental; the measured data could be a benchmark for device-scale self-heating models. Abstract is missing, so check the full paper.",
+   "what": "Electrothermal co-characterization of a high-power GaN HEMT with embedded near-junction microchannel cooling.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Electrothermal co-characterization of high-power GaN HEMT with embedded near-junction microchannel cooling",
+  "url": "https://doi.org/10.1016/j.icheatmasstransfer.2026.113229",
+  "venue": "International Communications in Heat and Mass Transfer",
+  "watched": []
+ },
+ {
   "abstract": "Janus transition-metal dichalcogenide monolayers offer intrinsic out-of-plane polarisation fields that, when combined with a suitable partner layer, can enhance charge separation in van der Waals heterostructures. Here we use density functional theory to investigate the structural, electronic, optical, and photocatalytic properties of BAs/Janus-MoSeTe (H-I) and BAs/Janus-MoTeSe (H-II) heterostructures, including the effects of Se and Te chalcogen vacancies. Phonon spectra and negative formation energies confirm the dynamic and thermodynamic stability of both systems. The pristine heterostructures adopt type-II band alignments with direct interlayer band gaps of 1.24 eV (H-I) and 0.91 eV (H-II); introducing vacancies converts these to indirect gaps and narrows the interlayer band gap. Within the type-II charge-transfer pathway imposed by the interfacial field, the band edges do not straddle the water redox potentials, and the calculated hydrogen adsorption free energies (ΔGH* ≈ 1 eV) further indicate weak hydrogen binding on the pristine surfaces, so that further surface engineering is needed to achieve competitive catalytic kinetics. H-II exhibits electron mobilities of up to ∼104 cm2 V-1 s-1 within deformation-potential theory, and Se vacancies produce larger band offsets than Te vacancies, consistent with more effective spatial separation of photoexcited carriers. Optical absorption spans the visible and ultraviolet regions, with heterostructure formation broadening the spectral response relative to the constituent monolayers. The estimated power conversion efficiencies of approximately 25%, calculated within a Shockley-Queisser-type framework, place these systems among the most promising 2D heterostructures for photovoltaic energy conversion.",
   "authors": [
    "Bibi Hanifa",
@@ -83,53 +387,6 @@
   "watched": []
  },
  {
-  "abstract": "Understanding the intricate interactions between hydrogen sulphide (H2S) and complex metal oxides is of paramount interest for both advancing industrial catalysis, such as H2S conversion to H2, and fundamental perspectives, such as unravelling the role of refractory interstellar dust in the sulphur depletion problem or in prebiotic catalysis. In both settings, the chemistry is governed by the high-surface-area, structurally heterogeneous terminations that dominate at the nanoscale, including facets of differing stability, steps, and point defects; however, the vast configurational space of these chemically diverse and reactive interfaces makes exhaustive first-principles sampling prohibitively expensive. In this work, we address this challenge by integrating unbiased, automated high-throughput adsorption sampling with readily available atomistic foundation models in a hierarchical screen-and-refine workflow. We systematically investigate H2S adsorption across three prototypical refractory oxide materials: amorphous silica, forsterite (Mg2SiO4), and pristine and defective MgO. A state-of-the-art foundation model was used to explore, without chemical bias, the configurational space of H2S-surface interactions, revealing a broad range of surface phenomena, transitioning from non-covalent, hydrogen-bonded physisorption on hydroxylated silica to dissociative adsorption on Mg2SiO4 facets and highly reactive Schottky divacancy pairs in MgO. The resulting atomistic datasets are assessed against experimental in situ infrared (IR) spectroscopy. Our multiconfigurational compound IR spectra, computed at the density functional theory level for a set of machine-learning potential refined minima, reproduce the position, ordering and qualitative shape of the experimental features,…",
-  "authors": [
-   "Eric Mates‐Torres",
-   "Lorenzo Mino",
-   "Guillermo Escolano Casado",
-   "Nadia Balucani",
-   "Albert Rimola",
-   "Albert Rimola"
-  ],
-  "cat": "papers",
-  "doi": "10.1039/d6nr02993k",
-  "first_seen": "2026-11-29",
-  "focus": "computational",
-  "id": "9aa894adf5545c65",
-  "kind": "paper",
-  "kw_score": 8,
-  "matched": [
-   "amorphous",
-   "transferab",
-   "first-principles",
-   "high-throughput",
-   "workflow",
-   "atomistic",
-   "materials",
-   "chemistry"
-  ],
-  "mytools": [],
-  "published": "2026-11-26",
-  "relevance": 3,
-  "score": 8,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "A foundation model explores configurations, minima are refined, then DFT IR spectra are computed and compared with in situ IR spectroscopy.",
-   "impact": "Not about thermal transport, but the foundation-MLIP screening followed by DFT refinement is a transferable workflow pattern for automated sampling (e.g. interface or defect configurations in the GaN/Al2O3 and dislocation-core projects).",
-   "what": "Hierarchical screen-and-refine workflow combining unbiased automated high-throughput adsorption sampling with an atomistic foundation model to study H2S on amorphous silica, forsterite and pristine/defective MgO. Computed DFT-level IR spectra for MLIP-refined minima reproduce the position, ordering and qualitative shape of experimental features.",
-   "why": "The configurational space of reactive oxide surfaces is too large for exhaustive first-principles sampling."
-  },
-  "themes": [
-   "atomistic"
-  ],
-  "title": "Fate of hydrogen sulphide on refractory oxide nanoparticles via foundation model-accelerated atomistic modelling and in situ spectroscopy",
-  "url": "https://doi.org/10.1039/d6nr02993k",
-  "venue": "Nanoscale",
-  "watched": []
- },
- {
   "abstract": "The application of spinel chalcogenides in thermoelectricity and optoelectronics has generated great academic interest in recent times. In this work, DFT-based WIEN2k code is used to study the mechanical, electronic, ferro-magnetic, optical, and thermoelectric properties of BeGd2(S/Se)4 spinels. Using GGA-PBEsol approximation, crystal structures and thermodynamically stable ground states of the compounds are found using energy-volume optimization and formation enthalpy (ΔH f). In addition, phonon dispersion plot having no imaginary frequency and stable AIMD simulation with constant mean value indicate both spinels are dynamically and thermally stable in the cubic phase. The mechanical properties, which include Poisson's ratio & Pugh's criterion, show that the studied compounds have a ductile nature. According to the calculated electronic band structure, using the TB-mBJ method, it is revealed that both the compounds are direct bandgap semiconductors, where BeGd2S4 has a bandgap of 1.67 eV while that of BeGd2Se4 is 1.22 eV. Optical and transport analyses of the compounds show that these compounds have good performance potential in optoelectronics and thermoelectrics applications. On a wider scale, the bandgaps indicate suitability of the compounds in photovoltaic applications.",
   "authors": [
    "Naveed Ahmad Noor",
@@ -174,54 +431,50 @@
   "watched": []
  },
  {
-  "abstract": "In this article we compare the thermal resistance (R TH) of AlGaN/GaN/aluminum nitride (AlN) high electron mobility transistors (HEMTs) grown on either silicon carbide (SiC) or AlN substrates. DC and pulsed IV measurements were carried out to evaluate the R TH, extracted from the saturated current. The AlN‐substrate based HEMTs showed a 25% lower R TH as compared to their SiC‐substrate based counterparts despite the higher SiC substrate thermal conductivity. The reduced R TH is attributed to a lower AlN‐buffer dislocation density (<10 4 cm −2), less boundary phonon scattering and the absence of a significant thermal boundary resistance at the interface between buffer and substrate for the AlN‐on‐AlN devices.",
+  "abstract": "Understanding the intricate interactions between hydrogen sulphide (H2S) and complex metal oxides is of paramount interest for both advancing industrial catalysis, such as H2S conversion to H2, and fundamental perspectives, such as unravelling the role of refractory interstellar dust in the sulphur depletion problem or in prebiotic catalysis. In both settings, the chemistry is governed by the high-surface-area, structurally heterogeneous terminations that dominate at the nanoscale, including facets of differing stability, steps, and point defects; however, the vast configurational space of these chemically diverse and reactive interfaces makes exhaustive first-principles sampling prohibitively expensive. In this work, we address this challenge by integrating unbiased, automated high-throughput adsorption sampling with readily available atomistic foundation models in a hierarchical screen-and-refine workflow. We systematically investigate H2S adsorption across three prototypical refractory oxide materials: amorphous silica, forsterite (Mg2SiO4), and pristine and defective MgO. A state-of-the-art foundation model was used to explore, without chemical bias, the configurational space of H2S-surface interactions, revealing a broad range of surface phenomena, transitioning from non-covalent, hydrogen-bonded physisorption on hydroxylated silica to dissociative adsorption on Mg2SiO4 facets and highly reactive Schottky divacancy pairs in MgO. The resulting atomistic datasets are assessed against experimental in situ infrared (IR) spectroscopy. Our multiconfigurational compound IR spectra, computed at the density functional theory level for a set of machine-learning potential refined minima, reproduce the position, ordering and qualitative shape of the experimental features,…",
   "authors": [
-   "Lorenzo Modica",
-   "Houssam Halhoul",
-   "Frank Brunner",
-   "Nicolò Zagni",
-   "Alessandro Chini",
-   "Oliver Hilt"
+   "Eric Mates‐Torres",
+   "Lorenzo Mino",
+   "Guillermo Escolano Casado",
+   "Nadia Balucani",
+   "Albert Rimola",
+   "Albert Rimola"
   ],
   "cat": "papers",
-  "doi": "10.1002/pssa.70609",
+  "doi": "10.1039/d6nr02993k",
   "first_seen": "2026-11-29",
-  "focus": "experimental",
-  "id": "c328c72d1ecc821f",
+  "focus": "computational",
+  "id": "9aa894adf5545c65",
   "kind": "paper",
-  "kw_score": 10,
+  "kw_score": 8,
   "matched": [
-   "phonon",
-   "HEMTs",
-   "GaN",
-   "AlGaN",
-   "AlN",
-   "SiC",
-   "transistor",
-   "substrate",
-   "dislocation",
-   "interface",
-   "thermal"
+   "amorphous",
+   "transferab",
+   "first-principles",
+   "high-throughput",
+   "workflow",
+   "atomistic",
+   "materials",
+   "chemistry"
   ],
   "mytools": [],
   "published": "2026-11-26",
   "relevance": 3,
-  "score": 10,
+  "score": 8,
   "source": "OpenAlex",
   "summary": {
    "by": "claude",
-   "how": "Thermal resistance extracted from the saturated current in DC and pulsed IV measurements. The reduction is attributed to lower AlN-buffer dislocation density (<10^4 cm^-2), less boundary phonon scattering and no significant thermal boundary resistance at the buffer/substrate interface.",
-   "impact": "Experimental, but a useful benchmark for the GaN/AlGaN HEMT multiscale thermal modeling project: it gives device-level evidence that dislocations and interface boundary resistance matter, which relates to the GaN/Al2O3 interface and dislocation-core work. The abstract gives only the stated attribution, not a mechanism computation.",
-   "what": "Experimental comparison of thermal resistance of AlGaN/GaN/AlN HEMTs grown on SiC versus AlN substrates, from DC and pulsed IV measurements. AlN-substrate devices show 25% lower thermal resistance.",
-   "why": "To see how substrate choice affects self-heating of GaN HEMTs, given that SiC has the higher substrate thermal conductivity."
+   "how": "A foundation model explores configurations, minima are refined, then DFT IR spectra are computed and compared with in situ IR spectroscopy.",
+   "impact": "Not about thermal transport, but the foundation-MLIP screening followed by DFT refinement is a transferable workflow pattern for automated sampling (e.g. interface or defect configurations in the GaN/Al2O3 and dislocation-core projects).",
+   "what": "Hierarchical screen-and-refine workflow combining unbiased automated high-throughput adsorption sampling with an atomistic foundation model to study H2S on amorphous silica, forsterite and pristine/defective MgO. Computed DFT-level IR spectra for MLIP-refined minima reproduce the position, ordering and qualitative shape of experimental features.",
+   "why": "The configurational space of reactive oxide surfaces is too large for exhaustive first-principles sampling."
   },
   "themes": [
-   "device",
-   "interface"
+   "atomistic"
   ],
-  "title": "Thermal Resistance Analysis of AlGaN/GaN/AlN High Electron Mobility Transistors Based on SiC and AlN Substrates",
-  "url": "https://doi.org/10.1002/pssa.70609",
-  "venue": "physica status solidi (a)",
+  "title": "Fate of hydrogen sulphide on refractory oxide nanoparticles via foundation model-accelerated atomistic modelling and in situ spectroscopy",
+  "url": "https://doi.org/10.1039/d6nr02993k",
+  "venue": "Nanoscale",
   "watched": []
  },
  {
@@ -309,6 +562,57 @@
   "title": "Electron–phonon coupling and electronic transport in the two competing phases of Sc 2 OH 2 MOene: the dominant role of the electronic density of states",
   "url": "https://doi.org/10.1039/d6cp03983a",
   "venue": "Physical Chemistry Chemical Physics",
+  "watched": []
+ },
+ {
+  "abstract": "In this article we compare the thermal resistance (R TH) of AlGaN/GaN/aluminum nitride (AlN) high electron mobility transistors (HEMTs) grown on either silicon carbide (SiC) or AlN substrates. DC and pulsed IV measurements were carried out to evaluate the R TH, extracted from the saturated current. The AlN‐substrate based HEMTs showed a 25% lower R TH as compared to their SiC‐substrate based counterparts despite the higher SiC substrate thermal conductivity. The reduced R TH is attributed to a lower AlN‐buffer dislocation density (<10 4 cm −2), less boundary phonon scattering and the absence of a significant thermal boundary resistance at the interface between buffer and substrate for the AlN‐on‐AlN devices.",
+  "authors": [
+   "Lorenzo Modica",
+   "Houssam Halhoul",
+   "Frank Brunner",
+   "Nicolò Zagni",
+   "Alessandro Chini",
+   "Oliver Hilt"
+  ],
+  "cat": "papers",
+  "doi": "10.1002/pssa.70609",
+  "first_seen": "2026-11-29",
+  "focus": "experimental",
+  "id": "c328c72d1ecc821f",
+  "kind": "paper",
+  "kw_score": 10,
+  "matched": [
+   "phonon",
+   "HEMTs",
+   "GaN",
+   "AlGaN",
+   "AlN",
+   "SiC",
+   "transistor",
+   "substrate",
+   "dislocation",
+   "interface",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-11-26",
+  "relevance": 3,
+  "score": 10,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Thermal resistance extracted from the saturated current in DC and pulsed IV measurements. The reduction is attributed to lower AlN-buffer dislocation density (<10^4 cm^-2), less boundary phonon scattering and no significant thermal boundary resistance at the buffer/substrate interface.",
+   "impact": "Experimental, but a useful benchmark for the GaN/AlGaN HEMT multiscale thermal modeling project: it gives device-level evidence that dislocations and interface boundary resistance matter, which relates to the GaN/Al2O3 interface and dislocation-core work. The abstract gives only the stated attribution, not a mechanism computation.",
+   "what": "Experimental comparison of thermal resistance of AlGaN/GaN/AlN HEMTs grown on SiC versus AlN substrates, from DC and pulsed IV measurements. AlN-substrate devices show 25% lower thermal resistance.",
+   "why": "To see how substrate choice affects self-heating of GaN HEMTs, given that SiC has the higher substrate thermal conductivity."
+  },
+  "themes": [
+   "device",
+   "interface"
+  ],
+  "title": "Thermal Resistance Analysis of AlGaN/GaN/AlN High Electron Mobility Transistors Based on SiC and AlN Substrates",
+  "url": "https://doi.org/10.1002/pssa.70609",
+  "venue": "physica status solidi (a)",
   "watched": []
  },
  {
