@@ -1,0 +1,187 @@
+[
+ {
+  "abstract": "Warp v1.20.0 New features Forward-mode derivatives with jets Important This is an experimental feature. The API may change without a formal deprecation cycle. Warp 1.20 adds experimental forward-mode jets. A jet carries derivatives along with its value, so one forward pass through an ordinary @wp.func with Any -typed parameters returns the value, gradient, and dense Hessian without hand-written derivatives. Seed the inputs with wp.JetSpace() for first derivatives or with wp.JetSpace2() to add second derivatives ( #1813 ). Jets help when every thread needs derivatives of a small function with a few inputs, as in a per-thread Newton solve. Reverse mode on its own gives only first derivatives, one output per backward sweep. Jets also work with wp.Tape , so reverse mode over first-order jets gives Hessian-vector products. from typing import Any import warp as wp # New in 1.20: a second-order jet space over two scalar inputs (width 2). J2 = wp . JetSpace2 (( wp . float32 , wp . float32 )) @ wp . func def rosenbrock ( x : Any , y : Any ): return ( 1.0 - x ) ** 2.0 + 100.0 * ( y - x * x ) ** 2.0 @ wp . kernel ( enable_backward = False ) def evaluate ( points : wp . array [ wp . vec2 ], grad : wp . array [ J2 . grad_type_scalar ], hess : wp . array [ J2 . hess_type_scalar ]): i = wp . tid () x , y = J2 . seed ( points [ i ][ 0 ], points [ i ][ 1 ]) # each input gets its own derivative direction f = rosenbrock ( x , y ) # value, gradient, and Hessian in one forward pass grad [ i ] = f . grad # the jet's derivatives (df/dx, df/dy), not a reverse-mode wp.array.grad hess [ i ] = f . hess # the jet's dense Hessian, a 2x2 matrix of second derivatives points = wp . array ([( 0.5 , 0.5 ), ( 1.0 , 1.0 )], dtype = wp . vec2 ) # the second point is the minimum grad = wp . zeros ( len (…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-01",
+  "focus": "",
+  "id": "f07f0410e2e496d8",
+  "kind": "tool",
+  "kw_score": 3,
+  "matched": [],
+  "mytools": [],
+  "published": "2026-11-30",
+  "relevance": 2,
+  "score": 0,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "wp.JetSpace() and wp.JetSpace2() seed inputs for first and second derivatives; the API is experimental and may change.",
+   "impact": "Moderate relevance to the GPU solver and JAX-BTE work: a differentiable GPU kernel framework could be an alternative for per-thread solves in phonon BTE. Low direct relevance otherwise.",
+   "what": "NVIDIA Warp v1.20.0 adds experimental forward-mode derivatives using jets, returning value, gradient and dense Hessian from one forward pass of a @wp.func, and supports reverse mode over first-order jets for Hessian-vector products.",
+   "why": "Jets help when each thread needs derivatives of a small function with few inputs, such as a per-thread Newton solve, where reverse mode gives only first derivatives per backward sweep."
+  },
+  "themes": [],
+  "title": "NVIDIA Warp v1.20.0",
+  "url": "https://github.com/NVIDIA/warp/releases/tag/v1.20.0",
+  "venue": "NVIDIA Warp",
+  "watched": []
+ },
+ {
+  "abstract": "Powerful, efficient particle trajectory analysis in scientific Python. Topics: analysis, computational-chemistry, computational-physics, data-analysis, molecular-dynamics, monte-carlo-simulation, particle-system, python, science, scientific-computing, spatial-analysis.",
+  "authors": [
+   "glotzerlab"
+  ],
+  "cat": "industry",
+  "created": "2019-01-23",
+  "doi": "",
+  "first_seen": "2026-12-01",
+  "focus": "",
+  "id": "6503052ac5118953",
+  "kind": "repo",
+  "kw_score": 4,
+  "matched": [
+   "simulation",
+   "chemistry",
+   "physics",
+   "scientific"
+  ],
+  "mytools": [],
+  "published": "2026-11-30",
+  "relevance": 2,
+  "score": 1,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 336,
+  "summary": {
+   "by": "claude",
+   "how": "Open-source GitHub repository; details beyond the listed topics are not stated.",
+   "impact": "Low relevance: a general trajectory-analysis tool that could help post-process LAMMPS MD for grain boundaries or interfaces, but it is not specific to phonon transport.",
+   "what": "glotzerlab/freud, a Python library (C++ core) for particle trajectory analysis in MD and Monte Carlo simulations.",
+   "why": "Provides efficient analysis of particle-system trajectories in scientific Python."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "glotzerlab/freud",
+  "url": "https://github.com/glotzerlab/freud",
+  "venue": "GitHub · C++",
+  "watched": []
+ },
+ {
+  "abstract": "Ansys Fluent: CFD simulation and fluid dynamics solver for Windows 10/11, with meshing workflows, turbulence modeling, multiphase flow, and heat transfer analysis for aerospace and automotive engineers. Topics: ansys, ansys-2025, ansys-act, ansys-apdl, ansys-cad, ansys-cfd, ansys-cfx, ansys-fluent, ansys-free, ansys-model, ansys-post, ansys-setup, fluent, fluent-api, fluent-bit, fluent-ui, fluentbit, fluentd, fluenttheme, fluentui.",
+  "authors": [
+   "ProxyHawkApp"
+  ],
+  "cat": "industry",
+  "created": "2026-11-25",
+  "doi": "",
+  "first_seen": "2026-12-01",
+  "focus": "",
+  "id": "e8d6de65fefc363e",
+  "kind": "repo",
+  "kw_score": 4,
+  "matched": [
+   "CFD",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-11-28",
+  "relevance": 1,
+  "score": -2,
+  "source": "GitHub search",
+  "star_delta": 77,
+  "stars": 191,
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract. The repository is listed as Rust with a large list of unrelated keyword topics, which looks like a spam or software-download lure.",
+   "impact": "Low relevance. Treat with caution, since it does not appear to be an official Ansys repository.",
+   "what": "A GitHub repository labelled as Ansys Fluent CFD software for Windows 10/11 (ProxyHawkApp/ansys-fluent).",
+   "why": "Not stated; the description is generic marketing text."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "ProxyHawkApp/ansys-fluent",
+  "url": "https://github.com/ProxyHawkApp/ansys-fluent",
+  "venue": "GitHub · Rust",
+  "watched": []
+ },
+ {
+  "abstract": "Researchers at imec and SK hynix America published “Coarse-Grained Access for 3-D-Stacked HBM-on-GPU Using DTCO of Fine-Pitch TSV and Integration Constraints.” Abstract excerpt “The growing mismatch between GPU compute throughput and achievable memory bandwidth has made 2.5-D memory integration a critical bottleneck for future high-performance systems. In this work, we analyze dense TSV integration and hybrid bonding as enablers for next-generation bandwidth scaling in 3-D HBM-on-GPU stacks. Our design-technology co-optimization (DTCO) study jointly explores substrate thickness, TSV aspect ratio, and keep-out-zone (KOZ) sensitivities to quantify realistic design envelopes for ultradense vertical interconnects.” Find the technical paper here . October 2026. Khakim Akhunov, Aakash Patel, Mario Gonzalez, Nicolas Pantano, Marie Garcia Bardon, Julien Ryckaert, Gouri Sankar Kar, Zsolt Tokei, Jaesik Lee, and Dwaipayan Biswas. “Coarse-Grained Access for 3-D-Stacked HBM-on-GPU Using DTCO of Fine-Pitch TSV and Integration Constraints.” IEEE Journal on Exploratory Solid-State Computational Devices and Circuits, vol. 12, pp. 302–309, 2026. The post Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix) appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-01",
+  "focus": "",
+  "id": "48da36e7a57e1d26",
+  "kind": "news",
+  "kw_score": 10,
+  "matched": [
+   "HBM",
+   "semiconductor",
+   "substrate",
+   "GPU"
+  ],
+  "mytools": [],
+  "published": "2026-11-30",
+  "relevance": 2,
+  "score": 7,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Design-technology co-optimization of fine-pitch TSVs and integration constraints. Thermal aspects are not stated in the abstract excerpt.",
+   "impact": "Low relevance directly, but 3D-stacked HBM-on-GPU is a major driver of electronics thermal management demand, useful context for industry job interests.",
+   "what": "imec and SK hynix published a DTCO study of dense TSV integration and hybrid bonding for 3D-stacked HBM-on-GPU, exploring substrate thickness, TSV aspect ratio and keep-out-zone sensitivities (IEEE JxCDC, vol. 12, 2026).",
+   "why": "The mismatch between GPU compute throughput and memory bandwidth makes 2.5D memory integration a bottleneck."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
+  "url": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Breaking: Python 3.12+ required. The minimum supported Python is now 3.12 (was 3.11). Potential checks the periodic cell volume for stress on the device ( torch._assert_async ) instead of branching on a GPU tensor in Python, which forced a host-device synchronization in every stress call and made stress training and MD impossible to capture in a CUDA graph. On CPU the check still raises ValueError . ( #886 ) Support joint molecule/material PES datasets in the JSON and Extended XYZ loaders, including partial PBC and missing targets. System2Graph dispatches mixed pymatgen inputs with shared element ordering. ( #884 ) Converters preserve per-system PBC, net charge and spin multiplicity. QET receives net charge independently of partial-charge supervision. Spin metadata does not add spin conditioning to existing models. ( #884 ) Molecular bulk stress is zero and excluded from training metrics/loss. MGLPotentialTrainer defaults to automatic stress weighting (0.1 with periodic stress labels, otherwise 0) and masks missing targets by default. Explicit positive stress weights require periodic stress labels. Legacy graphs without PBC metadata retain the previous periodic convention; rebuild old processed datasets for the new metadata. ( #884 ) PES collation expands six-component Voigt stresses to 3x3 matrices, yielding (3 * batch_size, 3) labels consistently with the potential's stress output. ( #884 ) Optional TorchSim integration ( matgl.ext.torch_sim ). MatGLModel adapts PyG-backed MatGL Potential objects to TorchSim's batched ModelInterface using TorchSim-native neighbor lists, without an ASE/pymatgen conversion in the simulation loop. It supports batched energy and force evaluation, periodic stress in eV/Angstrom^3, QET partial charges and magnetic moments,…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-01",
+  "focus": "",
+  "id": "ef7561c2cbf7696d",
+  "kind": "tool",
+  "kw_score": 15,
+  "matched": [
+   "LAMMPS",
+   "simulation",
+   "materials",
+   "GPU"
+  ],
+  "mytools": [
+   "LAMMPS",
+   "CUDA",
+   "ASE / pymatgen"
+  ],
+  "published": "2026-11-30",
+  "relevance": 3,
+  "score": 15,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Changes to the Potential, data loaders and converters (PBC, charge, spin handled per system), default automatic stress weighting in MGLPotentialTrainer, and a matgl.ext.torch_sim module.",
+   "impact": "Moderate relevance to MLIP work: a graph-network MLIP library whose stress/CUDA-graph and TorchSim support could speed up MD for thermal-transport workflows. Check only if you use or compare MatGL models against MACE and DeePMD.",
+   "what": "MatGL v4.2.0 release: Python 3.12+ now required; stress computed on-device (torch._assert_async) so stress training and MD can be captured in CUDA graphs; joint molecule/material PES datasets; optional TorchSim integration with batched energy, force and stress evaluation.",
+   "why": "Removes a host-device synchronization in every stress call and supports mixed molecular/periodic training data."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "MatGL v4.2.0",
+  "url": "https://github.com/materialyzeai/matgl/releases/tag/v4.2.0",
+  "venue": "MatGL",
+  "watched": []
+ }
+]

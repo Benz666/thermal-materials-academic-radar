@@ -1,0 +1,159 @@
+{
+ "summaries": {
+  "c16ee69eadab5a86": {
+   "what": "MatCalc is an open-source Python framework with one interface for computing materials properties from any potential energy surface (DFT, classical potentials, MLIPs, foundation potentials), including harmonic phonons, quasiharmonic thermal expansion and lattice thermal conductivity. It ships MatCalc-Bench, with PBE, r2SCAN and experimental reference data.",
+   "why": "Multistep atomistic workflows depend on parameters (relaxation criteria, strain, supercell size, thermostat) that are rarely applied consistently across studies.",
+   "how": "The PropCalc abstraction takes a pymatgen Structure or ASE Atoms object, delegates PES evaluation to any ASE Calculator, and runs relaxations and MD with ASE or LAMMPS. Ten foundation potentials were benchmarked on 17 properties; r2SCAN-trained FPs cut median errors of 8 bulk properties to within 7% against experiment, versus up to 22% for PBE-trained FPs.",
+   "impact": "Directly relevant to the InGaAs MLPhonon workflow and the Phonon Olympics comparison: a standardized, backend-agnostic harness for phonons and kappa with MACE/LAMMPS could be reused or compared against. Also useful for benchmarking MLIPs for GaN/AlGaN and BAs. Worth reading the kappa protocol.",
+   "relevance": 5
+  },
+  "51e696d87be4e116": {
+   "what": "Screens 8,974 OQMD compounds for extreme lattice thermal conductivity using a MatterSim universal MLIP fine-tuned on second-order force constants from PhononDB, with two harmonic descriptors (average MSD and lowest zone-center optical frequency). It identifies 463 low-kappa and 49 high-kappa candidates.",
+   "why": "Anharmonic phonon scattering calculations are too costly for large-scale searches for materials with very low or very high kappa.",
+   "how": "Harmonic descriptors come from the fine-tuned uMLP; first-principles transport at 300 K was then run on selected candidates, predicting kappa of 100 W/mK or more for 15 of 34 evaluated high-conductivity candidates.",
+   "impact": "Relevant to the MLIP-to-phonon pipelines (MLPhonon, BAs, GaN/AlGaN): shows fine-tuning a universal MLIP on force constants and linking harmonic signatures to kappa. Useful as a screening idea and a data-efficiency reference.",
+   "relevance": 4
+  },
+  "21d6927ddc685032": {
+   "what": "NEP-EM26, a neuroevolution potential trained on DFT data for predicting detonation velocities of CHNO energetic materials; mean absolute percentage error of 2.4% against experiment versus 7.4% for ReaxFF, and more than 10x faster per MD step than ReaxFF in LAMMPS on the same GPU.",
+   "why": "Detonation velocity prediction needs one potential that covers unreacted materials and high-temperature, high-pressure products.",
+   "how": "NEP trained on DFT across crystal structures and reactive configurations; validated on energy-volume curves of eight explosives and reacting CL-20 and RDX; run in GPUMD.",
+   "impact": "Low relevance to the thermal-transport projects (energetic materials). Only marginal interest as another NEP/GPUMD example of MLIP speed versus a classical reactive potential.",
+   "relevance": 2
+  },
+  "b0822e04b217eab3": {
+   "what": "A multilevel high-throughput framework combining an ML predictor (DANA-kappa), MLIPs (GRACE-based phonon transport) and DFT to screen 1,953,259 structures, finding 58 new candidates with DFT kappa below 2 W/mK, 29 of them below 0.5 and the lowest 0.1826 in CsKAu2.",
+   "why": "First-principles phonon transport is too costly for large-scale screening for ultralow-kappa crystals.",
+   "how": "DANA-kappa is a graph model with atom-graph and bond-angle line-graph representations; MAE of 0.677 on three test sets, 3.62 ms per structure versus 15.9 min for GRACE-based phonon transport and 24.4 h for DFT.",
+   "impact": "Useful as a methodological reference for tiered ML/MLIP/DFT funnels and for GRACE as a foundation MLIP in phonon calculations; it targets ultralow kappa rather than GaN, InGaAs or BAs, so direct project use is limited.",
+   "relevance": 3
+  },
+  "135c281ca7a132e6": {
+   "what": "A periodic vibrational perturbation theory (p-VPT) for first-principles evaluation of the primary pyroelectric effect in polar crystals, benchmarked on wurtzite ZnO against variational VSCF/VCI results.",
+   "why": "Variational treatments of anharmonic phonon-phonon coupling are costly and can be unstable with odd-order terms.",
+   "how": "Perturbative expressions use only odd-order potential terms; a stochastic Metropolis-Hastings approach is used for VSCF sampling; tested with local, gradient-corrected and hybrid functionals. A single-phonon approximation on the A1(TO) mode gives a qualitatively sound description.",
+   "impact": "Low relevance. Wurtzite is the GaN structure, but the paper addresses pyroelectricity rather than thermal transport; the anharmonic perturbation machinery is of only background interest.",
+   "relevance": 2
+  },
+  "8b173a1baf4430ec": {
+   "what": "ERStream, a GPU engine for charge-aware equivariant MLIPs (MACE-ER, DPA4C-ER) that discards activations before the global electrostatic solve and rematerializes them per tile, bounding neural memory. One-layer MACE-ER handles 300 million water atoms on one B200 and 81 million on one RTX 5090.",
+   "why": "Retaining activations across the global electrostatic solve creates a memory wall that limits simulation scale.",
+   "how": "Streaming/rematerialization per tile without changing the trained potential; models trained only on energies and forces reproduce SrTiO3 phonon splitting and water-cluster IR spectra; also demonstrated on protein dynamics and solid-liquid wetting.",
+   "impact": "Relevant to MACE/DeePMD usage and to long-range electrostatics in polar materials such as GaN, AlGaN, BaTiO3 and SrTiO3 (LO-TO splitting), and to scaling MLIP MD for interfaces. Not thermal transport itself, but the SrTiO3 phonon-splitting result and scaling approach are worth a look.",
+   "relevance": 4
+  },
+  "2227462b46ae4050": {
+   "what": "mlGW, a graph-neural-network framework predicting state-resolved GW quasiparticle corrections from compact descriptors of Kohn-Sham states, with MAEs of 15.4 meV on QM9 and 12.6 meV on tested crystals, O(N) empirical scaling, and a 30,115-atom Si nanocluster example.",
+   "why": "GW calculations normally need leadership-class computing even with recent algorithmic advances.",
+   "how": "Descriptors come from DFT or machine-learned Hamiltonians; one trained model is reused across molecules, crystals, defects and nanoclusters without task-specific fine-tuning, except for localized defect states; also captures electron-phonon band-gap renormalization in diamond and silicon.",
+   "impact": "Low relevance: electronic-structure ML rather than phonon transport. Only loosely connected through its ML-for-first-principles methodology.",
+   "relevance": 2
+  },
+  "6507f0f3a60a9bb9": {
+   "what": "VCMC, a Monte Carlo protocol and Python workflow for vibronic (electron-phonon) contributions to optical spectra of crystals, tested on Si, GaAs and crystalline formaldehyde.",
+   "why": "Explicit treatment of vibronic effects is expensive because of the many phonon degrees of freedom.",
+   "how": "Nuclear configurations are sampled from harmonic vibrational distributions and the dielectric function is averaged over the ensemble; descriptors, dimensionality reduction and clustering select representative configurations to cut the number of electronic-structure calculations.",
+   "impact": "Low relevance to the thermal-transport projects. The harmonic-sampling plus clustering idea for reducing the number of calculations is only of minor interest; GaAs is relevant to InGaAs only as a material.",
+   "relevance": 2
+  },
+  "962b4123ce99f4b5": {
+   "what": "Compares honeycomb and rectangular monolayers of 2D transition-metal trihalides across 32 compositions; magnetic MACE phonon calculations indicate 57 of 64 structures are dynamically stable, and rectangular fluorides emerge as a distinct 2D magnet family (r-FeF3 shows strong carrier-dependent transport anisotropy).",
+   "why": "The CrI3 honeycomb prototype overlooks a systematic preference for rectangular networks among fluorides.",
+   "how": "First-principles energies, magnetic MACE phonons for dynamical stability, and transport-distribution analysis of band structure.",
+   "impact": "Low relevance: 2D magnets. The only link is the use of a magnetic MACE model for phonon stability screening, which is a small example of MACE in phonon workflows.",
+   "relevance": 2
+  },
+  "b9058e8585494583": {
+   "what": "A review of first-principles calculations of point defects in 2D materials: methods and codes, effects on carrier mobility, thermoelectric transport and Raman spectra, and challenges including charged-defect scattering, exciton-defect coupling and AI approaches.",
+   "why": "Defects strongly change electronic, optical, vibrational and transport properties in 2D materials, and their theoretical description is challenging.",
+   "how": "Literature review. Details beyond the abstract are not stated in the abstract.",
+   "impact": "Low relevance: focused on 2D materials rather than GaN, InGaAs or BAs. May serve as a reference for defect-phonon scattering treatments.",
+   "relevance": 2
+  },
+  "cf5779627e69a532": {
+   "what": "A nonadiabatic semiclassical wave-packet theory of nonlinear electric current (rectification and second-harmonic generation) driven directly by phonon dynamics, characterized by quantum-geometric quantities (Berry curvature, quantum metric, Christoffel symbols).",
+   "why": "Phonon dynamics deform electronic Bloch wave functions, and a systematic geometric description of phonon-driven nonlinear transport beyond the adiabatic limit was missing.",
+   "how": "Analytical results for a massive Dirac electron and numerical results for the Haldane and Kane-Mele models.",
+   "impact": "Low relevance: model-level electron-phonon quantum geometry theory, with no connection to lattice thermal transport in the listed projects.",
+   "relevance": 1
+  },
+  "418addfe3a08fb7f": {
+   "what": "Shows that bulk SrTiO3 supports an intrinsic acousto-roto-polar composite structural instability at low temperature, with a roton-like minimum in the transverse acoustic branch and a modulated state of 14-18 unit-cell wavelength.",
+   "why": "To unify long-debated low-temperature anomalies (Muller anomaly, polar nanoregions, low-density superconductivity) in SrTiO3.",
+   "how": "Driven by anharmonic coupling between acoustic, oxygen-octahedra-rotation and polar phonons; the abstract does not state the computational details.",
+   "impact": "Relevant to the SrTiO3 tilt grain boundary project and to the BaTiO3 dislocation work: it gives anharmonic coupling and soft-mode physics of perovskites that affect phonon dispersions and kappa. Worth reading for the lattice-dynamics picture, though it concerns low temperatures.",
+   "relevance": 3
+  },
+  "528e3e234893f723": {
+   "what": "LLM agents (Gemini 4 Carbon) construct aqueous transition states for formose reactions from reactant, product and catalyst descriptions in a sandbox with computational chemistry packages, checked by an independent first-principles reaction-path verifier. On 97 reactions a single run matches or lowers expert barriers within +2.0 kcal/mol on 91.4% (97.9% best of three), at a median cost of $6.10 per run.",
+   "why": "Accurate free-energy barriers for every elementary step are needed, but existing TS search packages overestimate aqueous barriers and hand-built DFT TSs need a human specialist.",
+   "how": "Agents work in an isolated sandbox with standard packages, with an independent verifier checking each result.",
+   "impact": "Relevant as an example of agentic first-principles workflows with an independent verifier, a pattern transferable to automated lattice-dynamics/phonon and thermal-MD calculations. The chemistry domain itself is unrelated to the projects.",
+   "relevance": 3
+  },
+  "9aa9b9b9fafcf69e": {
+   "what": "Spin-polarized DFT screening of 3d, 4d and 5d transition-metal substitution for Al in ferroelectric wurtzite AlN at 6.25%, 12.5% and 25%, finding Sc gives the largest c/a reduction (-2.85% at the lowest substitution), followed by Nb and Ta, which keep the bandgap open.",
+   "why": "The 8-10 MV/cm coercive field of AlN approaches dielectric breakdown, and Sc is scarce and costly.",
+   "how": "DFT screening of remanent polarization (1.11-1.43 C/m2), c/a ratio and bandgap, with density-of-states analysis.",
+   "impact": "Low relevance: ferroelectric switching in AlN, a wurtzite nitride related to AlGaN, but no thermal-transport content. Marginal interest for AlN alloy structure data.",
+   "relevance": 2
+  },
+  "b41539b073536c92": {
+   "what": "First-principles calculations plus transport measurements show a Cr-induced virtual bound state governs the n-to-p switching of the Seebeck coefficient in Ni1-xCrx alloys (x = 0-0.05), with sign reversal at x of about 0.01.",
+   "why": "The mechanisms for n/p switching in single materials are unclear, which hinders control of thermoelectric properties.",
+   "how": "Cr 3d resonant peak crossing the Fermi level raises resonant scattering and resistivity and reduces mobility; combined DFT and measurements.",
+   "impact": "Low relevance: metallic alloy thermoelectrics with electronic-transport focus, not phonon transport in your semiconductor and interface projects.",
+   "relevance": 1
+  },
+  "ef7561c2cbf7696d": {
+   "what": "MatGL v4.2.0 release: Python 3.12+ now required; stress computed on-device (torch._assert_async) so stress training and MD can be captured in CUDA graphs; joint molecule/material PES datasets; optional TorchSim integration with batched energy, force and stress evaluation.",
+   "why": "Removes a host-device synchronization in every stress call and supports mixed molecular/periodic training data.",
+   "how": "Changes to the Potential, data loaders and converters (PBC, charge, spin handled per system), default automatic stress weighting in MGLPotentialTrainer, and a matgl.ext.torch_sim module.",
+   "impact": "Moderate relevance to MLIP work: a graph-network MLIP library whose stress/CUDA-graph and TorchSim support could speed up MD for thermal-transport workflows. Check only if you use or compare MatGL models against MACE and DeePMD.",
+   "relevance": 3
+  },
+  "48da36e7a57e1d26": {
+   "what": "imec and SK hynix published a DTCO study of dense TSV integration and hybrid bonding for 3D-stacked HBM-on-GPU, exploring substrate thickness, TSV aspect ratio and keep-out-zone sensitivities (IEEE JxCDC, vol. 12, 2026).",
+   "why": "The mismatch between GPU compute throughput and memory bandwidth makes 2.5D memory integration a bottleneck.",
+   "how": "Design-technology co-optimization of fine-pitch TSVs and integration constraints. Thermal aspects are not stated in the abstract excerpt.",
+   "impact": "Low relevance directly, but 3D-stacked HBM-on-GPU is a major driver of electronics thermal management demand, useful context for industry job interests.",
+   "relevance": 2
+  },
+  "6503052ac5118953": {
+   "what": "glotzerlab/freud, a Python library (C++ core) for particle trajectory analysis in MD and Monte Carlo simulations.",
+   "why": "Provides efficient analysis of particle-system trajectories in scientific Python.",
+   "how": "Open-source GitHub repository; details beyond the listed topics are not stated.",
+   "impact": "Low relevance: a general trajectory-analysis tool that could help post-process LAMMPS MD for grain boundaries or interfaces, but it is not specific to phonon transport.",
+   "relevance": 2
+  },
+  "e8d6de65fefc363e": {
+   "what": "A GitHub repository labelled as Ansys Fluent CFD software for Windows 10/11 (ProxyHawkApp/ansys-fluent).",
+   "why": "Not stated; the description is generic marketing text.",
+   "how": "Not stated in the abstract. The repository is listed as Rust with a large list of unrelated keyword topics, which looks like a spam or software-download lure.",
+   "impact": "Low relevance. Treat with caution, since it does not appear to be an official Ansys repository.",
+   "relevance": 1
+  },
+  "f07f0410e2e496d8": {
+   "what": "NVIDIA Warp v1.20.0 adds experimental forward-mode derivatives using jets, returning value, gradient and dense Hessian from one forward pass of a @wp.func, and supports reverse mode over first-order jets for Hessian-vector products.",
+   "why": "Jets help when each thread needs derivatives of a small function with few inputs, such as a per-thread Newton solve, where reverse mode gives only first derivatives per backward sweep.",
+   "how": "wp.JetSpace() and wp.JetSpace2() seed inputs for first and second derivatives; the API is experimental and may change.",
+   "impact": "Moderate relevance to the GPU solver and JAX-BTE work: a differentiable GPU kernel framework could be an alternative for per-thread solves in phonon BTE. Low direct relevance otherwise.",
+   "relevance": 2
+  },
+  "8d2ef8a7cac93a67": {
+   "what": "The APEC 2027 website was updated: IEEE Applied Power Electronics Conference and Exposition, March 7-11, 2027, Ernest N. Morial Convention Center, New Orleans, Louisiana.",
+   "why": "A practical, applied power-electronics conference, with packaging and cooling of wide-bandgap devices among its topics.",
+   "how": "No deadline sentences were found on the page; submission format and deadlines are not stated.",
+   "impact": "Fits the GaN/AlGaN HEMT self-heating project as an industry-facing venue and for networking on power-electronics jobs; it is applied, so a purely computational talk may be a weaker fit. Check the call for papers, since the deadline is likely already past.",
+   "relevance": 3
+  },
+  "73155abb31d6e06d": {
+   "what": "SEMI-THERM 2027 website updated: 43rd Annual Symposium, March 15-18, 2027, San Jose, California, with a call for papers and presentation abstracts open for submission.",
+   "why": "An industry-heavy forum on electronics thermal management, thermal modeling and cooling.",
+   "how": "Technical paper or presentation abstract submission; no deadline sentences found on the page, so dates are not stated.",
+   "impact": "A good fit for the GaN/AlGaN HEMT multiscale thermal modeling project (MLIP to device-scale self-heating) and for industry networking; worth checking the call for papers and deadline soon.",
+   "relevance": 4
+  }
+ },
+ "new_items": []
+}

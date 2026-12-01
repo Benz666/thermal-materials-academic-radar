@@ -1,0 +1,78 @@
+[
+ {
+  "abstract": "Industry-heavy thermal modeling and cooling symposium; good for job networking. No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "SEMI-THERM",
+  "doi": "",
+  "first_seen": "2026-12-01",
+  "fit": "submit",
+  "focus": "",
+  "id": "73155abb31d6e06d",
+  "kind": "conference",
+  "kw_score": 4,
+  "matched": [
+   "cooling",
+   "thermal"
+  ],
+  "mytools": [],
+  "page_excerpt": "--> SEMI-THERM | Thermal Engineering top of page 43rd Annual Symposium March 15 - 18, 2027 San Jose, California Attend, Exhibit or Sponsor - Join SEMI-THERM 2027 Global thermal community SEMI-THERM is a global community dedicated to advancing the science and practice of electronics thermal management. We connect engineers, researchers, students, and technology leaders through technical exchange, collaboration, and professional development. Learn More ANNUAL SYMPOSIUM The SEMI-THERM Symposium & Exhibition brings together the global thermal management community to explore the latest advances in semiconductor and electronics cooling. Through technical presentations, workshops, exhibits, and networking, industry professionals, researchers, and students connect to share knowledge, solve challenges, and drive innovation. ​ \u0000​ View 2027 Exhibitors Event Registration Submit a technical paper or presentation abstract Learn More Call for Papers Explore thermal innovations and connect with industry leaders Learn More Attend Showcase your latest thermal solutions Learn More Exhibit Support innovation and connect with the global thermal management community. Learn More Sponsor 2027 Sponsors Industry partners enabling technical exchange, education, and innovation. Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futures Thermal Futures Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futures Thermal Futures Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal F",
+  "published": "2026-12-01",
+  "relevance": 4,
+  "score": 7,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "Technical paper or presentation abstract submission; no deadline sentences found on the page, so dates are not stated.",
+   "impact": "A good fit for the GaN/AlGaN HEMT multiscale thermal modeling project (MLIP to device-scale self-heating) and for industry networking; worth checking the call for papers and deadline soon.",
+   "what": "SEMI-THERM 2027 website updated: 43rd Annual Symposium, March 15-18, 2027, San Jose, California, with a call for papers and presentation abstracts open for submission.",
+   "why": "An industry-heavy forum on electronics thermal management, thermal modeling and cooling."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "SEMI-THERM — website updated",
+  "url": "https://www.semi-therm.org/",
+  "venue": "Semiconductor thermal measurement, modeling & management",
+  "watched": []
+ },
+ {
+  "abstract": "Power-electronics industry; packaging and cooling of WBG devices. No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "IEEE APEC",
+  "doi": "",
+  "first_seen": "2026-12-01",
+  "fit": "network",
+  "focus": "",
+  "id": "8d2ef8a7cac93a67",
+  "kind": "conference",
+  "kw_score": 5,
+  "matched": [
+   "packaging",
+   "cooling"
+  ],
+  "mytools": [],
+  "page_excerpt": "Home | APEC | Applied Power Electronics Conference Skip to content Search for Search for Ernest N. Morial Convention Center | New Orleans, Louisiana | March 7-11, 2027 APEC 2027 IEEE Applied Power Electronics Conference and Exposition Focusing on the practical and applied aspects of the power electronics business. This is not just a designer’s conference; APEC has something of interest for anyone involved in power electronics. March 7-11, 2027 Ernest N. Morial Convention Center New Orleans, LA What Do You Want From A Power Electronics Conference?Whatever It Is, You Will Find It At APEC! APEC 2026 Highlights The IEEE Applied Power Electronics Conference (APEC) offers an incredible array of content for the power electronics professional. In this video members of APEC committee talk about how the conference is important to their professional growth and development. To Learn From The World’s Best Power Electronics Professionals? APEC’s Professional Education Seminars offer you the opportunity to learn from the best of the best. One registration fee gets you access to, and the slides from 18 seminars chosen from dozens of proposals. If one seminar doesn’t fit your needs, try another one! To Learn About The Important Issues Facing Power Electronics Professionals Today? APEC’s Plenary Session features talks from today’s power electronics leaders, like Professor Minjie Chen from Princeton University, discussing the key issues in power electronics today. To Learn The Latest In Power E",
+  "published": "2026-12-01",
+  "relevance": 3,
+  "score": 5,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "No deadline sentences were found on the page; submission format and deadlines are not stated.",
+   "impact": "Fits the GaN/AlGaN HEMT self-heating project as an industry-facing venue and for networking on power-electronics jobs; it is applied, so a purely computational talk may be a weaker fit. Check the call for papers, since the deadline is likely already past.",
+   "what": "The APEC 2027 website was updated: IEEE Applied Power Electronics Conference and Exposition, March 7-11, 2027, Ernest N. Morial Convention Center, New Orleans, Louisiana.",
+   "why": "A practical, applied power-electronics conference, with packaging and cooling of wide-bandgap devices among its topics."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "IEEE APEC — website updated",
+  "url": "https://apec-conf.org/",
+  "venue": "Applied power electronics",
+  "watched": []
+ }
+]
