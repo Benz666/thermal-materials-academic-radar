@@ -1,5 +1,445 @@
 [
  {
+  "abstract": "A fast, clean, and composable toolkit for molecular modeling Topics: computational-chemistry, infrastructure, molecular-dynamics.",
+  "authors": [
+   "MolCrafts"
+  ],
+  "cat": "industry",
+  "created": "2021-10-17",
+  "doi": "",
+  "first_seen": "2026-12-02",
+  "focus": "",
+  "id": "3d114a3a4a6a128e",
+  "kind": "repo",
+  "kw_score": 1,
+  "matched": [
+   "chemistry"
+  ],
+  "mytools": [],
+  "published": "2026-12-01",
+  "score": 1,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 51,
+  "summary": {
+   "by": "rules",
+   "how": "",
+   "impact": "Background reading for Industry & tools.",
+   "what": "A fast, clean, and composable toolkit for molecular modeling Topics: computational-chemistry, infrastructure, molecular-dynamics.",
+   "why": ""
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "MolCrafts/molpy",
+  "url": "https://github.com/MolCrafts/molpy",
+  "venue": "GitHub · Rust",
+  "watched": []
+ },
+ {
+  "abstract": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and operational tools they already use. In addition, the companies are advancing software integrations for inference, accelerated data processing, enterprise agents and robotics. For customers moving AI into production, these capabilities address connected needs, including compute capacity to train and run models, timely access to data for agents and a robotics development workflow spanning simulation, training and deployment. These announcements from AWS re:Invent build on the companies’ expanded strategic collaboration announced earlier this year, which outlined plans for 2 million additional NVIDIA GPUs to be deployed across AWS infrastructure in 2027-2028, and deepen collaboration across CPUs, networking, open models, data processing and robotics. AWS offers the widest range of GPU-based instances of any cloud provider to power a diverse set of AI and machine learning workloads. Bringing NVIDIA Vera Rubin to AWS Customers Now generally available, Amazon EC2 P7-VeraRubin UltraServers deliver 2.3x the GPU compute of previous-generation P6e-GB300 UltraServers, ideal for serving multitrillion-parameter mixture-of-experts and long-context reasoning models, fine-tuning large models and, at EC2 UltraCluster scale, training and serving the largest frontier models. In addition, Amazon EC2 P7-Rubin instances deliver 2.6x the GPU compute of previous-generation P6-B300 instances. Accelerated by NVIDIA Rubin…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-02",
+  "focus": "",
+  "id": "6eb799b7a1eb452f",
+  "kind": "news",
+  "kw_score": 3,
+  "matched": [
+   "simulation",
+   "GPU",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-01",
+  "relevance": 1,
+  "score": -3,
+  "source": "NVIDIA Blog",
+  "summary": {
+   "by": "claude",
+   "how": "Cloud instances through existing AWS services; also software integrations for inference, data processing and robotics.",
+   "impact": "Low relevance; possible cloud GPU option for MLIP training or JAX-BTE runs, but no pricing or materials content is stated.",
+   "what": "AWS EC2 P7 UltraServers and instances with NVIDIA Vera Rubin are generally available; P7-VeraRubin gives 2.3x the GPU compute of P6e-GB300 and P7-Rubin 2.6x that of P6-B300.",
+   "why": "Give customers access to the latest accelerated infrastructure for training, inference and agentic AI."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+  "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+  "venue": "NVIDIA Blog",
+  "watched": []
+ },
+ {
+  "abstract": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and orbital environments. It includes agent skills and tools, accelerated libraries like NVIDIA cuGeo and cuRF for geospatial and radar processing, a reference design and model-tuning tools to adapt foundation models to specialized geospatial AI tasks. Read All NVIDIA GTC Washington, D.C., Announcements AWS is exploring deployment options for GeoNeMo across its cloud technologies. Esri is co-engineering accelerated geospatial and GeoAI systems with NVIDIA, while Cesium , Leidos , MITRE , NCSA and Planet Labs PBC are exploring NVIDIA GPU-accelerated satellite data workflows with agents built using GeoNeMo. Together, these efforts could help developers build services for environmental monitoring, infrastructure planning and disaster response. “Physical AI is only as trustworthy as the data behind it,” said Roland Barcia, director of worldwide specialist solution architects at AWS. “Spatial Data Management on AWS gives organizations one governed foundation for their spatial and geospatial data, with lineage, provenance and access controls built in — and pairing it with NVIDIA GeoNeMo lets customers turn that trusted data into geospatial intelligence, using the scale of NVIDIA accelerated computing on AWS.” “AI is transforming industries and reshaping our world,” said Jim McKinney, chief technology officer of Esri. “With NVIDIA GeoNeMo, we see an opportunity to bring geospatial data and analysis — the…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-02",
+  "focus": "",
+  "id": "0c29b96b98312d90",
+  "kind": "news",
+  "kw_score": 3,
+  "matched": [
+   "simulation",
+   "GPU",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-01",
+  "relevance": 1,
+  "score": -3,
+  "source": "NVIDIA Blog",
+  "summary": {
+   "by": "claude",
+   "how": "Agent skills and tools, accelerated libraries, a reference design and fine-tuning tools; AWS, Esri and others are exploring it.",
+   "impact": "Low relevance; unrelated to thermal transport.",
+   "what": "NVIDIA GeoNeMo, an open toolkit for building geospatial foundation models and agents, with cuGeo and cuRF libraries and model-tuning tools.",
+   "why": "Satellite data analysis takes hours or days, delaying wildfire, crop and disaster response."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+  "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+  "venue": "NVIDIA Blog",
+  "watched": []
+ },
+ {
+  "abstract": "Release v4.13.0",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-02",
+  "focus": "",
+  "id": "f71a2d9cad935bea",
+  "kind": "tool",
+  "kw_score": 6,
+  "matched": [],
+  "mytools": [
+   "phonopy / phono3py"
+  ],
+  "published": "2026-12-01",
+  "relevance": 3,
+  "score": 6,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Release notes are not provided; only the release tag.",
+   "impact": "phonopy is a core tool for lattice dynamics in MLPhonon and the InGaAs/BAs work; check the release notes before upgrading environments.",
+   "what": "phonopy v4.13.0 release (merge of PR #1137).",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [],
+  "title": "Merge pull request #1137 from phonopy/release-v4.13.0",
+  "url": "https://github.com/phonopy/phonopy/releases/tag/v4.13.0",
+  "venue": "phonopy",
+  "watched": []
+ },
+ {
+  "abstract": "Release v4.13.0",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-02",
+  "focus": "",
+  "id": "a6522bcad38b4065",
+  "kind": "tool",
+  "kw_score": 6,
+  "matched": [],
+  "mytools": [
+   "phonopy / phono3py"
+  ],
+  "published": "2026-12-01",
+  "relevance": 3,
+  "score": 6,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Release notes are not provided; only the release tag.",
+   "impact": "phono3py is used for three-phonon κ in the projects; check release notes for changes affecting results, possibly alongside phonopy 4.13.0.",
+   "what": "phono3py v4.13.0 release (merge of PR #679).",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [],
+  "title": "phono3py Merge pull request #679 from phonopy/release-v4.13.0",
+  "url": "https://github.com/phonopy/phono3py/releases/tag/v4.13.0",
+  "venue": "phono3py",
+  "watched": []
+ },
+ {
+  "abstract": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy , a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in the Ronald Reagan Building’s amphitheater. He announced that Foxconn will be the first to manufacture NVIDIA DSX POD containers at its Houston, Texas, campus. Buck also introduced the NVIDIA Vera RTX PRO Server for agent tools and data, NVIDIA Groq 3 LPX for real-time agent safety, a partnership with Cerebras on disaggregated inference, the NVIDIA Space Computing Platform and the NVIDIA cuPlasma library for fusion research. Read All NVIDIA GTC Washington, D.C., Announcements The super intelligence buildout is an industrial one. U.S. investment in infrastructure has reached $600 billion this year, Buck said, and SI is driving 25% of U.S. GDP growth, with data centers supporting 5.5 million U.S. jobs. “It’s all happening here first in America,” Buck said. Agents are pushing that demand higher, Buck explained. A single request can spin off tens of subagents and thousands of inference calls, producing tens of millions of tokens where a chatbot answer takes a few thousand, he said. “Imagine every company, every engineer and every product having an agentic interface like this,” Buck said. Buck said NVIDIA’s full-stack platform, from chips and systems to NVIDIA CUDA-X libraries and open models, makes infrastructure that’s productive, durable and fungible . He said Vera Rubin is NVIDIA’s fastest production ramp ever: It went from its first production rack to customers in one month, and it’s now at every hyperscaler…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-02",
+  "focus": "",
+  "id": "836b952bc9627b20",
+  "kind": "news",
+  "kw_score": 6,
+  "matched": [
+   "GPU",
+   "supercomput",
+   "agent"
+  ],
+  "mytools": [
+   "CUDA"
+  ],
+  "published": "2026-12-01",
+  "relevance": 1,
+  "score": 0,
+  "source": "NVIDIA Blog",
+  "summary": {
+   "by": "claude",
+   "how": "Keynote announcements; no technical methods stated.",
+   "impact": "Low relevance. Marginal hardware context for GPU-accelerated phonon BTE and for thermal challenges of dense compute.",
+   "what": "NVIDIA's Ian Buck at GTC Washington D.C. announced Kyber Galaxy (Vera Rubin NVL72 for orbital computing with SpaceX, 2027), Vera RTX PRO Server, Groq 3 LPX, a Cerebras partnership and the cuPlasma library.",
+   "why": "Argues AI infrastructure and agentic demand are driving a US industrial buildout."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+  "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+  "venue": "NVIDIA Blog",
+  "watched": []
+ },
+ {
+  "abstract": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed with Pacific Fusion , Inertia Enterprises , Lawrence Livermore National Laboratory , Savannah River National Laboratory and Princeton Plasma Physics Laboratory. The work is part of NVIDIA’s contribution to the U.S. Department of Energy’s Genesis Mission, bringing computing technology and engineering expertise to America’s universities, national laboratories and industry. It builds on NVIDIA’s $1 billion commitment to U.S. science over five years. Read All NVIDIA GTC Washington, D.C., Announcements “Fusion demands that scientists understand and control matter at some of the most extreme temperatures and pressures on Earth,” said Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA. “With cuPlasma, we’re bringing accelerated computing to that work, accelerating science and the arrival of fusion energy.” “Turning fusion research into a practical energy source requires a deeper understanding of the physics across the fuel cycle,” said Roderick Jackson, associate laboratory director for science, energy and innovation at Savannah River National Laboratory. “Through the Genesis Mission, our work with NVIDIA will help researchers connect complex simulations and evaluate the systems needed to fuel future fusion power plants.” “Fusion ignition opened a new chapter in science, with fundamental questions still to be answered about how laser energy interacts with matter and how plasmas behave…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-02",
+  "focus": "",
+  "id": "119f749212c3b217",
+  "kind": "news",
+  "kw_score": 6,
+  "matched": [
+   "simulation",
+   "GPU",
+   "physics"
+  ],
+  "mytools": [
+   "CUDA"
+  ],
+  "published": "2026-12-01",
+  "relevance": 1,
+  "score": 0,
+  "source": "NVIDIA Blog",
+  "summary": {
+   "by": "claude",
+   "how": "GPU-accelerated library within CUDA-X; further technical details are not stated.",
+   "impact": "Low relevance to phonon work; shows the trend of GPU-accelerated domain solvers and the Genesis Mission that may fund related materials-simulation efforts.",
+   "what": "NVIDIA introduces cuPlasma, a CUDA-X library for simulating plasma response to magnetic fields and radiation, developed with Pacific Fusion, LLNL, PPPL and others as part of the DOE Genesis Mission.",
+   "why": "Accelerate calculations behind fusion research."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+  "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+  "venue": "NVIDIA Blog",
+  "watched": []
+ },
+ {
+  "abstract": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually build physical things inside the physical world to power it,” Lebaredian said. Super intelligence (SI) runs on energy, and producing it at scale requires a massive infrastructure buildout , one that creates jobs and opens up growth across industries, he explained. Read All NVIDIA GTC Washington, D.C., Announcements More than 600 billion has been invested in U.S. SI infrastructure over the past year, accounting for 25% of U.S. GDP growth in 2025, and the buildout supports 5.5 million new American jobs. This also expands what can be built, he said, as SI moves from knowledge work to the factory floor and helps reimagine industries. “This one is probably the most profound technology ever introduced to humankind, and we’re just starting to understand all of the new capabilities and all the new ways in which we can use it,” Lebaredian said. A New Wave of US Manufacturing Lebaredian said three kinds of factories work together to build the infrastructure that runs SI, and all three are being built in the U.S. The first is the semiconductor fab. Chip production has largely been abroad, but some of NVIDIA’s most advanced chips are now made in Arizona. The second makes components and assembles them, along with the chips, into systems that power the infrastructure. The third is the factories that help design and operate the other two — and run the automation and robots inside them. Lebaredian said the buildout of these factories is…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-02",
+  "focus": "",
+  "id": "2883be39253850d5",
+  "kind": "news",
+  "kw_score": 7,
+  "matched": [
+   "semiconductor",
+   "simulation",
+   "agent"
+  ],
+  "mytools": [
+   "CUDA"
+  ],
+  "published": "2026-12-02",
+  "relevance": 1,
+  "score": 1,
+  "source": "NVIDIA Blog",
+  "summary": {
+   "by": "claude",
+   "how": "Keynote-style remarks; no technical methods stated.",
+   "impact": "Low relevance; general industry context only, no link to phonon or MLIP projects.",
+   "what": "NVIDIA's Rev Lebaredian at GTC Washington D.C. announced open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid, and framed a US manufacturing buildout of fabs, system factories and automation.",
+   "why": "Argues that the next technology wave is physical AI and requires large infrastructure buildout."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+  "venue": "NVIDIA Blog",
+  "watched": []
+ },
+ {
+  "abstract": "MatterSim: A deep learning atomistic model across elements, temperatures and pressures. Topics: ai4materials, ai4science, computational-materials-science, foundation-models, machine-learning, machine-learning-force-field, materials-science, mlff.",
+  "authors": [
+   "microsoft"
+  ],
+  "cat": "industry",
+  "created": "2024-09-06",
+  "doi": "",
+  "first_seen": "2026-12-02",
+  "focus": "",
+  "id": "f9a85e8ab8762199",
+  "kind": "repo",
+  "kw_score": 7,
+  "matched": [
+   "MatterSim",
+   "atomistic",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-01",
+  "relevance": 4,
+  "score": 10,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 615,
+  "summary": {
+   "by": "claude",
+   "how": "Python repository tagged foundation-models and machine-learning-force-field; no further details are stated.",
+   "impact": "Relevant as a universal MLIP to benchmark against MACE and Deep Potential in the InGaAs, GaN/AlGaN and BAs projects, including its failure modes for phonons and κ. The MLPhonon workflow could be used to test it.",
+   "what": "GitHub repository microsoft/mattersim: MatterSim, a deep learning atomistic model across elements, temperatures and pressures.",
+   "why": "Provides a foundation-model machine-learning force field for materials simulation."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "microsoft/mattersim",
+  "url": "https://github.com/microsoft/mattersim",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "New technical papers recently added to Semiconductor Engineering’s library: Technical Paper Research Organizations Coarse-Grained Access for 3-D-Stacked HBM-on-GPU Using DTCO of Fine-Pitch TSV and Integration Constraints imec , SK hynix Optical study of beyond EUV mask and mirrors University of Hyogo ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory imec SLIC: Reinforcement Fine-Tuning Small LMs for Multi-Turn Analog Circuit Optimization MIT , Analog Devices , IBM Research ECClipse: Eclipsing On-Die ECC for Rowhammer Characterization on DDR5 ETH Zurich , Google Integration of Mott neurons and spintronic memories for event-driven spiking neural networks Max Planck Institute of Microstructure Physics Thickness-Programmable Opto-Memristive Dynamics in 6-In Wafer-Scale Atomic-Layer-Controlled WS₂ for Reservoir Computing KIMM , Hanyang University , Sungkyunkwan University , Chungnam National University , KIER , KRISS , Imperial College London , University of Science and Technology Find more semiconductor research papers here . The post Chip Industry Technical Paper Roundup: Dec. 1 appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-02",
+  "focus": "",
+  "id": "0247e259a3d92c58",
+  "kind": "news",
+  "kw_score": 11,
+  "matched": [
+   "HBM",
+   "semiconductor",
+   "GPU",
+   "physics",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-01",
+  "relevance": 1,
+  "score": 5,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "A list of titles and organizations only; no methods or results are given.",
+   "impact": "Low relevance. The HBM-on-GPU stacking item hints at 3-D packaging thermal issues, but no thermal content is stated.",
+   "what": "Semiconductor Engineering roundup of new technical papers, including HBM-on-GPU 3-D stacking with fine-pitch TSV (imec, SK hynix), multi-agent RTL generation, and analog circuit optimization with small LMs.",
+   "why": "Weekly digest of chip-industry research papers."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Chip Industry Technical Paper Roundup: Dec. 1",
+  "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. These investments are creating jobs across skilled trades, construction, engineering and manufacturing, while supporting local suppliers and businesses. Read All NVIDIA GTC Washington, D.C., Announcements Modernizing American Engineering and Manufacturing With Accelerated Computing Industrial software providers including Cadence , Roboflow , Rockwell Automation , Siemens and Synopsys are working with NVIDIA to bring specialist AI agents, physics simulation and accelerated computing to the applications and workflows American manufacturers use to engineer products, design factories and run operations. Applied Materials uses NVIDIA CUDA-X libraries to accelerate Ginestra, its physics-based materials simulation platform, running calculations up to 10x faster than CPU-only simulations and helping engineers evaluate materials before costly physical trials. Boom uses NVIDIA GPU-accelerated Ansys Fluent software, part of Synopsys , to develop a gas turbine for advanced computing facilities, and Siemens integrates NVIDIA technologies into engineering and semiconductor-design tools. For factory planning, Wistron validated its Fort Worth, Texas, assembly-line layouts and procedures using digital twins built on NVIDIA Omniverse libraries . Its quality-control workflows use the NVIDIA PhysicsNeMo framework and Cadence simulation to cut studies from 15 hours to seconds. Rockwell is integrating NVIDIA Omniverse libraries into Emulate3D to help manufacturers…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-02",
+  "focus": "",
+  "id": "0a3829cfb0dfea02",
+  "kind": "news",
+  "kw_score": 16,
+  "matched": [
+   "semiconductor",
+   "Ansys",
+   "workflow",
+   "automation",
+   "simulation",
+   "materials",
+   "GPU",
+   "physics",
+   "agent"
+  ],
+  "mytools": [
+   "CUDA",
+   "PhysicsNeMo"
+  ],
+  "published": "2026-12-01",
+  "relevance": 2,
+  "score": 13,
+  "source": "NVIDIA Blog",
+  "summary": {
+   "by": "claude",
+   "how": "GPU-accelerated libraries (CUDA-X, PhysicsNeMo, Omniverse) integrated into simulation and engineering tools; Wistron's quality-control studies cut from 15 hours to seconds with PhysicsNeMo and Cadence simulation.",
+   "impact": "Industry trend context for GPU-accelerated physics simulation and materials modeling relevant to HPC/JAX solver work and industry job prospects; no direct phonon content.",
+   "what": "NVIDIA and industrial software partners (Cadence, Synopsys, Siemens, Rockwell and others) bring AI agents, physics simulation and accelerated computing to US manufacturing workflows. Applied Materials' Ginestra materials simulation platform runs up to 10x faster than CPU-only using CUDA-X.",
+   "why": "Expanding US manufacturing capacity for accelerated computing and modernizing engineering and factory design."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+  "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+  "venue": "NVIDIA Blog",
+  "watched": []
+ },
+ {
+  "abstract": "Ansys Fluent: CFD simulation and fluid dynamics solver for Windows 10/11, with meshing workflows, turbulence modeling, multiphase flow, and heat transfer analysis for aerospace and automotive engineers. Topics: ansys, ansys-2025, ansys-act, ansys-apdl, ansys-cad, ansys-cfd, ansys-cfx, ansys-fluent, ansys-free, ansys-model, ansys-post, ansys-setup, fluent, fluent-api, fluent-bit, fluent-ui, fluentbit, fluentd, fluenttheme, fluentui.",
+  "authors": [
+   "ProxyHawkApp"
+  ],
+  "cat": "industry",
+  "created": "2026-11-25",
+  "doi": "",
+  "first_seen": "2026-12-01",
+  "focus": "",
+  "id": "e8d6de65fefc363e",
+  "kind": "repo",
+  "kw_score": 4,
+  "matched": [
+   "CFD",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-11-28",
+  "relevance": 1,
+  "score": -2,
+  "source": "GitHub search",
+  "star_delta": 77,
+  "stars": 191,
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract. The repository is listed as Rust with a large list of unrelated keyword topics, which looks like a spam or software-download lure.",
+   "impact": "Low relevance. Treat with caution, since it does not appear to be an official Ansys repository.",
+   "what": "A GitHub repository labelled as Ansys Fluent CFD software for Windows 10/11 (ProxyHawkApp/ansys-fluent).",
+   "why": "Not stated; the description is generic marketing text."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "ProxyHawkApp/ansys-fluent",
+  "url": "https://github.com/ProxyHawkApp/ansys-fluent",
+  "venue": "GitHub · Rust",
+  "watched": []
+ },
+ {
   "abstract": "Warp v1.20.0 New features Forward-mode derivatives with jets Important This is an experimental feature. The API may change without a formal deprecation cycle. Warp 1.20 adds experimental forward-mode jets. A jet carries derivatives along with its value, so one forward pass through an ordinary @wp.func with Any -typed parameters returns the value, gradient, and dense Hessian without hand-written derivatives. Seed the inputs with wp.JetSpace() for first derivatives or with wp.JetSpace2() to add second derivatives ( #1813 ). Jets help when every thread needs derivatives of a small function with a few inputs, as in a per-thread Newton solve. Reverse mode on its own gives only first derivatives, one output per backward sweep. Jets also work with wp.Tape , so reverse mode over first-order jets gives Hessian-vector products. from typing import Any import warp as wp # New in 1.20: a second-order jet space over two scalar inputs (width 2). J2 = wp . JetSpace2 (( wp . float32 , wp . float32 )) @ wp . func def rosenbrock ( x : Any , y : Any ): return ( 1.0 - x ) ** 2.0 + 100.0 * ( y - x * x ) ** 2.0 @ wp . kernel ( enable_backward = False ) def evaluate ( points : wp . array [ wp . vec2 ], grad : wp . array [ J2 . grad_type_scalar ], hess : wp . array [ J2 . hess_type_scalar ]): i = wp . tid () x , y = J2 . seed ( points [ i ][ 0 ], points [ i ][ 1 ]) # each input gets its own derivative direction f = rosenbrock ( x , y ) # value, gradient, and Hessian in one forward pass grad [ i ] = f . grad # the jet's derivatives (df/dx, df/dy), not a reverse-mode wp.array.grad hess [ i ] = f . hess # the jet's dense Hessian, a 2x2 matrix of second derivatives points = wp . array ([( 0.5 , 0.5 ), ( 1.0 , 1.0 )], dtype = wp . vec2 ) # the second point is the minimum grad = wp . zeros ( len (…",
   "authors": [],
   "cat": "industry",
@@ -67,45 +507,6 @@
   "title": "glotzerlab/freud",
   "url": "https://github.com/glotzerlab/freud",
   "venue": "GitHub · C++",
-  "watched": []
- },
- {
-  "abstract": "Ansys Fluent: CFD simulation and fluid dynamics solver for Windows 10/11, with meshing workflows, turbulence modeling, multiphase flow, and heat transfer analysis for aerospace and automotive engineers. Topics: ansys, ansys-2025, ansys-act, ansys-apdl, ansys-cad, ansys-cfd, ansys-cfx, ansys-fluent, ansys-free, ansys-model, ansys-post, ansys-setup, fluent, fluent-api, fluent-bit, fluent-ui, fluentbit, fluentd, fluenttheme, fluentui.",
-  "authors": [
-   "ProxyHawkApp"
-  ],
-  "cat": "industry",
-  "created": "2026-11-25",
-  "doi": "",
-  "first_seen": "2026-12-01",
-  "focus": "",
-  "id": "e8d6de65fefc363e",
-  "kind": "repo",
-  "kw_score": 4,
-  "matched": [
-   "CFD",
-   "simulation"
-  ],
-  "mytools": [],
-  "published": "2026-11-28",
-  "relevance": 1,
-  "score": -2,
-  "source": "GitHub search",
-  "star_delta": 77,
-  "stars": 191,
-  "summary": {
-   "by": "claude",
-   "how": "Not stated in the abstract. The repository is listed as Rust with a large list of unrelated keyword topics, which looks like a spam or software-download lure.",
-   "impact": "Low relevance. Treat with caution, since it does not appear to be an official Ansys repository.",
-   "what": "A GitHub repository labelled as Ansys Fluent CFD software for Windows 10/11 (ProxyHawkApp/ansys-fluent).",
-   "why": "Not stated; the description is generic marketing text."
-  },
-  "themes": [
-   "industry"
-  ],
-  "title": "ProxyHawkApp/ansys-fluent",
-  "url": "https://github.com/ProxyHawkApp/ansys-fluent",
-  "venue": "GitHub · Rust",
   "watched": []
  },
  {

@@ -1,47 +1,273 @@
 [
  {
-  "abstract": "",
+  "abstract": "Materials with very high or low thermal conductivity are critical for various modern technological applications. For instance, materials with high thermal conductivity are crucial for efficient heat dissipation and thermal management, while low thermal conductivity materials are desirable for thermoelectric energy conversion and thermal insulation. Thus, it is important to understand and control thermal conductivity of functional materials. Here we report a large magnetic field response of thermal conductivity in a van der Waals triangular antiferromagnet FeI2 with magnetothermal conductivity and magnetothermal resistivity reaching ~ -98% and ~ 5200%, respectively. Such a magnetic field-tuned thermal switching from a good thermal conductor to a good thermal insulator arises from the drastic enhancement of phonon scattering by magnetic quasiparticles due to the reduction of magnetic excitation gaps in the presence of magnetic field. Our study establishes FeI2 as an excellent platform for the investigation of energy transport and potential thermal applications.",
   "authors": [
-   "Shreya Kumbhakar",
-   "Tuhin Kumar Maji",
-   "Binita Tongbram",
-   "Shinjan Mandal",
-   "Shri Hari Soundararaj",
-   "Banashree Debnath",
-   "Phanindra Sai T",
-   "Manish Jain",
-   "et al."
+   "Chunqiang Xu",
+   "Heda Zhang",
+   "Wei Lai",
+   "Johnathan Kowalski",
+   "Po Zhang",
+   "Xianglin Ke"
   ],
   "cat": "papers",
-  "doi": "10.1038/s41467-026-79999-0",
-  "first_seen": "2026-12-01",
+  "doi": "10.1103/qdsr-8xnk",
+  "first_seen": "2026-12-02",
   "focus": "",
-  "id": "e9d1097bffcd8f38",
+  "id": "4644f9d95494b1f7",
   "kind": "paper",
-  "kw_score": 5,
+  "kw_score": 6,
   "matched": [
+   "thermoelectric",
    "phonon",
-   "interface",
-   "electron-phonon"
+   "heat",
+   "thermal",
+   "materials"
   ],
   "mytools": [],
   "published": "2026-11-30",
-  "score": 5,
-  "source": "Crossref",
+  "relevance": 2,
+  "score": 3,
+  "source": "OpenAlex",
   "summary": {
-   "by": "rules",
-   "how": "",
-   "impact": "Background reading for First principles, lattice dynamics & thermal MD.",
-   "what": "Author Correction: Engineering ultra-strong electron-phonon coupling and nonclassical electron transport in crystalline gold with nanoscale interfaces",
-   "why": ""
+   "by": "claude",
+   "how": "The switching is attributed to enhanced phonon scattering by magnetic quasiparticles as magnetic excitation gaps shrink in field. Measurement method details are not stated in the abstract.",
+   "impact": "Low relevance: mostly experimental magnetic-material result. A spin-phonon scattering mechanism is outside the current projects.",
+   "what": "Reports a large magnetic-field response of thermal conductivity in van der Waals antiferromagnet FeI2, with magnetothermal conductivity of about -98% and magnetothermal resistivity of about 5200%.",
+   "why": "Controlling thermal conductivity, including thermal switching, matters for heat dissipation, thermoelectrics and insulation."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Magnetic-field-tuned thermal switching in a van der Waals triangular antiferromagnet",
+  "url": "https://doi.org/10.1103/qdsr-8xnk",
+  "venue": "Physical review. B./Physical review. B",
+  "watched": []
+ },
+ {
+  "abstract": "",
+  "authors": [
+   "권은빈",
+   "Gwan Hyeong Lee",
+   "Sangjin Jeong",
+   "Jongmin Oh",
+   "Kangmin Lee",
+   "Jisung Lee",
+   "Sang‐il Kim"
+  ],
+  "cat": "papers",
+  "doi": "10.1007/s43207-026-00685-4",
+  "first_seen": "2026-12-02",
+  "focus": "computational",
+  "id": "555c0fd094be7636",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "thermoelectric",
+   "phonon"
+  ],
+  "mytools": [],
+  "published": "2026-11-30",
+  "relevance": 2,
+  "score": 4,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Effective medium theory analysis and interfacial phonon scattering, per the title; no abstract is provided.",
+   "impact": "Low relevance: thermoelectric composite with an interfacial phonon scattering angle, but no details are available to judge usefulness for the interface transport projects.",
+   "what": "Study of thermoelectric transport in PbBi2Te4/PbTe phase-separated composites using effective medium theory and interfacial phonon scattering analysis.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Thermoelectric transport in PbBi2Te4/PbTe phase-separated composites: effective medium theory analysis and interfacial phonon scattering",
+  "url": "https://doi.org/10.1007/s43207-026-00685-4",
+  "venue": "Journal of the Korean Ceramic Society",
+  "watched": []
+ },
+ {
+  "abstract": "The miniaturization and increasing transistor density of integrated circuits (ICs) demand epoxy molding compounds (EMCs) with high reliability under severe environments. While numerous studies have explored alternatives to fused silica (fSiO 2), the potential of fillers such as barium sulfate (BaSO 4), mullite (Mull), and olivine (Oll) in EMC remains unexplored. Furthermore, a systematic evaluation of theoretical models is necessary to identify the most accurate theoretical models for highly filled composites. This study compares the effects of these fillers against fSiO 2 at a constant loading of 80 wt.% in a bio‐epoxy matrix. Among the EMCs, Mull‐80 demonstrated superior performance, achieving an 81% higher thermal conductivity compared to fSiO 2 ‐80 and a CTE of 22 ppm/°C. By matching experimental data with theoretical models, optimal predictive tools were identified. The results reveal that intrinsic filler properties play an important role in determining the overall performance of the EMCs compared to filler geometry and filler‐matrix interactions for specific properties. Ultimately, this study demonstrates the viability of Mull as an alternative filler and identifies reliable models for highly loaded electronic packaging composites. Consequently, intrinsic filler properties should be the primary focus when selecting fillers for EMC design rather than particle geometry.",
+  "authors": [
+   "Eyann Lee",
+   "Muhamed Abdul Fatah Muhamed Mukhtar",
+   "Abdullah Aziz Saad",
+   "Yung Hsiang Lee",
+   "Beth Wei Yin Yam",
+   "M. Mariatti"
+  ],
+  "cat": "papers",
+  "doi": "10.1002/app.71857",
+  "first_seen": "2026-12-02",
+  "focus": "computational",
+  "id": "11d64424a390b2a2",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "transistor",
+   "packaging",
+   "reliability",
+   "filler",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-11-29",
+  "relevance": 1,
+  "score": 1,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Experimental measurements are matched against theoretical models for highly filled composites to identify the most accurate predictive ones; intrinsic filler properties matter more than filler geometry or filler-matrix interactions.",
+   "impact": "Low relevance: experimental packaging-materials work. Only marginally useful as electronics-packaging context for industry-oriented thermal management.",
+   "what": "Compares barium sulfate, mullite and olivine fillers against fused silica at 80 wt.% in bio-epoxy molding compounds for IC packaging. Mullite gave 81% higher thermal conductivity than fused silica and a CTE of 22 ppm/°C.",
+   "why": "IC miniaturization and rising transistor density demand molding compounds that are reliable in severe environments, and alternatives to fused silica are underexplored."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Predictive Modelling and Performance Evaluation of Highly Filled Bio‐Epoxy Molding Compounds for Advanced Integrated Circuit Packaging",
+  "url": "https://doi.org/10.1002/app.71857",
+  "venue": "Journal of Applied Polymer Science",
+  "watched": []
+ },
+ {
+  "abstract": "The growing penetration of renewable energy and the rapid expansion of direct current (DC) loads are exposing conventional distribution systems to multi-source integration, hybrid alternating current (AC)/DC operation, and bidirectional power flow. Line-frequency transformers (LFTs) are mature and reliable, but they cannot directly provide DC ports or active power flow control. Solid-state transformers (SSTs) offer an alternative architecture for modern distribution systems. Their highly integrated structure combines voltage conversion, high-frequency galvanic isolation, active voltage regulation, and multiport connectivity. This review examines six aspects of SST technology: structural differences from LFTs, topology evolution, compatibility with wide-bandgap (WBG) devices, frontier research, application scenarios, and engineering challenges and prospects. The structural and functional differences between LFTs and SSTs are first compared. Representative SST topologies are then reviewed, with emphasis on the role of power semiconductor devices. The application roles and suitability of silicon insulated-gate bipolar transistors, SiC metal oxide semiconductor field effect transistors (MOSFETs), and GaN high-electron-mobility transistors are analyzed. The system-level value of SSTs in modern distribution networks is also assessed. Cost, reliability, thermal management, control and protection, and standardization are discussed. Finally, the remaining engineering challenges and future development paths are evaluated.",
+  "authors": [
+   "Zifei Geng",
+   "Chunyan Chen",
+   "Xinke Liu"
+  ],
+  "cat": "papers",
+  "doi": "10.1007/s44275-026-00057-4",
+  "first_seen": "2026-12-02",
+  "focus": "",
+  "id": "d21487c58c4876c8",
+  "kind": "paper",
+  "kw_score": 9,
+  "matched": [
+   "wide-bandgap",
+   "GaN",
+   "SiC",
+   "transistor",
+   "semiconductor",
+   "reliability",
+   "oxide",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-11-30",
+  "relevance": 2,
+  "score": 6,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Compares SSTs with line-frequency transformers, reviews topologies and device roles, and discusses cost, reliability, thermal management, control, protection and standardization.",
+   "impact": "Low relevance for the computational work; only background on where GaN HEMT thermal management matters at the system level (GaN HEMT multiscale modeling project).",
+   "what": "Review of wide-bandgap (Si IGBT, SiC MOSFET, GaN HEMT) solid-state transformers for power distribution, covering topologies, applications and engineering challenges.",
+   "why": "Renewables and DC loads strain conventional line-frequency-transformer distribution systems, which lack DC ports and active power flow control."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Wide-bandgap semiconductor solid-state transformers for next-generation power distribution in the More-than-Moore era",
+  "url": "https://doi.org/10.1007/s44275-026-00057-4",
+  "venue": "Moore and More",
+  "watched": []
+ },
+ {
+  "abstract": "Controlling lattice thermal conductivity through defect engineering underpins advances in both nanoscale heat management and energy-conversion technologies. Here, we combine machine-learning interatomic potential, molecular dynamics simulations, and density functional theory calculations to investigate how Co-related point defects (Co vacancies, Co interstitials, and Co Frenkel defects) modify heat transport in ZrCoBi. Our results show defect-configuration-dependent reductions in lattice thermal conductivity. We map the atom-resolved anharmonicity descriptor σA and root-mean-square displacement (RMSD) from finite-temperature molecular dynamics trajectories, together with the on-site second-order force constants, as functions of distance from the defect center. These quantities approach their pristine values over a radial scale of approximately 5 Å from the defect center. The isolated Co interstitial exhibits the largest thermal displacement, anharmonicity, and force-constant softening, and is accompanied by the largest reduction in κL. Mode-resolved linewidth and spectral-conductivity analyses identify the heat-carrying frequency range most strongly affected by the defects.",
+  "authors": [
+   "Honghao Yao",
+   "Ruihuan Cheng",
+   "Zezhu Zeng",
+   "Xiaofang Li",
+   "Zesheng Zeng",
+   "Qian Zhang",
+   "Yue Chen"
+  ],
+  "cat": "papers",
+  "doi": "10.1103/sgzw-p12q",
+  "first_seen": "2026-12-02",
+  "focus": "computational",
+  "id": "91bac0255b420581",
+  "kind": "paper",
+  "kw_score": 11,
+  "matched": [
+   "phonon",
+   "anharmonic",
+   "softening",
+   "vacanc",
+   "heat",
+   "thermal",
+   "atomistic",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-11-30",
+  "relevance": 4,
+  "score": 14,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Atom-resolved anharmonicity descriptor σA, RMSD and on-site second-order force constants are mapped versus distance from the defect center; they approach pristine values over about 5 Å. The Co interstitial gives the largest displacement, anharmonicity, softening and κL reduction. Mode-resolved linewidth and spectral-conductivity analyses identify the most affected frequency range.",
+   "impact": "Useful methodology for the dislocation-core and grain-boundary projects (BaTiO₃, SrTiO₃, GaN/Al₂O₃): the local anharmonicity and force-constant descriptors, and the MLIP-MD to mode-resolved workflow, could be transferred to localized defects.",
+   "what": "MLIP-based molecular dynamics plus DFT study of Co vacancies, interstitials and Frenkel defects in ZrCoBi, showing defect-dependent reductions in lattice thermal conductivity.",
+   "why": "Defect engineering of lattice thermal conductivity matters for nanoscale heat management and energy conversion."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Atomistic insights into phonon scattering from intrinsic Co-related point defects in ZrCoBi by molecular dynamics simulations with machine-learning potential",
+  "url": "https://doi.org/10.1103/sgzw-p12q",
+  "venue": "Physical review. B./Physical review. B",
+  "watched": []
+ },
+ {
+  "abstract": "This release couples ShengBTE 2.1.0 with TresSerols, replacing adaptive Gaussian smearing of three-phonon energy conservation with delta-function quadrature weights. The integration uses phonon frequencies and derivatives, with dedicated treatment of acoustic branches near Γ, and supports bulk and two-dimensional systems. The weights enter phase-space, scattering-rate, and Boltzmann transport calculations. The archive includes source code, documentation, and tests; TresSerols is required separately. Not all regression tests pass: the stored reference results were generated with Gaussian broadening and have not been regenerated for TresSerols integration. Differences in three-phonon phase spaces, scattering rates, and thermal conductivities are therefore expected.",
+  "authors": [
+   "Wu Li",
+   "Jesús Carrete",
+   "Nebil A. Katcho",
+   "Natalio Mingo",
+   "Fanchen Meng",
+   "Ben Durham",
+   "Martí Raya-Moreno"
+  ],
+  "cat": "papers",
+  "doi": "10.5281/zenodo.24687175",
+  "first_seen": "2026-12-02",
+  "focus": "computational",
+  "id": "982371bf9b0c9a08",
+  "kind": "preprint",
+  "kw_score": 17,
+  "matched": [
+   "phonon",
+   "ShengBTE",
+   "three-phonon",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-11-30",
+  "relevance": 5,
+  "score": 23,
+  "source": "Watched authors",
+  "summary": {
+   "by": "claude",
+   "how": "Weights feed phase-space, scattering-rate and BTE calculations for bulk and 2D systems. The archive has source, docs and tests; TresSerols is required separately. Not all regression tests pass because the reference results were made with Gaussian broadening, so differences in phase space, scattering rates and κ are expected.",
+   "impact": "Directly relevant to the GaN/AlGaN HEMT, InGaAs, boron arsenide and Phonon Olympics work: a different three-phonon integration scheme could change κ and is worth testing against ALAMODE/phono3py results. Be aware that the stored regression references are not regenerated.",
+   "what": "Zenodo release of ShengBTE 2.1.0 coupled with TresSerols, replacing adaptive Gaussian smearing of three-phonon energy conservation with delta-function quadrature weights.",
+   "why": "Gaussian smearing is an approximation to energy conservation in three-phonon scattering; the release substitutes a quadrature that uses phonon frequencies and derivatives, with dedicated treatment of acoustic branches near Γ."
   },
   "themes": [
    "atomistic"
   ],
-  "title": "Author Correction: Engineering ultra-strong electron-phonon coupling and nonclassical electron transport in crystalline gold with nanoscale interfaces",
-  "url": "https://doi.org/10.1038/s41467-026-79999-0",
-  "venue": "Nature Communications",
-  "watched": []
+  "title": "ShengBTE 2.1.0 with TresSerols Integration for Three-Phonon Processes",
+  "url": "https://doi.org/10.5281/zenodo.24687175",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "watched": [
+   "Jesús Carrete",
+   "Natalio Mingo",
+   "Wu Li"
+  ]
  },
  {
   "abstract": "Controlling the switch between n- and p-type behavior within a single material is crucial for advancing thermoelectric and semiconductor devices, yet the underlying mechanisms in many systems remain unclear, hindering its realization. Through a combination of first-principles calculations and transport measurements, we explicitly demonstrate that a Cr-induced virtual bound state (VBS) governs the n-to-p-type switching in Ni1−xCrx (x = 0–0.05). Cr doping uniformly forms a VBS via d-electron hybridization with the Ni host. As x increases, the Cr 3d resonant peak shifts across the Fermi level, which concurrently enhances resonant scattering, increases resistivity, and reduces carrier mobility. Consequently, a sign reversal of the Seebeck coefficient from negative to positive occurs at x ≈ 0.01. Our findings establish resonant scattering from the Cr 3d VBS as the primary mechanism for the Seebeck coefficient sign reversal. This work provides a theoretical framework and a practical doping strategy for manipulating thermoelectric properties in transition-metal alloys.",
@@ -84,51 +310,42 @@
   "watched": []
  },
  {
-  "abstract": "ABSTRACT Thermally conductive microwave‐absorbing materials are highly desirable for high‐power electronics, electromagnetic protection, and advanced thermal management. However, maintaining efficient heat transport while achieving strong electromagnetic attenuation remains challenging, mainly because conductive loss, impedance matching, and thermal conduction are intrinsically difficult to balance. Here, a BNNT‐engineered vertically aligned carbon nanotube (VA‐CNT) heterostructure is developed via plasma‐enhanced chemical vapor deposition to overcome the high‐filler‐loading requirement of conventional microwave absorbers. BNNT interfacial engineering suppresses transverse intertube charge transport, improving impedance matching and promoting microwave penetration and dissipation. Meanwhile, the vertically continuous CNT framework is preserved, while the BNNT component contributes additional phonon‐transport pathways, maintaining efficient axial heat conduction. Moreover, the abundant VA‐CNT/BNNT heterointerfaces induce interfacial polarization, defect polarization, and multiple scattering, which synergistically enhance electromagnetic attenuation. Through the coordinated regulation of electrical transport, impedance matching, interfacial polarization, and thermal conduction, the VA‐CNTs@BNNT/PDMS composite achieves a minimum reflection loss of −55.8 dB and an effective absorption bandwidth of 3.43 GHz at a filler loading of only 1.93 wt.%, together with a thermal conductivity of 2.27 W m − 1 K − 1 . This work provides an effective interfacial engineering strategy for lightweight, low‐loading, thermally conductive microwave absorbers.",
+  "abstract": "Phonons couple to electrons, and their time-dependent dynamics can continuously deform electronic Bloch wave functions. Electron-phonon quantum geometry arises from the resulting dependence on electron crystal momentum k and phonon coordinates Q and affects physical phenomena, e.g., transport phenomena. Here, we present the theory of the nonlinear electric current generation directly driven by the phonon dynamics and elucidate its quantum geometric aspects. Developing a nonadiabatic semiclassical wave-packet theory, we derive the phonon-induced current rectification and second-harmonic generation to second order in the phonon coordinates. We identify the two distinct contributions, which are characterized by the geometrical quantities defined in the two parameter spaces; Q-space and the (k,Q)-mixed space. The adiabatic contribution is linear in phonon frequency and governed by Berry-curvature-related structures, whereas the leading nonadiabatic contribution is quadratic in the frequency and originates from quantum metrics and Christoffel symbols. Analytical results for a massive Dirac electron reveal finite in-gap current plateaus and characteristic hump peaks near band edges. Numerical calculations for the Haldane and Kane-Mele models confirm these features through valley- and spin-resolved Dirac electrons. These results provide a systematic geometric description of phonon-driven nonlinear transports beyond the adiabatic theory and open a new viewpoint for analyzing phonon-driven phenomena.",
   "authors": [
-   "Jian Wang",
-   "Zhikai Ng",
-   "Tianbao Zhao",
-   "Ruopu Wu",
-   "Xiaomei Sun",
-   "Wenwen Liu",
-   "Zhiwei Fu",
-   "Linhua Liu",
-   "et al."
+   "Tomonari Meguro",
+   "Hiroaki Ishizuka",
+   "Kentaro Nomura"
   ],
   "cat": "papers",
-  "doi": "10.1002/adfm.79953",
+  "doi": "",
   "first_seen": "2026-12-01",
-  "focus": "",
-  "id": "ae5065c2762d6c3a",
-  "kind": "paper",
-  "kw_score": 6,
+  "focus": "computational",
+  "id": "cf5779627e69a532",
+  "kind": "preprint",
+  "kw_score": 8,
   "matched": [
    "phonon",
-   "heterostructure",
-   "heterointerface",
-   "filler",
-   "heat",
-   "thermal",
-   "materials"
+   "electron-phonon",
+   "harmonic"
   ],
   "mytools": [],
-  "published": "2026-11-30",
-  "score": 6,
-  "source": "Crossref",
+  "published": "2026-11-28",
+  "relevance": 1,
+  "score": 2,
+  "source": "arXiv",
   "summary": {
-   "by": "rules",
-   "how": "Here, a BNNT‐engineered vertically aligned carbon nanotube (VA‐CNT) heterostructure is developed via plasma‐enhanced chemical vapor deposition to overcome the high‐filler‐loading requirement of conventional microwave absorbers.",
-   "impact": "Background reading for Interfacial thermal transport & defects.",
-   "what": "Through the coordinated regulation of electrical transport, impedance matching, interfacial polarization, and thermal conduction, the VA‐CNTs@BNNT/PDMS composite achieves a minimum reflection loss of −55.8 dB and an effective absorption bandwidth of 3.43 GHz at a filler loading of only 1.93 wt.%, together with a…",
-   "why": "However, maintaining efficient heat transport while achieving strong electromagnetic attenuation remains challenging, mainly because conductive loss, impedance matching, and thermal conduction are intrinsically difficult to balance."
+   "by": "claude",
+   "how": "Analytical results for a massive Dirac electron and numerical results for the Haldane and Kane-Mele models.",
+   "impact": "Low relevance: model-level electron-phonon quantum geometry theory, with no connection to lattice thermal transport in the listed projects.",
+   "what": "A nonadiabatic semiclassical wave-packet theory of nonlinear electric current (rectification and second-harmonic generation) driven directly by phonon dynamics, characterized by quantum-geometric quantities (Berry curvature, quantum metric, Christoffel symbols).",
+   "why": "Phonon dynamics deform electronic Bloch wave functions, and a systematic geometric description of phonon-driven nonlinear transport beyond the adiabatic limit was missing."
   },
   "themes": [
-   "interface"
+   "atomistic"
   ],
-  "title": "BNNT Interfacial Engineering Enables Impedance Matching for Thermally Conductive Microwave Absorbers",
-  "url": "https://doi.org/10.1002/adfm.79953",
-  "venue": "Advanced Functional Materials",
+  "title": "Quantum-Geometric Theory of Current Generation Driven by Lattice Vibration",
+  "url": "https://arxiv.org/abs/2611.39079v1",
+  "venue": "arXiv · cond-mat.mes-hall",
   "watched": []
  },
  {
@@ -167,6 +384,50 @@
   "title": "Lattice softening and bandgap evolution in transition-metal-doped ferroelectric AlN: a systematic DFT study",
   "url": "https://arxiv.org/abs/2611.37086v1",
   "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "",
+  "authors": [
+   "Shreya Kumbhakar",
+   "Tuhin Kumar Maji",
+   "Binita Tongbram",
+   "Shinjan Mandal",
+   "Shri Hari Soundararaj",
+   "Banashree Debnath",
+   "Phanindra Sai T",
+   "Manish Jain",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "10.1038/s41467-026-79999-0",
+  "first_seen": "2026-12-01",
+  "focus": "",
+  "id": "e9d1097bffcd8f38",
+  "kind": "paper",
+  "kw_score": 5,
+  "matched": [
+   "phonon",
+   "interface",
+   "electron-phonon"
+  ],
+  "mytools": [],
+  "published": "2026-11-30",
+  "score": 5,
+  "source": "Crossref",
+  "summary": {
+   "by": "rules",
+   "how": "",
+   "impact": "Background reading for First principles, lattice dynamics & thermal MD.",
+   "what": "Author Correction: Engineering ultra-strong electron-phonon coupling and nonclassical electron transport in crystalline gold with nanoscale interfaces",
+   "why": ""
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Author Correction: Engineering ultra-strong electron-phonon coupling and nonclassical electron transport in crystalline gold with nanoscale interfaces",
+  "url": "https://doi.org/10.1038/s41467-026-79999-0",
+  "venue": "Nature Communications",
   "watched": []
  },
  {
@@ -261,128 +522,51 @@
   "watched": []
  },
  {
-  "abstract": "Phonons couple to electrons, and their time-dependent dynamics can continuously deform electronic Bloch wave functions. Electron-phonon quantum geometry arises from the resulting dependence on electron crystal momentum k and phonon coordinates Q and affects physical phenomena, e.g., transport phenomena. Here, we present the theory of the nonlinear electric current generation directly driven by the phonon dynamics and elucidate its quantum geometric aspects. Developing a nonadiabatic semiclassical wave-packet theory, we derive the phonon-induced current rectification and second-harmonic generation to second order in the phonon coordinates. We identify the two distinct contributions, which are characterized by the geometrical quantities defined in the two parameter spaces; Q-space and the (k,Q)-mixed space. The adiabatic contribution is linear in phonon frequency and governed by Berry-curvature-related structures, whereas the leading nonadiabatic contribution is quadratic in the frequency and originates from quantum metrics and Christoffel symbols. Analytical results for a massive Dirac electron reveal finite in-gap current plateaus and characteristic hump peaks near band edges. Numerical calculations for the Haldane and Kane-Mele models confirm these features through valley- and spin-resolved Dirac electrons. These results provide a systematic geometric description of phonon-driven nonlinear transports beyond the adiabatic theory and open a new viewpoint for analyzing phonon-driven phenomena.",
+  "abstract": "ABSTRACT Thermally conductive microwave‐absorbing materials are highly desirable for high‐power electronics, electromagnetic protection, and advanced thermal management. However, maintaining efficient heat transport while achieving strong electromagnetic attenuation remains challenging, mainly because conductive loss, impedance matching, and thermal conduction are intrinsically difficult to balance. Here, a BNNT‐engineered vertically aligned carbon nanotube (VA‐CNT) heterostructure is developed via plasma‐enhanced chemical vapor deposition to overcome the high‐filler‐loading requirement of conventional microwave absorbers. BNNT interfacial engineering suppresses transverse intertube charge transport, improving impedance matching and promoting microwave penetration and dissipation. Meanwhile, the vertically continuous CNT framework is preserved, while the BNNT component contributes additional phonon‐transport pathways, maintaining efficient axial heat conduction. Moreover, the abundant VA‐CNT/BNNT heterointerfaces induce interfacial polarization, defect polarization, and multiple scattering, which synergistically enhance electromagnetic attenuation. Through the coordinated regulation of electrical transport, impedance matching, interfacial polarization, and thermal conduction, the VA‐CNTs@BNNT/PDMS composite achieves a minimum reflection loss of −55.8 dB and an effective absorption bandwidth of 3.43 GHz at a filler loading of only 1.93 wt.%, together with a thermal conductivity of 2.27 W m − 1 K − 1 . This work provides an effective interfacial engineering strategy for lightweight, low‐loading, thermally conductive microwave absorbers.",
   "authors": [
-   "Tomonari Meguro",
-   "Hiroaki Ishizuka",
-   "Kentaro Nomura"
+   "Jian Wang",
+   "Zhikai Ng",
+   "Tianbao Zhao",
+   "Ruopu Wu",
+   "Xiaomei Sun",
+   "Wenwen Liu",
+   "Zhiwei Fu",
+   "Linhua Liu",
+   "et al."
   ],
   "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-01",
-  "focus": "computational",
-  "id": "cf5779627e69a532",
-  "kind": "preprint",
-  "kw_score": 8,
-  "matched": [
-   "phonon",
-   "electron-phonon",
-   "harmonic"
-  ],
-  "mytools": [],
-  "published": "2026-11-28",
-  "relevance": 1,
-  "score": 2,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "Analytical results for a massive Dirac electron and numerical results for the Haldane and Kane-Mele models.",
-   "impact": "Low relevance: model-level electron-phonon quantum geometry theory, with no connection to lattice thermal transport in the listed projects.",
-   "what": "A nonadiabatic semiclassical wave-packet theory of nonlinear electric current (rectification and second-harmonic generation) driven directly by phonon dynamics, characterized by quantum-geometric quantities (Berry curvature, quantum metric, Christoffel symbols).",
-   "why": "Phonon dynamics deform electronic Bloch wave functions, and a systematic geometric description of phonon-driven nonlinear transport beyond the adiabatic limit was missing."
-  },
-  "themes": [
-   "atomistic"
-  ],
-  "title": "Quantum-Geometric Theory of Current Generation Driven by Lattice Vibration",
-  "url": "https://arxiv.org/abs/2611.39079v1",
-  "venue": "arXiv · cond-mat.mes-hall",
-  "watched": []
- },
- {
-  "abstract": "SrTiO₃, is known as an intriguing and fascinating compound hosting a remarkable range of low-temperature quantum phenomena, from quantum paraelectricity, to anomalous lattice dynamics and, when doped, superconductivity at exceptionally low carrier densities. Despite decades of intense debate, the potential link between these unusual features remains elusive. Here we show that, at low temperatures, bulk SrTiO₃ supports an intrinsic acousto-roto-polar composite structural instability, driven by anharmonic coupling between acoustic, oxygen-octahedra-rotation and polar phonons. A roton-like minimum develops in the transverse acoustic branch at finite wavevector, and gives rise to a coherent modulated state with a characteristic wavelength of 14-18 unit cells that reconciles seemingly disparate experimental observations accumulated over decades. Its composite character provides together a natural explanation for the long-standing Müller anomaly and for the appearance of polar nanoregions. Moreover, its long wavelength modulated character is responsible for the opening of a gap close to the conduction band minimum, providing a new microscopic channel for electron-phonon pairing and superconductivity at ultra-low carrier densities. These results establish the emergence of a roton-type acousto-roto-polar structural modulation as the unifying origin of the low-temperature physics of SrTiO₃, bridging its anomalous lattice dynamics to its electronic and superconducting properties.",
-  "authors": [
-   "Fernando Gómez-Ortiz",
-   "Louis Bastogne",
-   "Philippe Ghosez"
-  ],
-  "cat": "papers",
-  "doi": "",
+  "doi": "10.1002/adfm.79953",
   "first_seen": "2026-12-01",
   "focus": "",
-  "id": "418addfe3a08fb7f",
-  "kind": "preprint",
-  "kw_score": 8,
+  "id": "ae5065c2762d6c3a",
+  "kind": "paper",
+  "kw_score": 6,
   "matched": [
    "phonon",
-   "anharmonic",
-   "SrTiO₃",
-   "electron-phonon",
-   "physics"
+   "heterostructure",
+   "heterointerface",
+   "filler",
+   "heat",
+   "thermal",
+   "materials"
   ],
   "mytools": [],
-  "published": "2026-11-27",
-  "relevance": 3,
-  "score": 8,
-  "source": "arXiv",
+  "published": "2026-11-30",
+  "score": 6,
+  "source": "Crossref",
   "summary": {
-   "by": "claude",
-   "how": "Driven by anharmonic coupling between acoustic, oxygen-octahedra-rotation and polar phonons; the abstract does not state the computational details.",
-   "impact": "Relevant to the SrTiO3 tilt grain boundary project and to the BaTiO3 dislocation work: it gives anharmonic coupling and soft-mode physics of perovskites that affect phonon dispersions and kappa. Worth reading for the lattice-dynamics picture, though it concerns low temperatures.",
-   "what": "Shows that bulk SrTiO3 supports an intrinsic acousto-roto-polar composite structural instability at low temperature, with a roton-like minimum in the transverse acoustic branch and a modulated state of 14-18 unit-cell wavelength.",
-   "why": "To unify long-debated low-temperature anomalies (Muller anomaly, polar nanoregions, low-density superconductivity) in SrTiO3."
+   "by": "rules",
+   "how": "Here, a BNNT‐engineered vertically aligned carbon nanotube (VA‐CNT) heterostructure is developed via plasma‐enhanced chemical vapor deposition to overcome the high‐filler‐loading requirement of conventional microwave absorbers.",
+   "impact": "Background reading for Interfacial thermal transport & defects.",
+   "what": "Through the coordinated regulation of electrical transport, impedance matching, interfacial polarization, and thermal conduction, the VA‐CNTs@BNNT/PDMS composite achieves a minimum reflection loss of −55.8 dB and an effective absorption bandwidth of 3.43 GHz at a filler loading of only 1.93 wt.%, together with a…",
+   "why": "However, maintaining efficient heat transport while achieving strong electromagnetic attenuation remains challenging, mainly because conductive loss, impedance matching, and thermal conduction are intrinsically difficult to balance."
   },
   "themes": [
-   "interface",
-   "atomistic"
+   "interface"
   ],
-  "title": "Roton-Based Unified Origin of Low-Temperature Anomalies in SrTiO₃",
-  "url": "https://arxiv.org/abs/2611.37494v1",
-  "venue": "arXiv · cond-mat.mtrl-sci",
-  "watched": []
- },
- {
-  "abstract": "Predicting how a liquid-phase reaction mixture equilibrates using quantum chemistry simulations alone requires computing extremely accurate free-energy barriers (ΔG^ddagger) across every competing elementary step, since a 1.36 kcal/mol error in ΔG^ddagger causes a tenfold change in reaction rates at room temperature. Existing packages for transition-state (TS) search scale to thousands of steps but often substantially overestimate aqueous barriers, due to missing either explicit solvent-assisted pathways or low-energy conformers. In contrast, hand-built density functional theory (DFT) TSs can achieve 1-2 kcal/mol fidelity with a human specialist. In this work we propose using LLM agents to construct TSs in water at the level of human experts. We task Gemini 4 Carbon agents to find TSs for aqueous formose reactions explored by Kua et al. (2013) and Kua & Tripoli (2024) from reactant, product, and catalyst descriptions alone. The agents propose TS geometries working in an isolated sandbox equipped with standard computational chemistry packages. In spirit of recent agentic coding and math approaches we use an independent first-principles reaction-path verifier. Across 97 reactions, under the specialists' DFT and solvation protocol, a single agent run matches or lowers expert-constructed barriers within +2.0 kcal/mol on 91.4% of reactions (97.9% across best of three runs) at a median token cost of \\$6.10 per run, with best-of-three barriers more than 2 kcal/mol below the published ones on 70 of 97 reactions (by up to 16 kcal/mol). Automating specialist-level 3D transition-state construction removes a key manual bottleneck toward scalable discovery of reaction mechanisms in condensed phases.",
-  "authors": [
-   "Max Eissler",
-   "Stefan Gugler",
-   "Julia H. Yang",
-   "Klaus-Robert Müller",
-   "Michael P. Brenner"
-  ],
-  "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-01",
-  "focus": "computational",
-  "id": "528e3e234893f723",
-  "kind": "preprint",
-  "kw_score": 8,
-  "matched": [
-   "agentic",
-   "first-principles",
-   "DFT",
-   "simulation",
-   "chemistry",
-   "agent"
-  ],
-  "mytools": [],
-  "published": "2026-11-27",
-  "relevance": 3,
-  "score": 8,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "Agents work in an isolated sandbox with standard packages, with an independent verifier checking each result.",
-   "impact": "Relevant as an example of agentic first-principles workflows with an independent verifier, a pattern transferable to automated lattice-dynamics/phonon and thermal-MD calculations. The chemistry domain itself is unrelated to the projects.",
-   "what": "LLM agents (Gemini 4 Carbon) construct aqueous transition states for formose reactions from reactant, product and catalyst descriptions in a sandbox with computational chemistry packages, checked by an independent first-principles reaction-path verifier. On 97 reactions a single run matches or lowers expert barriers within +2.0 kcal/mol on 91.4% (97.9% best of three), at a median cost of $6.10 per run.",
-   "why": "Accurate free-energy barriers for every elementary step are needed, but existing TS search packages overestimate aqueous barriers and hand-built DFT TSs need a human specialist."
-  },
-  "themes": [
-   "atomistic"
-  ],
-  "title": "Agentic Construction of Aqueous Transition States",
-  "url": "https://arxiv.org/abs/2611.38099v1",
-  "venue": "arXiv · physics.chem-ph",
+  "title": "BNNT Interfacial Engineering Enables Impedance Matching for Thermally Conductive Microwave Absorbers",
+  "url": "https://doi.org/10.1002/adfm.79953",
+  "venue": "Advanced Functional Materials",
   "watched": []
  },
  {
@@ -472,6 +656,92 @@
   "watched": []
  },
  {
+  "abstract": "SrTiO₃, is known as an intriguing and fascinating compound hosting a remarkable range of low-temperature quantum phenomena, from quantum paraelectricity, to anomalous lattice dynamics and, when doped, superconductivity at exceptionally low carrier densities. Despite decades of intense debate, the potential link between these unusual features remains elusive. Here we show that, at low temperatures, bulk SrTiO₃ supports an intrinsic acousto-roto-polar composite structural instability, driven by anharmonic coupling between acoustic, oxygen-octahedra-rotation and polar phonons. A roton-like minimum develops in the transverse acoustic branch at finite wavevector, and gives rise to a coherent modulated state with a characteristic wavelength of 14-18 unit cells that reconciles seemingly disparate experimental observations accumulated over decades. Its composite character provides together a natural explanation for the long-standing Müller anomaly and for the appearance of polar nanoregions. Moreover, its long wavelength modulated character is responsible for the opening of a gap close to the conduction band minimum, providing a new microscopic channel for electron-phonon pairing and superconductivity at ultra-low carrier densities. These results establish the emergence of a roton-type acousto-roto-polar structural modulation as the unifying origin of the low-temperature physics of SrTiO₃, bridging its anomalous lattice dynamics to its electronic and superconducting properties.",
+  "authors": [
+   "Fernando Gómez-Ortiz",
+   "Louis Bastogne",
+   "Philippe Ghosez"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-01",
+  "focus": "",
+  "id": "418addfe3a08fb7f",
+  "kind": "preprint",
+  "kw_score": 8,
+  "matched": [
+   "phonon",
+   "anharmonic",
+   "SrTiO₃",
+   "electron-phonon",
+   "physics"
+  ],
+  "mytools": [],
+  "published": "2026-11-27",
+  "relevance": 3,
+  "score": 8,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Driven by anharmonic coupling between acoustic, oxygen-octahedra-rotation and polar phonons; the abstract does not state the computational details.",
+   "impact": "Relevant to the SrTiO3 tilt grain boundary project and to the BaTiO3 dislocation work: it gives anharmonic coupling and soft-mode physics of perovskites that affect phonon dispersions and kappa. Worth reading for the lattice-dynamics picture, though it concerns low temperatures.",
+   "what": "Shows that bulk SrTiO3 supports an intrinsic acousto-roto-polar composite structural instability at low temperature, with a roton-like minimum in the transverse acoustic branch and a modulated state of 14-18 unit-cell wavelength.",
+   "why": "To unify long-debated low-temperature anomalies (Muller anomaly, polar nanoregions, low-density superconductivity) in SrTiO3."
+  },
+  "themes": [
+   "interface",
+   "atomistic"
+  ],
+  "title": "Roton-Based Unified Origin of Low-Temperature Anomalies in SrTiO₃",
+  "url": "https://arxiv.org/abs/2611.37494v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Predicting how a liquid-phase reaction mixture equilibrates using quantum chemistry simulations alone requires computing extremely accurate free-energy barriers (ΔG^ddagger) across every competing elementary step, since a 1.36 kcal/mol error in ΔG^ddagger causes a tenfold change in reaction rates at room temperature. Existing packages for transition-state (TS) search scale to thousands of steps but often substantially overestimate aqueous barriers, due to missing either explicit solvent-assisted pathways or low-energy conformers. In contrast, hand-built density functional theory (DFT) TSs can achieve 1-2 kcal/mol fidelity with a human specialist. In this work we propose using LLM agents to construct TSs in water at the level of human experts. We task Gemini 4 Carbon agents to find TSs for aqueous formose reactions explored by Kua et al. (2013) and Kua & Tripoli (2024) from reactant, product, and catalyst descriptions alone. The agents propose TS geometries working in an isolated sandbox equipped with standard computational chemistry packages. In spirit of recent agentic coding and math approaches we use an independent first-principles reaction-path verifier. Across 97 reactions, under the specialists' DFT and solvation protocol, a single agent run matches or lowers expert-constructed barriers within +2.0 kcal/mol on 91.4% of reactions (97.9% across best of three runs) at a median token cost of \\$6.10 per run, with best-of-three barriers more than 2 kcal/mol below the published ones on 70 of 97 reactions (by up to 16 kcal/mol). Automating specialist-level 3D transition-state construction removes a key manual bottleneck toward scalable discovery of reaction mechanisms in condensed phases.",
+  "authors": [
+   "Max Eissler",
+   "Stefan Gugler",
+   "Julia H. Yang",
+   "Klaus-Robert Müller",
+   "Michael P. Brenner"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-01",
+  "focus": "computational",
+  "id": "528e3e234893f723",
+  "kind": "preprint",
+  "kw_score": 8,
+  "matched": [
+   "agentic",
+   "first-principles",
+   "DFT",
+   "simulation",
+   "chemistry",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-11-27",
+  "relevance": 3,
+  "score": 8,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Agents work in an isolated sandbox with standard packages, with an independent verifier checking each result.",
+   "impact": "Relevant as an example of agentic first-principles workflows with an independent verifier, a pattern transferable to automated lattice-dynamics/phonon and thermal-MD calculations. The chemistry domain itself is unrelated to the projects.",
+   "what": "LLM agents (Gemini 4 Carbon) construct aqueous transition states for formose reactions from reactant, product and catalyst descriptions in a sandbox with computational chemistry packages, checked by an independent first-principles reaction-path verifier. On 97 reactions a single run matches or lowers expert barriers within +2.0 kcal/mol on 91.4% (97.9% best of three), at a median cost of $6.10 per run.",
+   "why": "Accurate free-energy barriers for every elementary step are needed, but existing TS search packages overestimate aqueous barriers and hand-built DFT TSs need a human specialist."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Agentic Construction of Aqueous Transition States",
+  "url": "https://arxiv.org/abs/2611.38099v1",
+  "venue": "arXiv · physics.chem-ph",
+  "watched": []
+ },
+ {
   "abstract": "We present a periodic extension of vibrational perturbation theory (p-VPT) for the first-principles evaluation of the primary (clamped-lattice) pyroelectric effect in polar crystals. This perturbative approach allows for a systematic assessment of the effects of anharmonic phonon-phonon couplings at a modest cost compared to traditional variational methods such as vibrational self-consistent field (VSCF) and vibrational configuration interaction (VCI). This efficiency stems from two key factors. Firstly, only odd-order potential terms enter our p-VPT expressions; in contrast, variational truncations at odd orders may lead to unbounded total or mean-field potentials, triggering severe numerical instabilities. Secondly, the compact working expressions for finite-temperature atomic dis- placements and primary pyroelectric coefficients bypass the need to explicitly sample the vibrational Fock space. To address this sampling challenge in VSCF, we have developed a stochastic Metropolis- Hastings approach. Using bulk wurtzite-structured ZnO as a rigorous benchmark system, we show that p-VPT achieves remarkable quantitative agreement with variational calculations, across local, gradient-corrected, and hybrid functionals. Notably, we find that a single phonon approximation (SPA), which isolates the anharmonicity of the single pyroelectrically active A1(TO) mode at Γ (i.e. neglecting phonon-phonon couplings and the intrinsic anharmonicity of all other modes), provides a qualitatively sound description of the primary pyroelectric coefficient across a wide temperature range. At a minimal computational cost, the SPA may offer a viable route for high-throughput pyroelectric materials screening, while full quantitative accuracy is reproduced within p-VPT by explicitly accounting for…",
   "authors": [
    "Davide Mitoli",
@@ -514,100 +784,6 @@
   ],
   "title": "Anharmonic Phonon Theory of Primary Pyroelectricity",
   "url": "https://arxiv.org/abs/2611.39681v1",
-  "venue": "arXiv · cond-mat.mtrl-sci",
-  "watched": []
- },
- {
-  "abstract": "Charge-aware machine learning interatomic potentials (MLIPs) capture long-range electrostatics and electrical response, but retaining neural activations across the global electrostatic solve creates an activation memory wall that limits simulation scale. Here we introduce ERStream, a GPU engine for learned-charge equivariant MLIPs, applied to one- and two-layer MACE-ER and DPA4C-ER. ERStream discards forward activations before the global solve and rematerializes them per tile afterward, confining neural memory to one tile without altering the trained potential. Evaluating long-range forces and Born-effective-charge response at every step, one-layer MACE-ER accommodates 300 million water atoms on one NVIDIA B200 and 81 million on one RTX~5090, while eight GPUs achieve a 7.8-fold speed-up for a 2.1-million-atom solvated protein. Trained solely on energies and forces, these models reproduce SrTiO₃ phonon splitting and water-cluster infrared spectra. ERStream also runs explicit-solvent protein dynamics, a 10-million-atom isolated water droplet, and solid--liquid wetting. Removing this activation memory wall brings device-scale simulations of collective electrostatic, interfacial, and field-driven phenomena within reach of routine atomistic modeling.",
-  "authors": [
-   "Xiaoyun Yu",
-   "Yicheng Chen",
-   "Peichen Zhong"
-  ],
-  "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-01",
-  "focus": "computational",
-  "id": "8b173a1baf4430ec",
-  "kind": "preprint",
-  "kw_score": 11,
-  "matched": [
-   "phonon",
-   "MACE",
-   "SrTiO₃",
-   "GPU",
-   "MLIP",
-   "atomistic",
-   "simulation"
-  ],
-  "mytools": [
-   "DeePMD-kit",
-   "MACE"
-  ],
-  "published": "2026-11-27",
-  "relevance": 4,
-  "score": 14,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "Streaming/rematerialization per tile without changing the trained potential; models trained only on energies and forces reproduce SrTiO3 phonon splitting and water-cluster IR spectra; also demonstrated on protein dynamics and solid-liquid wetting.",
-   "impact": "Relevant to MACE/DeePMD usage and to long-range electrostatics in polar materials such as GaN, AlGaN, BaTiO3 and SrTiO3 (LO-TO splitting), and to scaling MLIP MD for interfaces. Not thermal transport itself, but the SrTiO3 phonon-splitting result and scaling approach are worth a look.",
-   "what": "ERStream, a GPU engine for charge-aware equivariant MLIPs (MACE-ER, DPA4C-ER) that discards activations before the global electrostatic solve and rematerializes them per tile, bounding neural memory. One-layer MACE-ER handles 300 million water atoms on one B200 and 81 million on one RTX 5090.",
-   "why": "Retaining activations across the global electrostatic solve creates a memory wall that limits simulation scale."
-  },
-  "themes": [
-   "mlip",
-   "interface"
-  ],
-  "title": "Scaling charge-aware machine learning molecular dynamics through memory-bounded GPU streaming",
-  "url": "https://arxiv.org/abs/2611.37665v1",
-  "venue": "arXiv · physics.comp-ph",
-  "watched": []
- },
- {
-  "abstract": "Identifying crystals with ultralow lattice thermal conductivity is important for thermoelectric energy conversion and thermal management. However, the high computational cost of first-principles phonon-transport calculations limits large-scale materials screening. Here, we develop a multilevel high-throughput framework integrating machine-learning prediction, interatomic potentials, and first-principles calculations to accelerate the discovery of crystals with ultralow lattice thermal conductivity. Applying this framework to 1,953,259 structures from the Materials Project and Crystoria databases, we identify 58 previously unreported candidates with DFT-calculated lattice thermal conductivity below 2 W m-1 K-1, including 29 below 0.5 W m-1 K-1. The lowest value is 0.1826 W m-1 K-1 in CsKAu2. The framework employs DANA-kappa, a structure-to-property model based on coupled atom-graph and bond-angle line-graph representations with distribution-aware neighborhood attention. DANA-kappa achieves an average mean absolute error of 0.677 across three test sets, outperforming the ALiEGNN baseline, and an error of 0.527 on the 59 DFT-evaluated materials. Its inference time is only 3.62 ms per structure, compared with 15.9 min for GRACE-based phonon-transport calculations and 24.4 h for DFT calculations. This framework provides an efficient and scalable strategy for discovering crystals with ultralow lattice thermal conductivity.",
-  "authors": [
-   "Xiao-Qi Han",
-   "Ze-Feng Gao",
-   "Ke-Xin Pang",
-   "Peng-Jie Guo",
-   "Zhong-Yi Lu"
-  ],
-  "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-01",
-  "focus": "computational",
-  "id": "b0822e04b217eab3",
-  "kind": "preprint",
-  "kw_score": 12,
-  "matched": [
-   "thermoelectric",
-   "phonon",
-   "first-principles",
-   "DFT",
-   "high-throughput",
-   "database",
-   "thermal",
-   "materials"
-  ],
-  "mytools": [],
-  "published": "2026-11-28",
-  "relevance": 3,
-  "score": 12,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "DANA-kappa is a graph model with atom-graph and bond-angle line-graph representations; MAE of 0.677 on three test sets, 3.62 ms per structure versus 15.9 min for GRACE-based phonon transport and 24.4 h for DFT.",
-   "impact": "Useful as a methodological reference for tiered ML/MLIP/DFT funnels and for GRACE as a foundation MLIP in phonon calculations; it targets ultralow kappa rather than GaN, InGaAs or BAs, so direct project use is limited.",
-   "what": "A multilevel high-throughput framework combining an ML predictor (DANA-kappa), MLIPs (GRACE-based phonon transport) and DFT to screen 1,953,259 structures, finding 58 new candidates with DFT kappa below 2 W/mK, 29 of them below 0.5 and the lowest 0.1826 in CsKAu2.",
-   "why": "First-principles phonon transport is too costly for large-scale screening for ultralow-kappa crystals."
-  },
-  "themes": [
-   "phonon",
-   "atomistic"
-  ],
-  "title": "Accelerated Discovery of Ultralow-Thermal-Conductivity Crystals via Structure-to-Property Prediction and Machine-Learning Interatomic Potentials",
-  "url": "https://arxiv.org/abs/2611.38832v1",
   "venue": "arXiv · cond-mat.mtrl-sci",
   "watched": []
  },
@@ -658,6 +834,100 @@
   "title": "NEP-EM26: A Neuroevolution Potential for Accurate and Efficient Detonation Velocity Prediction in CHNO Energetic Materials",
   "url": "https://arxiv.org/abs/2611.36837v1",
   "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Identifying crystals with ultralow lattice thermal conductivity is important for thermoelectric energy conversion and thermal management. However, the high computational cost of first-principles phonon-transport calculations limits large-scale materials screening. Here, we develop a multilevel high-throughput framework integrating machine-learning prediction, interatomic potentials, and first-principles calculations to accelerate the discovery of crystals with ultralow lattice thermal conductivity. Applying this framework to 1,953,259 structures from the Materials Project and Crystoria databases, we identify 58 previously unreported candidates with DFT-calculated lattice thermal conductivity below 2 W m-1 K-1, including 29 below 0.5 W m-1 K-1. The lowest value is 0.1826 W m-1 K-1 in CsKAu2. The framework employs DANA-kappa, a structure-to-property model based on coupled atom-graph and bond-angle line-graph representations with distribution-aware neighborhood attention. DANA-kappa achieves an average mean absolute error of 0.677 across three test sets, outperforming the ALiEGNN baseline, and an error of 0.527 on the 59 DFT-evaluated materials. Its inference time is only 3.62 ms per structure, compared with 15.9 min for GRACE-based phonon-transport calculations and 24.4 h for DFT calculations. This framework provides an efficient and scalable strategy for discovering crystals with ultralow lattice thermal conductivity.",
+  "authors": [
+   "Xiao-Qi Han",
+   "Ze-Feng Gao",
+   "Ke-Xin Pang",
+   "Peng-Jie Guo",
+   "Zhong-Yi Lu"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-01",
+  "focus": "computational",
+  "id": "b0822e04b217eab3",
+  "kind": "preprint",
+  "kw_score": 12,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "first-principles",
+   "DFT",
+   "high-throughput",
+   "database",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-11-28",
+  "relevance": 3,
+  "score": 12,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "DANA-kappa is a graph model with atom-graph and bond-angle line-graph representations; MAE of 0.677 on three test sets, 3.62 ms per structure versus 15.9 min for GRACE-based phonon transport and 24.4 h for DFT.",
+   "impact": "Useful as a methodological reference for tiered ML/MLIP/DFT funnels and for GRACE as a foundation MLIP in phonon calculations; it targets ultralow kappa rather than GaN, InGaAs or BAs, so direct project use is limited.",
+   "what": "A multilevel high-throughput framework combining an ML predictor (DANA-kappa), MLIPs (GRACE-based phonon transport) and DFT to screen 1,953,259 structures, finding 58 new candidates with DFT kappa below 2 W/mK, 29 of them below 0.5 and the lowest 0.1826 in CsKAu2.",
+   "why": "First-principles phonon transport is too costly for large-scale screening for ultralow-kappa crystals."
+  },
+  "themes": [
+   "phonon",
+   "atomistic"
+  ],
+  "title": "Accelerated Discovery of Ultralow-Thermal-Conductivity Crystals via Structure-to-Property Prediction and Machine-Learning Interatomic Potentials",
+  "url": "https://arxiv.org/abs/2611.38832v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Charge-aware machine learning interatomic potentials (MLIPs) capture long-range electrostatics and electrical response, but retaining neural activations across the global electrostatic solve creates an activation memory wall that limits simulation scale. Here we introduce ERStream, a GPU engine for learned-charge equivariant MLIPs, applied to one- and two-layer MACE-ER and DPA4C-ER. ERStream discards forward activations before the global solve and rematerializes them per tile afterward, confining neural memory to one tile without altering the trained potential. Evaluating long-range forces and Born-effective-charge response at every step, one-layer MACE-ER accommodates 300 million water atoms on one NVIDIA B200 and 81 million on one RTX~5090, while eight GPUs achieve a 7.8-fold speed-up for a 2.1-million-atom solvated protein. Trained solely on energies and forces, these models reproduce SrTiO₃ phonon splitting and water-cluster infrared spectra. ERStream also runs explicit-solvent protein dynamics, a 10-million-atom isolated water droplet, and solid--liquid wetting. Removing this activation memory wall brings device-scale simulations of collective electrostatic, interfacial, and field-driven phenomena within reach of routine atomistic modeling.",
+  "authors": [
+   "Xiaoyun Yu",
+   "Yicheng Chen",
+   "Peichen Zhong"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-01",
+  "focus": "computational",
+  "id": "8b173a1baf4430ec",
+  "kind": "preprint",
+  "kw_score": 11,
+  "matched": [
+   "phonon",
+   "MACE",
+   "SrTiO₃",
+   "GPU",
+   "MLIP",
+   "atomistic",
+   "simulation"
+  ],
+  "mytools": [
+   "DeePMD-kit",
+   "MACE"
+  ],
+  "published": "2026-11-27",
+  "relevance": 4,
+  "score": 14,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Streaming/rematerialization per tile without changing the trained potential; models trained only on energies and forces reproduce SrTiO3 phonon splitting and water-cluster IR spectra; also demonstrated on protein dynamics and solid-liquid wetting.",
+   "impact": "Relevant to MACE/DeePMD usage and to long-range electrostatics in polar materials such as GaN, AlGaN, BaTiO3 and SrTiO3 (LO-TO splitting), and to scaling MLIP MD for interfaces. Not thermal transport itself, but the SrTiO3 phonon-splitting result and scaling approach are worth a look.",
+   "what": "ERStream, a GPU engine for charge-aware equivariant MLIPs (MACE-ER, DPA4C-ER) that discards activations before the global electrostatic solve and rematerializes them per tile, bounding neural memory. One-layer MACE-ER handles 300 million water atoms on one B200 and 81 million on one RTX 5090.",
+   "why": "Retaining activations across the global electrostatic solve creates a memory wall that limits simulation scale."
+  },
+  "themes": [
+   "mlip",
+   "interface"
+  ],
+  "title": "Scaling charge-aware machine learning molecular dynamics through memory-bounded GPU streaming",
+  "url": "https://arxiv.org/abs/2611.37665v1",
+  "venue": "arXiv · physics.comp-ph",
   "watched": []
  },
  {

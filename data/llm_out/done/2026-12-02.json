@@ -1,0 +1,131 @@
+{
+ "summaries": {
+  "982371bf9b0c9a08": {
+   "what": "Zenodo release of ShengBTE 2.1.0 coupled with TresSerols, replacing adaptive Gaussian smearing of three-phonon energy conservation with delta-function quadrature weights.",
+   "why": "Gaussian smearing is an approximation to energy conservation in three-phonon scattering; the release substitutes a quadrature that uses phonon frequencies and derivatives, with dedicated treatment of acoustic branches near Γ.",
+   "how": "Weights feed phase-space, scattering-rate and BTE calculations for bulk and 2D systems. The archive has source, docs and tests; TresSerols is required separately. Not all regression tests pass because the reference results were made with Gaussian broadening, so differences in phase space, scattering rates and κ are expected.",
+   "impact": "Directly relevant to the GaN/AlGaN HEMT, InGaAs, boron arsenide and Phonon Olympics work: a different three-phonon integration scheme could change κ and is worth testing against ALAMODE/phono3py results. Be aware that the stored regression references are not regenerated.",
+   "relevance": 5
+  },
+  "91bac0255b420581": {
+   "what": "MLIP-based molecular dynamics plus DFT study of Co vacancies, interstitials and Frenkel defects in ZrCoBi, showing defect-dependent reductions in lattice thermal conductivity.",
+   "why": "Defect engineering of lattice thermal conductivity matters for nanoscale heat management and energy conversion.",
+   "how": "Atom-resolved anharmonicity descriptor σA, RMSD and on-site second-order force constants are mapped versus distance from the defect center; they approach pristine values over about 5 Å. The Co interstitial gives the largest displacement, anharmonicity, softening and κL reduction. Mode-resolved linewidth and spectral-conductivity analyses identify the most affected frequency range.",
+   "impact": "Useful methodology for the dislocation-core and grain-boundary projects (BaTiO₃, SrTiO₃, GaN/Al₂O₃): the local anharmonicity and force-constant descriptors, and the MLIP-MD to mode-resolved workflow, could be transferred to localized defects.",
+   "relevance": 4
+  },
+  "d21487c58c4876c8": {
+   "what": "Review of wide-bandgap (Si IGBT, SiC MOSFET, GaN HEMT) solid-state transformers for power distribution, covering topologies, applications and engineering challenges.",
+   "why": "Renewables and DC loads strain conventional line-frequency-transformer distribution systems, which lack DC ports and active power flow control.",
+   "how": "Compares SSTs with line-frequency transformers, reviews topologies and device roles, and discusses cost, reliability, thermal management, control, protection and standardization.",
+   "impact": "Low relevance for the computational work; only background on where GaN HEMT thermal management matters at the system level (GaN HEMT multiscale modeling project).",
+   "relevance": 2
+  },
+  "555c0fd094be7636": {
+   "what": "Study of thermoelectric transport in PbBi2Te4/PbTe phase-separated composites using effective medium theory and interfacial phonon scattering analysis.",
+   "why": "Not stated in the abstract.",
+   "how": "Effective medium theory analysis and interfacial phonon scattering, per the title; no abstract is provided.",
+   "impact": "Low relevance: thermoelectric composite with an interfacial phonon scattering angle, but no details are available to judge usefulness for the interface transport projects.",
+   "relevance": 2
+  },
+  "11d64424a390b2a2": {
+   "what": "Compares barium sulfate, mullite and olivine fillers against fused silica at 80 wt.% in bio-epoxy molding compounds for IC packaging. Mullite gave 81% higher thermal conductivity than fused silica and a CTE of 22 ppm/°C.",
+   "why": "IC miniaturization and rising transistor density demand molding compounds that are reliable in severe environments, and alternatives to fused silica are underexplored.",
+   "how": "Experimental measurements are matched against theoretical models for highly filled composites to identify the most accurate predictive ones; intrinsic filler properties matter more than filler geometry or filler-matrix interactions.",
+   "impact": "Low relevance: experimental packaging-materials work. Only marginally useful as electronics-packaging context for industry-oriented thermal management.",
+   "relevance": 1
+  },
+  "4644f9d95494b1f7": {
+   "what": "Reports a large magnetic-field response of thermal conductivity in van der Waals antiferromagnet FeI2, with magnetothermal conductivity of about -98% and magnetothermal resistivity of about 5200%.",
+   "why": "Controlling thermal conductivity, including thermal switching, matters for heat dissipation, thermoelectrics and insulation.",
+   "how": "The switching is attributed to enhanced phonon scattering by magnetic quasiparticles as magnetic excitation gaps shrink in field. Measurement method details are not stated in the abstract.",
+   "impact": "Low relevance: mostly experimental magnetic-material result. A spin-phonon scattering mechanism is outside the current projects.",
+   "relevance": 2
+  },
+  "0a3829cfb0dfea02": {
+   "what": "NVIDIA and industrial software partners (Cadence, Synopsys, Siemens, Rockwell and others) bring AI agents, physics simulation and accelerated computing to US manufacturing workflows. Applied Materials' Ginestra materials simulation platform runs up to 10x faster than CPU-only using CUDA-X.",
+   "why": "Expanding US manufacturing capacity for accelerated computing and modernizing engineering and factory design.",
+   "how": "GPU-accelerated libraries (CUDA-X, PhysicsNeMo, Omniverse) integrated into simulation and engineering tools; Wistron's quality-control studies cut from 15 hours to seconds with PhysicsNeMo and Cadence simulation.",
+   "impact": "Industry trend context for GPU-accelerated physics simulation and materials modeling relevant to HPC/JAX solver work and industry job prospects; no direct phonon content.",
+   "relevance": 2
+  },
+  "0247e259a3d92c58": {
+   "what": "Semiconductor Engineering roundup of new technical papers, including HBM-on-GPU 3-D stacking with fine-pitch TSV (imec, SK hynix), multi-agent RTL generation, and analog circuit optimization with small LMs.",
+   "why": "Weekly digest of chip-industry research papers.",
+   "how": "A list of titles and organizations only; no methods or results are given.",
+   "impact": "Low relevance. The HBM-on-GPU stacking item hints at 3-D packaging thermal issues, but no thermal content is stated.",
+   "relevance": 1
+  },
+  "2883be39253850d5": {
+   "what": "NVIDIA's Rev Lebaredian at GTC Washington D.C. announced open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid, and framed a US manufacturing buildout of fabs, system factories and automation.",
+   "why": "Argues that the next technology wave is physical AI and requires large infrastructure buildout.",
+   "how": "Keynote-style remarks; no technical methods stated.",
+   "impact": "Low relevance; general industry context only, no link to phonon or MLIP projects.",
+   "relevance": 1
+  },
+  "f9a85e8ab8762199": {
+   "what": "GitHub repository microsoft/mattersim: MatterSim, a deep learning atomistic model across elements, temperatures and pressures.",
+   "why": "Provides a foundation-model machine-learning force field for materials simulation.",
+   "how": "Python repository tagged foundation-models and machine-learning-force-field; no further details are stated.",
+   "impact": "Relevant as a universal MLIP to benchmark against MACE and Deep Potential in the InGaAs, GaN/AlGaN and BAs projects, including its failure modes for phonons and κ. The MLPhonon workflow could be used to test it.",
+   "relevance": 4
+  },
+  "f71a2d9cad935bea": {
+   "what": "phonopy v4.13.0 release (merge of PR #1137).",
+   "why": "Not stated in the abstract.",
+   "how": "Release notes are not provided; only the release tag.",
+   "impact": "phonopy is a core tool for lattice dynamics in MLPhonon and the InGaAs/BAs work; check the release notes before upgrading environments.",
+   "relevance": 3
+  },
+  "a6522bcad38b4065": {
+   "what": "phono3py v4.13.0 release (merge of PR #679).",
+   "why": "Not stated in the abstract.",
+   "how": "Release notes are not provided; only the release tag.",
+   "impact": "phono3py is used for three-phonon κ in the projects; check release notes for changes affecting results, possibly alongside phonopy 4.13.0.",
+   "relevance": 3
+  },
+  "836b952bc9627b20": {
+   "what": "NVIDIA's Ian Buck at GTC Washington D.C. announced Kyber Galaxy (Vera Rubin NVL72 for orbital computing with SpaceX, 2027), Vera RTX PRO Server, Groq 3 LPX, a Cerebras partnership and the cuPlasma library.",
+   "why": "Argues AI infrastructure and agentic demand are driving a US industrial buildout.",
+   "how": "Keynote announcements; no technical methods stated.",
+   "impact": "Low relevance. Marginal hardware context for GPU-accelerated phonon BTE and for thermal challenges of dense compute.",
+   "relevance": 1
+  },
+  "119f749212c3b217": {
+   "what": "NVIDIA introduces cuPlasma, a CUDA-X library for simulating plasma response to magnetic fields and radiation, developed with Pacific Fusion, LLNL, PPPL and others as part of the DOE Genesis Mission.",
+   "why": "Accelerate calculations behind fusion research.",
+   "how": "GPU-accelerated library within CUDA-X; further technical details are not stated.",
+   "impact": "Low relevance to phonon work; shows the trend of GPU-accelerated domain solvers and the Genesis Mission that may fund related materials-simulation efforts.",
+   "relevance": 1
+  },
+  "6eb799b7a1eb452f": {
+   "what": "AWS EC2 P7 UltraServers and instances with NVIDIA Vera Rubin are generally available; P7-VeraRubin gives 2.3x the GPU compute of P6e-GB300 and P7-Rubin 2.6x that of P6-B300.",
+   "why": "Give customers access to the latest accelerated infrastructure for training, inference and agentic AI.",
+   "how": "Cloud instances through existing AWS services; also software integrations for inference, data processing and robotics.",
+   "impact": "Low relevance; possible cloud GPU option for MLIP training or JAX-BTE runs, but no pricing or materials content is stated.",
+   "relevance": 1
+  },
+  "0c29b96b98312d90": {
+   "what": "NVIDIA GeoNeMo, an open toolkit for building geospatial foundation models and agents, with cuGeo and cuRF libraries and model-tuning tools.",
+   "why": "Satellite data analysis takes hours or days, delaying wildfire, crop and disaster response.",
+   "how": "Agent skills and tools, accelerated libraries, a reference design and fine-tuning tools; AWS, Esri and others are exploring it.",
+   "impact": "Low relevance; unrelated to thermal transport.",
+   "relevance": 1
+  },
+  "32b1f88ad5d21fd2": {
+   "what": "SEMI-THERM website update: 43rd Annual Symposium, March 15–18, 2027, San Jose, California, with a Call for Papers link.",
+   "why": "A community for electronics thermal management, covering semiconductor and electronics cooling.",
+   "how": "Submit a technical paper or presentation abstract via the Call for Papers page; no deadline was found on the page, so check it directly.",
+   "impact": "Good fit for electronics thermal-modeling results such as the GaN HEMT multiscale self-heating project, and valuable for industry networking. Worth submitting once the abstract deadline is confirmed.",
+   "relevance": 4
+  },
+  "1eb91c345bda6a12": {
+   "what": "CS MANTECH 2027 website update: 41st conference, May 17–20, 2027, Sandestin, Florida.",
+   "why": "Conference on compound semiconductor manufacturing technology, serving the industry since 1986.",
+   "how": "No submission format or deadline stated on the page excerpt.",
+   "impact": "GaN industry and defense contractors attend; possible venue for GaN HEMT thermal modeling and networking, but manufacturing-focused so submission fit is moderate.",
+   "relevance": 3
+  }
+ },
+ "new_items": []
+}

@@ -1,217 +1,216 @@
 {
  "new": {
   "conferences": 2,
-  "industry": 5,
-  "papers": 17
+  "industry": 11,
+  "papers": 6
  },
- "run": "2026-12-01T08:04+00:00",
+ "run": "2026-12-02T06:37+00:00",
  "sources": [
   {
-   "n": 287,
-   "ok": true,
-   "secs": 20.6,
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.mtrl-sci+OR+cat%3Aphysics.comp-ph+OR+cat%3Acond-mat.mes-hall",
+   "ok": false,
    "source": "arXiv"
   },
   {
-   "n": 50,
+   "n": 90,
    "ok": true,
-   "secs": 3.6,
+   "secs": 0.2,
    "source": "Crossref · Physical Review B"
   },
   {
-   "n": 13,
+   "n": 32,
    "ok": true,
-   "secs": 2.4,
+   "secs": 0.2,
    "source": "Crossref · Physical Review Letters"
   },
   {
-   "n": 4,
+   "n": 7,
    "ok": true,
-   "secs": 2.9,
+   "secs": 0.1,
    "source": "Crossref · Physical Review Materials"
+  },
+  {
+   "n": 24,
+   "ok": true,
+   "secs": 0.1,
+   "source": "Crossref · Physical Review Applied"
+  },
+  {
+   "n": 3,
+   "ok": true,
+   "secs": 0.2,
+   "source": "Crossref · Physical Review X"
+  },
+  {
+   "n": 40,
+   "ok": true,
+   "secs": 0.6,
+   "source": "Crossref · Applied Physics Letters"
+  },
+  {
+   "n": 5,
+   "ok": true,
+   "secs": 0.2,
+   "source": "Crossref · Journal of Applied Physics"
   },
   {
    "n": 11,
    "ok": true,
-   "secs": 3.4,
-   "source": "Crossref · Physical Review Applied"
-  },
-  {
-   "n": 1,
-   "ok": true,
-   "secs": 2.7,
-   "source": "Crossref · Physical Review X"
-  },
-  {
-   "n": 20,
-   "ok": true,
-   "secs": 3.1,
-   "source": "Crossref · Applied Physics Letters"
-  },
-  {
-   "n": 0,
-   "ok": true,
-   "secs": 2.8,
-   "source": "Crossref · Journal of Applied Physics"
-  },
-  {
-   "n": 1,
-   "ok": true,
-   "secs": 3.4,
+   "secs": 1.8,
    "source": "Crossref · The Journal of Chemical Physics"
   },
   {
-   "n": 14,
+   "n": 12,
    "ok": true,
-   "secs": 2.4,
+   "secs": 0.2,
    "source": "Crossref · International Journal of Heat and Mass Transfer"
   },
   {
-   "n": 16,
+   "n": 21,
    "ok": true,
-   "secs": 2.4,
+   "secs": 0.2,
    "source": "Crossref · International Journal of Thermal Sciences"
   },
   {
    "n": 0,
    "ok": true,
-   "secs": 0.8,
+   "secs": 0.1,
    "source": "Crossref · ASME Journal of Heat and Mass Transfer"
   },
   {
    "n": 0,
    "ok": true,
-   "secs": 2.1,
+   "secs": 0.1,
    "source": "Crossref · Nanoscale and Microscale Thermophysical Engineering"
   },
   {
-   "n": 2,
+   "n": 4,
    "ok": true,
-   "secs": 3.0,
+   "secs": 0.2,
    "source": "Crossref · Materials Today Physics"
   },
   {
    "n": 3,
    "ok": true,
-   "secs": 3.1,
+   "secs": 0.2,
    "source": "Crossref · npj Computational Materials"
   },
   {
    "n": 11,
    "ok": true,
-   "secs": 2.2,
+   "secs": 0.3,
    "source": "Crossref · Computational Materials Science"
   },
   {
-   "n": 14,
+   "n": 11,
    "ok": true,
-   "secs": 1.6,
+   "secs": 0.2,
    "source": "Crossref · Journal of Chemical Theory and Computation"
   },
   {
    "n": 0,
    "ok": true,
-   "secs": 3.7,
+   "secs": 0.2,
    "source": "Crossref · Machine Learning: Science and Technology"
   },
   {
-   "n": 4,
+   "n": 2,
    "ok": true,
-   "secs": 1.6,
+   "secs": 0.5,
    "source": "Crossref · Digital Discovery"
   },
   {
-   "n": 91,
+   "n": 100,
    "ok": true,
-   "secs": 2.1,
+   "secs": 0.5,
    "source": "Crossref · Nature Communications"
-  },
-  {
-   "n": 0,
-   "ok": true,
-   "secs": 0.7,
-   "source": "Crossref · Nature Materials"
-  },
-  {
-   "n": 0,
-   "ok": true,
-   "secs": 1.6,
-   "source": "Crossref · Nature Electronics"
   },
   {
    "n": 3,
    "ok": true,
-   "secs": 1.7,
+   "secs": 1.2,
+   "source": "Crossref · Nature Materials"
+  },
+  {
+   "n": 3,
+   "ok": true,
+   "secs": 1.0,
+   "source": "Crossref · Nature Electronics"
+  },
+  {
+   "n": 1,
+   "ok": true,
+   "secs": 0.4,
    "source": "Crossref · Nature Physics"
   },
   {
    "n": 0,
    "ok": true,
-   "secs": 1.9,
+   "secs": 0.3,
    "source": "Crossref · Science"
   },
   {
-   "n": 42,
+   "n": 0,
    "ok": true,
-   "secs": 3.1,
+   "secs": 0.4,
    "source": "Crossref · Science Advances"
   },
   {
-   "n": 11,
+   "n": 10,
    "ok": true,
-   "secs": 4.6,
+   "secs": 0.5,
    "source": "Crossref · Nano Letters"
   },
   {
    "n": 60,
    "ok": true,
-   "secs": 3.2,
+   "secs": 0.3,
    "source": "Crossref · ACS Applied Materials & Interfaces"
   },
   {
    "n": 56,
    "ok": true,
-   "secs": 3.7,
+   "secs": 0.3,
    "source": "Crossref · Advanced Materials"
   },
   {
-   "n": 135,
+   "n": 109,
    "ok": true,
-   "secs": 3.6,
+   "secs": 0.5,
    "source": "Crossref · Advanced Functional Materials"
   },
   {
-   "n": 3,
+   "n": 6,
    "ok": true,
-   "secs": 1.7,
+   "secs": 0.4,
    "source": "Crossref · IEEE Transactions on Electron Devices"
   },
   {
    "n": 5,
    "ok": true,
-   "secs": 2.3,
+   "secs": 0.6,
    "source": "Crossref · IEEE Electron Device Letters"
-  },
-  {
-   "n": 1,
-   "ok": true,
-   "secs": 4.5,
-   "source": "Crossref · IEEE Trans. Components, Packaging and Manufacturing Technology"
   },
   {
    "n": 6,
    "ok": true,
-   "secs": 2.7,
+   "secs": 0.1,
+   "source": "Crossref · IEEE Trans. Components, Packaging and Manufacturing Technology"
+  },
+  {
+   "n": 8,
+   "ok": true,
+   "secs": 0.3,
    "source": "Crossref · Journal of Physics: Condensed Matter"
   },
   {
-   "n": 38,
+   "n": 32,
    "ok": true,
    "secs": 0.5,
    "source": "OpenAlex · \"thermal conductivity\" phonon"
   },
   {
-   "n": 2,
+   "n": 1,
    "ok": true,
    "secs": 0.1,
    "source": "OpenAlex · \"interfacial thermal conductance\""
@@ -223,7 +222,7 @@
    "source": "OpenAlex · \"thermal boundary conductance\""
   },
   {
-   "n": 6,
+   "n": 7,
    "ok": true,
    "secs": 0.2,
    "source": "OpenAlex · \"interatomic potential\" phonon"
@@ -231,37 +230,37 @@
   {
    "n": 4,
    "ok": true,
-   "secs": 0.2,
+   "secs": 0.3,
    "source": "OpenAlex · GaN HEMT thermal"
   },
   {
-   "n": 2,
+   "n": 3,
    "ok": true,
-   "secs": 0.1,
+   "secs": 0.2,
    "source": "OpenAlex · \"Boltzmann transport equation\" phonon"
   },
   {
-   "n": 26,
+   "n": 24,
    "ok": true,
-   "secs": 0.3,
+   "secs": 0.4,
    "source": "OpenAlex · \"physics-informed neural network\" heat"
   },
   {
    "n": 50,
    "ok": true,
-   "secs": 0.6,
+   "secs": 0.4,
    "source": "OpenAlex · \"interatomic potential\" interpretability OR \"latent space\""
   },
   {
    "n": 50,
    "ok": true,
-   "secs": 0.5,
+   "secs": 0.4,
    "source": "OpenAlex · \"interatomic potential\" \"data efficiency\" OR \"active learning\""
   },
   {
    "n": 50,
    "ok": true,
-   "secs": 0.4,
+   "secs": 0.5,
    "source": "OpenAlex · electronics cooling microchannel OR \"two-phase\" OR immersion"
   },
   {
@@ -277,21 +276,21 @@
    "source": "OpenAlex · \"agent\" \"large language model\" materials simulation"
   },
   {
-   "n": 0,
+   "n": 2,
    "ok": true,
    "secs": 0.2,
    "source": "OpenAlex · \"Green-Kubo\" OR \"nonequilibrium molecular dynamics\" thermal conductivity"
   },
   {
-   "n": 16,
+   "n": 17,
    "ok": true,
-   "secs": 0.4,
+   "secs": 0.5,
    "source": "OpenAlex · watched authors"
   },
   {
    "n": 0,
    "ok": true,
-   "secs": 0.9,
+   "secs": 0.7,
    "source": "Release · LAMMPS"
   },
   {
@@ -303,7 +302,7 @@
   {
    "n": 0,
    "ok": true,
-   "secs": 0.7,
+   "secs": 0.8,
    "source": "Release · DP-GEN2"
   },
   {
@@ -315,7 +314,7 @@
   {
    "n": 0,
    "ok": true,
-   "secs": 0.4,
+   "secs": 0.3,
    "source": "Release · NequIP"
   },
   {
@@ -333,35 +332,35 @@
   {
    "n": 0,
    "ok": true,
-   "secs": 0.5,
+   "secs": 0.4,
    "source": "Release · MatterSim (Microsoft)"
   },
   {
    "n": 0,
    "ok": true,
-   "secs": 0.6,
+   "secs": 0.7,
    "source": "Release · Orb models (Orbital Materials)"
   },
   {
    "n": 0,
    "ok": true,
-   "secs": 0.5,
+   "secs": 0.4,
    "source": "Release · SevenNet"
   },
   {
    "n": 1,
    "ok": true,
-   "secs": 0.3,
+   "secs": 0.4,
    "source": "Release · MatGL"
   },
   {
-   "n": 1,
+   "n": 2,
    "ok": true,
-   "secs": 1.6,
+   "secs": 0.2,
    "source": "Release · phonopy"
   },
   {
-   "n": 1,
+   "n": 2,
    "ok": true,
    "secs": 0.2,
    "source": "Release · phono3py"
@@ -369,7 +368,7 @@
   {
    "n": 0,
    "ok": true,
-   "secs": 0.5,
+   "secs": 0.4,
    "source": "Release · ALAMODE"
   },
   {
@@ -387,31 +386,31 @@
   {
    "n": 0,
    "ok": true,
-   "secs": 0.6,
+   "secs": 0.5,
    "source": "Release · JAX"
   },
   {
    "n": 0,
    "ok": true,
-   "secs": 0.4,
+   "secs": 0.5,
    "source": "Release · JAX MD"
   },
   {
    "n": 0,
    "ok": true,
-   "secs": 0.4,
+   "secs": 0.3,
    "source": "Release · NVIDIA cuEquivariance"
   },
   {
    "n": 1,
    "ok": true,
-   "secs": 0.7,
+   "secs": 1.1,
    "source": "Release · NVIDIA Warp"
   },
   {
    "n": 0,
    "ok": true,
-   "secs": 0.7,
+   "secs": 0.6,
    "source": "Release · e3nn"
   },
   {
@@ -429,43 +428,43 @@
   {
    "n": 0,
    "ok": true,
-   "secs": 0.6,
+   "secs": 0.5,
    "source": "Release · kALDo"
   },
   {
    "n": 0,
    "ok": true,
-   "secs": 1.0,
+   "secs": 0.6,
    "source": "Release · dpdata"
   },
   {
-   "n": 1,
+   "n": 5,
    "ok": true,
-   "secs": 0.2,
+   "secs": 0.6,
    "source": "Feed · NVIDIA Technical Blog"
   },
   {
-   "n": 0,
+   "n": 14,
    "ok": true,
-   "secs": 0.1,
+   "secs": 0.3,
    "source": "Feed · NVIDIA Blog"
   },
   {
    "n": 0,
    "ok": true,
-   "secs": 0.2,
+   "secs": 0.3,
    "source": "Feed · Microsoft Research AI for Science"
   },
   {
    "n": 0,
    "ok": true,
-   "secs": 0.1,
+   "secs": 0.3,
    "source": "Feed · AWS HPC Blog"
   },
   {
-   "n": 0,
+   "n": 2,
    "ok": true,
-   "secs": 0.2,
+   "secs": 0.1,
    "source": "Feed · Google DeepMind"
   },
   {
@@ -477,59 +476,59 @@
   {
    "n": 1,
    "ok": true,
-   "secs": 0.2,
+   "secs": 0.4,
    "source": "Feed · Microsoft Research"
   },
   {
-   "n": 3,
+   "n": 4,
    "ok": true,
-   "secs": 0.3,
+   "secs": 0.5,
    "source": "Feed · OpenAI"
   },
   {
-   "n": 9,
+   "n": 10,
    "ok": true,
-   "secs": 1.0,
+   "secs": 0.9,
    "source": "Feed · Semiconductor Engineering"
   },
   {
-   "n": 0,
+   "n": 1,
    "ok": true,
-   "secs": 0.2,
+   "secs": 0.8,
    "source": "Feed · IEEE Spectrum – Semiconductors"
   },
   {
    "n": 0,
    "ok": true,
-   "secs": 0.1,
+   "secs": 1.3,
    "source": "Feed · Electronics Cooling"
   },
   {
-   "n": 3,
+   "n": 5,
    "ok": true,
-   "secs": 1.7,
+   "secs": 2.2,
    "source": "Feed · Semiconductor Today"
   },
   {
    "n": 3,
    "ok": true,
-   "secs": 0.6,
+   "secs": 0.5,
    "source": "GitHub · topic:interatomic-potentials"
   },
   {
    "n": 1,
    "ok": true,
-   "secs": 0.3,
+   "secs": 0.4,
    "source": "GitHub · topic:machine-learning-potentials"
   },
   {
    "n": 30,
    "ok": true,
-   "secs": 1.1,
+   "secs": 1.6,
    "source": "GitHub · topic:molecular-dynamics"
   },
   {
-   "n": 1,
+   "n": 0,
    "ok": true,
    "secs": 0.4,
    "source": "GitHub · topic:phonons"
@@ -549,17 +548,17 @@
   {
    "n": 3,
    "ok": true,
-   "secs": 0.4,
+   "secs": 0.5,
    "source": "GitHub · topic:computational-materials-science"
   },
   {
    "n": 0,
    "ok": true,
-   "secs": 0.2,
+   "secs": 0.3,
    "source": "GitHub · thermal conductivity in:description"
   },
   {
-   "n": 2,
+   "n": 0,
    "ok": true,
    "secs": 0.3,
    "source": "GitHub · heat transfer simulation in:description"
@@ -567,19 +566,19 @@
   {
    "n": 0,
    "ok": true,
-   "secs": 0.2,
+   "secs": 0.3,
    "source": "GitHub · thermal simulation chip in:description"
   },
   {
    "n": 11,
    "ok": true,
-   "secs": 0.0,
+   "secs": 0.2,
    "source": "WikiCFP · heat transfer"
   },
   {
    "n": 2,
    "ok": true,
-   "secs": 0.0,
+   "secs": 0.1,
    "source": "WikiCFP · thermal engineering"
   },
   {
@@ -591,7 +590,7 @@
   {
    "n": 20,
    "ok": true,
-   "secs": 0.1,
+   "secs": 0.0,
    "source": "WikiCFP · semiconductor"
   },
   {
@@ -603,7 +602,7 @@
   {
    "n": 12,
    "ok": true,
-   "secs": 0.8,
+   "secs": 1.0,
    "source": "Calls · npj Computational Materials"
   },
   {
@@ -637,20 +636,21 @@
    "source": "Calls · Scientific Reports"
   },
   {
-   "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://event.asme.org/SHTC",
-   "ok": false,
+   "n": 1,
+   "ok": true,
+   "secs": 3.7,
    "source": "Conference · ASME Summer Heat Transfer Conference (SHTC)"
   },
   {
    "n": 1,
    "ok": true,
-   "secs": 2.8,
+   "secs": 7.4,
    "source": "Conference · ASME IMECE"
   },
   {
    "n": 1,
    "ok": true,
-   "secs": 5.0,
+   "secs": 4.7,
    "source": "Conference · ASME InterPACK"
   },
   {
@@ -662,7 +662,7 @@
   {
    "n": 1,
    "ok": true,
-   "secs": 0.1,
+   "secs": 0.2,
    "source": "Conference · SEMI-THERM"
   },
   {
@@ -691,19 +691,19 @@
   {
    "n": 1,
    "ok": true,
-   "secs": 0.1,
+   "secs": 0.3,
    "source": "Conference · IEEE IRPS"
   },
   {
    "n": 1,
    "ok": true,
-   "secs": 0.2,
+   "secs": 0.3,
    "source": "Conference · CS MANTECH"
   },
   {
    "n": 1,
    "ok": true,
-   "secs": 0.2,
+   "secs": 0.3,
    "source": "Conference · IEEE WiPDA"
   },
   {
@@ -715,7 +715,7 @@
   {
    "n": 1,
    "ok": true,
-   "secs": 0.2,
+   "secs": 0.1,
    "source": "Conference · GOMACTech"
   },
   {
