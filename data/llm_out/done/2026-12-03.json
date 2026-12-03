@@ -1,0 +1,159 @@
+{
+ "summaries": {
+  "fce2aae1a9fb7e5d": {
+   "what": "Applies the ab initio electron-phonon functional renormalization group (EPFRG) to SrTiO3 and finds the antiferrodistortive instability at the R point; with it suppressed, the polar phonons stay stable, unlike the random phase approximation, which predicts a ferroelectric ground state.",
+   "why": "The quantum paraelectric state of SrTiO3 is usually attributed to lattice quantum fluctuations, and the role of electrons was unclear.",
+   "how": "First-principles EPFRG treats electron-electron and electron-phonon interactions together. The flow is resolved by fluctuation channel: pair and spin fluctuations counteract the ferroelectric tendency.",
+   "impact": "Low-to-moderate relevance to the SrTiO3 tilt grain-boundary project: it concerns soft-mode and polar-phonon physics, not thermal transport, but it is background on SrTiO3 lattice dynamics and electronic correlation effects on phonons.",
+   "relevance": 2
+  },
+  "04276bacb732aaaa": {
+   "what": "Introduces QCOF, MACE-based MLIPs fine-tuned on non-equilibrium covalent organic framework (COF) conformations. An invariant QCOF model with small descriptor dimensionality and cutoff beat general-purpose and fine-tuned MACE models in accuracy, scalability, forces on defective COFs and phonon dispersions.",
+   "why": "Synthesis-induced defects strongly affect COF thermal and mechanical properties, and large-scale simulation needs quantum-accurate potentials.",
+   "how": "Benchmarked accuracy, efficiency, memory and transferability; applied to thermal conductivity of defective CTF-1 and COF-LZU1 systems with tens of thousands of atoms, plus stress-strain calculations.",
+   "impact": "Useful for the InGaAs MACE-vs-Deep Potential comparison and MLPhonon: it is a worked example of MACE fine-tuning, model-size trade-offs and phonon validation before large-scale thermal conductivity runs.",
+   "relevance": 4
+  },
+  "5177e55e08b03bff": {
+   "what": "NEMD study of out-of-plane thermal conductivity in graphene oxide/water/C-S-H cement composites. A 5 Å interlayer water film raises it by 21%, while 20 Å water lowers it; 20% –OH coverage on GO gives 15% higher conductivity than pristine graphene.",
+   "why": "Water entering interfacial gaps in moist environments alters the thermal conductivity of graphene-reinforced cement.",
+   "how": "Non-equilibrium molecular dynamics varying water thickness and GO –OH coverage; the gains are attributed to stronger H2O–GO interaction and more out-of-plane phonon pathways.",
+   "impact": "Low relevance: construction composites, not semiconductors. Only loosely related to interfacial thermal conductance work such as GaN/Al2O3, through the general interface-coupling picture.",
+   "relevance": 2
+  },
+  "ea06b01230387118": {
+   "what": "DFT study of trigonal Zintl-phase CaCd2Ge2 covering structure, elastic constants, electronic bands, phonon dispersion (no imaginary modes), heat capacity and optical response.",
+   "why": "To characterize the stability and properties of this compound from first principles.",
+   "how": "GGA-PBE DFT. Reported a = 4.57 Å and c = 7.30 Å; E = 76.05 GPa, G = 30.28 GPa, B = 51.86 GPa; B/G = 1.71; metallic bands; heat capacity approaches the Dulong-Petit limit.",
+   "impact": "Low relevance: a standard DFT property survey of an unrelated material with no thermal conductivity or anharmonic transport calculation stated in the abstract.",
+   "relevance": 1
+  },
+  "c31974b358fc9593": {
+   "what": "SCME-MACE: a hybrid potential combining the polarizable Single-Center Multipole Expansion force field with a MACE network that corrects only the short-range residual, trained by difference learning from the mace-mp-0 foundation model.",
+   "why": "MLIPs with finite cutoffs cannot represent long-range and many-body electrostatics, while polarizable force fields lack short-range quantum accuracy.",
+   "how": "Validated against DFT for water dimers to hexamers, liquid water and ice. The model reaches sub-meV/atom accuracy, recovers the correct long-range decay beyond the cutoff where standard MACE fails, and reproduces IR spectra.",
+   "impact": "Relevant to MLIP failure modes in the GaN/AlGaN HEMT pipeline: polar III-nitrides have long-range electrostatics (LO-TO splitting, Born charges) that a cutoff MACE misses. The physics-plus-delta-learning from a foundation model is a transferable idea.",
+   "relevance": 4
+  },
+  "6f43f605983f2e56": {
+   "what": "FormalGen, a multi-agent framework in which agents formalize published mechanisms as category-theoretic models, propose mutations with genetic operators, and check behavioral claims in Lean before finite-element testing.",
+   "why": "To bring the shift from open-ended to formal reasoning seen in mathematical AI to physics-driven multiscale materials design.",
+   "how": "Example: coupling sunflower phototropism with bamboo graded-wall mechanics predicted a 2.46-fold increase in flexural rigidity, and simulation gave 2.45-fold. Interface/domain-compatibility ranking found 100 verified connections with 97% fewer candidates.",
+   "impact": "Moderate relevance as an agentic-workflow idea (formal verification of steps) for automated first-principles / lattice-dynamics pipelines. The application is structural mechanics, not thermal transport.",
+   "relevance": 3
+  },
+  "aed730c22cff1579": {
+   "what": "LASP-PIS, a CUDA/C++ pairwise interaction solver with kernel-fused transient edge computation. It gives over 4x speedup versus torch-compiled cuEquivariance for MACE-MH1 and 4–10x versus PyTorch for LASP-HPNN, with up to 10x lower memory.",
+   "why": "MLP inference is limited by memory and latency from extensive pairwise interaction computation.",
+   "how": "Demonstrated 300,000-atom simulations on a single 24 GiB GPU and glass-transition temperatures of polymers using LASP-D3 with the global HPNN.",
+   "impact": "Directly relevant to HPC work: faster, lower-memory MACE inference would help large-cell NEMD and MD-based κ for InGaAs and GaN/AlGaN, and the CUDA kernel-fusion approach is of interest for GPU phonon BTE solvers. Whether the code is open is not stated in the abstract.",
+   "relevance": 4
+  },
+  "3d399cdcc8d57322": {
+   "what": "Inverse-design workflow combining a voxel VAE with a formation-energy-constrained Wasserstein GAN to generate V–O crystals. Of 6,592 candidates, 302 lie within 100 meV/atom of the convex hull; validity is 81.5%.",
+   "why": "Systematic first-principles screening of the complex vanadium oxide phase space is computationally demanding.",
+   "how": "Trained on 10,981 DFT-relaxed structures, with a frozen CNN regressor biasing the generator; phonon calculations on representative candidates support dynamical stability.",
+   "impact": "Low relevance: generative crystal design for vanadium oxides, with latent-space ideas only loosely connected to MLIP latent-space analysis. No thermal transport.",
+   "relevance": 2
+  },
+  "ffbc3facc0848b9f": {
+   "what": "Drift-diffusion simulation, calibrated to a reported device, of β-Ga2O3 power FinFETs versus sidewall angle. A 0.2 µm fin at 86° gives 2.46 mΩ·cm² specific on-resistance and 1250 V breakdown; self-heating cuts on-state current by about 10% at 2000 A/cm².",
+   "why": "The effect of fin sidewall angle in β-Ga2O3 power devices was largely unexplored.",
+   "how": "Plasma-etched structures with sidewall angles of about 82–86°, device simulation of 84–96°, plus double-pulse switching simulations; the self-heating effect is stated to be independent of sidewall angle.",
+   "impact": "Low-to-moderate relevance: a wide-bandgap device-simulation paper where self-heating is a minor result. Gives only a coarse self-heating figure, not phonon-level thermal modeling like the GaN HEMT project.",
+   "relevance": 2
+  },
+  "94452b760aea0490": {
+   "what": "MACE-based MLIP for amorphous indium oxide trained on first-principles MD and generated samples up to 5120 atoms, validated against X-ray structure factors. It found edge-sharing polyhedra chains and peroxide-like O–O bonds that create in-gap states.",
+   "why": "The atomic-scale structure of amorphous In2O3 has been hard to simulate reliably and its motifs were unresolved.",
+   "how": "MACE potential trained on AIMD and generated data, followed by large-scale structure analysis and electronic structure of defects.",
+   "impact": "Moderate relevance as another MACE training and validation workflow (data generation for disordered structures) useful for amorphous/defective cases such as dislocation cores. Thermal transport is not addressed.",
+   "relevance": 3
+  },
+  "f458486e5b9aba26": {
+   "what": "Experimental study of InP HEMTs as millimeter-wave power detectors, mapping current responsivity versus temperature and dual-port excitation phase. Responsivity saturates below 100 K, down to 10 K, instead of following the ideal 1/T scaling.",
+   "why": "To find the physical limits of cryogenic enhancement of RF detection.",
+   "how": "Measurements up to 43.5 GHz and down to 10 K; the saturation is attributed to subthreshold swing saturation and impedance mismatch in pinch-off.",
+   "impact": "Low relevance: cryogenic RF detector measurements with no thermal transport content, although it concerns HEMTs.",
+   "relevance": 1
+  },
+  "9466284b62b7152c": {
+   "what": "First-principles study of Cu2 dual-atom catalysts on N-doped graphene for CO2 reduction, finding that interatomic distance sets the slope of potential-dependent C–C coupling barriers via the zero-charge-potential difference ΔPZC.",
+   "why": "The kinetic feature modulated by distance in dual-atom catalysts was unclear, beyond the Sabatier optimum.",
+   "how": "DFT with descriptor screening, an interpretable structural descriptor for ΔPZC cross-checked on C–N coupling, and a remote topological defect strategy.",
+   "impact": "Low relevance: electrocatalysis, unrelated to phonon transport or the listed projects.",
+   "relevance": 1
+  },
+  "c9c623e91fe9fa52": {
+   "what": "All-GaN monolithic HEMT-μLEDs show negligible threshold voltage degradation under gate-bias stress and predictable, nearly reversible behavior from room temperature to 125°C. The HEMT gate current varies linearly with temperature, so it can act as a built-in temperature sensor.",
+   "why": "Micro-displays need stable, compact integrated drive transistors.",
+   "how": "Experimental device characterization under gate stress and temperature sweeps.",
+   "impact": "Low relevance: an experimental GaN device paper for displays; it is only tangentially linked to the GaN HEMT thermal modeling project through gate-current temperature sensing.",
+   "relevance": 1
+  },
+  "886090345efd40c1": {
+   "what": "A thermodynamic formulation of local learning in physical networks based on minimum entropy production, with the learning gradient reducing to a contrast of local quantities; demonstrated numerically in chemical and thermoelectric networks, where learning creates electrothermal coupling.",
+   "why": "Existing contrastive learning schemes for physical networks do not cover coupled transport across domains.",
+   "how": "Uses Onsager reciprocity so the rule covers direct and cross transport coefficients; numerical demonstrations only.",
+   "impact": "Low relevance: abstract learning-physics theory using thermoelectric networks as an example, with no connection to phonon transport or MLIPs.",
+   "relevance": 1
+  },
+  "2ebd59cb0c7e2035": {
+   "what": "Temperature-dependent photoemission of single-crystal UO2 between 114 and 200 K shows a linewidth maximum near 130 K, interpreted as a crossover between multiphonon-assisted hopping and small polaron transport. GGA+U gives polaron hopping barriers of 0.2–0.25 eV versus an experimental activation energy of 0.28 eV.",
+   "why": "To resolve electron transport mechanisms in a strongly correlated actinide oxide.",
+   "how": "Line shape analysis of the U 5f feature, with GGA+U and HSE06 calculations for validation.",
+   "impact": "Low relevance: mostly experimental, about electron rather than phonon transport. Only the electron-phonon coupling framing is loosely related.",
+   "relevance": 1
+  },
+  "61793b2a32036a3e": {
+   "what": "Semiconductor Engineering's weekly blog roundup covering PCIe IDE security, multi-die design planning, Accellera's Functional Safety Language, AI data center bottlenecks, and a video on physics versus data at angstrom-level dimensions.",
+   "why": "A digest of EDA and semiconductor industry blog posts.",
+   "how": "Links to vendor blog posts and a video; no thermal details are stated in the excerpt.",
+   "impact": "Low relevance: broad industry context on multi-die systems, with no thermal management content in the excerpt.",
+   "relevance": 1
+  },
+  "c73f648eb18ad635": {
+   "what": "NVIDIA blog report on the DOE Genesis Mission's first year: hundreds of projects from more than 5,000 proposals, a 70-partner consortium committing 2.5 billion in resources, and a stated emphasis on open models customized with domain data.",
+   "why": "To take stock of the national push to speed up science with AI and supercomputing.",
+   "how": "A fireside chat at GTC Washington, D.C., between DOE's Darío Gil and NVIDIA's Ian Buck; it gives no technical detail on specific materials projects.",
+   "impact": "Moderate-low relevance: context on funding and compute trends for AI-accelerated materials modeling and national-lab opportunities relevant to the reader's research direction. No specific project impact.",
+   "relevance": 2
+  },
+  "4fcd0987ac13def4": {
+   "what": "Electronics Cooling practical guide on using aerial thermal imaging to diagnose data center cooling systems, including rooftop chillers, cooling towers and pipe racks.",
+   "why": "Raw thermal images alone are not enough; interpretation is needed for diagnostics.",
+   "how": "Only the opening is given in the excerpt; method details are not stated.",
+   "impact": "Low relevance: facility-level cooling diagnostics rather than chip or device-level thermal modeling, though it reflects the data center cooling trend in industry.",
+   "relevance": 1
+  },
+  "3885eeb50fdbb41e": {
+   "what": "GitHub repo of Agent Skills for therapeutics: cheminformatics, molecular ML, docking and dynamics, protein design and target-discovery knowledge graphs.",
+   "why": "To give coding agents (the topics list claude-code) reusable domain skills for drug discovery.",
+   "how": "A Python skills collection; format and details beyond the topic list are not stated.",
+   "impact": "Low relevance to the projects themselves, but the skill-packaging pattern could be copied for agents running lattice-dynamics and thermal-MD workflows (phonopy, LAMMPS).",
+   "relevance": 2
+  },
+  "898d62b35ae8a3ae": {
+   "what": "MRChem, a multiresolution (multiwavelet) DFT code in C++ and Python.",
+   "why": "Not stated in the abstract.",
+   "how": "Multiwavelet-based density functional theory; details are not stated.",
+   "impact": "Low relevance: a molecular quantum chemistry code, not a periodic-solid phonon or MLIP tool.",
+   "relevance": 1
+  },
+  "f0916128646501c3": {
+   "what": "ORNL's CabanaPD, a peridynamics code built on the Cabana library (Kokkos-based) for performance-portable HPC.",
+   "why": "Not stated in the abstract.",
+   "how": "C++ with Cabana and Kokkos; topics include computational mechanics and discrete element method.",
+   "impact": "Low relevance: continuum fracture mechanics, not phonon transport. Only the Kokkos/Cabana portability pattern is of loose interest to the CUDA/OpenMP/JAX solver work.",
+   "relevance": 1
+  },
+  "471239ea1fb4a446": {
+   "what": "The SEMI-THERM website was updated: the 43rd symposium is March 15–18, 2027, in San Jose, California, with a call for papers and exhibitor and sponsor pages.",
+   "why": "SEMI-THERM is a community for electronics thermal management.",
+   "how": "Submit a technical paper or presentation abstract through the call for papers; no deadline sentences were found on the page, so the deadline is not stated.",
+   "impact": "A good fit for the GaN/AlGaN HEMT multiscale thermal modeling project and for industry networking in electronics cooling. Worth checking the call for papers for the abstract deadline and considering a submission.",
+   "relevance": 4
+  }
+ },
+ "new_items": []
+}

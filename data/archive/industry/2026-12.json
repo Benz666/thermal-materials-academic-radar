@@ -1,39 +1,226 @@
 [
  {
-  "abstract": "A fast, clean, and composable toolkit for molecular modeling Topics: computational-chemistry, infrastructure, molecular-dynamics.",
+  "abstract": "Peridynamics with the Cabana library Topics: cabana, computational-materials-science, computational-mechanics, discrete-element-method, high-performance-computing, kokkos, peridynamics.",
   "authors": [
-   "MolCrafts"
+   "ORNL"
   ],
   "cat": "industry",
-  "created": "2021-10-17",
+  "created": "2021-11-10",
   "doi": "",
-  "first_seen": "2026-12-02",
+  "first_seen": "2026-12-03",
   "focus": "",
-  "id": "3d114a3a4a6a128e",
+  "id": "f0916128646501c3",
   "kind": "repo",
   "kw_score": 1,
   "matched": [
-   "chemistry"
+   "materials"
   ],
   "mytools": [],
-  "published": "2026-12-01",
-  "score": 1,
+  "published": "2026-12-02",
+  "relevance": 1,
+  "score": -5,
   "source": "GitHub search",
   "star_delta": null,
-  "stars": 51,
+  "stars": 40,
   "summary": {
-   "by": "rules",
-   "how": "",
-   "impact": "Background reading for Industry & tools.",
-   "what": "A fast, clean, and composable toolkit for molecular modeling Topics: computational-chemistry, infrastructure, molecular-dynamics.",
-   "why": ""
+   "by": "claude",
+   "how": "C++ with Cabana and Kokkos; topics include computational mechanics and discrete element method.",
+   "impact": "Low relevance: continuum fracture mechanics, not phonon transport. Only the Kokkos/Cabana portability pattern is of loose interest to the CUDA/OpenMP/JAX solver work.",
+   "what": "ORNL's CabanaPD, a peridynamics code built on the Cabana library (Kokkos-based) for performance-portable HPC.",
+   "why": "Not stated in the abstract."
   },
   "themes": [
    "industry"
   ],
-  "title": "MolCrafts/molpy",
-  "url": "https://github.com/MolCrafts/molpy",
-  "venue": "GitHub · Rust",
+  "title": "ORNL/CabanaPD",
+  "url": "https://github.com/ORNL/CabanaPD",
+  "venue": "GitHub · C++",
+  "watched": []
+ },
+ {
+  "abstract": "Agent Skills for small-molecule and protein therapeutics: cheminformatics, molecular ML, docking and dynamics, protein design platforms, and target-discovery knowledge graphs. Topics: agent-plugins, agent-skills, ai-agents, bioinformatics, cheminformatics, claude-code, computational-chemistry, deep-learning, deepchem, drug-discovery, knowledge-graph, llm, machine-learning, molecular-docking, molecular-dynamics, protein-design, python, rdkit, skills, structural-biology.",
+  "authors": [
+   "K-Dense-AI"
+  ],
+  "cat": "industry",
+  "created": "2026-08-16",
+  "doi": "",
+  "first_seen": "2026-12-03",
+  "focus": "",
+  "id": "3885eeb50fdbb41e",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "chemistry",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-11-30",
+  "relevance": 2,
+  "score": -1,
+  "source": "GitHub search",
+  "star_delta": 7,
+  "stars": 67,
+  "summary": {
+   "by": "claude",
+   "how": "A Python skills collection; format and details beyond the topic list are not stated.",
+   "impact": "Low relevance to the projects themselves, but the skill-packaging pattern could be copied for agents running lattice-dynamics and thermal-MD workflows (phonopy, LAMMPS).",
+   "what": "GitHub repo of Agent Skills for therapeutics: cheminformatics, molecular ML, docking and dynamics, protein design and target-discovery knowledge graphs.",
+   "why": "To give coding agents (the topics list claude-code) reusable domain skills for drug discovery."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "K-Dense-AI/drug-discovery-agent-skills",
+  "url": "https://github.com/K-Dense-AI/drug-discovery-agent-skills",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "MultiResolution Chemistry Topics: c-plus-plus, chemistry, computational-chemistry, density-functional-theory, multiwavelets, physics, python.",
+  "authors": [
+   "MRChemSoft"
+  ],
+  "cat": "industry",
+  "created": "2016-03-03",
+  "doi": "",
+  "first_seen": "2026-12-03",
+  "focus": "",
+  "id": "898d62b35ae8a3ae",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "chemistry",
+   "physics"
+  ],
+  "mytools": [],
+  "published": "2026-12-02",
+  "relevance": 1,
+  "score": -4,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 45,
+  "summary": {
+   "by": "claude",
+   "how": "Multiwavelet-based density functional theory; details are not stated.",
+   "impact": "Low relevance: a molecular quantum chemistry code, not a periodic-solid phonon or MLIP tool.",
+   "what": "MRChem, a multiresolution (multiwavelet) DFT code in C++ and Python.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "MRChemSoft/mrchem",
+  "url": "https://github.com/MRChemSoft/mrchem",
+  "venue": "GitHub · C++",
+  "watched": []
+ },
+ {
+  "abstract": "Abstract Thermal imaging is being used more and more to look at data center cooling systems from above. It captures surface temperatures across rooftop chillers, cooling towers, pipe racks, and electrical yards. Just taking a thermal picture isn’t enough. Raw […] The post Data Center Cooling Diagnostics Using Aerial Thermal Imaging: A Practical Guide for Thermal Engineers appeared first on Electronics Cooling .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-03",
+  "focus": "",
+  "id": "4fcd0987ac13def4",
+  "kind": "news",
+  "kw_score": 3,
+  "matched": [
+   "cooling",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-02",
+  "relevance": 1,
+  "score": -3,
+  "source": "Electronics Cooling",
+  "summary": {
+   "by": "claude",
+   "how": "Only the opening is given in the excerpt; method details are not stated.",
+   "impact": "Low relevance: facility-level cooling diagnostics rather than chip or device-level thermal modeling, though it reflects the data center cooling trend in industry.",
+   "what": "Electronics Cooling practical guide on using aerial thermal imaging to diagnose data center cooling systems, including rooftop chillers, cooling towers and pipe racks.",
+   "why": "Raw thermal images alone are not enough; interpretation is needed for diagnostics."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Data Center Cooling Diagnostics Using Aerial Thermal Imaging: A Practical Guide for Thermal Engineers",
+  "url": "https://www.electronics-cooling.com/2026/12/data-center-cooling-diagnostics-using-aerial-thermal-imaging-a-practical-guide-for-thermal-engineers/",
+  "venue": "Electronics Cooling",
+  "watched": []
+ },
+ {
+  "abstract": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis Mission’s first year Wednesday at GTC Washington, D.C., in a fireside chat titled “How Emerging Technologies Are Driving Scientific Breakthroughs.” “The central thesis of Genesis is that this [computing] revolution is going to transform the practice of science and engineering in America,” Gil said. Read All NVIDIA GTC Washington, D.C., News The DOE-led national push to speed up American science with super intelligence has kicked off hundreds of projects drawn from more than 5,000 proposals. Gil called it the biggest response in the department’s history. A consortium of 70 partners, including NVIDIA, has committed 2.5 billion in compute, model access and other resources. NVIDIA is involved in more than 170 of the phase one projects and all 14 phase two grand challenges, Buck said. That builds on the 1 billion in compute, people and expertise NVIDIA committed to the mission in July, to be delivered over five years. Open models are central to the effort, Gil said, because “science is an open endeavor. It’s a collaborative endeavor.” He estimated that roughly 75% of the tokens consumed by the national labs 40,000 scientists and engineers will need to come from open models in hosted environments to keep costs in check. The labs won’t build frontier models on their own, he added, but will customize them with domain expertise and “datasets that no one else has in the world.” Buck said a tuned open model “can go from being a…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-03",
+  "focus": "",
+  "id": "c73f648eb18ad635",
+  "kind": "news",
+  "kw_score": 5,
+  "matched": [
+   "simulation",
+   "materials",
+   "supercomput",
+   "scientific",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-02",
+  "relevance": 2,
+  "score": 2,
+  "source": "NVIDIA Blog",
+  "summary": {
+   "by": "claude",
+   "how": "A fireside chat at GTC Washington, D.C., between DOE's Darío Gil and NVIDIA's Ian Buck; it gives no technical detail on specific materials projects.",
+   "impact": "Moderate-low relevance: context on funding and compute trends for AI-accelerated materials modeling and national-lab opportunities relevant to the reader's research direction. No specific project impact.",
+   "what": "NVIDIA blog report on the DOE Genesis Mission's first year: hundreds of projects from more than 5,000 proposals, a 70-partner consortium committing 2.5 billion in resources, and a stated emphasis on open models customized with domain data.",
+   "why": "To take stock of the national push to speed up science with AI and supercomputing."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+  "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+  "venue": "NVIDIA Blog",
+  "watched": []
+ },
+ {
+  "abstract": "Cadence’s Rajesh Pamujula examines how Integrity and Data Encryption (IDE) secures PCIe traffic, including the roles of link IDE and selective IDE in direct-attached and switched topologies. Synopsys’ Greg Sorber chats with Farhang Yazdani of BroadPak about the business tradeoffs, supply chain constraints, and system-level planning required for today’s multi-die designs. Siemens’ Yaswanth-Kumar Kalla provides a quick introduction to Accellera’s new Functional Safety Language , which aims to provide a common, machine-readable way to represent and exchange functional-safety information. Rambus’ Scott Best and Paul Karazuba question whether an AI lab really discovered a vulnerability capable of undermining the reliability of fundamental cryptographic algorithms . Keysight’s Vijay Anantha Murthy explains three common AI data center bottlenecks , including synchronization and rank tail latency, fabric-induced communication delay, and endpoint data movement, by comparing them to the chain of events that can cause a delayed flight. Arm’s Sylvester Kaczmarek speeds up satellite signal acquisition with a portable satcom workflow, synthetic IQ replay, and diagnostics to assess decoding confidence. The ESD Alliance’s Julie Rogers chats with Prakash Narain of Real Intent about microarchitecture analysis and why EDA vendors should integrate AI while still investing in the fundamental algorithmic computation. For a change of pace from reading, watch a recent video : Physics Vs. Data and why both approaches are needed at angstrom-level dimensions. Memory In Physical AI positions LPDDR6 as an essential ingredient as intelligence moves into autonomous and mobile edge systems. Shared resources, a mix of tools running at different speeds, and multiple dies are adding new challenges for…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-03",
+  "focus": "",
+  "id": "61793b2a32036a3e",
+  "kind": "news",
+  "kw_score": 11,
+  "matched": [
+   "chiplet",
+   "semiconductor",
+   "reliability",
+   "physics",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-02",
+  "relevance": 1,
+  "score": 5,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Links to vendor blog posts and a video; no thermal details are stated in the excerpt.",
+   "impact": "Low relevance: broad industry context on multi-die systems, with no thermal management content in the excerpt.",
+   "what": "Semiconductor Engineering's weekly blog roundup covering PCIe IDE security, multi-die design planning, Accellera's Functional Safety Language, AI data center bottlenecks, and a video on physics versus data at angstrom-level dimensions.",
+   "why": "A digest of EDA and semiconductor industry blog posts."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Blog Review: Dec. 2",
+  "url": "https://semiengineering.com/blog-review-dec-2-3/",
+  "venue": "Semiconductor Engineering",
   "watched": []
  },
  {
@@ -104,68 +291,6 @@
   "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
   "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
   "venue": "NVIDIA Blog",
-  "watched": []
- },
- {
-  "abstract": "Release v4.13.0",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-02",
-  "focus": "",
-  "id": "f71a2d9cad935bea",
-  "kind": "tool",
-  "kw_score": 6,
-  "matched": [],
-  "mytools": [
-   "phonopy / phono3py"
-  ],
-  "published": "2026-12-01",
-  "relevance": 3,
-  "score": 6,
-  "source": "GitHub releases",
-  "summary": {
-   "by": "claude",
-   "how": "Release notes are not provided; only the release tag.",
-   "impact": "phonopy is a core tool for lattice dynamics in MLPhonon and the InGaAs/BAs work; check the release notes before upgrading environments.",
-   "what": "phonopy v4.13.0 release (merge of PR #1137).",
-   "why": "Not stated in the abstract."
-  },
-  "themes": [],
-  "title": "Merge pull request #1137 from phonopy/release-v4.13.0",
-  "url": "https://github.com/phonopy/phonopy/releases/tag/v4.13.0",
-  "venue": "phonopy",
-  "watched": []
- },
- {
-  "abstract": "Release v4.13.0",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-02",
-  "focus": "",
-  "id": "a6522bcad38b4065",
-  "kind": "tool",
-  "kw_score": 6,
-  "matched": [],
-  "mytools": [
-   "phonopy / phono3py"
-  ],
-  "published": "2026-12-01",
-  "relevance": 3,
-  "score": 6,
-  "source": "GitHub releases",
-  "summary": {
-   "by": "claude",
-   "how": "Release notes are not provided; only the release tag.",
-   "impact": "phono3py is used for three-phonon κ in the projects; check release notes for changes affecting results, possibly alongside phonopy 4.13.0.",
-   "what": "phono3py v4.13.0 release (merge of PR #679).",
-   "why": "Not stated in the abstract."
-  },
-  "themes": [],
-  "title": "phono3py Merge pull request #679 from phonopy/release-v4.13.0",
-  "url": "https://github.com/phonopy/phono3py/releases/tag/v4.13.0",
-  "venue": "phono3py",
   "watched": []
  },
  {
@@ -243,6 +368,43 @@
   "watched": []
  },
  {
+  "abstract": "A fast, clean, and composable toolkit for molecular modeling Topics: computational-chemistry, infrastructure, molecular-dynamics.",
+  "authors": [
+   "MolCrafts"
+  ],
+  "cat": "industry",
+  "created": "2021-10-17",
+  "doi": "",
+  "first_seen": "2026-12-02",
+  "focus": "",
+  "id": "3d114a3a4a6a128e",
+  "kind": "repo",
+  "kw_score": 1,
+  "matched": [
+   "chemistry"
+  ],
+  "mytools": [],
+  "published": "2026-12-01",
+  "score": 1,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 51,
+  "summary": {
+   "by": "rules",
+   "how": "",
+   "impact": "Background reading for Industry & tools.",
+   "what": "A fast, clean, and composable toolkit for molecular modeling Topics: computational-chemistry, infrastructure, molecular-dynamics.",
+   "why": ""
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "MolCrafts/molpy",
+  "url": "https://github.com/MolCrafts/molpy",
+  "venue": "GitHub · Rust",
+  "watched": []
+ },
+ {
   "abstract": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually build physical things inside the physical world to power it,” Lebaredian said. Super intelligence (SI) runs on energy, and producing it at scale requires a massive infrastructure buildout , one that creates jobs and opens up growth across industries, he explained. Read All NVIDIA GTC Washington, D.C., Announcements More than 600 billion has been invested in U.S. SI infrastructure over the past year, accounting for 25% of U.S. GDP growth in 2025, and the buildout supports 5.5 million new American jobs. This also expands what can be built, he said, as SI moves from knowledge work to the factory floor and helps reimagine industries. “This one is probably the most profound technology ever introduced to humankind, and we’re just starting to understand all of the new capabilities and all the new ways in which we can use it,” Lebaredian said. A New Wave of US Manufacturing Lebaredian said three kinds of factories work together to build the infrastructure that runs SI, and all three are being built in the U.S. The first is the semiconductor fab. Chip production has largely been abroad, but some of NVIDIA’s most advanced chips are now made in Arizona. The second makes components and assembles them, along with the chips, into systems that power the infrastructure. The third is the factories that help design and operate the other two — and run the automation and robots inside them. Lebaredian said the buildout of these factories is…",
   "authors": [],
   "cat": "industry",
@@ -277,6 +439,105 @@
   "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
   "venue": "NVIDIA Blog",
+  "watched": []
+ },
+ {
+  "abstract": "New technical papers recently added to Semiconductor Engineering’s library: Technical Paper Research Organizations Coarse-Grained Access for 3-D-Stacked HBM-on-GPU Using DTCO of Fine-Pitch TSV and Integration Constraints imec , SK hynix Optical study of beyond EUV mask and mirrors University of Hyogo ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory imec SLIC: Reinforcement Fine-Tuning Small LMs for Multi-Turn Analog Circuit Optimization MIT , Analog Devices , IBM Research ECClipse: Eclipsing On-Die ECC for Rowhammer Characterization on DDR5 ETH Zurich , Google Integration of Mott neurons and spintronic memories for event-driven spiking neural networks Max Planck Institute of Microstructure Physics Thickness-Programmable Opto-Memristive Dynamics in 6-In Wafer-Scale Atomic-Layer-Controlled WS₂ for Reservoir Computing KIMM , Hanyang University , Sungkyunkwan University , Chungnam National University , KIER , KRISS , Imperial College London , University of Science and Technology Find more semiconductor research papers here . The post Chip Industry Technical Paper Roundup: Dec. 1 appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-02",
+  "focus": "",
+  "id": "0247e259a3d92c58",
+  "kind": "news",
+  "kw_score": 11,
+  "matched": [
+   "HBM",
+   "semiconductor",
+   "GPU",
+   "physics",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-01",
+  "relevance": 1,
+  "score": 5,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "A list of titles and organizations only; no methods or results are given.",
+   "impact": "Low relevance. The HBM-on-GPU stacking item hints at 3-D packaging thermal issues, but no thermal content is stated.",
+   "what": "Semiconductor Engineering roundup of new technical papers, including HBM-on-GPU 3-D stacking with fine-pitch TSV (imec, SK hynix), multi-agent RTL generation, and analog circuit optimization with small LMs.",
+   "why": "Weekly digest of chip-industry research papers."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Chip Industry Technical Paper Roundup: Dec. 1",
+  "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Release v4.13.0",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-02",
+  "focus": "",
+  "id": "f71a2d9cad935bea",
+  "kind": "tool",
+  "kw_score": 6,
+  "matched": [],
+  "mytools": [
+   "phonopy / phono3py"
+  ],
+  "published": "2026-12-01",
+  "relevance": 3,
+  "score": 6,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Release notes are not provided; only the release tag.",
+   "impact": "phonopy is a core tool for lattice dynamics in MLPhonon and the InGaAs/BAs work; check the release notes before upgrading environments.",
+   "what": "phonopy v4.13.0 release (merge of PR #1137).",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [],
+  "title": "Merge pull request #1137 from phonopy/release-v4.13.0",
+  "url": "https://github.com/phonopy/phonopy/releases/tag/v4.13.0",
+  "venue": "phonopy",
+  "watched": []
+ },
+ {
+  "abstract": "Release v4.13.0",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-02",
+  "focus": "",
+  "id": "a6522bcad38b4065",
+  "kind": "tool",
+  "kw_score": 6,
+  "matched": [],
+  "mytools": [
+   "phonopy / phono3py"
+  ],
+  "published": "2026-12-01",
+  "relevance": 3,
+  "score": 6,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Release notes are not provided; only the release tag.",
+   "impact": "phono3py is used for three-phonon κ in the projects; check release notes for changes affecting results, possibly alongside phonopy 4.13.0.",
+   "what": "phono3py v4.13.0 release (merge of PR #679).",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [],
+  "title": "phono3py Merge pull request #679 from phonopy/release-v4.13.0",
+  "url": "https://github.com/phonopy/phono3py/releases/tag/v4.13.0",
+  "venue": "phono3py",
   "watched": []
  },
  {
@@ -317,43 +578,6 @@
   "title": "microsoft/mattersim",
   "url": "https://github.com/microsoft/mattersim",
   "venue": "GitHub · Python",
-  "watched": []
- },
- {
-  "abstract": "New technical papers recently added to Semiconductor Engineering’s library: Technical Paper Research Organizations Coarse-Grained Access for 3-D-Stacked HBM-on-GPU Using DTCO of Fine-Pitch TSV and Integration Constraints imec , SK hynix Optical study of beyond EUV mask and mirrors University of Hyogo ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory imec SLIC: Reinforcement Fine-Tuning Small LMs for Multi-Turn Analog Circuit Optimization MIT , Analog Devices , IBM Research ECClipse: Eclipsing On-Die ECC for Rowhammer Characterization on DDR5 ETH Zurich , Google Integration of Mott neurons and spintronic memories for event-driven spiking neural networks Max Planck Institute of Microstructure Physics Thickness-Programmable Opto-Memristive Dynamics in 6-In Wafer-Scale Atomic-Layer-Controlled WS₂ for Reservoir Computing KIMM , Hanyang University , Sungkyunkwan University , Chungnam National University , KIER , KRISS , Imperial College London , University of Science and Technology Find more semiconductor research papers here . The post Chip Industry Technical Paper Roundup: Dec. 1 appeared first on Semiconductor Engineering .",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-02",
-  "focus": "",
-  "id": "0247e259a3d92c58",
-  "kind": "news",
-  "kw_score": 11,
-  "matched": [
-   "HBM",
-   "semiconductor",
-   "GPU",
-   "physics",
-   "agent"
-  ],
-  "mytools": [],
-  "published": "2026-12-01",
-  "relevance": 1,
-  "score": 5,
-  "source": "Semiconductor Engineering",
-  "summary": {
-   "by": "claude",
-   "how": "A list of titles and organizations only; no methods or results are given.",
-   "impact": "Low relevance. The HBM-on-GPU stacking item hints at 3-D packaging thermal issues, but no thermal content is stated.",
-   "what": "Semiconductor Engineering roundup of new technical papers, including HBM-on-GPU 3-D stacking with fine-pitch TSV (imec, SK hynix), multi-agent RTL generation, and analog circuit optimization with small LMs.",
-   "why": "Weekly digest of chip-industry research papers."
-  },
-  "themes": [
-   "device"
-  ],
-  "title": "Chip Industry Technical Paper Roundup: Dec. 1",
-  "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1/",
-  "venue": "Semiconductor Engineering",
   "watched": []
  },
  {

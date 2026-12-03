@@ -6,10 +6,10 @@
   "cat": "conferences",
   "conf_name": "SEMI-THERM",
   "doi": "",
-  "first_seen": "2026-12-02",
+  "first_seen": "2026-12-03",
   "fit": "submit",
   "focus": "",
-  "id": "32b1f88ad5d21fd2",
+  "id": "471239ea1fb4a446",
   "kind": "conference",
   "kw_score": 4,
   "matched": [
@@ -17,17 +17,17 @@
    "thermal"
   ],
   "mytools": [],
-  "page_excerpt": "SEMI-THERM | Thermal Engineering top of page 43rd Annual Symposium March 15 - 18, 2027 San Jose, California Attend, Exhibit or Sponsor - Join SEMI-THERM 2027 Global thermal community SEMI-THERM is a global community dedicated to advancing the science and practice of electronics thermal management. We connect engineers, researchers, students, and technology leaders through technical exchange, collaboration, and professional development. Learn More ANNUAL SYMPOSIUM The SEMI-THERM Symposium & Exhibition brings together the global thermal management community to explore the latest advances in semiconductor and electronics cooling. Through technical presentations, workshops, exhibits, and networking, industry professionals, researchers, and students connect to share knowledge, solve challenges, and drive innovation. ​ ​ View 2027 Exhibitors Event Registration Submit a technical paper or presentation abstract Learn More Call for Papers Explore thermal innovations and connect with industry leaders Learn More Attend Showcase your latest thermal solutions Learn More Exhibit Support innovation and connect with the global thermal management community. Learn More Sponsor 2027 Sponsors Industry partners enabling technical exchange, education, and innovation. Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futures Thermal Futures Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futures Thermal Futures Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Future",
-  "published": "2026-12-02",
+  "page_excerpt": "--> SEMI-THERM | Thermal Engineering top of page 43rd Annual Symposium March 15 - 18, 2027 San Jose, California Attend, Exhibit or Sponsor - Join SEMI-THERM 2027 Global thermal community SEMI-THERM is a global community dedicated to advancing the science and practice of electronics thermal management. We connect engineers, researchers, students, and technology leaders through technical exchange, collaboration, and professional development. Learn More ANNUAL SYMPOSIUM The SEMI-THERM Symposium & Exhibition brings together the global thermal management community to explore the latest advances in semiconductor and electronics cooling. Through technical presentations, workshops, exhibits, and networking, industry professionals, researchers, and students connect to share knowledge, solve challenges, and drive innovation. ​ \u0000​ View 2027 Exhibitors Event Registration Submit a technical paper or presentation abstract Learn More Call for Papers Explore thermal innovations and connect with industry leaders Learn More Attend Showcase your latest thermal solutions Learn More Exhibit Support innovation and connect with the global thermal management community. Learn More Sponsor 2027 Sponsors Industry partners enabling technical exchange, education, and innovation. Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futures Thermal Futures Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futures Thermal Futures Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal F",
+  "published": "2026-12-03",
   "relevance": 4,
   "score": 7,
   "source": "Conference watch",
   "summary": {
    "by": "claude",
-   "how": "Submit a technical paper or presentation abstract via the Call for Papers page; no deadline was found on the page, so check it directly.",
-   "impact": "Good fit for electronics thermal-modeling results such as the GaN HEMT multiscale self-heating project, and valuable for industry networking. Worth submitting once the abstract deadline is confirmed.",
-   "what": "SEMI-THERM website update: 43rd Annual Symposium, March 15–18, 2027, San Jose, California, with a Call for Papers link.",
-   "why": "A community for electronics thermal management, covering semiconductor and electronics cooling."
+   "how": "Submit a technical paper or presentation abstract through the call for papers; no deadline sentences were found on the page, so the deadline is not stated.",
+   "impact": "A good fit for the GaN/AlGaN HEMT multiscale thermal modeling project and for industry networking in electronics cooling. Worth checking the call for papers for the abstract deadline and considering a submission.",
+   "what": "The SEMI-THERM website was updated: the 43rd symposium is March 15–18, 2027, in San Jose, California, with a call for papers and exhibitor and sponsor pages.",
+   "why": "SEMI-THERM is a community for electronics thermal management."
   },
   "themes": [
    "industry"
@@ -72,6 +72,44 @@
   "title": "CS MANTECH — website updated",
   "url": "https://csmantech.org/",
   "venue": "Compound semiconductor manufacturing (GaN)",
+  "watched": []
+ },
+ {
+  "abstract": "Industry-heavy thermal modeling and cooling symposium; good for job networking. No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "SEMI-THERM",
+  "doi": "",
+  "first_seen": "2026-12-02",
+  "fit": "submit",
+  "focus": "",
+  "id": "32b1f88ad5d21fd2",
+  "kind": "conference",
+  "kw_score": 4,
+  "matched": [
+   "cooling",
+   "thermal"
+  ],
+  "mytools": [],
+  "page_excerpt": "SEMI-THERM | Thermal Engineering top of page 43rd Annual Symposium March 15 - 18, 2027 San Jose, California Attend, Exhibit or Sponsor - Join SEMI-THERM 2027 Global thermal community SEMI-THERM is a global community dedicated to advancing the science and practice of electronics thermal management. We connect engineers, researchers, students, and technology leaders through technical exchange, collaboration, and professional development. Learn More ANNUAL SYMPOSIUM The SEMI-THERM Symposium & Exhibition brings together the global thermal management community to explore the latest advances in semiconductor and electronics cooling. Through technical presentations, workshops, exhibits, and networking, industry professionals, researchers, and students connect to share knowledge, solve challenges, and drive innovation. ​ ​ View 2027 Exhibitors Event Registration Submit a technical paper or presentation abstract Learn More Call for Papers Explore thermal innovations and connect with industry leaders Learn More Attend Showcase your latest thermal solutions Learn More Exhibit Support innovation and connect with the global thermal management community. Learn More Sponsor 2027 Sponsors Industry partners enabling technical exchange, education, and innovation. Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futures Thermal Futures Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futures Thermal Futures Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Future",
+  "published": "2026-12-02",
+  "relevance": 4,
+  "score": 7,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "Submit a technical paper or presentation abstract via the Call for Papers page; no deadline was found on the page, so check it directly.",
+   "impact": "Good fit for electronics thermal-modeling results such as the GaN HEMT multiscale self-heating project, and valuable for industry networking. Worth submitting once the abstract deadline is confirmed.",
+   "what": "SEMI-THERM website update: 43rd Annual Symposium, March 15–18, 2027, San Jose, California, with a Call for Papers link.",
+   "why": "A community for electronics thermal management, covering semiconductor and electronics cooling."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "SEMI-THERM — website updated",
+  "url": "https://www.semi-therm.org/",
+  "venue": "Semiconductor thermal measurement, modeling & management",
   "watched": []
  },
  {
