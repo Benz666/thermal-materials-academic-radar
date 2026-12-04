@@ -1,5 +1,78 @@
 [
  {
+  "abstract": "Large ASME venue with nano/micro-scale heat transfer tracks; abstracts usually due Feb–Mar. Deadline-related text on the page: Submit Abstract Technical Session Schedule Announced Get a detailed preview of the sessions and presentations taking place at IMECE 2026 in Vancouver, Canada.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "ASME IMECE",
+  "doi": "",
+  "first_seen": "2026-12-04",
+  "fit": "submit",
+  "focus": "",
+  "id": "0828ba8ab9cca80d",
+  "kind": "conference",
+  "kw_score": 3,
+  "matched": [],
+  "mytools": [],
+  "page_excerpt": "2026 IMECE® International Mechanical Engineering Congress & Exposition® Skip to content ASME International® Authors/Organizers LOGIN Menu International Mechanical Engineering Congress & Exposition® Advancing Global Solutions: Convergence to Transformative Impact In-Person Event Vancouver Convention Centre Vancouver, British Columbia, Canada November 8–12, 2026 Conference: November 8-12, 2026 Exhibition: November 9-11, 2026 Need Help? Submit Abstract Technical Session Schedule Announced Get a detailed preview of the sessions and presentations taking place at IMECE 2026 in Vancouver, Canada. Enhance Your Experience Update your Pressure Relief Device knowledge with an ASME course! Purchase Your Course Here Keynote Announced John Ustica, President & Chief Executive Officer of Siemens Government Technologies, will deliver a keynote address at IMECE 2026. Learn More Showcase Your Brand From exhibit space to custom sponsorships, connect directly with attendees seeking the latest technologies and services. Learn More Important Dates Mar 10 March 10, 2026 Abstract Submission Mar 24 March 24, 2026 Notification of Abstract Acceptance May 05 May 05, 2026 Submission of Full-Length Paper for Review & Electronic Copyright Process Opens Jun 09 June 09, 2026 Paper Review Complete Jun 23 June 23, 2026 Paper Acceptance Notification Jul 07 July 07, 2026 Submission of Presentation Only & Poster Abstracts Jul 07 July 07, 2026 Submission of Revised Paper for Review (if required) Jul 21 July 21, 202",
+  "published": "2026-12-04",
+  "relevance": 1,
+  "score": -3,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "The listed 2026 dates (abstract due March 10, 2026, and so on) are already past. No 2027 call is shown.",
+   "impact": "Not actionable: the event is held outside the US and its deadlines have passed. Watch for the IMECE 2027 call, which usually has abstracts due around Feb–Mar, for phonon-transport and thermal-modeling talks.",
+   "what": "The ASME IMECE page was updated. IMECE 2026 takes place November 8–12, 2026 in Vancouver, Canada, with the technical session schedule announced.",
+   "why": "IMECE is a large ASME venue with nano/micro-scale heat transfer tracks."
+  },
+  "themes": [],
+  "title": "ASME IMECE — website updated",
+  "url": "https://event.asme.org/IMECE",
+  "venue": "Mechanical engineering congress (heat transfer tracks)",
+  "watched": []
+ },
+ {
+  "abstract": "Thermal reliability of GaN/SiC devices. No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "IEEE IRPS",
+  "doi": "",
+  "first_seen": "2026-12-04",
+  "fit": "network",
+  "focus": "",
+  "id": "9776624bd05d4f34",
+  "kind": "conference",
+  "kw_score": 6,
+  "matched": [
+   "GaN",
+   "SiC",
+   "reliability",
+   "thermal"
+  ],
+  "mytools": [],
+  "page_excerpt": "IEEE - IRPS - International Reliability Physics Symposium Skip to Content Open Menu Close Menu 0 0 0 0 Open Menu Close Menu IRPS 2027 Mar. 21–25, 2027, Town and Country Resort , San Diego, CA CALL FOR PAPERS Attendee Registration Hotel Information Patrons/Exhibitors Registration 2027 Corporate Patrons Become a Patron IRPS gratefully acknowledges the generous support of our 2027 corporate patrons Platinum Patron Philanthropic Partner Gold Patrons Silver Patrons Bronze Patrons Co-Sponsored by About IRPS For 60 years, IRPS has been the premiere conference for engineers and scientists to present new and original work in the area of microelectronics reliability. Drawing participants from the United States, Europe, Asia, and all other parts of the world… Learn More",
+  "published": "2026-12-04",
+  "relevance": 3,
+  "score": 6,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "No deadline sentences were found on the page, so the submission deadline is not stated. Check the call-for-papers page.",
+   "impact": "Possible fit for the GaN/AlGaN HEMT multiscale self-heating work (thermal reliability of GaN/SiC devices) and for industry networking. It is US-held. Worth watching for the abstract deadline, but submission is likely a stretch for a purely simulation paper unless tied to device reliability.",
+   "what": "The IRPS website (IEEE International Reliability Physics Symposium) was updated. IRPS 2027 runs March 21–25, 2027 in San Diego, CA, with a call for papers listed.",
+   "why": "IRPS is the main conference on microelectronics reliability."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "IEEE IRPS — website updated",
+  "url": "https://www.irps.org/",
+  "venue": "Reliability physics",
+  "watched": []
+ },
+ {
   "abstract": "Industry-heavy thermal modeling and cooling symposium; good for job networking. No deadline sentences found on the page.",
   "always": true,
   "authors": [],

@@ -1,0 +1,145 @@
+{
+ "summaries": {
+  "90ec542d7db8fa69": {
+   "what": "A physics-guided LLM agent framework for DFT-NEGF modeling of charge transport in molecular junctions. It turns natural-language queries into structured, executable calculation protocols.",
+   "why": "Reliable DFT-NEGF simulation requires choosing among a hierarchy of physical descriptions, from molecular electronic structure to electrode coupling to finite-bias transport. That choice is hard to make correctly.",
+   "how": "It combines explicit physical constraints for model sufficiency, procedural constraints for workflow construction, and a curated database of representative studies. It is benchmarked against expert judgment and tested in end-to-end molecular-junction cases, including a molecular rectifier.",
+   "impact": "Not about phonons, but the design (physical constraints plus precedent database to choose theory level and auto-run calculations) is a transferable pattern for agents that automate VASP/phonopy/LAMMPS workflows for MLPhonon or the GaN/InGaAs pipelines. Worth skimming for the agent design.",
+   "relevance": 3
+  },
+  "e89ab4487b743a37": {
+   "what": "First-principles study (G0W0+BSE and BTE) of optoelectronic and transport properties of chalcogenide perovskite CaZrSe3 in orthorhombic and cubic phases.",
+   "why": "Chalcogenide perovskites are promising solar absorbers, but their properties are insufficiently understood.",
+   "how": "G0W0 + BSE for optical properties and BTE solutions on first-principles inputs for electrical transport. Reports a 1.41 eV band gap for the orthorhombic phase, high electrical conductivity, ultra-low electronic thermal conductivity and large Seebeck coefficients.",
+   "impact": "Low relevance. It is an electronic-transport and optical study with no lattice thermal conductivity or phonon method mentioned in the abstract; none of my projects overlap.",
+   "relevance": 2
+  },
+  "75c2bd40ab1773bf": {
+   "what": "First-principles study of K2TlAlQ6 (Q = F, I) halide double perovskites for optoelectronic and thermoelectric applications.",
+   "why": "Not stated in the abstract.",
+   "how": "Not stated in the abstract (first-principles calculations per the title).",
+   "impact": "Low relevance. No abstract is available, and a materials-screening paper of this type is unlikely to give data or a mechanism usable for my phonon-transport projects.",
+   "relevance": 1
+  },
+  "872bba202ad3eb01": {
+   "what": "Experimental study of Bi2Se3 thin films of four thicknesses on sapphire, made by sputtering. Measures in-plane Seebeck and conductivity and cross-plane thermal conductivity by time-domain thermoreflectance (TDTR).",
+   "why": "The coupled effects of film thickness and temperature on transport in this tellurium-free thermoelectric are incompletely characterized.",
+   "how": "RF magnetron sputtering, SEM and grazing-incidence XRD, ZEM-3 for electrical transport, TDTR for thermal conductivity, 300–600 K. Cross-plane thermal conductivity falls with decreasing thickness and rising temperature. ZT reaches 0.335 for the 82 nm film at 600 K.",
+   "impact": "Mostly experimental, so low priority. The thickness-dependent cross-plane thermal conductivity attributed to boundary/interface phonon scattering could serve as a loose validation target for BTE with size effects, but the abstract has no mechanism-level detail.",
+   "relevance": 2
+  },
+  "aa807d6e1ff0e950": {
+   "what": "First-principles study of structural, optoelectronic, mechanical and thermoelectric properties of cubic half-metallic TlTiX3 (X = Cl, Br, I) perovskites.",
+   "why": "Perovskites are of growing interest for spintronic and optoelectronic technologies.",
+   "how": "DFT with TB-mBJ band gaps (5.26, 4.53 and 3.19 eV for Cl, Br, I) and elastic constants checked against Born stability criteria. Not stated in the abstract: any phonon or lattice thermal conductivity calculation.",
+   "impact": "Low relevance. Standard DFT property screening with no phonon-transport method or data relevant to my projects.",
+   "relevance": 1
+  },
+  "60ad619f8e7f87f2": {
+   "what": "Experimental photoluminescence and ODMR study of optically active point defects in 4H-SiC for room-temperature quantum sensing.",
+   "why": "Solid-state defects in wide-bandgap hosts such as 4H-SiC are attractive for quantum sensing (magnetometry, thermometry), and their properties need characterization.",
+   "how": "Various excitation sources at cryogenic and ambient temperature, observing zero-phonon-line peaks. Examines defect creation, photoluminescence enhancement, orientation effects, temperature dependence of secondary peaks near V1/V1' lines, and room-temperature ODMR statistics for silicon vacancies.",
+   "impact": "Low relevance. It is an experimental quantum-sensing paper; the 'phonon' match refers to zero-phonon lines, not thermal transport.",
+   "relevance": 1
+  },
+  "4c18047d8eaed4c9": {
+   "what": "Atomistic Line Graph Neural Network models that predict frequency-dependent dielectric functions and band gaps directly from crystal structures.",
+   "why": "First-principles dielectric functions are computationally demanding, which limits discovery of photovoltaic and optoelectronic materials.",
+   "how": "Trained on about 7000 TB-mBJ calculations from JARVIS-DFT. Mean absolute error in spectroscopic limited maximum efficiency (SLME) is 1.95% (hybrid) and 4.22% (fully ML). Applied to more than 438,000 insulators from the Alexandria database.",
+   "impact": "Low relevance to the thermal projects. It is a graph-network property-prediction workflow on JARVIS data, with minor methodological interest for ML surrogate and data-efficiency ideas.",
+   "relevance": 2
+  },
+  "89cb8f2a06e65b6c": {
+   "what": "A review of the Landauer–Büttiker formalism and its applications in computational nanoelectronics.",
+   "why": "Quantum transport dominates nanoelectronic devices as dimensions approach electronic length scales, and the formalism links transmission to measurable transport properties.",
+   "how": "Covers the physical foundations and mathematics, computational workflows from electronic structure to transmission and current–voltage curves, and applications across 2D transistors, molecular junctions, quantum dots, thermoelectric nanodevices, spintronic and topological devices.",
+   "impact": "Mostly electronic transport. The Landauer picture of transmission and transport windows parallels phonon transmission used for interfacial thermal conductance (GaN/Al2O3), so it may be useful background, but nothing is phonon-specific in the abstract.",
+   "relevance": 2
+  },
+  "8b2bc2d08807144b": {
+   "what": "Interpretable machine-learning study of how vacancy arrangement controls the formation energy of graphene with 2, 4 or 7 vacancies.",
+   "why": "The number of possible vacancy arrangements is too large for systematic first-principles sampling.",
+   "how": "PM7 semiempirical calculations on 1199 periodic configurations in a 72-atom cell plus a 288-atom cell. Gradient boosted models with nested cross-validation reach R2 of 0.93 and MAE of 0.26 eV per vacancy using structural descriptors (ring statistics, coordination, dangling bonds, bond lengths). Spin-polarized DFT on representative configurations preserves the PM7 ordering.",
+   "impact": "Low relevance to my projects (graphene defect energetics, not MLIPs or phonons). The descriptor-based interpretability and symmetry-aware cross-validation approach may inform defect and dislocation-core studies such as BaTiO3 or GaN.",
+   "relevance": 2
+  },
+  "6dbcae0b0f0d9ee9": {
+   "what": "A hybrid homotopy analysis method–physics-informed neural network (HAM-PINN) framework for unsteady oblique stagnation-point flow and heat and mass transfer of an Oldroyd-B nanofluid over a vertical plate.",
+   "why": "The strongly nonlinear coupled problem is hard to solve efficiently.",
+   "how": "A fourth-order HAM solution is embedded as a physics prior for PINNs with a three-stage optimization. Validated against a ninth-order HAM solution, with comparable accuracy at lower computational cost.",
+   "impact": "Low relevance. It is macroscopic fluid mechanics, not phonon transport. The only link is the general idea of a low-order analytic prior to accelerate PINNs, possibly interesting for BTE solvers.",
+   "relevance": 1
+  },
+  "688e941f3343e7b5": {
+   "what": "Silvaco launched PowerVeris, an EDA solution for developing vertical silicon, SiC and GaN power devices.",
+   "why": "To reduce physical iterations and accelerate first-article success for power devices.",
+   "how": "Silvaco provides AI-enabled TCAD, EDA software and semiconductor IP. Further product details are not stated in the excerpt.",
+   "impact": "Relevant to industry context for the GaN/AlGaN HEMT multiscale thermal modeling project: it shows TCAD vendors moving into GaN and SiC power-device design. The excerpt does not mention thermal or self-heating features.",
+   "relevance": 3
+  },
+  "585f4dbb4fc4ef09": {
+   "what": "Release v1.2.0 of dpdata, the format-conversion toolkit in the DeepModeling ecosystem.",
+   "why": "To broaden supported formats and improve safety and maintenance.",
+   "how": "Expanded Quantum ESPRESSO support (ibrav 4–14, multi-frame pw.x AIMD), better ABACUS, CP2K and DFTB+ readers, opt-out for post-processing functions, a deterministic labeled-system validator, and offline agent-skill workflow guides exposed via a 'dpdata skills' command.",
+   "impact": "Directly useful for the DeePMD-kit pipelines (InGaAs Deep Potential, AlGaN MLIP, BAs active learning) when converting DFT data such as QE, CP2K or ABACUS outputs to training sets. The new labeled-system validator and agent skills also relate to automating first-principles workflows.",
+   "relevance": 4
+  },
+  "6c5ddc01dfdfc185": {
+   "what": "NVIDIA blog on a GTC Washington, D.C. talk by Sam Stanwyck covering quantum error correction, autonomous calibration and bringing a quantum processor to NVIDIA's research center.",
+   "why": "To shorten the timeline to useful quantum computing for chemistry, materials science and physics.",
+   "how": "Announcements include NVIDIA Groq 3 LPX systems for error correction, autonomous calibration from Atom Computing and an Infleqtion processor plan. Today's error rate is put at roughly one in 1,000 operations.",
+   "impact": "Low relevance. Quantum hardware news with no direct bearing on phonon thermal transport or my HPC/GPU solvers.",
+   "relevance": 1
+  },
+  "ebc762d83ac2025f": {
+   "what": "Article summarizing the UCIe 4.0 chiplet interconnect specification and how Siemens Avery UCIe VIP verifies it.",
+   "why": "Chiplet systems in a package need predictable initialization, management, security and recovery.",
+   "how": "Covers secure management transport, a memory-chiplet protocol, power-optimal link profiles, chiplet resets, management events and link training stall behavior.",
+   "impact": "Low relevance. It is about interconnect protocol and verification, not thermal. Only indirect context for chiplet and advanced-packaging thermal management trends relevant to industry roles.",
+   "relevance": 1
+  },
+  "2532bfcf98e5abe5": {
+   "what": "A white-paper pointer on verifying UCIe.mem, the protocol for compute-to-memory chiplet communication, with Questa One Avery UCIe VIP.",
+   "why": "Verifying UCIe.mem needs diverse DUT interface support, protocol-compliant transactions and system-level validation.",
+   "how": "Protocol checkers, transaction trackers, configurable sequences and a scoreboard.",
+   "impact": "Low relevance. A verification-tool item with no thermal content.",
+   "relevance": 1
+  },
+  "b947e54d053b6b59": {
+   "what": "NVIDIA blog on Gilad Shainer's GTC Washington, D.C. session describing five networks (scale-up, scale-out, scale-across, context scale, scale-in) that make an AI factory behave as one computer.",
+   "why": "Networking connects servers into a supercomputer, and optics are a growing power draw (nearly 10% of compute power today per the excerpt).",
+   "how": "NVLink scale-up to 72 GPUs (planned over 1,000), Spectrum-X and InfiniBand scale-out, Spectrum-XGS across data centers, BlueField DPUs for context storage, and a new optical module planned for demonstration at OFC in March.",
+   "impact": "Low relevance. Datacenter networking news; only indirect context for power and cooling pressure in AI infrastructure.",
+   "relevance": 1
+  },
+  "9159c47121248ec6": {
+   "what": "A GitHub repository of Agent Skills (for Claude Code and similar agents) for drug discovery: cheminformatics, molecular ML, docking and dynamics, protein design and knowledge graphs.",
+   "why": "To give coding agents reusable domain skills for small-molecule and protein therapeutics.",
+   "how": "Skill packages in Python covering tools such as RDKit and DeepChem, per the topic list.",
+   "impact": "Not thermal or materials, but a useful template for packaging domain skills for agents. The same pattern could be applied to phonopy/LAMMPS/DeePMD workflows for MLPhonon-style automation.",
+   "relevance": 2
+  },
+  "c185bb9a679373f1": {
+   "what": "Ester Studio, a Windows local computational-chemistry workbench with 2D/3D and crystal modeling, on-demand neural network potentials for 102 elements, cube-file plotting and AI/MCP automation. It is free for non-commercial use and the source is public.",
+   "why": "To provide an integrated local environment for molecular modeling and visualization.",
+   "how": "Interfaces with tools such as Gaussian, ORCA, xtb and Multiwfn (per topics). Details of the neural network potential are not stated.",
+   "impact": "Low to moderate relevance. It includes a 102-element neural network potential and MCP automation, but it is chemistry-oriented, and the accuracy and phonon suitability of the potential are not stated, so I would not rely on it for lattice dynamics.",
+   "relevance": 2
+  },
+  "9776624bd05d4f34": {
+   "what": "The IRPS website (IEEE International Reliability Physics Symposium) was updated. IRPS 2027 runs March 21–25, 2027 in San Diego, CA, with a call for papers listed.",
+   "why": "IRPS is the main conference on microelectronics reliability.",
+   "how": "No deadline sentences were found on the page, so the submission deadline is not stated. Check the call-for-papers page.",
+   "impact": "Possible fit for the GaN/AlGaN HEMT multiscale self-heating work (thermal reliability of GaN/SiC devices) and for industry networking. It is US-held. Worth watching for the abstract deadline, but submission is likely a stretch for a purely simulation paper unless tied to device reliability.",
+   "relevance": 3
+  },
+  "0828ba8ab9cca80d": {
+   "what": "The ASME IMECE page was updated. IMECE 2026 takes place November 8–12, 2026 in Vancouver, Canada, with the technical session schedule announced.",
+   "why": "IMECE is a large ASME venue with nano/micro-scale heat transfer tracks.",
+   "how": "The listed 2026 dates (abstract due March 10, 2026, and so on) are already past. No 2027 call is shown.",
+   "impact": "Not actionable: the event is held outside the US and its deadlines have passed. Watch for the IMECE 2027 call, which usually has abstracts due around Feb–Mar, for phonon-transport and thermal-modeling talks.",
+   "relevance": 1
+  }
+ },
+ "new_items": []
+}

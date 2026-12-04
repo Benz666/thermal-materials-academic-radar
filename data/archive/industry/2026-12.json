@@ -1,5 +1,298 @@
 [
  {
+  "abstract": "Ester Studio：Windows 本地计算化学工作台——2D/3D与晶体建模、指尖物理操控、按需102元素神经网络势、.cub格点绘图与AI/MCP自动化（非商业免费、源码公开） Topics: chemistry, computational-chemistry, gaussian, machine-learning-potentials, mcp, molecular-modeling, multiwfn, orca, quantum-chemistry, xtb.",
+  "authors": [
+   "Ahey1"
+  ],
+  "cat": "industry",
+  "created": "2026-10-29",
+  "doi": "",
+  "first_seen": "2026-12-04",
+  "focus": "",
+  "id": "c185bb9a679373f1",
+  "kind": "repo",
+  "kw_score": 1,
+  "matched": [
+   "chemistry"
+  ],
+  "mytools": [],
+  "published": "2026-12-03",
+  "relevance": 2,
+  "score": -2,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 103,
+  "summary": {
+   "by": "claude",
+   "how": "Interfaces with tools such as Gaussian, ORCA, xtb and Multiwfn (per topics). Details of the neural network potential are not stated.",
+   "impact": "Low to moderate relevance. It includes a 102-element neural network potential and MCP automation, but it is chemistry-oriented, and the accuracy and phonon suitability of the potential are not stated, so I would not rely on it for lattice dynamics.",
+   "what": "Ester Studio, a Windows local computational-chemistry workbench with 2D/3D and crystal modeling, on-demand neural network potentials for 102 elements, cube-file plotting and AI/MCP automation. It is free for non-commercial use and the source is public.",
+   "why": "To provide an integrated local environment for molecular modeling and visualization."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Ahey1/Ester-Studio",
+  "url": "https://github.com/Ahey1/Ester-Studio",
+  "venue": "GitHub",
+  "watched": []
+ },
+ {
+  "abstract": "Agent Skills for small-molecule and protein therapeutics: cheminformatics, molecular ML, docking and dynamics, protein design platforms, and target-discovery knowledge graphs. Topics: agent-plugins, agent-skills, ai-agents, bioinformatics, cheminformatics, claude-code, computational-chemistry, deep-learning, deepchem, drug-discovery, knowledge-graph, llm, machine-learning, molecular-docking, molecular-dynamics, protein-design, python, rdkit, skills, structural-biology.",
+  "authors": [
+   "K-Dense-AI"
+  ],
+  "cat": "industry",
+  "created": "2026-08-16",
+  "doi": "",
+  "first_seen": "2026-12-04",
+  "focus": "",
+  "id": "9159c47121248ec6",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "chemistry",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-11-30",
+  "relevance": 2,
+  "score": -1,
+  "source": "GitHub search",
+  "star_delta": 4,
+  "stars": 71,
+  "summary": {
+   "by": "claude",
+   "how": "Skill packages in Python covering tools such as RDKit and DeepChem, per the topic list.",
+   "impact": "Not thermal or materials, but a useful template for packaging domain skills for agents. The same pattern could be applied to phonopy/LAMMPS/DeePMD workflows for MLPhonon-style automation.",
+   "what": "A GitHub repository of Agent Skills (for Claude Code and similar agents) for drug discovery: cheminformatics, molecular ML, docking and dynamics, protein design and knowledge graphs.",
+   "why": "To give coding agents reusable domain skills for small-molecule and protein therapeutics."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "K-Dense-AI/drug-discovery-agent-skills",
+  "url": "https://github.com/K-Dense-AI/drug-discovery-agent-skills",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, D.C. “This is one computer.” The network is the connective tissue that turns those components from a server farm — a collection of servers — into a supercomputer, Shainer said. And NVIDIA has developed five networks to make it happen. Read All NVIDIA GTC Washington, D.C., News The networks each have a specific role but are designed together, Shainer continued. Scale-up links GPUs into a single unit using NVIDIA NVLink interconnect technology and currently connects 72 GPUs, with plans to grow to more than 1,000. Scale-out connects many of those units into a cluster of hundreds of thousands of GPUs using NVIDIA Spectrum-X Ethernet and InfiniBand networking. Scale-across, with NVIDIA Spectrum-XGS , links distant data centers so they can run a single workload. Context scale offers a new storage tier for inference data, built on NVIDIA BlueField DPUs . Scale-in replaces the traditional front-end network and secure traffic among agents, models and storage. NVIDIA may not be done adding networks. “We’ll figure out if the sixth is going to come somewhere in the future,” he said. In the meantime, NVIDIA is advancing network topology, Shainer said, with a multi-plane approach that improves scale while reducing the number of switches. The company also plans to demonstrate a new optical module at the Optical Fiber Communication conference in March. Optics are a big power draw as these networks grow, Shainer explained. Optical networks use nearly 10% of compute power today,…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-04",
+  "focus": "",
+  "id": "b947e54d053b6b59",
+  "kind": "news",
+  "kw_score": 3,
+  "matched": [
+   "GPU",
+   "supercomput",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-03",
+  "relevance": 1,
+  "score": -3,
+  "source": "NVIDIA Blog",
+  "summary": {
+   "by": "claude",
+   "how": "NVLink scale-up to 72 GPUs (planned over 1,000), Spectrum-X and InfiniBand scale-out, Spectrum-XGS across data centers, BlueField DPUs for context storage, and a new optical module planned for demonstration at OFC in March.",
+   "impact": "Low relevance. Datacenter networking news; only indirect context for power and cooling pressure in AI infrastructure.",
+   "what": "NVIDIA blog on Gilad Shainer's GTC Washington, D.C. session describing five networks (scale-up, scale-out, scale-across, context scale, scale-in) that make an AI factory behave as one computer.",
+   "why": "Networking connects servers into a supercomputer, and optics are a growing power draw (nearly 10% of compute power today per the excerpt)."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+  "venue": "NVIDIA Blog",
+  "watched": []
+ },
+ {
+  "abstract": "By Kartik Sahajpal and Prashant Dixit The paradigm shift from monolithic dies to disaggregated chiplets has enabled system architects to combine interoperable specialized functions on a single system-in-package (SiP). Since its inception in 2022, Universal Chiplet Interconnect Express (UCIe) has provided a standardized foundation for these chiplet connections, and UCIe 4.0 further broadens the chiplet horizon by introducing a rich set of building blocks for specialized components for high-performance computing and AI applications. A successful chiplet system needs a predictable way to initialize, manage, secure, and recover its components while moving application data efficiently. UCIe 4.0 brings advances across these areas, including secure management, a dedicated protocol for memory chiplets, power-optimal link profiles, chiplet-level resets, management events, fail indication, and link training stall behavior. This article summarizes enhancements introduced by UCIe 4.0, and explains how Siemens Avery UCIe VIP provides a comprehensive verification solution to help teams incorporate these new features faster and more efficiently. A closer look at UCIe 4.0 Fig. 1: Overview of features introduced in UCIe 4.0. Management transport protocol security UCIe 4.0 introduces a two-way data integrity and confidentiality framework for management transport protocol (MTP) packets. The specification defines protected management sessions between a Security Director and a Chiplet Trust Agent and between Management Entities, with procedures for establishing protected communication, updating session state, and ending a session. The MTP security protocol is designed independent of the manageability network topology and aims to minimize cryptographic requirements of the participating…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-04",
+  "focus": "",
+  "id": "ebc762d83ac2025f",
+  "kind": "news",
+  "kw_score": 8,
+  "matched": [
+   "chiplet",
+   "GPU",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-03",
+  "relevance": 1,
+  "score": 2,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Covers secure management transport, a memory-chiplet protocol, power-optimal link profiles, chiplet resets, management events and link training stall behavior.",
+   "impact": "Low relevance. It is about interconnect protocol and verification, not thermal. Only indirect context for chiplet and advanced-packaging thermal management trends relevant to industry roles.",
+   "what": "Article summarizing the UCIe 4.0 chiplet interconnect specification and how Siemens Avery UCIe VIP verifies it.",
+   "why": "Chiplet systems in a package need predictable initialization, management, security and recovery."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+  "url": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "UCIe.mem introduces a standardized, memory-technology-agnostic protocol for communication between compute and memory chiplets. Verifying its implementation requires support for diverse DUT interfaces, protocol-compliant transaction generation, and system-level validation across different memory configurations. Questa One Avery UCIe VIP provides a flexible verification framework that accommodates different levels of UCIe.mem integration, from early-stage DUT validation to complete system-level verification. Its protocol checkers, transaction trackers, configurable sequences, and scoreboard enable comprehensive protocol validation and facilitate efficient debug. Read the white paper here . The post Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-04",
+  "focus": "",
+  "id": "2532bfcf98e5abe5",
+  "kind": "news",
+  "kw_score": 8,
+  "matched": [
+   "chiplet",
+   "semiconductor"
+  ],
+  "mytools": [],
+  "published": "2026-12-03",
+  "relevance": 1,
+  "score": 2,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Protocol checkers, transaction trackers, configurable sequences and a scoreboard.",
+   "impact": "Low relevance. A verification-tool item with no thermal content.",
+   "what": "A white-paper pointer on verifying UCIe.mem, the protocol for compute-to-memory chiplet communication, with Questa One Avery UCIe VIP.",
+   "why": "Verifying UCIe.mem needs diverse DUT interface support, protocol-compliant transactions and system-level validation."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
+  "url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "dpdata v1.2.0 Highlights Expanded Quantum ESPRESSO support: added ibrav 4–14 and crystallographic A/B/C + cosine cell reconstruction across PW/CP readers, and added multi-frame pw.x AIMD trajectory support via qe/pw/md (and qe/pw/aimd aliases). Improved ABACUS, CP2K, and DFTB+ format readers: added support for CP2K 2025 STRESS| tensor blocks, ABACUS STRU repeated species labels, all ABACUS STRU coordinate types (including Cartesian_angstrom_center_* ) and output force tokens, left-handed ABACUS SCF force reflection, and periodic DFTB+ GenFormat cells and stress/virial parsing. Better System control and safety: added opt-out controls for registered post-processing functions (such as rot_lower_triangular=False ) across System , LabeledSystem , and BondOrderSystem , and made System.pick_atom_idx return independent arrays and metadata for slice selections. Offline workflow guides & validation: reorganized agent skills around user workflows and scientific data contracts with a deterministic labeled-system validator, bundled the skills into distributions, and exposed dpdata skills list / dpdata skills read . Stronger static typing & maintenance: incrementally expanded Pyright coverage into nested format/plugin/MD modules and resolved compatibility with updated ASE calculator signatures. What's Changed New features feat(abacus): support STRU files with repeated atom type labels by @pxlxingliang in #1059 feat(cp2k): parse STRESS| stress tensor block in cp2k/output by @ChiahsinChu in #1062 feat(system): control registered post-processing by @SchrodingersCattt in #1067 feat(qe): support ibrav 4-14 and derived cells in convert_celldm and PW/CP readers by @guhou-hvi in #1060 feat(cli): bundle offline workflow guides and expose dpdata skills by @njzjz-bot in #1070 feat(qe):…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-04",
+  "focus": "",
+  "id": "585f4dbb4fc4ef09",
+  "kind": "tool",
+  "kw_score": 9,
+  "matched": [
+   "workflow",
+   "scientific",
+   "agent"
+  ],
+  "mytools": [
+   "ASE / pymatgen"
+  ],
+  "published": "2026-12-04",
+  "relevance": 4,
+  "score": 12,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Expanded Quantum ESPRESSO support (ibrav 4–14, multi-frame pw.x AIMD), better ABACUS, CP2K and DFTB+ readers, opt-out for post-processing functions, a deterministic labeled-system validator, and offline agent-skill workflow guides exposed via a 'dpdata skills' command.",
+   "impact": "Directly useful for the DeePMD-kit pipelines (InGaAs Deep Potential, AlGaN MLIP, BAs active learning) when converting DFT data such as QE, CP2K or ABACUS outputs to training sets. The new labeled-system validator and agent skills also relate to automating first-principles workflows.",
+   "what": "Release v1.2.0 of dpdata, the format-conversion toolkit in the DeepModeling ecosystem.",
+   "why": "To broaden supported formats and improve safety and maintenance."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "dpdata v1.2.0",
+  "url": "https://github.com/deepmodeling/dpdata/releases/tag/v1.2.0",
+  "venue": "dpdata",
+  "watched": []
+ },
+ {
+  "abstract": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, materials science and physics. “The good news here is there’s tremendous potential to compress this timeline in both directions,” he said. Read All NVIDIA GTC Washington, D.C., News He announced NVIDIA Groq 3 LPX systems taking on quantum error correction ; autonomous calibration from Atom Computing; and Infleqtion’s plans to bring a quantum processor to the NVIDIA Accelerated Quantum Research Center. “AI is going to be instrumental to the design, development, realization of quantum computers at every level — from the algorithm to the architecture to the hardware itself — and in fact, that’s already happening,” Stanwyck said. Making Qubits Reliable Delivering useful quantum computing depends on quantum bits, or qubits — the building blocks of quantum processors. Their quantum properties offer computational possibilities beyond classical computing, but also make them vulnerable to noise. Stanwyck put today’s error rate at roughly one in every 1,000 operations, a broad approximation that underscores the challenge of running long calculations reliably. “What all these applications have in common is they depend on our ability to run long, complex computations reliably on a quantum processor, and it turns out that this is incredibly hard,” he said. Quantum error correction protects information by distributing it across many physical qubits to create a more reliable logical qubit. “This has the…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-04",
+  "focus": "",
+  "id": "6c5ddc01dfdfc185",
+  "kind": "news",
+  "kw_score": 9,
+  "matched": [
+   "simulation",
+   "materials",
+   "GPU",
+   "chemistry",
+   "physics",
+   "agent"
+  ],
+  "mytools": [
+   "CUDA"
+  ],
+  "published": "2026-12-03",
+  "relevance": 1,
+  "score": 3,
+  "source": "NVIDIA Blog",
+  "summary": {
+   "by": "claude",
+   "how": "Announcements include NVIDIA Groq 3 LPX systems for error correction, autonomous calibration from Atom Computing and an Infleqtion processor plan. Today's error rate is put at roughly one in 1,000 operations.",
+   "impact": "Low relevance. Quantum hardware news with no direct bearing on phonon thermal transport or my HPC/GPU solvers.",
+   "what": "NVIDIA blog on a GTC Washington, D.C. talk by Sam Stanwyck covering quantum error correction, autonomous calibration and bringing a quantum processor to NVIDIA's research center.",
+   "why": "To shorten the timeline to useful quantum computing for chemistry, materials science and physics."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+  "venue": "NVIDIA Blog",
+  "watched": []
+ },
+ {
+  "abstract": "Silvaco Group Inc of Santa Clara, CA, USA — which provides AI-enabled technology computer-aided design (TCAD), electronic design automation (EDA) software and semiconductor intellectual property (SIP) for process and device development — has launched PowerVeris, a purpose-built EDA solution for technology companies developing vertical silicon, silicon carbide (SiC) and gallium nitride (GaN) devices...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-04",
+  "focus": "",
+  "id": "688e941f3343e7b5",
+  "kind": "news",
+  "kw_score": 10,
+  "matched": [
+   "GaN",
+   "SiC",
+   "semiconductor"
+  ],
+  "mytools": [],
+  "published": "2026-12-03",
+  "relevance": 3,
+  "score": 10,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "Silvaco provides AI-enabled TCAD, EDA software and semiconductor IP. Further product details are not stated in the excerpt.",
+   "impact": "Relevant to industry context for the GaN/AlGaN HEMT multiscale thermal modeling project: it shows TCAD vendors moving into GaN and SiC power-device design. The excerpt does not mention thermal or self-heating features.",
+   "what": "Silvaco launched PowerVeris, an EDA solution for developing vertical silicon, SiC and GaN power devices.",
+   "why": "To reduce physical iterations and accelerate first-article success for power devices."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/silvaco-031226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
   "abstract": "Peridynamics with the Cabana library Topics: cabana, computational-materials-science, computational-mechanics, discrete-element-method, high-performance-computing, kokkos, peridynamics.",
   "authors": [
    "ORNL"
@@ -35,45 +328,6 @@
   "title": "ORNL/CabanaPD",
   "url": "https://github.com/ORNL/CabanaPD",
   "venue": "GitHub · C++",
-  "watched": []
- },
- {
-  "abstract": "Agent Skills for small-molecule and protein therapeutics: cheminformatics, molecular ML, docking and dynamics, protein design platforms, and target-discovery knowledge graphs. Topics: agent-plugins, agent-skills, ai-agents, bioinformatics, cheminformatics, claude-code, computational-chemistry, deep-learning, deepchem, drug-discovery, knowledge-graph, llm, machine-learning, molecular-docking, molecular-dynamics, protein-design, python, rdkit, skills, structural-biology.",
-  "authors": [
-   "K-Dense-AI"
-  ],
-  "cat": "industry",
-  "created": "2026-08-16",
-  "doi": "",
-  "first_seen": "2026-12-03",
-  "focus": "",
-  "id": "3885eeb50fdbb41e",
-  "kind": "repo",
-  "kw_score": 2,
-  "matched": [
-   "chemistry",
-   "agent"
-  ],
-  "mytools": [],
-  "published": "2026-11-30",
-  "relevance": 2,
-  "score": -1,
-  "source": "GitHub search",
-  "star_delta": 7,
-  "stars": 67,
-  "summary": {
-   "by": "claude",
-   "how": "A Python skills collection; format and details beyond the topic list are not stated.",
-   "impact": "Low relevance to the projects themselves, but the skill-packaging pattern could be copied for agents running lattice-dynamics and thermal-MD workflows (phonopy, LAMMPS).",
-   "what": "GitHub repo of Agent Skills for therapeutics: cheminformatics, molecular ML, docking and dynamics, protein design and target-discovery knowledge graphs.",
-   "why": "To give coding agents (the topics list claude-code) reusable domain skills for drug discovery."
-  },
-  "themes": [
-   "industry"
-  ],
-  "title": "K-Dense-AI/drug-discovery-agent-skills",
-  "url": "https://github.com/K-Dense-AI/drug-discovery-agent-skills",
-  "venue": "GitHub · Python",
   "watched": []
  },
  {
@@ -147,6 +401,45 @@
   "title": "Data Center Cooling Diagnostics Using Aerial Thermal Imaging: A Practical Guide for Thermal Engineers",
   "url": "https://www.electronics-cooling.com/2026/12/data-center-cooling-diagnostics-using-aerial-thermal-imaging-a-practical-guide-for-thermal-engineers/",
   "venue": "Electronics Cooling",
+  "watched": []
+ },
+ {
+  "abstract": "Agent Skills for small-molecule and protein therapeutics: cheminformatics, molecular ML, docking and dynamics, protein design platforms, and target-discovery knowledge graphs. Topics: agent-plugins, agent-skills, ai-agents, bioinformatics, cheminformatics, claude-code, computational-chemistry, deep-learning, deepchem, drug-discovery, knowledge-graph, llm, machine-learning, molecular-docking, molecular-dynamics, protein-design, python, rdkit, skills, structural-biology.",
+  "authors": [
+   "K-Dense-AI"
+  ],
+  "cat": "industry",
+  "created": "2026-08-16",
+  "doi": "",
+  "first_seen": "2026-12-03",
+  "focus": "",
+  "id": "3885eeb50fdbb41e",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "chemistry",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-11-30",
+  "relevance": 2,
+  "score": -1,
+  "source": "GitHub search",
+  "star_delta": 7,
+  "stars": 67,
+  "summary": {
+   "by": "claude",
+   "how": "A Python skills collection; format and details beyond the topic list are not stated.",
+   "impact": "Low relevance to the projects themselves, but the skill-packaging pattern could be copied for agents running lattice-dynamics and thermal-MD workflows (phonopy, LAMMPS).",
+   "what": "GitHub repo of Agent Skills for therapeutics: cheminformatics, molecular ML, docking and dynamics, protein design and target-discovery knowledge graphs.",
+   "why": "To give coding agents (the topics list claude-code) reusable domain skills for drug discovery."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "K-Dense-AI/drug-discovery-agent-skills",
+  "url": "https://github.com/K-Dense-AI/drug-discovery-agent-skills",
+  "venue": "GitHub · Python",
   "watched": []
  },
  {
