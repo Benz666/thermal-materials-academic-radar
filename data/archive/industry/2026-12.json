@@ -1,5 +1,180 @@
 [
  {
+  "abstract": "Let AI agents build membrane-protein/ligand systems on CHARMM-GUI from the command line. Unofficial client; not affiliated with or endorsed by CHARMM-GUI. Topics: agent-skills, cgenff, charmm-gui, gromacs, membrane-protein, molecular-dynamics.",
+  "authors": [
+   "X0bang"
+  ],
+  "cat": "industry",
+  "created": "2026-10-02",
+  "doi": "",
+  "first_seen": "2026-12-05",
+  "focus": "",
+  "id": "255c99cfba51d7b5",
+  "kind": "repo",
+  "kw_score": 1,
+  "matched": [
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-05",
+  "relevance": 2,
+  "score": -2,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 53,
+  "summary": {
+   "by": "claude",
+   "how": "Python CLI with topics including agent-skills, cgenff, charmm-gui and gromacs. Not stated in the abstract beyond that.",
+   "impact": "Low relevance: biomolecular MD setup, not materials. Only the agent-skills pattern for simulation workflows is of mild interest for the automated lattice-dynamics workflow idea.",
+   "what": "X0bang/molsysforge, an unofficial command-line client that lets AI agents build membrane-protein/ligand systems on CHARMM-GUI.",
+   "why": "Automates molecular-system setup for MD through agent skills."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "X0bang/molsysforge",
+  "url": "https://github.com/X0bang/molsysforge",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "What's Changed Fix atom self-image detection bug in Torch-based graph construction by Pascal Salzbrenner (@PascalSalzbrenner) in #164 Fix AOTI specialisation bug by Pascal Salzbrenner (@PascalSalzbrenner) in #168 Fix GraphConverter three-body index batching by Lingyu Kong (@Lingyu-Kong) in #166 Pin GitHub Actions to full-length commit SHAs by Dan Fiedler (@danfiedler-msft) in #172 fix: Enforce contiguous storage when compiling for AOTI by Pascal Salzbrenner (@PascalSalzbrenner) in #176 Pin GitHub Actions to full-length commit SHAs by Dan Fiedler (@danfiedler-msft) in #175 build(deps): bump the github-actions group across 1 directory with 9 updates by Dependabot (@dependabot) [bot] in #173 fix(CI): Add flag to use v6.8.0's prune-cache default for setup-uv step by Daniel Augusto (@spectraldani) in #179 build(deps): bump the github-actions group with 6 updates by Dependabot (@dependabot) [bot] in #181 fix(deps): make scientific packages optional by Ziming Wang (@ZenAlexa) in #189 chore(deps): remove unused runtime dependencies by Neelay Shah (@NeelayS) in #190 fix(ci): update cibuildwheel to manylinux_2_28 and macos-15 for releases by Neelay Shah (@NeelayS) in #191 New Contributors Lingyu Kong (@Lingyu-Kong) made their first contribution in #166 Dan Fiedler (@danfiedler-msft) made their first contribution in #172 Daniel Augusto (@spectraldani) made their first contribution in #179 Ziming Wang (@ZenAlexa) made their first contribution in #189 Neelay Shah (@NeelayS) made their first contribution in #190 Full Changelog : v1.2.5...v1.3.0",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-05",
+  "focus": "",
+  "id": "a77fc416984fbf93",
+  "kind": "tool",
+  "kw_score": 4,
+  "matched": [
+   "scientific"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 3,
+  "score": 4,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Changelog of pull requests (#164 to #191) from v1.2.5 to v1.3.0.",
+   "impact": "Mostly bug fixes. Worth noting if MatterSim is used as a foundation-model baseline next to MACE for the InGaAs, GaN or BAs work, particularly the three-body batching fix. Otherwise low relevance.",
+   "what": "MatterSim v1.3.0 release: fixes to Torch graph construction (atom self-image detection), AOTI specialisation and contiguous storage, GraphConverter three-body index batching, CI updates, and optional scientific dependencies.",
+   "why": "Maintenance and bug fixes for Microsoft's MatterSim MLIP."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "MatterSim (Microsoft) v1.3.0",
+  "url": "https://github.com/microsoft/mattersim/releases/tag/v1.3.0",
+  "venue": "MatterSim (Microsoft)",
+  "watched": []
+ },
+ {
+  "abstract": "As microchip manufacturers continue packing more computing power in a given area by miniaturizing chip components, they are heading toward a major engineering obstacle. Interconnects, the tiny copper wires that link transistors with the other parts of a chip, start to exhibit speed-throttling levels of electrical resistance when their diameters are shrunk to about 10 nanometers or less. But researchers are increasingly optimistic that a strange class of materials known as topological conductors—which can conduct electrons efficiently along their surfaces—may offer a way out of this bind. Such conductors reverse the normal interconnect scaling trend: When they are made smaller, they become more conductive, not less. Now, research shows these wires can be fabricated using techniques compatible with semiconductor processing while maintaining their record-breaking electrical properties. Researchers led by Stanford University electrical engineer Eric Pop deposited thin films of niobium phosphide (NbP) onto wafers, then etched them into nanowires. NbP nanowires about 9 nm in width have a resistivity of only about 18 microohms per centimeter, which is lower than that of all known three-dimensional materials at this scale. And, as the team hoped, the resistivity of these nanowires decreased as they were made smaller, down to about 6 nm in width. This research is described in the 26 November issue of the journal Nature . The NbP research is the latest in a spate of academic and industry publications showing the promise of topological semimetals. These discoveries come just as the interconnects in today’s chips are approaching the 10-nm threshold at which traditional wire designs lose their effectiveness. “This is a very important time because the interconnect challenge is…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-05",
+  "focus": "",
+  "id": "30a3c09f117d97b2",
+  "kind": "news",
+  "kw_score": 5,
+  "matched": [
+   "transistor",
+   "semiconductor",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 2,
+  "score": 2,
+  "source": "IEEE Spectrum – Semiconductors",
+  "summary": {
+   "by": "claude",
+   "how": "Thin-film NbP deposition on wafers followed by etching, with semiconductor-compatible processing.",
+   "impact": "Industry trend news for electronics: interconnect scaling affects Joule heating and chip thermal management. Not a direct match to the reader's projects.",
+   "what": "IEEE Spectrum reports on Stanford (Eric Pop) NbP topological-semimetal nanowires, etched from deposited films. 9 nm wires reach about 18 μΩ·cm resistivity, and resistivity falls as the wires shrink down to about 6 nm (Nature, 26 Nov).",
+   "why": "Copper interconnect resistance rises sharply below about 10 nm."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "The Future of Transistor Wires Is the Topological Conductor",
+  "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+  "venue": "IEEE Spectrum – Semiconductors",
+  "watched": []
+ },
+ {
+  "abstract": "Tokyo-based Mitsubishi Electric Corp has started shipping samples of two new high-frequency devices for use in airborne, maritime, ground-based and weather observation radar systems: the S-band 200W internally matched field-effect transistor (IMFET) gallium nitride (GaN) amplifier and the L/S-band 20W discrete GaN amplifier...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-05",
+  "focus": "",
+  "id": "d73b58564dc096c6",
+  "kind": "news",
+  "kw_score": 6,
+  "matched": [
+   "GaN",
+   "transistor"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 2,
+  "score": 3,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "Product announcement. Not stated in the abstract beyond the device classes.",
+   "impact": "Industry context for the GaN/AlGaN HEMT self-heating project: high-power GaN RF devices make thermal modeling relevant. Low direct relevance.",
+   "what": "Mitsubishi Electric started shipping samples of an S-band 200 W IMFET GaN amplifier and an L/S-band 20 W discrete GaN amplifier for radar systems.",
+   "why": "Higher-power GaN amplifiers for airborne, maritime, ground and weather radar."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/mitsubishi-electric-041226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, D.C. “This is one computer.” The network is the connective tissue that turns those components from a server farm — a collection of servers — into a supercomputer, Shainer said. And NVIDIA has developed five networks to make it happen. Read All NVIDIA GTC Washington, D.C., News The networks each have a specific role but are designed together, Shainer continued. Scale-up links GPUs into a single unit using NVIDIA NVLink interconnect technology and currently connects 72 GPUs, with plans to grow to more than 1,000. Scale-out connects many of those units into a cluster of hundreds of thousands of GPUs using NVIDIA Spectrum-X Ethernet and InfiniBand networking. Scale-across, with NVIDIA Spectrum-XGS , links distant data centers so they can run a single workload. Context scale offers a new storage tier for inference data, built on NVIDIA BlueField DPUs . Scale-in replaces the traditional front-end network and secure traffic among agents, models and storage. NVIDIA may not be done adding networks. “We’ll figure out if the sixth is going to come somewhere in the future,” he said. In the meantime, NVIDIA is advancing network topology, Shainer said, with a multi-plane approach that improves scale while reducing the number of switches. The company also plans to demonstrate a new optical module at the Optical Fiber Communication conference in March. Optics are a big power draw as these networks grow, Shainer explained. Optical networks use nearly 10% of compute power today,…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-04",
+  "focus": "",
+  "id": "b947e54d053b6b59",
+  "kind": "news",
+  "kw_score": 3,
+  "matched": [
+   "GPU",
+   "supercomput",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-03",
+  "relevance": 1,
+  "score": -3,
+  "source": "NVIDIA Blog",
+  "summary": {
+   "by": "claude",
+   "how": "NVLink scale-up to 72 GPUs (planned over 1,000), Spectrum-X and InfiniBand scale-out, Spectrum-XGS across data centers, BlueField DPUs for context storage, and a new optical module planned for demonstration at OFC in March.",
+   "impact": "Low relevance. Datacenter networking news; only indirect context for power and cooling pressure in AI infrastructure.",
+   "what": "NVIDIA blog on Gilad Shainer's GTC Washington, D.C. session describing five networks (scale-up, scale-out, scale-across, context scale, scale-in) that make an AI factory behave as one computer.",
+   "why": "Networking connects servers into a supercomputer, and optics are a growing power draw (nearly 10% of compute power today per the excerpt)."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+  "venue": "NVIDIA Blog",
+  "watched": []
+ },
+ {
   "abstract": "Ester Studio：Windows 本地计算化学工作台——2D/3D与晶体建模、指尖物理操控、按需102元素神经网络势、.cub格点绘图与AI/MCP自动化（非商业免费、源码公开） Topics: chemistry, computational-chemistry, gaussian, machine-learning-potentials, mcp, molecular-modeling, multiwfn, orca, quantum-chemistry, xtb.",
   "authors": [
    "Ahey1"
@@ -77,41 +252,6 @@
   "watched": []
  },
  {
-  "abstract": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, D.C. “This is one computer.” The network is the connective tissue that turns those components from a server farm — a collection of servers — into a supercomputer, Shainer said. And NVIDIA has developed five networks to make it happen. Read All NVIDIA GTC Washington, D.C., News The networks each have a specific role but are designed together, Shainer continued. Scale-up links GPUs into a single unit using NVIDIA NVLink interconnect technology and currently connects 72 GPUs, with plans to grow to more than 1,000. Scale-out connects many of those units into a cluster of hundreds of thousands of GPUs using NVIDIA Spectrum-X Ethernet and InfiniBand networking. Scale-across, with NVIDIA Spectrum-XGS , links distant data centers so they can run a single workload. Context scale offers a new storage tier for inference data, built on NVIDIA BlueField DPUs . Scale-in replaces the traditional front-end network and secure traffic among agents, models and storage. NVIDIA may not be done adding networks. “We’ll figure out if the sixth is going to come somewhere in the future,” he said. In the meantime, NVIDIA is advancing network topology, Shainer said, with a multi-plane approach that improves scale while reducing the number of switches. The company also plans to demonstrate a new optical module at the Optical Fiber Communication conference in March. Optics are a big power draw as these networks grow, Shainer explained. Optical networks use nearly 10% of compute power today,…",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-04",
-  "focus": "",
-  "id": "b947e54d053b6b59",
-  "kind": "news",
-  "kw_score": 3,
-  "matched": [
-   "GPU",
-   "supercomput",
-   "agent"
-  ],
-  "mytools": [],
-  "published": "2026-12-03",
-  "relevance": 1,
-  "score": -3,
-  "source": "NVIDIA Blog",
-  "summary": {
-   "by": "claude",
-   "how": "NVLink scale-up to 72 GPUs (planned over 1,000), Spectrum-X and InfiniBand scale-out, Spectrum-XGS across data centers, BlueField DPUs for context storage, and a new optical module planned for demonstration at OFC in March.",
-   "impact": "Low relevance. Datacenter networking news; only indirect context for power and cooling pressure in AI infrastructure.",
-   "what": "NVIDIA blog on Gilad Shainer's GTC Washington, D.C. session describing five networks (scale-up, scale-out, scale-across, context scale, scale-in) that make an AI factory behave as one computer.",
-   "why": "Networking connects servers into a supercomputer, and optics are a growing power draw (nearly 10% of compute power today per the excerpt)."
-  },
-  "themes": [
-   "industry"
-  ],
-  "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-  "venue": "NVIDIA Blog",
-  "watched": []
- },
- {
   "abstract": "By Kartik Sahajpal and Prashant Dixit The paradigm shift from monolithic dies to disaggregated chiplets has enabled system architects to combine interoperable specialized functions on a single system-in-package (SiP). Since its inception in 2022, Universal Chiplet Interconnect Express (UCIe) has provided a standardized foundation for these chiplet connections, and UCIe 4.0 further broadens the chiplet horizon by introducing a rich set of building blocks for specialized components for high-performance computing and AI applications. A successful chiplet system needs a predictable way to initialize, manage, secure, and recover its components while moving application data efficiently. UCIe 4.0 brings advances across these areas, including secure management, a dedicated protocol for memory chiplets, power-optimal link profiles, chiplet-level resets, management events, fail indication, and link training stall behavior. This article summarizes enhancements introduced by UCIe 4.0, and explains how Siemens Avery UCIe VIP provides a comprehensive verification solution to help teams incorporate these new features faster and more efficiently. A closer look at UCIe 4.0 Fig. 1: Overview of features introduced in UCIe 4.0. Management transport protocol security UCIe 4.0 introduces a two-way data integrity and confidentiality framework for management transport protocol (MTP) packets. The specification defines protected management sessions between a Security Director and a Chiplet Trust Agent and between Management Entities, with procedures for establishing protected communication, updating session state, and ending a session. The MTP security protocol is designed independent of the manageability network topology and aims to minimize cryptographic requirements of the participating…",
   "authors": [],
   "cat": "industry",
@@ -178,43 +318,6 @@
   "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
   "url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
   "venue": "Semiconductor Engineering",
-  "watched": []
- },
- {
-  "abstract": "dpdata v1.2.0 Highlights Expanded Quantum ESPRESSO support: added ibrav 4–14 and crystallographic A/B/C + cosine cell reconstruction across PW/CP readers, and added multi-frame pw.x AIMD trajectory support via qe/pw/md (and qe/pw/aimd aliases). Improved ABACUS, CP2K, and DFTB+ format readers: added support for CP2K 2025 STRESS| tensor blocks, ABACUS STRU repeated species labels, all ABACUS STRU coordinate types (including Cartesian_angstrom_center_* ) and output force tokens, left-handed ABACUS SCF force reflection, and periodic DFTB+ GenFormat cells and stress/virial parsing. Better System control and safety: added opt-out controls for registered post-processing functions (such as rot_lower_triangular=False ) across System , LabeledSystem , and BondOrderSystem , and made System.pick_atom_idx return independent arrays and metadata for slice selections. Offline workflow guides & validation: reorganized agent skills around user workflows and scientific data contracts with a deterministic labeled-system validator, bundled the skills into distributions, and exposed dpdata skills list / dpdata skills read . Stronger static typing & maintenance: incrementally expanded Pyright coverage into nested format/plugin/MD modules and resolved compatibility with updated ASE calculator signatures. What's Changed New features feat(abacus): support STRU files with repeated atom type labels by @pxlxingliang in #1059 feat(cp2k): parse STRESS| stress tensor block in cp2k/output by @ChiahsinChu in #1062 feat(system): control registered post-processing by @SchrodingersCattt in #1067 feat(qe): support ibrav 4-14 and derived cells in convert_celldm and PW/CP readers by @guhou-hvi in #1060 feat(cli): bundle offline workflow guides and expose dpdata skills by @njzjz-bot in #1070 feat(qe):…",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-04",
-  "focus": "",
-  "id": "585f4dbb4fc4ef09",
-  "kind": "tool",
-  "kw_score": 9,
-  "matched": [
-   "workflow",
-   "scientific",
-   "agent"
-  ],
-  "mytools": [
-   "ASE / pymatgen"
-  ],
-  "published": "2026-12-04",
-  "relevance": 4,
-  "score": 12,
-  "source": "GitHub releases",
-  "summary": {
-   "by": "claude",
-   "how": "Expanded Quantum ESPRESSO support (ibrav 4–14, multi-frame pw.x AIMD), better ABACUS, CP2K and DFTB+ readers, opt-out for post-processing functions, a deterministic labeled-system validator, and offline agent-skill workflow guides exposed via a 'dpdata skills' command.",
-   "impact": "Directly useful for the DeePMD-kit pipelines (InGaAs Deep Potential, AlGaN MLIP, BAs active learning) when converting DFT data such as QE, CP2K or ABACUS outputs to training sets. The new labeled-system validator and agent skills also relate to automating first-principles workflows.",
-   "what": "Release v1.2.0 of dpdata, the format-conversion toolkit in the DeepModeling ecosystem.",
-   "why": "To broaden supported formats and improve safety and maintenance."
-  },
-  "themes": [
-   "industry"
-  ],
-  "title": "dpdata v1.2.0",
-  "url": "https://github.com/deepmodeling/dpdata/releases/tag/v1.2.0",
-  "venue": "dpdata",
   "watched": []
  },
  {
@@ -290,6 +393,43 @@
   "title": "Silvaco launches PowerVeris to reduce physical iterations and accelerate first-article success for power devices",
   "url": "https://www.semiconductor-today.com/news_items/2026/dec/silvaco-031226.shtml",
   "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "dpdata v1.2.0 Highlights Expanded Quantum ESPRESSO support: added ibrav 4–14 and crystallographic A/B/C + cosine cell reconstruction across PW/CP readers, and added multi-frame pw.x AIMD trajectory support via qe/pw/md (and qe/pw/aimd aliases). Improved ABACUS, CP2K, and DFTB+ format readers: added support for CP2K 2025 STRESS| tensor blocks, ABACUS STRU repeated species labels, all ABACUS STRU coordinate types (including Cartesian_angstrom_center_* ) and output force tokens, left-handed ABACUS SCF force reflection, and periodic DFTB+ GenFormat cells and stress/virial parsing. Better System control and safety: added opt-out controls for registered post-processing functions (such as rot_lower_triangular=False ) across System , LabeledSystem , and BondOrderSystem , and made System.pick_atom_idx return independent arrays and metadata for slice selections. Offline workflow guides & validation: reorganized agent skills around user workflows and scientific data contracts with a deterministic labeled-system validator, bundled the skills into distributions, and exposed dpdata skills list / dpdata skills read . Stronger static typing & maintenance: incrementally expanded Pyright coverage into nested format/plugin/MD modules and resolved compatibility with updated ASE calculator signatures. What's Changed New features feat(abacus): support STRU files with repeated atom type labels by @pxlxingliang in #1059 feat(cp2k): parse STRESS| stress tensor block in cp2k/output by @ChiahsinChu in #1062 feat(system): control registered post-processing by @SchrodingersCattt in #1067 feat(qe): support ibrav 4-14 and derived cells in convert_celldm and PW/CP readers by @guhou-hvi in #1060 feat(cli): bundle offline workflow guides and expose dpdata skills by @njzjz-bot in #1070 feat(qe):…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-04",
+  "focus": "",
+  "id": "585f4dbb4fc4ef09",
+  "kind": "tool",
+  "kw_score": 9,
+  "matched": [
+   "workflow",
+   "scientific",
+   "agent"
+  ],
+  "mytools": [
+   "ASE / pymatgen"
+  ],
+  "published": "2026-12-04",
+  "relevance": 4,
+  "score": 12,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Expanded Quantum ESPRESSO support (ibrav 4–14, multi-frame pw.x AIMD), better ABACUS, CP2K and DFTB+ readers, opt-out for post-processing functions, a deterministic labeled-system validator, and offline agent-skill workflow guides exposed via a 'dpdata skills' command.",
+   "impact": "Directly useful for the DeePMD-kit pipelines (InGaAs Deep Potential, AlGaN MLIP, BAs active learning) when converting DFT data such as QE, CP2K or ABACUS outputs to training sets. The new labeled-system validator and agent skills also relate to automating first-principles workflows.",
+   "what": "Release v1.2.0 of dpdata, the format-conversion toolkit in the DeepModeling ecosystem.",
+   "why": "To broaden supported formats and improve safety and maintenance."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "dpdata v1.2.0",
+  "url": "https://github.com/deepmodeling/dpdata/releases/tag/v1.2.0",
+  "venue": "dpdata",
   "watched": []
  },
  {
