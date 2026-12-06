@@ -1,41 +1,369 @@
 [
  {
-  "abstract": "We use atomic resolution scanning transmission electron microscopy to examine InGaAlAs (O-band) integrated electro-absorption modulated distributed feedback laser diodes that have suffered rapid degradation during an accelerated life test. The degradation is caused by the growth of dislocations, introduced by thermal stress, that grow along the active area by recombination-enhanced climb. We find that climb occurs by the emission of vacancies from the dislocation core, which form nanometer-scale voids preferentially in indium-rich material. Parts of the network later shrink by subsequent vacancy absorption, producing disconnected loops. Indium-rich trails marking the passage of a dislocation suggest the presence of a Cotterell atmosphere around the defect, which produces intermixing by the movement of vacancies.",
+  "abstract": "The increasing heat output of compact electronic devices has intensified the need for polymeric materials capable of combining efficient heat dissipation with reliable electrical insulation. Here, epoxy composites filled with Al@Al2O3 core–shell microcapsules were prepared, and their thermal, electrical, dielectric, and mechanical properties were tested over a range of filler contents. A continuous increase in filler fraction markedly improved the ability of the epoxy matrix to conduct heat. When the Al@Al2O3 content reached 58.2 vol %, the thermal conductivity increased to 5.23 W·m–1·K–1, nearly 25 times the value of unfilled epoxy, whereas the thermal resistance was 3.82 × 10–4 m2·K·W–1. At the same loading level, the material preserved a volume resistivity of 4.21 × 1012 Ω·cm and a flexural strength of 33.5 MPa. SEM observations indicated that frequent contact among neighboring microcapsules reduced discontinuities in heat-flow paths, while the ceramic coating around the Al cores hindered charge transfer between adjacent particles. To interpret these experimental observations, finite element calculations were performed using models derived from actual particle arrangements, coating geometries, and pore features. The analysis showed that particle contact, shell integrity, and void distribution jointly determine the heat-flow efficiency and electrical response of the composites. These results highlight the potential of Al@Al2O3-filled epoxy as a heat-dissipating and electrically insulating interface material for high-density electronic systems.",
   "authors": [
-   "S. A. Hindmarsh",
-   "R. Beanland"
+   "Qingzhu Jiang",
+   "Meijie Zhang",
+   "Huazhi Gu",
+   "Huang Ao",
+   "Shuang Yang",
+   "Changhui Zhang",
+   "Yanfeng Tian"
   ],
   "cat": "papers",
-  "doi": "10.1063/5.0350877",
-  "first_seen": "2026-12-05",
-  "focus": "",
-  "id": "5d7d6f374959724b",
+  "doi": "10.1021/acsomega.6c05963",
+  "first_seen": "2026-12-06",
+  "focus": "computational",
+  "id": "3b90534d7bee5a0c",
   "kind": "paper",
-  "kw_score": 5,
+  "kw_score": 6,
   "matched": [
-   "dislocation",
+   "interface",
+   "filler",
+   "polymer",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 2,
+  "score": 3,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Composite preparation and measurement of thermal, electrical, dielectric and mechanical properties, plus finite element models built from actual particle arrangements.",
+   "impact": "Low relevance to the atomistic projects. It is a thermal interface material example showing continuum FE modeling of filler contacts, which is of some interest for electronics-cooling industry trends.",
+   "what": "Epoxy composites filled with Al@Al2O3 core-shell microcapsules reach a thermal conductivity of 5.23 W/m/K (about 25x unfilled epoxy) at 58.2 vol%, with a volume resistivity of 4.21e12 ohm cm.",
+   "why": "Compact electronics need polymers that dissipate heat and stay electrically insulating."
+  },
+  "themes": [
+   "interface"
+  ],
+  "title": "Synergistic Enhancement of Thermal Conductivity and Electrical Insulation in Epoxy Composites via Core–Shell Al@Al2O3 Microcapsules",
+  "url": "https://doi.org/10.1021/acsomega.6c05963",
+  "venue": "ACS Omega",
+  "watched": []
+ },
+ {
+  "abstract": "Soft sensors provide online estimates of quality and performance variables that cannot be measured reliably or continuously in industrial chemical processes. However, conventional data-driven models rely mainly on instrumented variables and may overlook known physical relationships among process variables. This study proposes a process-informed variable construction framework for soft-sensor development. Physically meaningful auxiliary variables are constructed from material balance, equilibrium, summation, and heat balance (MESH) equations and unit-operation relationships, including inter-unit flow ratios, pressure-drop characteristics, and temperature differences. These variables are integrated with the original measurements, and the Maximal Information Coefficient is used to screen candidate features. We discuss the physical rationale and assumptions behind representative features retained for modeling, including indicators of column throughput and bed temperature differences in the DOW process and indicators of reactor flow and furnace heating load in a continuous catalytic reforming unit. On the DOW benchmark, the screened knowledge variables improve the coefficient of determination (R2) for partial least squares (PLS) from 0.744 to 0.796 and for long short-term memory (LSTM) from 0.816 to 0.892. In the continuous catalytic reforming (CCR) case, adding process-informed variables improves the LSTM R2 from 0.900 to 0.935. The constructed features provide interpretable representations of process conditions, and their predictive benefit varies with the model and input set.",
+  "authors": [
+   "Chengyu Han",
+   "Jingde Wang",
+   "Cheng Ji",
+   "Zheyu Jiang",
+   "Wei Hua Sun"
+  ],
+  "cat": "papers",
+  "doi": "10.3390/pr14233920",
+  "first_seen": "2026-12-06",
+  "focus": "mixed",
+  "id": "300774643b45e254",
+  "kind": "paper",
+  "kw_score": 6,
+  "matched": [
+   "interpretab",
+   "benchmark",
+   "first-principles"
+  ],
+  "mytools": [],
+  "published": "2026-12-03",
+  "relevance": 1,
+  "score": 0,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Feature construction from balance equations, MIC screening, and PLS and LSTM models on the DOW benchmark and a catalytic reforming unit.",
+   "impact": "Low relevance. It concerns chemical process control, not materials or phonon transport. The only link is the general idea of physics-informed features.",
+   "what": "A framework builds physically meaningful variables from MESH equations and unit-operation relationships for chemical-process soft sensors, screened with the Maximal Information Coefficient. The R2 of PLS rises from 0.744 to 0.796 and of LSTM from 0.816 to 0.892 on the DOW benchmark.",
+   "why": "Data-driven soft sensors ignore known physical relationships among process variables."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "A Systematic Framework for Introducing First-Principles Knowledge into Data-Driven Modeling for Soft Sensor Development",
+  "url": "https://doi.org/10.3390/pr14233920",
+  "venue": "Processes",
+  "watched": []
+ },
+ {
+  "abstract": "Grain boundaries simultaneously scatter phonons and modulate carrier transport, providing a powerful tool to tailor thermoelectric performance. However, controlling grain boundaries remains challenging, especially in conventional synthesis and sintering processes. Here, we used a thiol-amine solution process to synthesize PbSe nanoparticles and altered the Pb/Se precursor ratio and injection sequence to tune the actual nanoparticle composition from Se-rich to Pb-rich. This compositional variation sets both the majority carrier type and the grain size reached during sintering, with DFT calculations of Pb- and Se-vacancy formation energies indicating that both trends trace to the same native Pb and Se vacancies. A comparison of the measured grain sizes with the phonon mean free path dependence of the lattice thermal conductivity indicates that the grain size, rather than the vacancy concentration, governs the thermal conductivity differences across the composition series. Building on the best-performing composition, Pb1.1Se, surface functionalization with an Sb2Se3 thiolate complex further improves the electrical and thermal transport, raising the maximum ZT to 1.3 at 873 K.",
+  "authors": [
+   "Lei Wang",
+   "Christine Fiedler",
+   "Xumeng Jia",
+   "Shulin Bai",
+   "Yu Liu",
+   "Cheng Chang",
+   "María Ibáñez"
+  ],
+  "cat": "papers",
+  "doi": "10.1039/d6nr04175b",
+  "first_seen": "2026-12-06",
+  "focus": "mixed",
+  "id": "ed70d2ab4ee6fa04",
+  "kind": "paper",
+  "kw_score": 8,
+  "matched": [
+   "thermoelectric",
+   "phonon",
    "vacanc",
-   "STEM",
+   "DFT",
    "thermal"
   ],
   "mytools": [],
   "published": "2026-12-04",
   "relevance": 2,
-  "score": 2,
-  "source": "Crossref",
+  "score": 5,
+  "source": "OpenAlex",
   "summary": {
    "by": "claude",
-   "how": "Electron microscopy of failed devices. Thermal stress introduces the dislocations, and In-rich trails suggest a Cottrell atmosphere.",
-   "impact": "Low relevance. It is experimental, but gives a defect picture for III-V devices that relates loosely to the InGaAs and dislocation work.",
-   "what": "Atomic-resolution STEM of degraded InGaAlAs O-band laser diodes after accelerated life tests. Degradation is attributed to dislocations grown by recombination-enhanced climb through vacancy emission, forming voids in In-rich material.",
-   "why": "Rapid device degradation in diode lasers needs a mechanistic explanation."
+   "how": "Thiol-amine nanoparticle synthesis, sintering, DFT vacancy formation energies, and comparison of measured grain sizes with the MFP-dependent lattice thermal conductivity.",
+   "impact": "Low relevance. It is mostly experimental, though the MFP-spectrum argument for grain-size-limited conductivity echoes the MFP binning in JAX-BTE.",
+   "what": "Solution-synthesized PbSe nanoparticles with tuned Pb/Se ratio set carrier type and sintered grain size. Grain size, rather than vacancy concentration, governs the thermal conductivity differences, and surface functionalization gives a maximum ZT of 1.3 at 873 K.",
+   "why": "Grain boundaries scatter phonons and modulate carriers, but they are hard to control in conventional synthesis."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Composition-controlled grain growth and thermoelectric performance in solution-processed polycrystalline PbSe",
+  "url": "https://doi.org/10.1039/d6nr04175b",
+  "venue": "Nanoscale",
+  "watched": []
+ },
+ {
+  "abstract": "Achieving efficient cross-plane heat dissipation remains a critical challenge in van der Waals (vdW) layered materials and vertically integrated device architectures, where weak interlayer coupling and stacking registry make phonon transport highly sensitive to topological defects. Recent experiment work has shown that isolated screw dislocations in vdW layered crystals suppress cross-plane thermal transport by inducing interlayer sliding and structural transformations (Nat. Mater. 2025, 24, 728–734). Using machine-learning-potential-driven non-equilibrium molecular dynamics, we find that paired screw dislocations with complementary chiralities reverse this detrimental effect in multilayer graphene, enhancing the cross-plane thermal conductivity by more than one order of magnitude relative to the pristine structure. This enhancement originates from a chirality-mediated mechanism in which complementary screw dislocations compensate detrimental interlayer shear and form covalent bridges between adjacent basal planes, transforming screw dislocations from phonon-scattering defects into efficient cross-plane heat-transport channels. The resulting screw-dislocated graphite further exhibits anomalous strain-enhanced thermal transport under both tension and compression. Under 80% tensile strain along the dislocation axis, its thermal conductivity increases by more than 100%, owing to a strain-induced increase in the dislocation-interface tilt angle that extends the effective vertical heat-transfer pathway. Combined with an analytical model that captures the dependence of thermal conductivity on defect topology and applied strain, these findings establish screw-dislocation engineering as a viable strategy for enhancing cross-plane thermal transport in vdW layered materials…",
+  "authors": [
+   "Huitao Yu",
+   "Zhiqiang Zhao",
+   "Zhuhua Zhang",
+   "Yong‐Wei Zhang",
+   "Jin-Wu Jiang"
+  ],
+  "cat": "papers",
+  "doi": "10.1103/8qwx-tv5r",
+  "first_seen": "2026-12-06",
+  "focus": "",
+  "id": "bfa2a7b874cb2acb",
+  "kind": "paper",
+  "kw_score": 10,
+  "matched": [
+   "phonon",
+   "robustness",
+   "dislocation",
+   "interface",
+   "interlayer",
+   "strain",
+   "heat",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 4,
+  "score": 13,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "MLIP-driven NEMD plus an analytical model of how conductivity depends on defect topology and strain. Complementary dislocations cancel interlayer shear and form covalent bridges between basal planes.",
+   "impact": "Relevant methodologically: MLIP-NEMD of dislocation effects on phonon transport parallels the BaTiO3 dislocation, SrTiO3 grain-boundary and GaN/Al2O3 dislocation-core projects. Defect topology can raise rather than lower conductance.",
+   "what": "Machine-learning-potential NEMD shows that paired screw dislocations of complementary chirality raise the cross-plane thermal conductivity of multilayer graphene by more than 10x. Under 80% tensile strain the conductivity rises by more than 100%.",
+   "why": "Isolated screw dislocations in vdW crystals suppress cross-plane heat transport, so a way to reverse this is needed for cross-plane heat dissipation."
   },
   "themes": [
    "interface"
   ],
-  "title": "Atomic resolution STEM investigation of degraded InGaAlAs laser diodes",
-  "url": "https://doi.org/10.1063/5.0350877",
-  "venue": "Applied Physics Letters",
+  "title": "Anomalous strain-dependent thermal conductivity in superelastic screw-dislocated graphites",
+  "url": "https://doi.org/10.1103/8qwx-tv5r",
+  "venue": "Physical review. B./Physical review. B",
+  "watched": []
+ },
+ {
+  "abstract": "Chemical composition engineering has long been established as a fundamental strategy for tailoring the microstructure and transport properties of thermoelectric materials. However, achieving efficient phonon scattering typically relies on heavy elemental substitution, which inevitably perturbs electronic band structures and intensifies carrier scattering, thereby limiting electrical transport optimization. In this work, we present a hot-extrusion-driven plastic deformation strategy to engineer the multiscale microstructure of SnTe thermoelectric. Under optimized extrusion conditions of 550 °C and 80 MPa, SnTe undergoes significant grain refinement, dense dislocation accumulation, and the formation of a pronounced crystallographic texture. The synergistic modulation of multiscale defects effectively strengthens phonon scattering and suppresses lattice thermal conductivity without compromising the electrical properties, while the coupled contributions of dislocation strengthening and texture engineering simultaneously enhance mechanical strength and plastic deformability. This work establishes a deformation-mediated structural engineering paradigm beyond conventional chemical substitution, enabling the optional optimization of transport performance and mechanical robustness in thermoelectric materials.",
+  "authors": [
+   "Shanshan Hu",
+   "Ziyan Li",
+   "Yueyue Cheng",
+   "Qi Zhou",
+   "Xinyi Shen",
+   "Xiang Min Meng",
+   "Juan Chen",
+   "Wen Li"
+  ],
+  "cat": "papers",
+  "doi": "10.1007/s44562-026-00024-3",
+  "first_seen": "2026-12-06",
+  "focus": "",
+  "id": "003dd089f9eb626d",
+  "kind": "paper",
+  "kw_score": 10,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "multiscale",
+   "robustness",
+   "dislocation",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 1,
+  "score": 4,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Experimental plastic-deformation processing with microstructure and transport characterization.",
+   "impact": "Low relevance. It is experimental thermoelectric processing with no computational component for the listed projects.",
+   "what": "Hot extrusion (550 C, 80 MPa) of SnTe gives grain refinement, dense dislocations and crystallographic texture, which suppress lattice thermal conductivity without hurting electrical properties.",
+   "why": "Heavy elemental substitution perturbs band structure and carrier scattering, which limits electrical optimization."
+  },
+  "themes": [
+   "phonon",
+   "interface"
+  ],
+  "title": "Hot-extrusion induced microstructural evolution tailoring transport and mechanical properties in SnTe thermoelectric",
+  "url": "https://doi.org/10.1007/s44562-026-00024-3",
+  "venue": "Thermal Functional Materials",
+  "watched": []
+ },
+ {
+  "abstract": "Hexagonal group-IV semiconductors have attracted increasing interest owing to their unconventional electronic and optical properties compared to the cubic diamond phase. However, the stabilization of these metastable allotropes in planar heterostructures remains a major challenge. In this work, we demonstrate the epitaxial growth of planar hexagonal germanium on non-basal m-plane CdS substrates by low-energy plasma-enhanced chemical vapor deposition. The role of growth temperature in the formation and stabilization of the hexagonal phase is investigated. X-ray diffraction, scanning transmission electron microscopy, and polarization-resolved Raman spectroscopy reveal the formation of epitaxial hexagonal germanium with the expected crystal symmetry. In particular, the Raman response exhibits the characteristic polarization selection rules of the E₂g phonon mode of hexagonal Ge. Conversely, photoluminescence spectroscopy does not reveal any Ge-related emission feature. Combined transmission electron microscopy observations and atomistic modeling show that strain relaxation is governed by a limited set of dislocation mechanisms, which efficiently relieve most of the mismatch strain within a few nanometers from the interface and can involve localized cubic stacking insertions. At greater distances from the interface, the progressive loss of hexagonal order is increasingly dominated by stacking-fault disorder, particularly I3-type defects. These results establish CdS as a promising template for the planar stabilization of hexagonal Ge and provide insight into the defect mechanisms governing strain relaxation in metastable group-IV heterostructures.",
+  "authors": [
+   "Andrea Besana",
+   "V. Regazzoni",
+   "M. Faverzani",
+   "Fabrizio Rovaris",
+   "Emiliano Bonera",
+   "Sonia Freddi",
+   "Elisa Brugaletta",
+   "Mohamed Zaghloul",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "10.1103/c83n-g1ws",
+  "first_seen": "2026-12-06",
+  "focus": "mixed",
+  "id": "ed7040b94ac3fc0b",
+  "kind": "paper",
+  "kw_score": 11,
+  "matched": [
+   "phonon",
+   "diamond",
+   "semiconductor",
+   "substrate",
+   "dislocation",
+   "interface",
+   "heterostructure",
+   "strain",
+   "atomistic"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 2,
+  "score": 8,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Growth-temperature study. TEM and atomistic modeling show that a limited set of dislocation mechanisms relieves the mismatch strain near the interface, and stacking-fault disorder (I3-type) dominates farther away.",
+   "impact": "Low relevance. It is mostly experimental, though the interface dislocation mechanisms are loosely related to the GaN/Al2O3 interface and dislocation-core work.",
+   "what": "Epitaxial growth of planar hexagonal Ge on m-plane CdS by low-energy plasma-enhanced CVD, characterized by XRD, STEM and Raman, with atomistic modeling of strain relaxation.",
+   "why": "Metastable hexagonal group-IV allotropes are hard to stabilize in planar heterostructures."
+  },
+  "themes": [
+   "interface",
+   "device"
+  ],
+  "title": "Growth and characterization of hexagonal Ge on planar CdS",
+  "url": "https://doi.org/10.1103/c83n-g1ws",
+  "venue": "Physical Review Applied",
+  "watched": []
+ },
+ {
+  "abstract": "TresSerols integrates band structures (phonons, electrons or any other quasiparticle) over the Brillouin zone from their values and gradients at the nodes of a periodic grid, with no smearing. Each band is interpolated by tricubic Hermite patches (bicubic in two dimensions, cubic in one), and its isosurfaces are integrated by a certified quadrature on adaptive leaves. It computes: the cumulative count N(E) and the density of states g(E); the Green's function: Re G(E) computed directly rather than as the Hilbert transform of g, and Im G(E) = −π g(E), both per band and summed over the bands. For phonons the bands are integrated in W = ω², and results are given in ω or in W. Touching bands are treated jointly through their effective 2×2 blocks. The acoustic bands at Γ are treated through a model of their 3×3 block (in two dimensions with the flexural branches, in one with the twist). Grids may be three-, two- or one-dimensional, with different numbers of nodes along each axis. It also calculates: projected densities of states and the Green's matrices of supercells, from per-node weights of the eigenvectors; velocity-weighted densities of states, for transport; the sparse delta-function weights of the grid's nodes; the delta-function weights of three-phonon processes. The core is libtres_serols, a C++17 library with C, C++ and Fortran 2018 interfaces. Its results don't depend on the number of OpenMP threads. On top of it sits a Python package, tres_serols, which reads NumPy arrays in place and builds its input from phonopy.",
+  "authors": [
+   "Jesús Carrete",
+   "Martí Raya-Moreno"
+  ],
+  "cat": "papers",
+  "doi": "10.5281/zenodo.24716914",
+  "first_seen": "2026-12-06",
+  "focus": "computational",
+  "id": "99ce1a99f16cf1ae",
+  "kind": "preprint",
+  "kw_score": 13,
+  "matched": [
+   "phonon",
+   "interface",
+   "phonopy",
+   "three-phonon"
+  ],
+  "mytools": [
+   "phonopy / phono3py"
+  ],
+  "published": "2026-12-04",
+  "relevance": 5,
+  "score": 19,
+  "source": "Watched authors",
+  "summary": {
+   "by": "claude",
+   "how": "Isosurfaces are integrated by certified adaptive quadrature. It computes N(E), DOS, Re and Im G, projected and velocity-weighted DOS, and delta-function weights of three-phonon processes. Results are independent of the OpenMP thread count, and the Python package builds its input from phonopy.",
+   "impact": "Directly useful for the phonopy-based workflows (MLPhonon, GaN/AlGaN and BAs lattice dynamics). Its velocity-weighted DOS and three-phonon delta weights could feed the frequency x MFP band discretization in JAX-BTE and the BTE kernels.",
+   "what": "TresSerols is a C++17 library (C, C++ and Fortran interfaces) with a Python package that integrates band structures over the Brillouin zone by tricubic Hermite interpolation, with no smearing.",
+   "why": "It gives accurate, smearing-free densities of states and Green's functions for phonons, electrons or other quasiparticles from values and gradients on a periodic grid."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "TresSerols: Brillouin-zone integration by tricubic interpolation",
+  "url": "https://doi.org/10.5281/zenodo.24716914",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "watched": [
+   "Jesús Carrete"
+  ]
+ },
+ {
+  "abstract": "Chemical disorder in rocksalt (Hf,Zr,Ta,Nb,Ti)C produces heterogeneous local environments that can affect collective thermomechanical response and activated carbon transport differently. We examine this contrast using the unmodified MACE-MP-0 potential, with explicit limits on its transferability. Binary optical phonons are 4-16 meV softer than density-functional perturbation theory, multicomponent lattice parameters exceed density functional theory (DFT) values by 0.14%-0.31%, and binary melting estimates deviate from experiment by -21% to +35%. Thermal expansion of nineteen compositions is nearly additive (α= 5.4-6.7 × 10-6K-1, within ±5% of the binary rule of mixtures), and elastic softening to 2000 K is mode-selective (C11decreases by 18%-37%,C44by 3%-7%). Along a group-IV-rich to group-V-rich composition path, the nominal two-phase melting estimates rise by about 1000 K. A linear composition weighting of the binary errors leaves about 460 K in the same direction, but this sensitivity estimate does not establish robustness to unmeasured multicomponent bias. Twenty static single-vacancy carbon-migration paths have a mean barrier of 2.53 ± 0.40 eV. At 12.5% carbon vacancies, fitted MD Arrhenius barriers are 1.36-1.54 eV, below the sampled ensemble minimum of 1.89 eV. These point estimates do not distinguish local-environment effects from vacancy concentration, correlated motion, finite cell size, or limited diffusion statistics. A matched DFT comparison finds a MACE barrier underestimate of 1.22 eV. The results identify near-additive expansion and mode-selective collective softening, while showing why a static barrier ensemble alone cannot determine the interpretation of finite-concentration carbon transport.",
+  "authors": [
+   "Jongee Park"
+  ],
+  "cat": "papers",
+  "doi": "10.1088/1361-648x/aec1af",
+  "first_seen": "2026-12-06",
+  "focus": "computational",
+  "id": "86ee51253be29d2a",
+  "kind": "paper",
+  "kw_score": 15,
+  "matched": [
+   "phonon",
+   "MACE",
+   "softening",
+   "transferab",
+   "robustness",
+   "vacanc",
+   "DFT",
+   "thermal",
+   "physics"
+  ],
+  "mytools": [
+   "MACE"
+  ],
+  "published": "2026-12-04",
+  "relevance": 4,
+  "score": 18,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "MACE-MP-0 MD and static barrier calculations compared with DFPT/DFT. Binary optical phonons are 4-16 meV softer than DFPT, and melting estimates deviate from experiment by -21% to +35%. A matched DFT comparison finds the MACE carbon-migration barrier underestimated by 1.22 eV.",
+   "impact": "Relevant as a failure-mode case study for foundation MLIPs (MACE) in the InGaAs MACE-vs-Deep-Potential comparison and the Phonon Olympics. It shows phonon softening and barrier errors to check for in your own MLIP pipelines.",
+   "what": "Uses the unmodified MACE-MP-0 potential to study thermal expansion, elastic softening, melting estimates and carbon vacancy migration in (Hf,Zr,Ta,Nb,Ti)C high-entropy carbides, and documents its transferability limits.",
+   "why": "Chemical disorder creates heterogeneous local environments that may affect collective thermomechanical response and activated carbon transport differently."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Finite-temperature disorder physics in high-entropy carbides: collective response and carbon diffusion",
+  "url": "https://doi.org/10.1088/1361-648x/aec1af",
+  "venue": "Journal of Physics Condensed Matter",
   "watched": []
  },
  {
@@ -75,41 +403,6 @@
   "title": "A Physics-Informed Neural Network Framework for Non-Newtonian Stagnation Point Flow with Cattaneo-Christov Heat Flux Effects",
   "url": "https://doi.org/10.32604/rimni.2026.081596",
   "venue": "Revista Internacional de Métodos Numéricos para Cálculo y Diseño en Ingeniería",
-  "watched": []
- },
- {
-  "abstract": "Carbon and hydrogen can both segregate to a screw dislocation even when C weakens local H binding. We examine this competition with a density-functional-theory-trained Fe–C–H neural-network interatomic potential (NNIP), separating homogeneous tetragonal strain in bulk iron from solute decoration of a screw dislocation in body-centered-cubic (bcc) iron. At c / a = 1.036, two tetrahedral H orientations differ in energy by 15.77 meV at the imposed reference volume and 19.07 meV at the equilibrium bcc volume. An explicit C atom produces both short-range repulsion and a relaxed attractive H site with 0.0437 eV binding. At the screw core, C and H each favor a hard-like reconstruction. With one localized C–H complex in a periodic cell, increasing the repeat length from one to nine Burgers vectors changes the direct binding from − 0.1070 to −0.0817 eV. A parity-aware extrapolation gives −0.0382 eV. Three decay forms and four fit windows give −0.0798 eV to −0.0355 eV. The repulsive sign persists within the NNIP, while published electronic-structure results for different core configurations give the opposite trend. Relative to bcc bulk reservoirs, C binds to the core by 0.603 eV, while H binding decreases from 0.194 eV at a clean core to 0.156 eV at a C-decorated core. Adding H raises or lowers the constrained work to displace a C-decorated segment depending on direction. The direct binding changes by only 0.49 meV when the one-repeat cross-section is enlarged. That transverse-size check alone would miss the much larger sensitivity to solute spacing along the line.",
-  "authors": [
-   "Jichuan Chen"
-  ],
-  "cat": "papers",
-  "doi": "10.1088/2053-1591/aec6f4",
-  "first_seen": "2026-12-05",
-  "focus": "computational",
-  "id": "600a41d08dbde1a7",
-  "kind": "paper",
-  "kw_score": 6,
-  "matched": [
-   "extrapolation"
-  ],
-  "mytools": [],
-  "published": "2026-12-03",
-  "relevance": 3,
-  "score": 6,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "NNIP calculations separating homogeneous tetragonal strain from core decoration, with finite-size and extrapolation checks. Notably, the transverse-size check alone would miss the large sensitivity to solute spacing along the line.",
-   "impact": "Moderate methodological value: the finite-size (line-direction) caveats for dislocation cells are relevant to the BaTiO3 and GaN dislocation-core work. The system itself is not thermal.",
-   "what": "Uses a DFT-trained Fe-C-H neural-network interatomic potential to study C and H co-segregation at a bcc iron screw dislocation. Direct C-H binding changes from -0.1070 to -0.0817 eV as the repeat length grows from 1 to 9 Burgers vectors, extrapolating to -0.0382 eV.",
-   "why": "C and H both segregate to the screw core even though C weakens local H binding, and the competition is not well understood."
-  },
-  "themes": [
-   "mlip"
-  ],
-  "title": "Finite-size and tetragonality bounds on Fe-C-H co-segregation at screw dislocations in martensitic iron",
-  "url": "https://doi.org/10.1088/2053-1591/aec6f4",
-  "venue": "Materials Research Express",
   "watched": []
  },
  {
@@ -156,6 +449,87 @@
   "title": "Wind-driven abiotic piezocatalytic CO 2 conversion on desert sands",
   "url": "https://doi.org/10.1126/sciadv.aem1977",
   "venue": "Science Advances",
+  "watched": []
+ },
+ {
+  "abstract": "We use atomic resolution scanning transmission electron microscopy to examine InGaAlAs (O-band) integrated electro-absorption modulated distributed feedback laser diodes that have suffered rapid degradation during an accelerated life test. The degradation is caused by the growth of dislocations, introduced by thermal stress, that grow along the active area by recombination-enhanced climb. We find that climb occurs by the emission of vacancies from the dislocation core, which form nanometer-scale voids preferentially in indium-rich material. Parts of the network later shrink by subsequent vacancy absorption, producing disconnected loops. Indium-rich trails marking the passage of a dislocation suggest the presence of a Cotterell atmosphere around the defect, which produces intermixing by the movement of vacancies.",
+  "authors": [
+   "S. A. Hindmarsh",
+   "R. Beanland"
+  ],
+  "cat": "papers",
+  "doi": "10.1063/5.0350877",
+  "first_seen": "2026-12-05",
+  "focus": "",
+  "id": "5d7d6f374959724b",
+  "kind": "paper",
+  "kw_score": 5,
+  "matched": [
+   "dislocation",
+   "vacanc",
+   "STEM",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 2,
+  "score": 2,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Electron microscopy of failed devices. Thermal stress introduces the dislocations, and In-rich trails suggest a Cottrell atmosphere.",
+   "impact": "Low relevance. It is experimental, but gives a defect picture for III-V devices that relates loosely to the InGaAs and dislocation work.",
+   "what": "Atomic-resolution STEM of degraded InGaAlAs O-band laser diodes after accelerated life tests. Degradation is attributed to dislocations grown by recombination-enhanced climb through vacancy emission, forming voids in In-rich material.",
+   "why": "Rapid device degradation in diode lasers needs a mechanistic explanation."
+  },
+  "themes": [
+   "interface"
+  ],
+  "title": "Atomic resolution STEM investigation of degraded InGaAlAs laser diodes",
+  "url": "https://doi.org/10.1063/5.0350877",
+  "venue": "Applied Physics Letters",
+  "watched": []
+ },
+ {
+  "abstract": "The structural, mechanical, thermophysical, electronic, bonding, and optical properties of monoclinic Li 3 SbO 4 and LiSb 3 O 8 were systematically investigated using first-principles density functional theory within the GGA-PBE framework. The HSE06 hybrid functional was additionally employed to obtain a more accurate description of their electronic structures and optical properties. The calculated structural parameters agree well with available experimental data, while negative cohesive energies and satisfaction of the Born stability criteria confirm the stability of both phases. LiSb 3 O 8 exhibits greater mechanical stiffness, hardness, and thermal stability, whereas Li 3 SbO 4 shows comparatively higher elastic compliance and thermal expansion. The calculated GGA-PBE band gaps of 2.88 and 0.84 eV increase to 5.16 and 3.99 eV under HSE06 for Li 3 SbO 4 and LiSb 3 O 8 , respectively, confirming their wide-bandgap insulating character. Charge-density and Mulliken–Hirshfeld analyses reveal mixed ionic–covalent bonding, with predominantly ionic Li–O interactions and covalent Sb–O bonding arising from Sb-5 p –O-2 p hybridization. Plane-resolved charge-density analysis further reveals pronounced bonding anisotropy. Both compounds exhibit strong optical anisotropy, with prominent UV/deep-UV interband transitions and the strongest response along [001]. Overall, the combination of structural stability, mechanical robustness, wide band gaps, anisotropic bonding, and distinctive optical responses identifies Li 3 SbO 4 and LiSb 3 O 8 as promising multifunctional wide-bandgap oxides for potential UV optoelectronic applications. Their structural stability, electronic characteristics, and bonding anisotropy also warrant further experimental investigation into their potential…",
+  "authors": [
+   "M.A. Momin",
+   "M.S. Hossan",
+   "Fahmida Parvin",
+   "A. Chakraborty"
+  ],
+  "cat": "papers",
+  "doi": "10.1016/j.nxmate.2026.104157",
+  "first_seen": "2026-12-05",
+  "focus": "computational",
+  "id": "aa6cca16b647decc",
+  "kind": "paper",
+  "kw_score": 9,
+  "matched": [
+   "robustness",
+   "wide-bandgap",
+   "oxide",
+   "first-principles",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-02",
+  "relevance": 1,
+  "score": 3,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "First-principles DFT with Born stability criteria, charge density and Mulliken-Hirshfeld analyses.",
+   "impact": "Low relevance. It is a routine property survey with no phonon-transport content for the reader's projects.",
+   "what": "DFT (GGA-PBE and HSE06) study of the structural, mechanical, thermophysical, electronic, bonding and optical properties of Li3SbO4 and LiSb3O8. Reports wide HSE06 gaps of 5.16 and 3.99 eV and strong optical anisotropy.",
+   "why": "Aims to identify wide-bandgap oxides for UV optoelectronics."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Rock-salt to tetrarutile: A first-principles perspective on lithium antimonate oxides Li3SbO4 and LiSb3O8",
+  "url": "https://doi.org/10.1016/j.nxmate.2026.104157",
+  "venue": "Next Materials",
   "watched": []
  },
  {
@@ -241,45 +615,6 @@
   "watched": []
  },
  {
-  "abstract": "Abstract Determining operando surface structures by global optimization with machine learning interatomic potentials (MLIPs) remains challenging because of vast search spaces and inaccuracies in predicted potential energy surfaces (PES). Here, we develop variable-lattice Harmony-search-based Atomic Structural Global Optimization (HASGO) to identify catalyst active phases under reaction conditions. For fixed compositions, HASGO integrates multihead replay fine-tuning, which mitigates PES softening, with a fault-tolerant search that reduces reliance on globally accurate MLIP predictions. Fine-tuning with 100 configurations located the density functional theory global minimum, while 3,000 configurations reproduced the search energetics. Uncertainty-aware sampling further guides exploration across compositions and cell geometries. These enable variable-lattice HASGO to recover experimentally observed surface oxide overlayers on Pd(100), Cu(100), and Ag(100). More importantly, it recovers an adsorbate-coupled Ag–O reconstruction containing a square-pyramidal subsurface O5 motif under ethylene epoxidation conditions. This framework extends MLIP-driven global optimization to complex catalyst surfaces under reaction conditions and supports rational industrial catalyst design.",
-  "authors": [
-   "Shiyang Chen",
-   "Xiao-Ming Cao"
-  ],
-  "cat": "papers",
-  "doi": "10.1021/acs.jctc.6c01917",
-  "first_seen": "2026-12-05",
-  "focus": "computational",
-  "id": "98a204728be476d3",
-  "kind": "paper",
-  "kw_score": 8,
-  "matched": [
-   "softening",
-   "fine-tun",
-   "uncertainty",
-   "MLIP"
-  ],
-  "mytools": [],
-  "published": "2026-12-04",
-  "relevance": 3,
-  "score": 8,
-  "source": "Crossref",
-  "summary": {
-   "by": "claude",
-   "how": "Multihead replay fine-tuning, a fault-tolerant search, and uncertainty-aware sampling, applied to Pd(100), Cu(100), Ag(100) oxide overlayers and Ag-O under ethylene epoxidation.",
-   "impact": "Relevant to the MLIP failure-mode theme: PES softening and data-efficient fine-tuning also affect phonon predictions, as in the AlGaN and BAs active-learning pipelines. The catalysis application itself has low relevance.",
-   "what": "Presents variable-lattice HASGO, a Harmony-search global optimization with MLIPs for surface reconstructions under reaction conditions. It uses multihead replay fine-tuning to mitigate PES softening, plus uncertainty-aware sampling. 100 fine-tuning configurations located the DFT global minimum.",
-   "why": "MLIP-driven global optimization is hampered by huge search spaces and PES inaccuracies."
-  },
-  "themes": [
-   "mlip"
-  ],
-  "title": "Scalable Prediction of Complex Surface Reconstructions under Reaction Conditions via Variable-Lattice Harmony-Search-Based Global Optimization",
-  "url": "https://doi.org/10.1021/acs.jctc.6c01917",
-  "venue": "Journal of Chemical Theory and Computation",
-  "watched": []
- },
- {
   "abstract": "Bond line thickness (BLT) is a critical parameter governing the overall thermal performance of thermal interface materials (TIMs), particularly as thermal management is increasingly evaluated in terms of total thermal resistance. However, existing studies on BLT remain fragmented and lack a unified and systematic framework. This review provides a comprehensive overview of recent advances in BLT engineering of TIMs, including its formation mechanisms, theoretical prediction models, influencing factors, and characterization techniques. From a BLT-directed perspective, the performance and application scenarios of TIMs are systematically re-examined. Furthermore, future research directions and potential design strategies for TIMs based on BLT regulation are discussed. This review offers valuable insights for the development of next-generation electronic packaging and advanced thermal management technologies.",
   "authors": [
    "Bin Zhang",
@@ -324,90 +659,38 @@
   "watched": []
  },
  {
-  "abstract": "The structural, mechanical, thermophysical, electronic, bonding, and optical properties of monoclinic Li 3 SbO 4 and LiSb 3 O 8 were systematically investigated using first-principles density functional theory within the GGA-PBE framework. The HSE06 hybrid functional was additionally employed to obtain a more accurate description of their electronic structures and optical properties. The calculated structural parameters agree well with available experimental data, while negative cohesive energies and satisfaction of the Born stability criteria confirm the stability of both phases. LiSb 3 O 8 exhibits greater mechanical stiffness, hardness, and thermal stability, whereas Li 3 SbO 4 shows comparatively higher elastic compliance and thermal expansion. The calculated GGA-PBE band gaps of 2.88 and 0.84 eV increase to 5.16 and 3.99 eV under HSE06 for Li 3 SbO 4 and LiSb 3 O 8 , respectively, confirming their wide-bandgap insulating character. Charge-density and Mulliken–Hirshfeld analyses reveal mixed ionic–covalent bonding, with predominantly ionic Li–O interactions and covalent Sb–O bonding arising from Sb-5 p –O-2 p hybridization. Plane-resolved charge-density analysis further reveals pronounced bonding anisotropy. Both compounds exhibit strong optical anisotropy, with prominent UV/deep-UV interband transitions and the strongest response along [001]. Overall, the combination of structural stability, mechanical robustness, wide band gaps, anisotropic bonding, and distinctive optical responses identifies Li 3 SbO 4 and LiSb 3 O 8 as promising multifunctional wide-bandgap oxides for potential UV optoelectronic applications. Their structural stability, electronic characteristics, and bonding anisotropy also warrant further experimental investigation into their potential…",
+  "abstract": "Carbon and hydrogen can both segregate to a screw dislocation even when C weakens local H binding. We examine this competition with a density-functional-theory-trained Fe–C–H neural-network interatomic potential (NNIP), separating homogeneous tetragonal strain in bulk iron from solute decoration of a screw dislocation in body-centered-cubic (bcc) iron. At c / a = 1.036, two tetrahedral H orientations differ in energy by 15.77 meV at the imposed reference volume and 19.07 meV at the equilibrium bcc volume. An explicit C atom produces both short-range repulsion and a relaxed attractive H site with 0.0437 eV binding. At the screw core, C and H each favor a hard-like reconstruction. With one localized C–H complex in a periodic cell, increasing the repeat length from one to nine Burgers vectors changes the direct binding from − 0.1070 to −0.0817 eV. A parity-aware extrapolation gives −0.0382 eV. Three decay forms and four fit windows give −0.0798 eV to −0.0355 eV. The repulsive sign persists within the NNIP, while published electronic-structure results for different core configurations give the opposite trend. Relative to bcc bulk reservoirs, C binds to the core by 0.603 eV, while H binding decreases from 0.194 eV at a clean core to 0.156 eV at a C-decorated core. Adding H raises or lowers the constrained work to displace a C-decorated segment depending on direction. The direct binding changes by only 0.49 meV when the one-repeat cross-section is enlarged. That transverse-size check alone would miss the much larger sensitivity to solute spacing along the line.",
   "authors": [
-   "M.A. Momin",
-   "M.S. Hossan",
-   "Fahmida Parvin",
-   "A. Chakraborty"
+   "Jichuan Chen"
   ],
   "cat": "papers",
-  "doi": "10.1016/j.nxmate.2026.104157",
+  "doi": "10.1088/2053-1591/aec6f4",
   "first_seen": "2026-12-05",
   "focus": "computational",
-  "id": "aa6cca16b647decc",
+  "id": "600a41d08dbde1a7",
   "kind": "paper",
-  "kw_score": 9,
+  "kw_score": 6,
   "matched": [
-   "robustness",
-   "wide-bandgap",
-   "oxide",
-   "first-principles",
-   "thermal"
+   "extrapolation"
   ],
   "mytools": [],
-  "published": "2026-12-02",
-  "relevance": 1,
-  "score": 3,
+  "published": "2026-12-03",
+  "relevance": 3,
+  "score": 6,
   "source": "OpenAlex",
   "summary": {
    "by": "claude",
-   "how": "First-principles DFT with Born stability criteria, charge density and Mulliken-Hirshfeld analyses.",
-   "impact": "Low relevance. It is a routine property survey with no phonon-transport content for the reader's projects.",
-   "what": "DFT (GGA-PBE and HSE06) study of the structural, mechanical, thermophysical, electronic, bonding and optical properties of Li3SbO4 and LiSb3O8. Reports wide HSE06 gaps of 5.16 and 3.99 eV and strong optical anisotropy.",
-   "why": "Aims to identify wide-bandgap oxides for UV optoelectronics."
-  },
-  "themes": [
-   "device"
-  ],
-  "title": "Rock-salt to tetrarutile: A first-principles perspective on lithium antimonate oxides Li3SbO4 and LiSb3O8",
-  "url": "https://doi.org/10.1016/j.nxmate.2026.104157",
-  "venue": "Next Materials",
-  "watched": []
- },
- {
-  "abstract": "Predicting thermodynamic stability of molecular crystals requires accurate free energy calculations where both the energetic and entropic contributions are estimated from first-principles-derived anharmonic potential energy surfaces. Traditionally, thermodynamic integration-based approaches are used for free energy estimation, but the need for multiple intermediate states to achieve sufficient configurational overlap between consecutive states under free energy perturbation makes these approaches computationally expensive, even for simulations using (fine-tuned) foundation machine learning interatomic potentials. In this work, we apply normalizing flows in combination with fine-tuned machine learning interatomic potentials to estimate first-principles-quality anharmonic free energy in a computationally efficient single-shot manner. We use fine-tuned MACE-MP0-b3 foundation models at the vdW-DF2 level to sample potential energy surfaces via classical NVT simulations, thereby including anharmonic energetic contributions. Samples from molecular dynamics were then used to train normalizing-flow models to obtain anharmonic entropic contributions. Anharmonic lattice free energies calculated using this approach are compared with the harmonic approximation, which acts as a baseline reference here. Across X23, anharmonic lattice free-energy corrections have a mean absolute magnitude of 0.85 kJ/mol, exceed 1 kJ/mol for approximately 40% of the systems, and are predominantly associated with configurational entropic contributions (approximately 1.00 kJ/mol of mean absolute magnitude), rather than energetic contributions (approximately 0.27 kJ/mol). These corrections are comparable to the free-energy differences separating competing molecular crystal polymorphs, highlighting the…",
-  "authors": [
-   "Harveen Kaur",
-   "Edgar Olehnovics",
-   "Venkat Kapil",
-   "Matteo Salvalaglio"
-  ],
-  "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-05",
-  "focus": "computational",
-  "id": "a1deb52e828c1d2e",
-  "kind": "preprint",
-  "kw_score": 10,
-  "matched": [
-   "anharmonic",
-   "MACE",
-   "fine-tun",
-   "first-principles",
-   "harmonic",
-   "simulation"
-  ],
-  "mytools": [
-   "MACE"
-  ],
-  "published": "2026-12-03",
-  "relevance": 4,
-  "score": 13,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "NVT MD sampling with the fine-tuned MACE model, then normalizing-flow training on the samples, compared against a harmonic baseline.",
-   "impact": "Relevant to the MACE-based work (InGaAs, MLPhonon): it shows foundation-model fine-tuning and a beyond-harmonic anharmonicity treatment. The flow-based approach could transfer to anharmonic free energies, though it is not about thermal transport.",
-   "what": "Uses normalizing flows with fine-tuned MACE-MP0-b3 (vdW-DF2 level) to estimate anharmonic lattice free energies of molecular crystals in a single-shot manner. On X23, the corrections average 0.85 kJ/mol and exceed 1 kJ/mol for about 40% of systems, mostly from configurational entropy.",
-   "why": "Thermodynamic integration needs many intermediate states and is expensive even with foundation MLIPs, so polymorph stability prediction is costly."
+   "how": "NNIP calculations separating homogeneous tetragonal strain from core decoration, with finite-size and extrapolation checks. Notably, the transverse-size check alone would miss the large sensitivity to solute spacing along the line.",
+   "impact": "Moderate methodological value: the finite-size (line-direction) caveats for dislocation cells are relevant to the BaTiO3 and GaN dislocation-core work. The system itself is not thermal.",
+   "what": "Uses a DFT-trained Fe-C-H neural-network interatomic potential to study C and H co-segregation at a bcc iron screw dislocation. Direct C-H binding changes from -0.1070 to -0.0817 eV as the repeat length grows from 1 to 9 Burgers vectors, extrapolating to -0.0382 eV.",
+   "why": "C and H both segregate to the screw core even though C weakens local H binding, and the competition is not well understood."
   },
   "themes": [
    "mlip"
   ],
-  "title": "Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials",
-  "url": "https://arxiv.org/abs/2612.05888v1",
-  "venue": "arXiv · cond-mat.mtrl-sci",
+  "title": "Finite-size and tetragonality bounds on Fe-C-H co-segregation at screw dislocations in martensitic iron",
+  "url": "https://doi.org/10.1088/2053-1591/aec6f4",
+  "venue": "Materials Research Express",
   "watched": []
  },
  {
@@ -453,6 +736,91 @@
   "watched": [
    "Davide Donadio"
   ]
+ },
+ {
+  "abstract": "Abstract Determining operando surface structures by global optimization with machine learning interatomic potentials (MLIPs) remains challenging because of vast search spaces and inaccuracies in predicted potential energy surfaces (PES). Here, we develop variable-lattice Harmony-search-based Atomic Structural Global Optimization (HASGO) to identify catalyst active phases under reaction conditions. For fixed compositions, HASGO integrates multihead replay fine-tuning, which mitigates PES softening, with a fault-tolerant search that reduces reliance on globally accurate MLIP predictions. Fine-tuning with 100 configurations located the density functional theory global minimum, while 3,000 configurations reproduced the search energetics. Uncertainty-aware sampling further guides exploration across compositions and cell geometries. These enable variable-lattice HASGO to recover experimentally observed surface oxide overlayers on Pd(100), Cu(100), and Ag(100). More importantly, it recovers an adsorbate-coupled Ag–O reconstruction containing a square-pyramidal subsurface O5 motif under ethylene epoxidation conditions. This framework extends MLIP-driven global optimization to complex catalyst surfaces under reaction conditions and supports rational industrial catalyst design.",
+  "authors": [
+   "Shiyang Chen",
+   "Xiao-Ming Cao"
+  ],
+  "cat": "papers",
+  "doi": "10.1021/acs.jctc.6c01917",
+  "first_seen": "2026-12-05",
+  "focus": "computational",
+  "id": "98a204728be476d3",
+  "kind": "paper",
+  "kw_score": 8,
+  "matched": [
+   "softening",
+   "fine-tun",
+   "uncertainty",
+   "MLIP"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 3,
+  "score": 8,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Multihead replay fine-tuning, a fault-tolerant search, and uncertainty-aware sampling, applied to Pd(100), Cu(100), Ag(100) oxide overlayers and Ag-O under ethylene epoxidation.",
+   "impact": "Relevant to the MLIP failure-mode theme: PES softening and data-efficient fine-tuning also affect phonon predictions, as in the AlGaN and BAs active-learning pipelines. The catalysis application itself has low relevance.",
+   "what": "Presents variable-lattice HASGO, a Harmony-search global optimization with MLIPs for surface reconstructions under reaction conditions. It uses multihead replay fine-tuning to mitigate PES softening, plus uncertainty-aware sampling. 100 fine-tuning configurations located the DFT global minimum.",
+   "why": "MLIP-driven global optimization is hampered by huge search spaces and PES inaccuracies."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Scalable Prediction of Complex Surface Reconstructions under Reaction Conditions via Variable-Lattice Harmony-Search-Based Global Optimization",
+  "url": "https://doi.org/10.1021/acs.jctc.6c01917",
+  "venue": "Journal of Chemical Theory and Computation",
+  "watched": []
+ },
+ {
+  "abstract": "Layered Ruddlesden-Popper chalcogenides offer a fertile platform for high performance thermoelectric materials owing to their intrinsic anisotropy, which enables partial decoupling of electronic and phonon transport. In this study, we present a comprehensive first principles investigation of Ba 2 ZrS 4 and its Se/Te substituted alloys, combining electronic structure calculations, phonon dynamics, and semiclassical Boltzmann transport with temperature dependent carrier scattering. All compositions are confirmed to be thermodynamically, mechanically, and dynamically stable. Chalcogen substitution induces pronounced band-gap narrowing (from ~1.03 eV in Ba 2 ZrS 4 to ~0.92 eV in Ba 2 ZrS 3.5 Se 0.5 ), band-edge convergence, and enhanced carrier mobility, while simultaneously suppressing lattice thermal conductivity ( κ l reduced from 2.75 Wm⁻ 1 K⁻ 1 in Ba 2 ZrS 4 to 2.35 Wm⁻ 1 K⁻ 1 in Ba 2 ZrS 3 Te at 750 K) through phonon softening, anharmonicity, and mass-disorder scattering. Transport coefficients, evaluated with temperature-dependent carrier relaxation times from deformation-potential theory, reveal a clear carrier-type asymmetry, with n -type transport outperforming p -type. Among the alloys, Ba 2 ZrS 3.5 Se 0.5 achieves a theoretical upper-limit figure of merit ZT ≈ 2.37 at 750 K, arising from optimal band degeneracy, enhanced Seebeck coefficient ( S ≈ −257 μ V K⁻ 1 ), and minimized thermal conductivity. These results establish Se/Te-substituted Ba 2 ZrS 4 as a robust, lead-free thermoelectric platform and provide quantitative design principles for tailoring layered chalcogenides toward efficient waste-heat recovery.",
+  "authors": [
+   "Mst. Asma Khatun",
+   "M.A. Hossain",
+   "Fahmida Parvin",
+   "A.K.M.A. Islam"
+  ],
+  "cat": "papers",
+  "doi": "10.1016/j.nxmate.2026.104193",
+  "first_seen": "2026-12-05",
+  "focus": "computational",
+  "id": "1018c0e206f3349a",
+  "kind": "paper",
+  "kw_score": 14,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "anharmonic",
+   "softening",
+   "first-principles",
+   "heat",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-03",
+  "relevance": 2,
+  "score": 11,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "DFT, phonon dynamics, and BTE with temperature-dependent deformation-potential carrier relaxation times. κl suppression is attributed to phonon softening, anharmonicity and mass-disorder scattering.",
+   "impact": "Low relevance to the listed projects. It is a standard DFT+BTE thermoelectric screening study, though the alloy mass-disorder treatment loosely parallels the InGaAs alloy work.",
+   "what": "First-principles study of Ba2ZrS4 and its Se/Te-substituted alloys covering electronic structure, phonons and semiclassical Boltzmann transport. Reports κl falling from 2.75 to 2.35 W/mK (Ba2ZrS3Te, 750 K) and a theoretical upper-limit ZT of about 2.37 for Ba2ZrS3.5Se0.5.",
+   "why": "Layered Ruddlesden-Popper chalcogenides could be lead-free thermoelectrics because their anisotropy partly decouples electron and phonon transport."
+  },
+  "themes": [
+   "phonon",
+   "mlip"
+  ],
+  "title": "Origin of high thermoelectric performance in Se and Te substituted Ba2ZrS4 alloys",
+  "url": "https://doi.org/10.1016/j.nxmate.2026.104193",
+  "venue": "Next Materials",
+  "watched": []
  },
  {
   "abstract": "Electron-phonon coupling (EPC) gives rise to various interesting phenomena in two-dimensional (2D) transition-metal dichalcogenides (TMDs). While mode-resolved and temperature-dependent EPC matrix elements are crucial for understanding these exotic properties, experimental measurements remain limited due to inherent challenges. In this work, we report experimental measurements of phonon mode-resolved EPC in Weyl semimetal T_d-WTe₂ by combining inelastic X-ray scattering on high-quality WTe₂ crystals at 17K and 297K with first-principles calculations to obtain mode-dependent EPC matrix elements. The EPC matrix elements show strong directional anisotropy and temperature dependence. We attribute this behavior to the temperature-induced Lifshitz transition around 160K, where the shift in chemical potential drastically changes the Fermi surface topology and, consequently, the Lindhard response function. Our thermal conductivity calculations, which only consider phonon-phonon scattering, significantly overestimate the experimental values below the Lifshitz transition temperature, providing additional evidence that strong EPC acts as an important phonon-scattering mechanism at low temperatures. Our findings reveal how the unique temperature-dependent and anisotropic EPC of WTe₂ strongly influences low-temperature phonon transport across the Lifshitz transition, establish mode-resolved EPC measurements as a sensitive probe of Fermi-surface topology, and can be harnessed for thermal management and phonon engineering in next-generation quantum and electronic applications.",
@@ -504,49 +872,48 @@
   ]
  },
  {
-  "abstract": "Layered Ruddlesden-Popper chalcogenides offer a fertile platform for high performance thermoelectric materials owing to their intrinsic anisotropy, which enables partial decoupling of electronic and phonon transport. In this study, we present a comprehensive first principles investigation of Ba 2 ZrS 4 and its Se/Te substituted alloys, combining electronic structure calculations, phonon dynamics, and semiclassical Boltzmann transport with temperature dependent carrier scattering. All compositions are confirmed to be thermodynamically, mechanically, and dynamically stable. Chalcogen substitution induces pronounced band-gap narrowing (from ~1.03 eV in Ba 2 ZrS 4 to ~0.92 eV in Ba 2 ZrS 3.5 Se 0.5 ), band-edge convergence, and enhanced carrier mobility, while simultaneously suppressing lattice thermal conductivity ( κ l reduced from 2.75 Wm⁻ 1 K⁻ 1 in Ba 2 ZrS 4 to 2.35 Wm⁻ 1 K⁻ 1 in Ba 2 ZrS 3 Te at 750 K) through phonon softening, anharmonicity, and mass-disorder scattering. Transport coefficients, evaluated with temperature-dependent carrier relaxation times from deformation-potential theory, reveal a clear carrier-type asymmetry, with n -type transport outperforming p -type. Among the alloys, Ba 2 ZrS 3.5 Se 0.5 achieves a theoretical upper-limit figure of merit ZT ≈ 2.37 at 750 K, arising from optimal band degeneracy, enhanced Seebeck coefficient ( S ≈ −257 μ V K⁻ 1 ), and minimized thermal conductivity. These results establish Se/Te-substituted Ba 2 ZrS 4 as a robust, lead-free thermoelectric platform and provide quantitative design principles for tailoring layered chalcogenides toward efficient waste-heat recovery.",
+  "abstract": "Predicting thermodynamic stability of molecular crystals requires accurate free energy calculations where both the energetic and entropic contributions are estimated from first-principles-derived anharmonic potential energy surfaces. Traditionally, thermodynamic integration-based approaches are used for free energy estimation, but the need for multiple intermediate states to achieve sufficient configurational overlap between consecutive states under free energy perturbation makes these approaches computationally expensive, even for simulations using (fine-tuned) foundation machine learning interatomic potentials. In this work, we apply normalizing flows in combination with fine-tuned machine learning interatomic potentials to estimate first-principles-quality anharmonic free energy in a computationally efficient single-shot manner. We use fine-tuned MACE-MP0-b3 foundation models at the vdW-DF2 level to sample potential energy surfaces via classical NVT simulations, thereby including anharmonic energetic contributions. Samples from molecular dynamics were then used to train normalizing-flow models to obtain anharmonic entropic contributions. Anharmonic lattice free energies calculated using this approach are compared with the harmonic approximation, which acts as a baseline reference here. Across X23, anharmonic lattice free-energy corrections have a mean absolute magnitude of 0.85 kJ/mol, exceed 1 kJ/mol for approximately 40% of the systems, and are predominantly associated with configurational entropic contributions (approximately 1.00 kJ/mol of mean absolute magnitude), rather than energetic contributions (approximately 0.27 kJ/mol). These corrections are comparable to the free-energy differences separating competing molecular crystal polymorphs, highlighting the…",
   "authors": [
-   "Mst. Asma Khatun",
-   "M.A. Hossain",
-   "Fahmida Parvin",
-   "A.K.M.A. Islam"
+   "Harveen Kaur",
+   "Edgar Olehnovics",
+   "Venkat Kapil",
+   "Matteo Salvalaglio"
   ],
   "cat": "papers",
-  "doi": "10.1016/j.nxmate.2026.104193",
+  "doi": "",
   "first_seen": "2026-12-05",
   "focus": "computational",
-  "id": "1018c0e206f3349a",
-  "kind": "paper",
-  "kw_score": 14,
+  "id": "a1deb52e828c1d2e",
+  "kind": "preprint",
+  "kw_score": 10,
   "matched": [
-   "thermoelectric",
-   "phonon",
    "anharmonic",
-   "softening",
+   "MACE",
+   "fine-tun",
    "first-principles",
-   "heat",
-   "thermal",
-   "materials"
+   "harmonic",
+   "simulation"
   ],
-  "mytools": [],
+  "mytools": [
+   "MACE"
+  ],
   "published": "2026-12-03",
-  "relevance": 2,
-  "score": 11,
-  "source": "OpenAlex",
+  "relevance": 4,
+  "score": 13,
+  "source": "arXiv",
   "summary": {
    "by": "claude",
-   "how": "DFT, phonon dynamics, and BTE with temperature-dependent deformation-potential carrier relaxation times. κl suppression is attributed to phonon softening, anharmonicity and mass-disorder scattering.",
-   "impact": "Low relevance to the listed projects. It is a standard DFT+BTE thermoelectric screening study, though the alloy mass-disorder treatment loosely parallels the InGaAs alloy work.",
-   "what": "First-principles study of Ba2ZrS4 and its Se/Te-substituted alloys covering electronic structure, phonons and semiclassical Boltzmann transport. Reports κl falling from 2.75 to 2.35 W/mK (Ba2ZrS3Te, 750 K) and a theoretical upper-limit ZT of about 2.37 for Ba2ZrS3.5Se0.5.",
-   "why": "Layered Ruddlesden-Popper chalcogenides could be lead-free thermoelectrics because their anisotropy partly decouples electron and phonon transport."
+   "how": "NVT MD sampling with the fine-tuned MACE model, then normalizing-flow training on the samples, compared against a harmonic baseline.",
+   "impact": "Relevant to the MACE-based work (InGaAs, MLPhonon): it shows foundation-model fine-tuning and a beyond-harmonic anharmonicity treatment. The flow-based approach could transfer to anharmonic free energies, though it is not about thermal transport.",
+   "what": "Uses normalizing flows with fine-tuned MACE-MP0-b3 (vdW-DF2 level) to estimate anharmonic lattice free energies of molecular crystals in a single-shot manner. On X23, the corrections average 0.85 kJ/mol and exceed 1 kJ/mol for about 40% of systems, mostly from configurational entropy.",
+   "why": "Thermodynamic integration needs many intermediate states and is expensive even with foundation MLIPs, so polymorph stability prediction is costly."
   },
   "themes": [
-   "phonon",
    "mlip"
   ],
-  "title": "Origin of high thermoelectric performance in Se and Te substituted Ba2ZrS4 alloys",
-  "url": "https://doi.org/10.1016/j.nxmate.2026.104193",
-  "venue": "Next Materials",
+  "title": "Anharmonic Lattice Free Energies of Molecular Crystals from Normalizing Flows and Fine-Tuned Machine Learning Interatomic Potentials",
+  "url": "https://arxiv.org/abs/2612.05888v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
   "watched": []
  },
  {

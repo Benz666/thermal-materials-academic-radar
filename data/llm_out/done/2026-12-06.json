@@ -1,0 +1,89 @@
+{
+ "summaries": {
+  "86ee51253be29d2a": {
+   "what": "Uses the unmodified MACE-MP-0 potential to study thermal expansion, elastic softening, melting estimates and carbon vacancy migration in (Hf,Zr,Ta,Nb,Ti)C high-entropy carbides, and documents its transferability limits.",
+   "why": "Chemical disorder creates heterogeneous local environments that may affect collective thermomechanical response and activated carbon transport differently.",
+   "how": "MACE-MP-0 MD and static barrier calculations compared with DFPT/DFT. Binary optical phonons are 4-16 meV softer than DFPT, and melting estimates deviate from experiment by -21% to +35%. A matched DFT comparison finds the MACE carbon-migration barrier underestimated by 1.22 eV.",
+   "impact": "Relevant as a failure-mode case study for foundation MLIPs (MACE) in the InGaAs MACE-vs-Deep-Potential comparison and the Phonon Olympics. It shows phonon softening and barrier errors to check for in your own MLIP pipelines.",
+   "relevance": 4
+  },
+  "99ce1a99f16cf1ae": {
+   "what": "TresSerols is a C++17 library (C, C++ and Fortran interfaces) with a Python package that integrates band structures over the Brillouin zone by tricubic Hermite interpolation, with no smearing.",
+   "why": "It gives accurate, smearing-free densities of states and Green's functions for phonons, electrons or other quasiparticles from values and gradients on a periodic grid.",
+   "how": "Isosurfaces are integrated by certified adaptive quadrature. It computes N(E), DOS, Re and Im G, projected and velocity-weighted DOS, and delta-function weights of three-phonon processes. Results are independent of the OpenMP thread count, and the Python package builds its input from phonopy.",
+   "impact": "Directly useful for the phonopy-based workflows (MLPhonon, GaN/AlGaN and BAs lattice dynamics). Its velocity-weighted DOS and three-phonon delta weights could feed the frequency x MFP band discretization in JAX-BTE and the BTE kernels.",
+   "relevance": 5
+  },
+  "ed7040b94ac3fc0b": {
+   "what": "Epitaxial growth of planar hexagonal Ge on m-plane CdS by low-energy plasma-enhanced CVD, characterized by XRD, STEM and Raman, with atomistic modeling of strain relaxation.",
+   "why": "Metastable hexagonal group-IV allotropes are hard to stabilize in planar heterostructures.",
+   "how": "Growth-temperature study. TEM and atomistic modeling show that a limited set of dislocation mechanisms relieves the mismatch strain near the interface, and stacking-fault disorder (I3-type) dominates farther away.",
+   "impact": "Low relevance. It is mostly experimental, though the interface dislocation mechanisms are loosely related to the GaN/Al2O3 interface and dislocation-core work.",
+   "relevance": 2
+  },
+  "bfa2a7b874cb2acb": {
+   "what": "Machine-learning-potential NEMD shows that paired screw dislocations of complementary chirality raise the cross-plane thermal conductivity of multilayer graphene by more than 10x. Under 80% tensile strain the conductivity rises by more than 100%.",
+   "why": "Isolated screw dislocations in vdW crystals suppress cross-plane heat transport, so a way to reverse this is needed for cross-plane heat dissipation.",
+   "how": "MLIP-driven NEMD plus an analytical model of how conductivity depends on defect topology and strain. Complementary dislocations cancel interlayer shear and form covalent bridges between basal planes.",
+   "impact": "Relevant methodologically: MLIP-NEMD of dislocation effects on phonon transport parallels the BaTiO3 dislocation, SrTiO3 grain-boundary and GaN/Al2O3 dislocation-core projects. Defect topology can raise rather than lower conductance.",
+   "relevance": 4
+  },
+  "003dd089f9eb626d": {
+   "what": "Hot extrusion (550 C, 80 MPa) of SnTe gives grain refinement, dense dislocations and crystallographic texture, which suppress lattice thermal conductivity without hurting electrical properties.",
+   "why": "Heavy elemental substitution perturbs band structure and carrier scattering, which limits electrical optimization.",
+   "how": "Experimental plastic-deformation processing with microstructure and transport characterization.",
+   "impact": "Low relevance. It is experimental thermoelectric processing with no computational component for the listed projects.",
+   "relevance": 1
+  },
+  "ed70d2ab4ee6fa04": {
+   "what": "Solution-synthesized PbSe nanoparticles with tuned Pb/Se ratio set carrier type and sintered grain size. Grain size, rather than vacancy concentration, governs the thermal conductivity differences, and surface functionalization gives a maximum ZT of 1.3 at 873 K.",
+   "why": "Grain boundaries scatter phonons and modulate carriers, but they are hard to control in conventional synthesis.",
+   "how": "Thiol-amine nanoparticle synthesis, sintering, DFT vacancy formation energies, and comparison of measured grain sizes with the MFP-dependent lattice thermal conductivity.",
+   "impact": "Low relevance. It is mostly experimental, though the MFP-spectrum argument for grain-size-limited conductivity echoes the MFP binning in JAX-BTE.",
+   "relevance": 2
+  },
+  "3b90534d7bee5a0c": {
+   "what": "Epoxy composites filled with Al@Al2O3 core-shell microcapsules reach a thermal conductivity of 5.23 W/m/K (about 25x unfilled epoxy) at 58.2 vol%, with a volume resistivity of 4.21e12 ohm cm.",
+   "why": "Compact electronics need polymers that dissipate heat and stay electrically insulating.",
+   "how": "Composite preparation and measurement of thermal, electrical, dielectric and mechanical properties, plus finite element models built from actual particle arrangements.",
+   "impact": "Low relevance to the atomistic projects. It is a thermal interface material example showing continuum FE modeling of filler contacts, which is of some interest for electronics-cooling industry trends.",
+   "relevance": 2
+  },
+  "300774643b45e254": {
+   "what": "A framework builds physically meaningful variables from MESH equations and unit-operation relationships for chemical-process soft sensors, screened with the Maximal Information Coefficient. The R2 of PLS rises from 0.744 to 0.796 and of LSTM from 0.816 to 0.892 on the DOW benchmark.",
+   "why": "Data-driven soft sensors ignore known physical relationships among process variables.",
+   "how": "Feature construction from balance equations, MIC screening, and PLS and LSTM models on the DOW benchmark and a catalytic reforming unit.",
+   "impact": "Low relevance. It concerns chemical process control, not materials or phonon transport. The only link is the general idea of physics-informed features.",
+   "relevance": 1
+  },
+  "60d9a493b3db5b1b": {
+   "what": "phonopy release v4.14.0. The merged pull request #1139 is the release PR.",
+   "why": "Not stated in the abstract.",
+   "how": "Not stated in the abstract. The text only says 'Release v4.14.0'.",
+   "impact": "phonopy is a core tool in the MLPhonon, GaN/AlGaN, InGaAs and BAs workflows. Check the release notes for changes that affect your pipelines before upgrading.",
+   "relevance": 3
+  },
+  "10af8d6889fc708a": {
+   "what": "phono3py release v4.14.0. The merged pull request #692 is the release PR.",
+   "why": "Not stated in the abstract.",
+   "how": "Not stated in the abstract. The text only says 'Release v4.14.0'.",
+   "impact": "phono3py is used for three-phonon kappa in the GaN, InGaAs and BAs projects. Check the release notes for changes to its behavior or interfaces, and check compatibility with phonopy 4.14.0.",
+   "relevance": 3
+  },
+  "d3ac8d63d35065d7": {
+   "what": "A GitHub repository advertising a Solidworks Flow Simulation 2026 download or installer, with conjugate heat transfer and parametric flow studies.",
+   "why": "Not stated in the abstract.",
+   "how": "Not stated in the abstract. The topic list is mostly download and installer keywords, so this looks like a spam or unofficial repo.",
+   "impact": "Low relevance. It is likely a spam or piracy repo, not a real tool, so avoid it.",
+   "relevance": 1
+  },
+  "e8c11e2613ab22ab": {
+   "what": "The ASME InterPACK 2026 website was updated. The conference is in person in San Diego, California on October 26, 2026, and the technical session schedule is announced.",
+   "why": "InterPACK is the flagship ASME EPPD forum for electronics packaging, heterogeneous integration and thermal management, with strong industry attendance.",
+   "how": "In-person conference. No deadline sentences were found on the page, and the 2026 dates have already passed or are about to.",
+   "impact": "Relevant to the GaN/AlGaN HEMT thermal modeling and electronics-cooling industry networking. It is not actionable for 2026, so watch for the 2027 call for papers.",
+   "relevance": 2
+  }
+ },
+ "new_items": []
+}

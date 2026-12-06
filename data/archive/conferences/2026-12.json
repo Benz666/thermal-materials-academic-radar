@@ -1,5 +1,43 @@
 [
  {
+  "abstract": "Device/package thermal modeling, cooling; strong industry attendance (Intel, AMD, Meta, NVIDIA). No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "ASME InterPACK",
+  "doi": "",
+  "first_seen": "2026-12-06",
+  "fit": "submit",
+  "focus": "",
+  "id": "e8c11e2613ab22ab",
+  "kind": "conference",
+  "kw_score": 4,
+  "matched": [
+   "cooling",
+   "thermal"
+  ],
+  "mytools": [],
+  "page_excerpt": "2026 InterPACK® Conference & Exhibition | October 2026 Skip to content ASME International® Authors/Organizers LOGIN Menu The International Technical Conference on Packaging and Integration of Electronic and Photonic Microsystems In-Person Event San Diego Marriott Mission Valley San Diego, California October 26, 2026 Need Help? Register Now Technical Session Schedule Announced Get a detailed overview of the sessions and presentations taking place at InterPACK 2026 in San Diego, CA. View Technical Sessions InterPACK 2026 InterPACK is the leading global forum for cutting‑edge research, development, manufacturing, and applications in electronics packaging and heterogeneous integration. As the flagship conference of the ASME Electronic and Photonic Packaging Division (EPPD), InterPACK brings together the full systems ecosystem — from advanced materials and thermal management to next‑generation computing architectures and intelligent, connected devices. The program spans Heterogeneous Integration, Servers of the Future, Edge and Cloud Computing, Internet of Things, Additive and Printed Electronics, Flexible and Wearable Electronics, Photonics and Optics, Power Electronics, Energy Conversion and Storage, and Autonomous, Hybrid, and Electric Vehicles. InterPACK's international community is one of its greatest strengths. The conference fosters meaningful collaboration among industry leaders, academic researchers, national laboratories, funding agencies, start‑ups, and entrepreneurs. A",
+  "published": "2026-12-06",
+  "relevance": 2,
+  "score": 1,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "In-person conference. No deadline sentences were found on the page, and the 2026 dates have already passed or are about to.",
+   "impact": "Relevant to the GaN/AlGaN HEMT thermal modeling and electronics-cooling industry networking. It is not actionable for 2026, so watch for the 2027 call for papers.",
+   "what": "The ASME InterPACK 2026 website was updated. The conference is in person in San Diego, California on October 26, 2026, and the technical session schedule is announced.",
+   "why": "InterPACK is the flagship ASME EPPD forum for electronics packaging, heterogeneous integration and thermal management, with strong industry attendance."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "ASME InterPACK — website updated",
+  "url": "https://event.asme.org/InterPACK",
+  "venue": "Electronic packaging & thermal management",
+  "watched": []
+ },
+ {
   "abstract": "Large ASME venue with nano/micro-scale heat transfer tracks; abstracts usually due Feb–Mar. Deadline-related text on the page: Submit Abstract Technical Session Schedule Announced Get a detailed preview of the sessions and presentations taking place at IMECE 2026 in Vancouver, Canada.",
   "always": true,
   "authors": [],

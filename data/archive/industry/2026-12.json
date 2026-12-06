@@ -1,5 +1,106 @@
 [
  {
+  "abstract": "Solidworks Flow Simulation 2026: computational fluid dynamics add-in for Windows 10/11, with conjugate heat transfer, parametric flow studies, mesh refinement controls and result visualization for mechanical design and thermal engineering teams. Topics: simulation, simulations, solidworks, solidworks-2024, solidworks-2025, solidworks-api, solidworks-flow-simulation-2026, solidworks-flow-simulation-2026-download, solidworks-flow-simulation-2026-free, solidworks-flow-simulation-2026-installer, solidworks-flow-simulation-2026-setup, solidworks-flow-simulation-2026-windows, solidworks-full, solidworks-mac, solidworks-pdm, solidworks-x64, solidworks2019, solidworksapi, solidworksmacro, solidworkspdm.",
+  "authors": [
+   "madas60"
+  ],
+  "cat": "industry",
+  "created": "2026-12-03",
+  "doi": "",
+  "first_seen": "2026-12-06",
+  "focus": "",
+  "id": "d3ac8d63d35065d7",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "thermal",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-03",
+  "relevance": 1,
+  "score": -4,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 93,
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract. The topic list is mostly download and installer keywords, so this looks like a spam or unofficial repo.",
+   "impact": "Low relevance. It is likely a spam or piracy repo, not a real tool, so avoid it.",
+   "what": "A GitHub repository advertising a Solidworks Flow Simulation 2026 download or installer, with conjugate heat transfer and parametric flow studies.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "madas60/solidworks-flow-simulation-2026",
+  "url": "https://github.com/madas60/solidworks-flow-simulation-2026",
+  "venue": "GitHub · Rust",
+  "watched": []
+ },
+ {
+  "abstract": "Release v4.14.0",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-06",
+  "focus": "",
+  "id": "60d9a493b3db5b1b",
+  "kind": "tool",
+  "kw_score": 6,
+  "matched": [],
+  "mytools": [
+   "phonopy / phono3py"
+  ],
+  "published": "2026-12-06",
+  "relevance": 3,
+  "score": 6,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract. The text only says 'Release v4.14.0'.",
+   "impact": "phonopy is a core tool in the MLPhonon, GaN/AlGaN, InGaAs and BAs workflows. Check the release notes for changes that affect your pipelines before upgrading.",
+   "what": "phonopy release v4.14.0. The merged pull request #1139 is the release PR.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [],
+  "title": "Merge pull request #1139 from phonopy/release-v4.14.0",
+  "url": "https://github.com/phonopy/phonopy/releases/tag/v4.14.0",
+  "venue": "phonopy",
+  "watched": []
+ },
+ {
+  "abstract": "Release v4.14.0",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-06",
+  "focus": "",
+  "id": "10af8d6889fc708a",
+  "kind": "tool",
+  "kw_score": 6,
+  "matched": [],
+  "mytools": [
+   "phonopy / phono3py"
+  ],
+  "published": "2026-12-06",
+  "relevance": 3,
+  "score": 6,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract. The text only says 'Release v4.14.0'.",
+   "impact": "phono3py is used for three-phonon kappa in the GaN, InGaAs and BAs projects. Check the release notes for changes to its behavior or interfaces, and check compatibility with phonopy 4.14.0.",
+   "what": "phono3py release v4.14.0. The merged pull request #692 is the release PR.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [],
+  "title": "phono3py Merge pull request #692 from phonopy/release-v4.14.0",
+  "url": "https://github.com/phonopy/phono3py/releases/tag/v4.14.0",
+  "venue": "phono3py",
+  "watched": []
+ },
+ {
   "abstract": "Let AI agents build membrane-protein/ligand systems on CHARMM-GUI from the command line. Unofficial client; not affiliated with or endorsed by CHARMM-GUI. Topics: agent-skills, cgenff, charmm-gui, gromacs, membrane-protein, molecular-dynamics.",
   "authors": [
    "X0bang"
@@ -35,39 +136,6 @@
   "title": "X0bang/molsysforge",
   "url": "https://github.com/X0bang/molsysforge",
   "venue": "GitHub · Python",
-  "watched": []
- },
- {
-  "abstract": "What's Changed Fix atom self-image detection bug in Torch-based graph construction by Pascal Salzbrenner (@PascalSalzbrenner) in #164 Fix AOTI specialisation bug by Pascal Salzbrenner (@PascalSalzbrenner) in #168 Fix GraphConverter three-body index batching by Lingyu Kong (@Lingyu-Kong) in #166 Pin GitHub Actions to full-length commit SHAs by Dan Fiedler (@danfiedler-msft) in #172 fix: Enforce contiguous storage when compiling for AOTI by Pascal Salzbrenner (@PascalSalzbrenner) in #176 Pin GitHub Actions to full-length commit SHAs by Dan Fiedler (@danfiedler-msft) in #175 build(deps): bump the github-actions group across 1 directory with 9 updates by Dependabot (@dependabot) [bot] in #173 fix(CI): Add flag to use v6.8.0's prune-cache default for setup-uv step by Daniel Augusto (@spectraldani) in #179 build(deps): bump the github-actions group with 6 updates by Dependabot (@dependabot) [bot] in #181 fix(deps): make scientific packages optional by Ziming Wang (@ZenAlexa) in #189 chore(deps): remove unused runtime dependencies by Neelay Shah (@NeelayS) in #190 fix(ci): update cibuildwheel to manylinux_2_28 and macos-15 for releases by Neelay Shah (@NeelayS) in #191 New Contributors Lingyu Kong (@Lingyu-Kong) made their first contribution in #166 Dan Fiedler (@danfiedler-msft) made their first contribution in #172 Daniel Augusto (@spectraldani) made their first contribution in #179 Ziming Wang (@ZenAlexa) made their first contribution in #189 Neelay Shah (@NeelayS) made their first contribution in #190 Full Changelog : v1.2.5...v1.3.0",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-05",
-  "focus": "",
-  "id": "a77fc416984fbf93",
-  "kind": "tool",
-  "kw_score": 4,
-  "matched": [
-   "scientific"
-  ],
-  "mytools": [],
-  "published": "2026-12-04",
-  "relevance": 3,
-  "score": 4,
-  "source": "GitHub releases",
-  "summary": {
-   "by": "claude",
-   "how": "Changelog of pull requests (#164 to #191) from v1.2.5 to v1.3.0.",
-   "impact": "Mostly bug fixes. Worth noting if MatterSim is used as a foundation-model baseline next to MACE for the InGaAs, GaN or BAs work, particularly the three-body batching fix. Otherwise low relevance.",
-   "what": "MatterSim v1.3.0 release: fixes to Torch graph construction (atom self-image detection), AOTI specialisation and contiguous storage, GraphConverter three-body index batching, CI updates, and optional scientific dependencies.",
-   "why": "Maintenance and bug fixes for Microsoft's MatterSim MLIP."
-  },
-  "themes": [
-   "industry"
-  ],
-  "title": "MatterSim (Microsoft) v1.3.0",
-  "url": "https://github.com/microsoft/mattersim/releases/tag/v1.3.0",
-  "venue": "MatterSim (Microsoft)",
   "watched": []
  },
  {
@@ -137,6 +205,39 @@
   "title": "Mitsubishi Electric ships samples of S-band 200W and L/S-band 20W GaN amplifiers",
   "url": "https://www.semiconductor-today.com/news_items/2026/dec/mitsubishi-electric-041226.shtml",
   "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "What's Changed Fix atom self-image detection bug in Torch-based graph construction by Pascal Salzbrenner (@PascalSalzbrenner) in #164 Fix AOTI specialisation bug by Pascal Salzbrenner (@PascalSalzbrenner) in #168 Fix GraphConverter three-body index batching by Lingyu Kong (@Lingyu-Kong) in #166 Pin GitHub Actions to full-length commit SHAs by Dan Fiedler (@danfiedler-msft) in #172 fix: Enforce contiguous storage when compiling for AOTI by Pascal Salzbrenner (@PascalSalzbrenner) in #176 Pin GitHub Actions to full-length commit SHAs by Dan Fiedler (@danfiedler-msft) in #175 build(deps): bump the github-actions group across 1 directory with 9 updates by Dependabot (@dependabot) [bot] in #173 fix(CI): Add flag to use v6.8.0's prune-cache default for setup-uv step by Daniel Augusto (@spectraldani) in #179 build(deps): bump the github-actions group with 6 updates by Dependabot (@dependabot) [bot] in #181 fix(deps): make scientific packages optional by Ziming Wang (@ZenAlexa) in #189 chore(deps): remove unused runtime dependencies by Neelay Shah (@NeelayS) in #190 fix(ci): update cibuildwheel to manylinux_2_28 and macos-15 for releases by Neelay Shah (@NeelayS) in #191 New Contributors Lingyu Kong (@Lingyu-Kong) made their first contribution in #166 Dan Fiedler (@danfiedler-msft) made their first contribution in #172 Daniel Augusto (@spectraldani) made their first contribution in #179 Ziming Wang (@ZenAlexa) made their first contribution in #189 Neelay Shah (@NeelayS) made their first contribution in #190 Full Changelog : v1.2.5...v1.3.0",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-05",
+  "focus": "",
+  "id": "a77fc416984fbf93",
+  "kind": "tool",
+  "kw_score": 4,
+  "matched": [
+   "scientific"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 3,
+  "score": 4,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Changelog of pull requests (#164 to #191) from v1.2.5 to v1.3.0.",
+   "impact": "Mostly bug fixes. Worth noting if MatterSim is used as a foundation-model baseline next to MACE for the InGaAs, GaN or BAs work, particularly the three-body batching fix. Otherwise low relevance.",
+   "what": "MatterSim v1.3.0 release: fixes to Torch graph construction (atom self-image detection), AOTI specialisation and contiguous storage, GraphConverter three-body index batching, CI updates, and optional scientific dependencies.",
+   "why": "Maintenance and bug fixes for Microsoft's MatterSim MLIP."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "MatterSim (Microsoft) v1.3.0",
+  "url": "https://github.com/microsoft/mattersim/releases/tag/v1.3.0",
+  "venue": "MatterSim (Microsoft)",
   "watched": []
  },
  {
