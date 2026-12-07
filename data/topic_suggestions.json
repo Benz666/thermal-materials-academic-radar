@@ -1,72 +1,92 @@
 {
  "candidates": [
   {
-   "count": 22,
+   "count": 14,
    "term": "interatomic potentials"
   },
   {
-   "count": 17,
-   "term": "thermoelectric properties"
+   "count": 9,
+   "term": "theory dft"
   },
   {
-   "count": 11,
-   "term": "dynamics simulations"
+   "count": 9,
+   "term": "electron-phonon coupling"
   },
   {
-   "count": 8,
-   "term": "thermoelectric performance"
-  },
-  {
-   "count": 8,
-   "term": "transport properties"
-  },
-  {
-   "count": 8,
-   "term": "not only"
-  },
-  {
-   "count": 7,
-   "term": "electronic structure"
-  },
-  {
-   "count": 7,
-   "term": "mev atom"
-  },
-  {
-   "count": 7,
-   "term": "phonon softening"
-  },
-  {
-   "count": 7,
-   "term": "thermoelectric transport"
-  },
-  {
-   "count": 7,
+   "count": 9,
    "term": "first-principles calculations"
   },
   {
-   "count": 6,
-   "term": "free energy"
+   "count": 9,
+   "term": "mean absolute"
+  },
+  {
+   "count": 8,
+   "term": "electronic structure"
+  },
+  {
+   "count": 8,
+   "term": "computational cost"
+  },
+  {
+   "count": 8,
+   "term": "point defects"
+  },
+  {
+   "count": 7,
+   "term": "thermoelectric properties"
+  },
+  {
+   "count": 7,
+   "term": "kcal mol"
+  },
+  {
+   "count": 7,
+   "term": "transport properties"
+  },
+  {
+   "count": 7,
+   "term": "ba zrs"
   },
   {
    "count": 6,
-   "term": "thermoelectric devices"
+   "term": "thermoelectric performance"
   },
   {
    "count": 6,
-   "term": "heat capacity"
+   "term": "dft calculations"
   },
   {
    "count": 6,
-   "term": "quantum metric"
+   "term": "carrier mobility"
+  },
+  {
+   "count": 6,
+   "term": "remains challenging"
+  },
+  {
+   "count": 6,
+   "term": "thermoelectric materials"
+  },
+  {
+   "count": 6,
+   "term": "cross-plane thermal"
+  },
+  {
+   "count": 6,
+   "term": "seebeck coefficient"
+  },
+  {
+   "count": 6,
+   "term": "interfacial engineering"
   },
   {
    "count": 5,
-   "term": "band structure"
+   "term": "structural stability"
   },
   {
    "count": 5,
-   "term": "theory dft"
+   "term": "optical response"
   },
   {
    "count": 5,
@@ -74,92 +94,72 @@
   },
   {
    "count": 5,
-   "term": "thermal properties"
+   "term": "elastic constants"
   },
   {
    "count": 5,
-   "term": "calculations reveal"
+   "term": "mev atom"
   },
   {
    "count": 5,
-   "term": "fermi level"
+   "term": "electron microscopy"
   },
   {
    "count": 5,
-   "term": "does not"
+   "term": "dynamics simulations"
   },
   {
    "count": 5,
-   "term": "seebeck coefficient"
+   "term": "ultralow lattice"
   },
   {
    "count": 5,
-   "term": "electron phonon"
+   "term": "potentials mlips"
   },
   {
    "count": 5,
-   "term": "electronic transport"
+   "term": "transport mechanisms"
   },
   {
    "count": 5,
-   "term": "design principles"
+   "term": "band structures"
   },
   {
    "count": 5,
-   "term": "thermoelectric materials"
+   "term": "optical properties"
   },
   {
    "count": 5,
-   "term": "phonon modes"
+   "term": "screw dislocations"
   },
   {
    "count": 5,
-   "term": "initio molecular"
+   "term": "band gaps"
   },
   {
    "count": 5,
-   "term": "mev angstrom"
+   "term": "potential energy"
   },
   {
    "count": 5,
-   "term": "per cent"
+   "term": "dielectric functions"
   },
   {
    "count": 5,
-   "term": "nir sensing"
+   "term": "diamond gan"
   },
   {
    "count": 5,
-   "term": "la mgs"
+   "term": "recessed algan"
   },
   {
    "count": 4,
-   "term": "transport calculations"
+   "term": "band structure"
   },
   {
    "count": 4,
-   "term": "gas adsorption"
-  },
-  {
-   "count": 4,
-   "term": "magnetic moments"
-  },
-  {
-   "count": 4,
-   "term": "electronic magnetic"
-  },
-  {
-   "count": 4,
-   "term": "plasma activation"
-  },
-  {
-   "count": 4,
-   "term": "interface engineering"
-  },
-  {
-   "count": 4,
-   "term": "phonon spectra"
+   "term": "optoelectronic applications"
   }
  ],
- "week_of": "2026-11-30"
+ "week_of": "2026-12-07"
 }

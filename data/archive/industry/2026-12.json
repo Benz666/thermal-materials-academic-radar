@@ -7,6 +7,45 @@
   "cat": "industry",
   "created": "2026-12-03",
   "doi": "",
+  "first_seen": "2026-12-07",
+  "focus": "",
+  "id": "738a532a5cacc8c7",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "thermal",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-03",
+  "relevance": 1,
+  "score": -4,
+  "source": "GitHub search",
+  "star_delta": 84,
+  "stars": 177,
+  "summary": {
+   "by": "claude",
+   "how": "Not stated beyond the repository description; the keyword-stuffed tags and download/installer wording suggest it may be spam or unofficial software, so treat it with caution.",
+   "impact": "Low relevance; not a research or open-source thermal modeling resource, and the repository should not be downloaded.",
+   "what": "A GitHub repository advertising a Solidworks Flow Simulation 2026 download/installer.",
+   "why": "Not stated; the text is a generic description of a CFD add-in with conjugate heat transfer and a long list of tags."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "madas60/solidworks-flow-simulation-2026",
+  "url": "https://github.com/madas60/solidworks-flow-simulation-2026",
+  "venue": "GitHub · Rust",
+  "watched": []
+ },
+ {
+  "abstract": "Solidworks Flow Simulation 2026: computational fluid dynamics add-in for Windows 10/11, with conjugate heat transfer, parametric flow studies, mesh refinement controls and result visualization for mechanical design and thermal engineering teams. Topics: simulation, simulations, solidworks, solidworks-2024, solidworks-2025, solidworks-api, solidworks-flow-simulation-2026, solidworks-flow-simulation-2026-download, solidworks-flow-simulation-2026-free, solidworks-flow-simulation-2026-installer, solidworks-flow-simulation-2026-setup, solidworks-flow-simulation-2026-windows, solidworks-full, solidworks-mac, solidworks-pdm, solidworks-x64, solidworks2019, solidworksapi, solidworksmacro, solidworkspdm.",
+  "authors": [
+   "madas60"
+  ],
+  "cat": "industry",
+  "created": "2026-12-03",
+  "doi": "",
   "first_seen": "2026-12-06",
   "focus": "",
   "id": "d3ac8d63d35065d7",

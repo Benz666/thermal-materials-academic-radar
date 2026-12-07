@@ -1,47 +1,528 @@
 [
  {
-  "abstract": "The increasing heat output of compact electronic devices has intensified the need for polymeric materials capable of combining efficient heat dissipation with reliable electrical insulation. Here, epoxy composites filled with Al@Al2O3 core–shell microcapsules were prepared, and their thermal, electrical, dielectric, and mechanical properties were tested over a range of filler contents. A continuous increase in filler fraction markedly improved the ability of the epoxy matrix to conduct heat. When the Al@Al2O3 content reached 58.2 vol %, the thermal conductivity increased to 5.23 W·m–1·K–1, nearly 25 times the value of unfilled epoxy, whereas the thermal resistance was 3.82 × 10–4 m2·K·W–1. At the same loading level, the material preserved a volume resistivity of 4.21 × 1012 Ω·cm and a flexural strength of 33.5 MPa. SEM observations indicated that frequent contact among neighboring microcapsules reduced discontinuities in heat-flow paths, while the ceramic coating around the Al cores hindered charge transfer between adjacent particles. To interpret these experimental observations, finite element calculations were performed using models derived from actual particle arrangements, coating geometries, and pore features. The analysis showed that particle contact, shell integrity, and void distribution jointly determine the heat-flow efficiency and electrical response of the composites. These results highlight the potential of Al@Al2O3-filled epoxy as a heat-dissipating and electrically insulating interface material for high-density electronic systems.",
+  "abstract": "Copper(I) iodide (CuI) is a wide-bandgap semiconductor crystallizing in the three-dimensional γ-phase under ambient conditions; its layered van der Waals bulk phase (β-CuI) is stable only between 643 and 673 K. The two-dimensional (2D) hexagonal form (h-CuI) has been obtained via liquid-phase exfoliation of mechanochemically prepared precursors and via encapsulation between graphene sheets, whereas bottom-up growth of 2D h-CuI on open surfaces has not yet been demonstrated. Here, we report a vapor-phase synthesis of h-CuI directly on low-defect, large-area monolayer and within bilayer reduced oxo-graphene (r-oxo-G) at low temperatures. Using a copper transmission electron microscopy (TEM) grid as the solid-state precursor for copper, hydrogen iodide (HI) vapor exposure at 40 °C initiates nucleation, while annealing at 180 °C promotes the growth of extended h-CuI domains. Aberration-corrected high-resolution TEM (HRTEM) resolves the atomic structure, local twist angles, and lattice anisotropy of the CuI/r-oxo-G nanohybrid, while scanning TEM with energy-dispersive X-ray spectroscopy (STEM-EDX) yields a Cu:I ratio consistent with 1:1. First-principles calculations show that van der Waals adhesion to graphene stabilizes the hexagonal CuI layer. Under the presented low-temperature precursor conditions, the dilute, interface-confined supply favors the two-dimensional phase. Ab initio molecular dynamics simulations show that the heterostructure retains its hexagonal lattice order at 600 K, including on an open monolayer graphene support. The lateral extent of the growth is limited mainly by remaining interfacial adsorbates. These results establish a route to metastable 2D h-CuI on a chemically inert graphene template, which may be useful for wide-bandgap electronic and…",
   "authors": [
-   "Qingzhu Jiang",
-   "Meijie Zhang",
-   "Huazhi Gu",
-   "Huang Ao",
-   "Shuang Yang",
-   "Changhui Zhang",
-   "Yanfeng Tian"
+   "David Kaiser",
+   "Guobin Jia",
+   "Janis Köster",
+   "Sadegh Ghaderzadeh",
+   "Christian E. Halbig",
+   "Siegfried Eigler",
+   "Andrey Turchanin",
+   "Benjamin Dietzek‐Ivanšić",
+   "et al."
   ],
   "cat": "papers",
-  "doi": "10.1021/acsomega.6c05963",
-  "first_seen": "2026-12-06",
-  "focus": "computational",
-  "id": "3b90534d7bee5a0c",
+  "doi": "10.1021/acsnano.6c16348",
+  "first_seen": "2026-12-07",
+  "focus": "mixed",
+  "id": "9eccb6732d5e2b95",
   "kind": "paper",
   "kw_score": 6,
   "matched": [
+   "wide-bandgap",
+   "semiconductor",
+   "first-principles",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-05",
+  "relevance": 1,
+  "score": 0,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "HI vapor exposure at 40 C and annealing at 180 C using a Cu TEM grid precursor; first-principles calculations show van der Waals adhesion to graphene stabilizes the phase and AIMD shows lattice order retained at 600 K.",
+   "impact": "Low relevance; mostly synthesis with supporting DFT/AIMD and no thermal transport content.",
+   "what": "Vapor-phase synthesis of metastable 2D hexagonal CuI on monolayer and bilayer reduced oxo-graphene, characterized by aberration-corrected HRTEM and STEM-EDX.",
+   "why": "Bottom-up growth of 2D h-CuI on open surfaces had not been demonstrated."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Bottom-Up Synthesis of Metastable 2D Hexagonal Copper(I) Iodide on Monolayer and within Bilayer Graphene",
+  "url": "https://doi.org/10.1021/acsnano.6c16348",
+  "venue": "ACS Nano",
+  "watched": []
+ },
+ {
+  "abstract": "Machine-learned interatomic potentials promise electronic-structure accuracy at scales inaccessible to conventional quantum mechanics. Yet adding distant neutral molecules can alter the predicted cost of removing a single electron, even when those molecules should remain neutral. Using the exact dissociation limit, we identify size-consistency violations across nine public potentials: errors reach several eV for pairs and hundreds of eV for 64 fragments relative to each model's own integer-state energies, despite approximately 0.1 eV molecular ionization-energy accuracy. Copying global charge labels produces linearly growing errors, whereas spuriously stabilizing fractional charges produces errors that saturate; both are quantitatively predictable from isolated molecules and linked to the underestimated energy-slope discontinuity at integer charge. Related inconsistencies distort intermolecular forces, structural relaxation, radical dissociation and solvated phenol ionization, while learned self-consistent defect models return states that never minimize their own grand potential. These findings define physical consistency tests and architectural design requirements beyond accuracy benchmarks.",
+  "authors": [
+   "Jianrui Geng",
+   "Xiao-Ming Cao"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-07",
+  "focus": "computational",
+  "id": "45f9daa68afe3dfc",
+  "kind": "preprint",
+  "kw_score": 7,
+  "matched": [
+   "extrapolation",
+   "benchmark"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 3,
+  "score": 7,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Tests against the exact dissociation limit; errors are predictable from isolated molecules and linked to an underestimated energy-slope discontinuity at integer charge. Also distorts forces, relaxation and defect models.",
+   "impact": "A relevant MLIP failure-mode study that suggests consistency tests beyond accuracy benchmarks; my projects use neutral systems, so the direct effect is limited, but it informs the validation mindset for the MLIP pipelines.",
+   "what": "Identifies size-consistency violations across nine public machine-learned potentials when distant neutral molecules are added to charged systems, with errors of several eV for pairs and hundreds of eV for 64 fragments.",
+   "why": "MLIPs promise electronic-structure accuracy at large scale, but charge handling can break physical consistency even with about 0.1 eV molecular ionization accuracy."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Charge and spin inconsistencies limit size extrapolation in machine-learned potentials",
+  "url": "https://arxiv.org/abs/2612.07113v1",
+  "venue": "arXiv · physics.chem-ph",
+  "watched": []
+ },
+ {
+  "abstract": "",
+  "authors": [
+   "Shaoxia Wang",
+   "Shumin Yang"
+  ],
+  "cat": "papers",
+  "doi": "10.1016/j.chemphys.2026.113617",
+  "first_seen": "2026-12-07",
+  "focus": "computational",
+  "id": "8830113854133de9",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "thermoelectric",
+   "first-principles",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 2,
+  "score": 4,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "First-principles calculations; no abstract was provided, so methods are not stated beyond the title.",
+   "impact": "Low relevance; a thermoelectric lattice-κ study of a different material class, though the rattling-induced scattering mechanism could be a minor reference.",
+   "what": "First-principles study of thermoelectric performance of layered RbCuS, reporting ultralow lattice thermal conductivity attributed to Cu rattling-like effects.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "First-principles study on the thermoelectric performance of layered RbCuS compounds: Ultralow lattice thermal conductivity driven by Cu atom rattling-like effects",
+  "url": "https://doi.org/10.1016/j.chemphys.2026.113617",
+  "venue": "Chemical Physics",
+  "watched": []
+ },
+ {
+  "abstract": "Two-dimensional (2D) materials beyond graphene have attracted considerable interest due to their tunable physical and chemical properties. Among them, the ternary Si 2 BN monolayer has emerged as a promising graphene-like system that combines features of silicon- and boron nitride-based structures, resulting in a stable, planar, and intrinsically metallic material. Recent theoretical studies have revealed its notable thermal stability, anisotropic mechanical behavior, and diverse electronic characteristics arising from the interaction of silicon, boron, and nitrogen atoms. This review summarizes the current understanding of Si 2 BN and its related structures, including nanotubes, nanoribbons (NRs), multilayer systems, and bulk phases. Key aspects of structural stability, bonding, and mechanical response under strain are discussed, along with the role of chemical composition in enabling defects and phase transformations. Strategies for tailoring electronic properties, such as strain engineering, external perturbations, and surface modification, are also highlighted, demonstrating the potential for band-gap tuning, high carrier mobility, and substantial electronic tunability. Furthermore, recent progress in emerging applications is reviewed, including hydrogen storage, gas sensing, biosensing (including DNA/RNA sequencing), rechargeable batteries, thermoelectric energy conversion, environmental remediation, catalysis, and next-generation nanoelectronic and optoelectronic devices. Overall, Si 2 BN is identified as a versatile platform with significant potential for future nanoelectronic, energy, and sensing applications, although challenges related to synthesis, stability, and large-scale integration remain to be addressed.",
+  "authors": [
+   "Zacharias G. Fthenakis",
+   "Madhu Menon"
+  ],
+  "cat": "papers",
+  "doi": "10.20935/acadnano8630",
+  "first_seen": "2026-12-07",
+  "focus": "computational",
+  "id": "fbff22343e0734db",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "thermoelectric",
+   "strain",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 1,
+  "score": 1,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Literature review of theoretical studies on nanotubes, nanoribbons, multilayers and bulk phases, strain engineering and applications including thermoelectrics.",
+   "impact": "Low relevance; general 2D-material review with no phonon transport focus relevant to the projects.",
+   "what": "Review of the ternary 2D Si2BN monolayer and related structures covering stability, mechanics, electronic tuning and applications.",
+   "why": "Si2BN is proposed as a versatile graphene-like platform for nanoelectronic, energy and sensing uses."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Si 2 BN: a versatile ternary two-dimensional material—structure, properties, and emerging applications",
+  "url": "https://doi.org/10.20935/acadnano8630",
+  "venue": "Academia Nano Science Materials Technology",
+  "watched": []
+ },
+ {
+  "abstract": "The electric Dzyaloshinskii--Moriya (eDM) interaction, which describes antisymmetric couplings between atomic displacements, provides a mechanism for stabilizing noncollinear lattice distortions. We investigate its role in the ferroaxial instability of rm K₂Zr(PO₄)₂ by decomposing first-principles force constants into a symmetry-adapted multipole basis. We demonstrate that the eDM interaction between nearest-neighbor {O₆ᵢ} atoms provides the largest negative contribution to the stiffness of the unstable zone-center A₂g optical phonon mode. This interaction couples in-plane oxygen displacements and is symmetry-allowed even in the nonferroaxial Pbar3m1 phase. Removing the dominant eDM channel eliminates the A₂g instability, whereas retaining the antisymmetric displacement couplings is essential for reproducing the first-principles phonon dispersions. Our findings identify a microscopic origin of the ferroaxial phonon softening and establish a symmetry-based framework for evaluating antisymmetric lattice interactions in crystalline materials.",
+  "authors": [
+   "Yu Xie",
+   "Rikuto Oiwa",
+   "Satoru Hayami"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-07",
+  "focus": "computational",
+  "id": "176ff804988545f8",
+  "kind": "preprint",
+  "kw_score": 8,
+  "matched": [
+   "phonon",
+   "softening",
+   "first-principles",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 2,
+  "score": 5,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Nearest-neighbor O-O eDM couplings give the largest negative contribution to the mode stiffness; removing this channel eliminates the instability, and retaining antisymmetric couplings is needed to reproduce the first-principles phonon dispersions.",
+   "impact": "Low relevance to the listed projects; the force-constant decomposition idea is loosely related to analysing phonon softening in BaTiO3, but no thermal transport is involved.",
+   "what": "Decomposes first-principles force constants of K2Zr(PO4)2 into a symmetry-adapted multipole basis to show that the electric Dzyaloshinskii-Moriya interaction drives the ferroaxial A2g phonon instability.",
+   "why": "The microscopic origin of ferroaxial phonon softening is unclear."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Electric Dzyaloshinskii--Moriya interaction and ferroaxial phonon instability in rm K₂Zr(PO₄)₂",
+  "url": "https://arxiv.org/abs/2612.06861v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Atmospheric new particle formation involves molecular clusters with diverse chemical compositions, sizes and configurations, posing substantial challenges for quantum-chemical simulations. Machine-learning interatomic potentials (MLIPs) offer an efficient alternative, but their transferability to unseen cluster sizes, compositions and chemical systems remains challenging. Using a quantum-chemical sulfuric acid-base cluster database, we systematically investigate to what extent pretraining-fine-tuning improves transferability and develop an atomistic foundation model across cluster systems. With sufficient data, fine-tuning reduces binding-energy errors by a median of 33-78% and force errors by 31-82% relative to training from-scratch. Below a threshold:at 25% of the fine-tuning data--the direction reverses: pretraining degrades performance, identifying a data-efficiency boundary for transfer. Our best-performing model achieves mean absolute errors below 1 kcal/mol for energy and 1 kcal/mol/A for forces in unseen cluster sizes up to 20 acid-base pairs, quaternary and quinary clusters, and selected alkylamine- and alkanolamine-containing systems excluded from training. We further apply the model to identify particle-like structural organization during the formation and growth of an unseen system. The model not only provides accurate descriptions of the energy changes, but also captures the emergence of solvation shell and reconstruction of the hydrogen bond network, showing that transfer preserves physically meaningful structural organization. These results frame transferability as a conditional, data-dependent property and provide a systematic route to deciding when pretrained MLIPs can be trusted for atmospheric cluster formation and growth.",
+  "authors": [
+   "Yongjian Lian",
+   "Xurong Bai",
+   "Xiaojing Shen",
+   "Ruoying Yuan",
+   "Wenli Xu",
+   "Yiyang Jiao",
+   "Yaqing Chen",
+   "Shuang Zhang",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-07",
+  "focus": "computational",
+  "id": "32daf1e839193d23",
+  "kind": "preprint",
+  "kw_score": 9,
+  "matched": [
+   "data-efficien",
+   "fine-tun",
+   "transferab",
+   "database",
+   "MLIP",
+   "atomistic",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 3,
+  "score": 9,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Fine-tuning reduces binding-energy errors by a median of 33-78% and force errors by 31-82% versus training from scratch, but below about 25% of the fine-tuning data pretraining degrades performance. Best model has errors below 1 kcal/mol (energy) and 1 kcal/mol/A (forces) on unseen clusters.",
+   "impact": "The identified data-efficiency boundary for pretrain/fine-tune transfer is a useful reference for the AlGaN and InGaAs MLIP pipelines and foundation-model fine-tuning decisions; the aerosol application is Low relevance.",
+   "what": "Studies pretraining and fine-tuning of MLIPs on a quantum-chemical sulfuric acid-base cluster database to build an atomistic foundation model for atmospheric nucleation.",
+   "why": "MLIP transferability to unseen cluster sizes, compositions and chemical systems remains challenging."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Towards an atomistic foundation model for atmospheric aerosol nucleation",
+  "url": "https://arxiv.org/abs/2612.07673v1",
+  "venue": "arXiv · physics.chem-ph",
+  "watched": []
+ },
+ {
+  "abstract": "Kagome materials offer a distinctive platform for investigating unconventional electronic structures and their influence on functional properties. Herein, first-principles calculations are employed to systematically explore the structural, mechanical, electronic, optical, vibrational, thermophysical, and radiation-shielding properties of \\b{eta}Pd5 (\\b{eta} = Ca, Sr, Ba). All three compounds crystallize in the hexagonal CaCu5-type structure (space group P6/mmm) and exhibit mechanical and dynamical stability. Their electronic structures reveal a multiband metallic character dominated by Pd-derived electronic states, featuring nearly flat bands, van Hove singularities, Dirac-like crossings, and multiple Fermi-surface sheets. Spin-orbit coupling induces moderate modifications in the band dispersion without altering their metallic nature. The optical response exhibits pronounced anisotropy, strong low-energy reflectivity, broad absorption, and distinct plasmon-loss features. Phonon and thermophysical analyses reveal progressive lattice softening from CaPd5 to BaPd5, accompanied by a reduction in Debye temperature from 307.69 to 256.82 K and low lattice thermal conductivity. Notably, BaPd5 exhibits comparatively superior photon attenuation, characterized by higher mass attenuation coefficients and lower half-value layers and mean free paths. These findings provide insight into the interplay between Kagome-derived electronic states and the multifunctional physical properties of Pd-based Kagome compounds.",
+  "authors": [
+   "Tanvir Khan",
+   "J. H. Abir",
+   "M. R. U. S. Shapon",
+   "Razia Marzia",
+   "S. H. Naqib"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-07",
+  "focus": "computational",
+  "id": "a150d6a35e871dbf",
+  "kind": "preprint",
+  "kw_score": 9,
+  "matched": [
+   "phonon",
+   "softening",
+   "first-principles",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 1,
+  "score": 3,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "DFT with spin-orbit coupling; phonon and thermophysical analysis shows lattice softening from Ca to Ba, Debye temperature falling from 307.69 to 256.82 K, and low lattice thermal conductivity.",
+   "impact": "Low relevance: metallic kagome compounds, standard DFT property survey with no new thermal-transport method.",
+   "what": "First-principles study of the structural, electronic, optical, vibrational, thermophysical and radiation-shielding properties of kagome compounds CaPd5, SrPd5 and BaPd5.",
+   "why": "Kagome materials offer a platform for unconventional electronic structures and functional properties."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "From Multiband Fermiology to Radiation Shielding: A Comprehensive Computational Investigation of \\b{eta}Pd5 (\\b{eta} = Ba, Ca, Sr) Kagome Compounds",
+  "url": "https://arxiv.org/abs/2612.07277v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Machine learned interatomic potentials (MLIAPs) enable atomistic simulations at a fraction of the computational cost of DFT, but developing system-specific potentials has typically required curating dedicated training data. Here, we present a high-throughput workflow that trains MTPs directly from energy, force, and stress data obtained from the AFLOW database. Applying this approach to 276 binary inorganic compounds spanning cubic and hexagonal structures, we trained MTPs and used them to predict elastic constants, bulk and shear moduli, and Poisson's ratios, benchmarking against the AFLOW Automatic Elastic Library (AEL). The predicted bulk and shear moduli agree with AEL reference values with root-mean-squared errors below 34~GPa across all crystal classes, and Pearson and Spearman correlation coefficients between 0.75 and 0.95. To assess transferability beyond mechanical properties, the trained MTPs were refined via active learning and used to construct convex hulls for representative binary systems, reproducing AFLOW thermodynamic stability trends with mean absolute errors in formation energy below 75~meV/atom for low energy structures. Our study provides another example of how existing DFT databases can be repurposed to train MLIAPs for mechanical and thermodynamic property prediction at essentially no additional computational cost, with the trained potentials made publicly available as starting points for further active or continual learning.",
+  "authors": [
+   "Biswas Rijal",
+   "Josiah Roberts",
+   "Simon Divilov",
+   "Jon-Paul Maria",
+   "William G. Fahrenholz",
+   "Douglas E. Wolfe",
+   "Donald W. Brenner",
+   "Stefano Curtarolo",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-07",
+  "focus": "computational",
+  "id": "d63d496d02104bd1",
+  "kind": "preprint",
+  "kw_score": 9,
+  "matched": [
+   "transferab",
+   "benchmark",
+   "DFT",
+   "high-throughput",
+   "workflow",
+   "database",
+   "atomistic",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 3,
+  "score": 9,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Bulk and shear moduli agree with AFLOW-AEL with RMSE below 34 GPa (Pearson/Spearman 0.75-0.95); after active learning, formation-energy MAE is below 75 meV/atom for low-energy structures. Trained potentials are released publicly.",
+   "impact": "Relevant to MLIP data efficiency and reuse of existing DFT databases for the BAs and InGaAs potentials; the paper covers mechanical and thermodynamic properties, not phonons or thermal transport, so it is of moderate relevance.",
+   "what": "High-throughput workflow training moment tensor potentials (MTPs) directly from AFLOW energy, force and stress data for 276 binary inorganic compounds, then predicting elastic constants and convex hulls.",
+   "why": "System-specific MLIPs normally require dedicated training-data curation."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "High-Throughput Elastic and Thermodynamic Property Prediction for Binary Alloys via Machine-Learned Moment Tensor Potentials Trained on the AFLOW Database",
+  "url": "https://arxiv.org/abs/2612.06655v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Graphite is the standard anode of Li-ion batteries, and its potential against Li metal helps determine the energy that a cell delivers per unit charge. Quantum-mechanical predictions of this potential mostly rest on static energies of pristine, rigidly stacked crystals. Here, we go beyond these three restrictions with molecular dynamics and free-energy calculations driven by a MACE potential trained on dispersion-corrected density functional theory data. To make these calculations affordable, we interface MACE with the GPUMD code and accelerate its calculator in the Atomic Simulation Environment. At 300 K, the quantum vibrational correction raises the average voltage between graphite and LiC₆ by 36 mV. Anharmonicity changes the harmonic estimate by only 3 mV. The resulting voltage of 116 mV is about 40 mV below measured averages, and the Li-metal reference energy is the largest source of uncertainty in this comparison. Independent of this reference, each additional carbon monovacancy per 1000 carbon sites raises the average voltage by about 16 mV, whereas the same fraction of carbon sites in divacancies or Stone--Wales defects shifts it by less than half. When Li is distributed uniformly among the interlayer galleries, the crossover from AB to AA stacking occurs between x=6/36 and 7/36 in LiₓC₆ at 300 K and shifts to higher Li content as temperature increases. For a Li atom, the migration barrier is 0.49 eV between AA-stacked sheets and 0.14 eV between AB-stacked sheets, so Li stabilizes the stacking with the higher barrier.",
+  "authors": [
+   "Hossein Vahid",
+   "Ismaeil Abdolhosseini Sarsari",
+   "Abhinav Sharma",
+   "Mikko Karttunen",
+   "Tapio Ala-Nissila",
+   "Arsalan Hashemi"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-07",
+  "focus": "computational",
+  "id": "d09041724574ccbb",
+  "kind": "preprint",
+  "kw_score": 10,
+  "matched": [
+   "anharmonic",
    "interface",
-   "filler",
-   "polymer",
+   "interlayer",
+   "GPUMD",
+   "harmonic",
+   "simulation",
+   "GPU"
+  ],
+  "mytools": [
+   "MACE"
+  ],
+  "published": "2026-12-04",
+  "relevance": 3,
+  "score": 10,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "MACE interfaced with GPUMD and an accelerated ASE calculator. Quantum vibrational correction raises the voltage by 36 mV, anharmonicity changes it by 3 mV, giving 116 mV (about 40 mV below measured averages); Li migration barriers are 0.49 eV (AA) and 0.14 eV (AB).",
+   "impact": "Relevant as a worked example of MACE with GPUMD and of quantifying quantum and anharmonic vibrational free-energy corrections, which is useful for the InGaAs MACE comparison; the battery application itself is Low relevance.",
+   "what": "MD and free-energy calculations with a MACE potential trained on dispersion-corrected DFT give the graphite/LiC6 intercalation voltage, including quantum vibrational and anharmonic corrections, defect effects and AB/AA stacking crossover.",
+   "why": "Voltage predictions mostly rest on static energies of pristine, rigidly stacked crystals."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Lithium-induced layer sliding and vibrational contributions to the intercalation voltage of graphite",
+  "url": "https://arxiv.org/abs/2612.07846v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Amorphous solids exhibit unique thermal transport properties that are attractive for exploring fundamental aspects of thermal physics and also for nanoelectronic applications. Although strontium titanate (SrTiO₃) is integrated on silicon in oxide electronics and its amorphous form is used in resistive-switching devices, the heat transport mechanisms of amorphous SrTiO₃ remain poorly understood. We employ time-domain thermoreflectance to measure the thermal conductivity and thermal boundary conductance of ultrathin (2-8 nm) crystalline and amorphous SrTiO₃ (c- and a-SrTiO₃) films that are sandwiched between a Pt transducer and a Si substrate. For c-SrTiO₃, the thermal conductivity is estimated to be ∼2 W m⁻¹ K⁻¹, which is lower than the bulk value due to boundary scattering. Changes in the structural network and reduced packing density in a-SrTiO₃ may contribute to the exceptionally low thermal conductivity through enhanced anharmonic vibrations and vibrational scattering. Interestingly, the apparent thermal conductivity of the Si substrate varies with the crystallinity and thickness of the overlying SrTiO₃ layer. This variation does not correlate directly with the effective thermal boundary conductance and may instead be related to the spectral phonon transmission from Pt into Si, which depends on the interfacial characteristics. These results suggest that understanding nanoscale thermal transport in amorphous materials and multilayer heterostructures requires consideration of not only phonon scattering within interfacial films but also the spectral characteristics of phonons transmitted across interfaces.",
+  "authors": [
+   "D. G. Jeong",
+   "Yeon Jong Jin",
+   "D. J. Kim",
+   "Catherine Dubourdieu",
+   "Jong Seok Lee"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-07",
+  "focus": "experimental",
+  "id": "393057005bcca4f2",
+  "kind": "preprint",
+  "kw_score": 10,
+  "matched": [
+   "phonon",
+   "anharmonic",
+   "amorphous",
+   "substrate",
+   "thermoreflectance",
+   "SrTiO₃",
+   "interface",
+   "heterostructure",
+   "oxide",
+   "heat",
    "thermal",
    "materials"
   ],
   "mytools": [],
   "published": "2026-12-04",
   "relevance": 2,
-  "score": 3,
-  "source": "OpenAlex",
+  "score": 7,
+  "source": "arXiv",
   "summary": {
    "by": "claude",
-   "how": "Composite preparation and measurement of thermal, electrical, dielectric and mechanical properties, plus finite element models built from actual particle arrangements.",
-   "impact": "Low relevance to the atomistic projects. It is a thermal interface material example showing continuum FE modeling of filler contacts, which is of some interest for electronics-cooling industry trends.",
-   "what": "Epoxy composites filled with Al@Al2O3 core-shell microcapsules reach a thermal conductivity of 5.23 W/m/K (about 25x unfilled epoxy) at 58.2 vol%, with a volume resistivity of 4.21e12 ohm cm.",
-   "why": "Compact electronics need polymers that dissipate heat and stay electrically insulating."
+   "how": "TDTR on ultrathin films; c-SrTiO3 is about 2 W/m/K. The apparent Si substrate conductivity varies with film crystallinity and thickness, suggested to reflect spectral phonon transmission from Pt into Si.",
+   "impact": "Experimental, but the spectral phonon transmission and interface observations offer a data point for the SrTiO3 grain-boundary and interfacial-conductance work; otherwise Low relevance.",
+   "what": "Time-domain thermoreflectance measurements of thermal conductivity and boundary conductance of 2-8 nm crystalline and amorphous SrTiO3 films between Pt and Si; the amorphous films have exceptionally low conductivity.",
+   "why": "Heat transport in amorphous SrTiO3, used in oxide electronics and resistive switching devices, is poorly understood."
   },
   "themes": [
-   "interface"
+   "interface",
+   "phonon"
   ],
-  "title": "Synergistic Enhancement of Thermal Conductivity and Electrical Insulation in Epoxy Composites via Core–Shell Al@Al2O3 Microcapsules",
-  "url": "https://doi.org/10.1021/acsomega.6c05963",
-  "venue": "ACS Omega",
+  "title": "Exceptionally low thermal conductivity of ultra-thin amorphous SrTiO₃ films on Si substrate",
+  "url": "https://arxiv.org/abs/2612.06908v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Densities of states and Green's functions connect band structures to thermodynamics, transport and scattering. Computing them accurately often requires dense reciprocal-space grids, even when band velocities are available. Conventional tetrahedron integration leaves these velocities unused and gives the wrong phonon Debye limit on every finite mesh. We present TresSerols, an open-source library that uses band values and velocities to obtain accurate spectral quantities from coarse grids without artificial smearing. Its general per-band engine constructs local tricubic Hermite interpolants to capture band curvature. Octree subdivision identifies regions where analytic line integration can be combined with numerical transverse quadrature, allowing both parts of the retarded Green's function to be evaluated directly, without a numerical Hilbert transform. For phonons, fixed-size matrix models treat neighbouring bands jointly and incorporate acoustic behaviour near Γ. Dedicated treatments for layers and wires recover the low-frequency behaviour of flexural modes. Projected spectra, real-space Green's matrices and reusable integration weights support thermodynamics and isotope, defect and three-phonon scattering. For neutral carbon substitution in BAs, a 16³ grid reproduces an independent scattering-rate reference within 0.2% across the tested low-frequency interval, where tetrahedron integration of squared frequencies substantially underestimates the rates. Three-phonon phase spaces also converge on markedly coarser grids than calculations using adaptive Gaussian broadening. Electronic examples for silicon and iron demonstrate improvements in densities of states, transport distributions and occupied-state observables. A C++ implementation with Python, C and Fortran…",
+  "authors": [
+   "Jesús Carrete",
+   "Martí Raya-Moreno"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-07",
+  "focus": "computational",
+  "id": "44ea477967c81203",
+  "kind": "preprint",
+  "kw_score": 11,
+  "matched": [
+   "phonon",
+   "isotope",
+   "interface",
+   "three-phonon"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 5,
+  "score": 17,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Per-band engine with local tricubic Hermite interpolants, analytic line integration plus numerical transverse quadrature, and fixed-size matrix models for phonons. For C substitution in BAs, a 16^3 grid reproduces an independent scattering-rate reference within 0.2%; three-phonon phase spaces converge on coarser grids than adaptive Gaussian broadening.",
+   "impact": "Directly relevant to the Boron arsenide project (isotope/defect and three-phonon scattering in BAs) and to the BTE inputs of the GaN/AlGaN HEMT and JAX-BTE work; worth testing as a cheaper alternative to adaptive smearing in phono3py-style workflows.",
+   "what": "Introduces TresSerols, an open-source C++ library (with Python, C and Fortran interfaces) that uses band values and velocities with tricubic Hermite interpolation and octree subdivision to compute densities of states, Green's functions and phonon scattering from coarse k-grids.",
+   "why": "Accurate spectral quantities normally need dense reciprocal-space grids, and conventional tetrahedron integration gives the wrong phonon Debye limit on every finite mesh."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "TresSerols: High-Fidelity Band Integration for Densities of States, Green's Functions, and Phonon Scattering",
+  "url": "https://arxiv.org/abs/2612.07767v1",
+  "venue": "arXiv · physics.comp-ph",
+  "watched": [
+   "Jesús Carrete"
+  ]
+ },
+ {
+  "abstract": "Carrier mobility in semiconductors typically exhibits a negative temperature coefficient because the increasing phonon population at elevated temperatures enhances electron-phonon scattering. In contrast, using mode-resolved first-principles calculations, we demonstrate that the hole mobility in two-dimensional indium selenide (2D-InSe) can exhibit an anomalous positive temperature coefficient. This counterintuitive feature is attributed to the Van Hove singularity in the electronic density of state originating from the inverted Mexican-hat valence band structure, which induces a non-monotonic scattering rate profile with a distinct dip in the electron-phonon scattering rate. Thermal activation enables the low-energy electron states with relatively low electron-phonon scattering rates to contribute to hole transport at elevated temperatures. Therefore, the hole mobility of 2D-InSe is enhanced by 16.8% at 600 K compared to the room-temperature value. Given the widespread presence of Mexican-hat band structures in the 2D III-VI and IV-VI families, including monolayers, multilayers, and their heterostructures, a positive temperature coefficient of carrier mobility is expected to be a common phenomenon in those systems.",
+  "authors": [
+   "Jianshi Sun",
+   "Cheng Shao",
+   "Meng An",
+   "Ao Wang",
+   "Shouhang Li"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-07",
+  "focus": "computational",
+  "id": "1dbe641b9dd7d457",
+  "kind": "preprint",
+  "kw_score": 11,
+  "matched": [
+   "phonon",
+   "semiconductor",
+   "heterostructure",
+   "electron-phonon",
+   "first-principles",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 2,
+  "score": 8,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "First-principles electron-phonon calculations; the effect is attributed to a Van Hove singularity from the inverted Mexican-hat valence band, which produces a dip in the scattering rate.",
+   "impact": "Low relevance to the listed projects (electronic transport in a 2D material), though the mode-resolved electron-phonon methodology is loosely related to the self-heating pipeline.",
+   "what": "Mode-resolved first-principles calculations show that hole mobility in 2D InSe can have a positive temperature coefficient, rising 16.8% at 600 K relative to room temperature.",
+   "why": "Carrier mobility normally decreases with temperature because of stronger electron-phonon scattering."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "The Positive Temperature Coefficient of Hole Mobility in Two-dimensional Indium Selenide Driven by Van Hove Singularity",
+  "url": "https://arxiv.org/abs/2612.06750v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
   "watched": []
  },
  {
@@ -86,95 +567,48 @@
   "watched": []
  },
  {
-  "abstract": "Grain boundaries simultaneously scatter phonons and modulate carrier transport, providing a powerful tool to tailor thermoelectric performance. However, controlling grain boundaries remains challenging, especially in conventional synthesis and sintering processes. Here, we used a thiol-amine solution process to synthesize PbSe nanoparticles and altered the Pb/Se precursor ratio and injection sequence to tune the actual nanoparticle composition from Se-rich to Pb-rich. This compositional variation sets both the majority carrier type and the grain size reached during sintering, with DFT calculations of Pb- and Se-vacancy formation energies indicating that both trends trace to the same native Pb and Se vacancies. A comparison of the measured grain sizes with the phonon mean free path dependence of the lattice thermal conductivity indicates that the grain size, rather than the vacancy concentration, governs the thermal conductivity differences across the composition series. Building on the best-performing composition, Pb1.1Se, surface functionalization with an Sb2Se3 thiolate complex further improves the electrical and thermal transport, raising the maximum ZT to 1.3 at 873 K.",
+  "abstract": "The increasing heat output of compact electronic devices has intensified the need for polymeric materials capable of combining efficient heat dissipation with reliable electrical insulation. Here, epoxy composites filled with Al@Al2O3 core–shell microcapsules were prepared, and their thermal, electrical, dielectric, and mechanical properties were tested over a range of filler contents. A continuous increase in filler fraction markedly improved the ability of the epoxy matrix to conduct heat. When the Al@Al2O3 content reached 58.2 vol %, the thermal conductivity increased to 5.23 W·m–1·K–1, nearly 25 times the value of unfilled epoxy, whereas the thermal resistance was 3.82 × 10–4 m2·K·W–1. At the same loading level, the material preserved a volume resistivity of 4.21 × 1012 Ω·cm and a flexural strength of 33.5 MPa. SEM observations indicated that frequent contact among neighboring microcapsules reduced discontinuities in heat-flow paths, while the ceramic coating around the Al cores hindered charge transfer between adjacent particles. To interpret these experimental observations, finite element calculations were performed using models derived from actual particle arrangements, coating geometries, and pore features. The analysis showed that particle contact, shell integrity, and void distribution jointly determine the heat-flow efficiency and electrical response of the composites. These results highlight the potential of Al@Al2O3-filled epoxy as a heat-dissipating and electrically insulating interface material for high-density electronic systems.",
   "authors": [
-   "Lei Wang",
-   "Christine Fiedler",
-   "Xumeng Jia",
-   "Shulin Bai",
-   "Yu Liu",
-   "Cheng Chang",
-   "María Ibáñez"
+   "Qingzhu Jiang",
+   "Meijie Zhang",
+   "Huazhi Gu",
+   "Huang Ao",
+   "Shuang Yang",
+   "Changhui Zhang",
+   "Yanfeng Tian"
   ],
   "cat": "papers",
-  "doi": "10.1039/d6nr04175b",
+  "doi": "10.1021/acsomega.6c05963",
   "first_seen": "2026-12-06",
-  "focus": "mixed",
-  "id": "ed70d2ab4ee6fa04",
+  "focus": "computational",
+  "id": "3b90534d7bee5a0c",
   "kind": "paper",
-  "kw_score": 8,
+  "kw_score": 6,
   "matched": [
-   "thermoelectric",
-   "phonon",
-   "vacanc",
-   "DFT",
-   "thermal"
-  ],
-  "mytools": [],
-  "published": "2026-12-04",
-  "relevance": 2,
-  "score": 5,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "Thiol-amine nanoparticle synthesis, sintering, DFT vacancy formation energies, and comparison of measured grain sizes with the MFP-dependent lattice thermal conductivity.",
-   "impact": "Low relevance. It is mostly experimental, though the MFP-spectrum argument for grain-size-limited conductivity echoes the MFP binning in JAX-BTE.",
-   "what": "Solution-synthesized PbSe nanoparticles with tuned Pb/Se ratio set carrier type and sintered grain size. Grain size, rather than vacancy concentration, governs the thermal conductivity differences, and surface functionalization gives a maximum ZT of 1.3 at 873 K.",
-   "why": "Grain boundaries scatter phonons and modulate carriers, but they are hard to control in conventional synthesis."
-  },
-  "themes": [
-   "phonon"
-  ],
-  "title": "Composition-controlled grain growth and thermoelectric performance in solution-processed polycrystalline PbSe",
-  "url": "https://doi.org/10.1039/d6nr04175b",
-  "venue": "Nanoscale",
-  "watched": []
- },
- {
-  "abstract": "Achieving efficient cross-plane heat dissipation remains a critical challenge in van der Waals (vdW) layered materials and vertically integrated device architectures, where weak interlayer coupling and stacking registry make phonon transport highly sensitive to topological defects. Recent experiment work has shown that isolated screw dislocations in vdW layered crystals suppress cross-plane thermal transport by inducing interlayer sliding and structural transformations (Nat. Mater. 2025, 24, 728–734). Using machine-learning-potential-driven non-equilibrium molecular dynamics, we find that paired screw dislocations with complementary chiralities reverse this detrimental effect in multilayer graphene, enhancing the cross-plane thermal conductivity by more than one order of magnitude relative to the pristine structure. This enhancement originates from a chirality-mediated mechanism in which complementary screw dislocations compensate detrimental interlayer shear and form covalent bridges between adjacent basal planes, transforming screw dislocations from phonon-scattering defects into efficient cross-plane heat-transport channels. The resulting screw-dislocated graphite further exhibits anomalous strain-enhanced thermal transport under both tension and compression. Under 80% tensile strain along the dislocation axis, its thermal conductivity increases by more than 100%, owing to a strain-induced increase in the dislocation-interface tilt angle that extends the effective vertical heat-transfer pathway. Combined with an analytical model that captures the dependence of thermal conductivity on defect topology and applied strain, these findings establish screw-dislocation engineering as a viable strategy for enhancing cross-plane thermal transport in vdW layered materials…",
-  "authors": [
-   "Huitao Yu",
-   "Zhiqiang Zhao",
-   "Zhuhua Zhang",
-   "Yong‐Wei Zhang",
-   "Jin-Wu Jiang"
-  ],
-  "cat": "papers",
-  "doi": "10.1103/8qwx-tv5r",
-  "first_seen": "2026-12-06",
-  "focus": "",
-  "id": "bfa2a7b874cb2acb",
-  "kind": "paper",
-  "kw_score": 10,
-  "matched": [
-   "phonon",
-   "robustness",
-   "dislocation",
    "interface",
-   "interlayer",
-   "strain",
-   "heat",
+   "filler",
+   "polymer",
    "thermal",
    "materials"
   ],
   "mytools": [],
   "published": "2026-12-04",
-  "relevance": 4,
-  "score": 13,
+  "relevance": 2,
+  "score": 3,
   "source": "OpenAlex",
   "summary": {
    "by": "claude",
-   "how": "MLIP-driven NEMD plus an analytical model of how conductivity depends on defect topology and strain. Complementary dislocations cancel interlayer shear and form covalent bridges between basal planes.",
-   "impact": "Relevant methodologically: MLIP-NEMD of dislocation effects on phonon transport parallels the BaTiO3 dislocation, SrTiO3 grain-boundary and GaN/Al2O3 dislocation-core projects. Defect topology can raise rather than lower conductance.",
-   "what": "Machine-learning-potential NEMD shows that paired screw dislocations of complementary chirality raise the cross-plane thermal conductivity of multilayer graphene by more than 10x. Under 80% tensile strain the conductivity rises by more than 100%.",
-   "why": "Isolated screw dislocations in vdW crystals suppress cross-plane heat transport, so a way to reverse this is needed for cross-plane heat dissipation."
+   "how": "Composite preparation and measurement of thermal, electrical, dielectric and mechanical properties, plus finite element models built from actual particle arrangements.",
+   "impact": "Low relevance to the atomistic projects. It is a thermal interface material example showing continuum FE modeling of filler contacts, which is of some interest for electronics-cooling industry trends.",
+   "what": "Epoxy composites filled with Al@Al2O3 core-shell microcapsules reach a thermal conductivity of 5.23 W/m/K (about 25x unfilled epoxy) at 58.2 vol%, with a volume resistivity of 4.21e12 ohm cm.",
+   "why": "Compact electronics need polymers that dissipate heat and stay electrically insulating."
   },
   "themes": [
    "interface"
   ],
-  "title": "Anomalous strain-dependent thermal conductivity in superelastic screw-dislocated graphites",
-  "url": "https://doi.org/10.1103/8qwx-tv5r",
-  "venue": "Physical review. B./Physical review. B",
+  "title": "Synergistic Enhancement of Thermal Conductivity and Electrical Insulation in Epoxy Composites via Core–Shell Al@Al2O3 Microcapsules",
+  "url": "https://doi.org/10.1021/acsomega.6c05963",
+  "venue": "ACS Omega",
   "watched": []
  },
  {
@@ -224,6 +658,51 @@
   "title": "Hot-extrusion induced microstructural evolution tailoring transport and mechanical properties in SnTe thermoelectric",
   "url": "https://doi.org/10.1007/s44562-026-00024-3",
   "venue": "Thermal Functional Materials",
+  "watched": []
+ },
+ {
+  "abstract": "Grain boundaries simultaneously scatter phonons and modulate carrier transport, providing a powerful tool to tailor thermoelectric performance. However, controlling grain boundaries remains challenging, especially in conventional synthesis and sintering processes. Here, we used a thiol-amine solution process to synthesize PbSe nanoparticles and altered the Pb/Se precursor ratio and injection sequence to tune the actual nanoparticle composition from Se-rich to Pb-rich. This compositional variation sets both the majority carrier type and the grain size reached during sintering, with DFT calculations of Pb- and Se-vacancy formation energies indicating that both trends trace to the same native Pb and Se vacancies. A comparison of the measured grain sizes with the phonon mean free path dependence of the lattice thermal conductivity indicates that the grain size, rather than the vacancy concentration, governs the thermal conductivity differences across the composition series. Building on the best-performing composition, Pb1.1Se, surface functionalization with an Sb2Se3 thiolate complex further improves the electrical and thermal transport, raising the maximum ZT to 1.3 at 873 K.",
+  "authors": [
+   "Lei Wang",
+   "Christine Fiedler",
+   "Xumeng Jia",
+   "Shulin Bai",
+   "Yu Liu",
+   "Cheng Chang",
+   "María Ibáñez"
+  ],
+  "cat": "papers",
+  "doi": "10.1039/d6nr04175b",
+  "first_seen": "2026-12-06",
+  "focus": "mixed",
+  "id": "ed70d2ab4ee6fa04",
+  "kind": "paper",
+  "kw_score": 8,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "vacanc",
+   "DFT",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 2,
+  "score": 5,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Thiol-amine nanoparticle synthesis, sintering, DFT vacancy formation energies, and comparison of measured grain sizes with the MFP-dependent lattice thermal conductivity.",
+   "impact": "Low relevance. It is mostly experimental, though the MFP-spectrum argument for grain-size-limited conductivity echoes the MFP binning in JAX-BTE.",
+   "what": "Solution-synthesized PbSe nanoparticles with tuned Pb/Se ratio set carrier type and sintered grain size. Grain size, rather than vacancy concentration, governs the thermal conductivity differences, and surface functionalization gives a maximum ZT of 1.3 at 873 K.",
+   "why": "Grain boundaries scatter phonons and modulate carriers, but they are hard to control in conventional synthesis."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Composition-controlled grain growth and thermoelectric performance in solution-processed polycrystalline PbSe",
+  "url": "https://doi.org/10.1039/d6nr04175b",
+  "venue": "Nanoscale",
   "watched": []
  },
  {
@@ -279,47 +758,51 @@
   "watched": []
  },
  {
-  "abstract": "TresSerols integrates band structures (phonons, electrons or any other quasiparticle) over the Brillouin zone from their values and gradients at the nodes of a periodic grid, with no smearing. Each band is interpolated by tricubic Hermite patches (bicubic in two dimensions, cubic in one), and its isosurfaces are integrated by a certified quadrature on adaptive leaves. It computes: the cumulative count N(E) and the density of states g(E); the Green's function: Re G(E) computed directly rather than as the Hilbert transform of g, and Im G(E) = −π g(E), both per band and summed over the bands. For phonons the bands are integrated in W = ω², and results are given in ω or in W. Touching bands are treated jointly through their effective 2×2 blocks. The acoustic bands at Γ are treated through a model of their 3×3 block (in two dimensions with the flexural branches, in one with the twist). Grids may be three-, two- or one-dimensional, with different numbers of nodes along each axis. It also calculates: projected densities of states and the Green's matrices of supercells, from per-node weights of the eigenvectors; velocity-weighted densities of states, for transport; the sparse delta-function weights of the grid's nodes; the delta-function weights of three-phonon processes. The core is libtres_serols, a C++17 library with C, C++ and Fortran 2018 interfaces. Its results don't depend on the number of OpenMP threads. On top of it sits a Python package, tres_serols, which reads NumPy arrays in place and builds its input from phonopy.",
+  "abstract": "Achieving efficient cross-plane heat dissipation remains a critical challenge in van der Waals (vdW) layered materials and vertically integrated device architectures, where weak interlayer coupling and stacking registry make phonon transport highly sensitive to topological defects. Recent experiment work has shown that isolated screw dislocations in vdW layered crystals suppress cross-plane thermal transport by inducing interlayer sliding and structural transformations (Nat. Mater. 2025, 24, 728–734). Using machine-learning-potential-driven non-equilibrium molecular dynamics, we find that paired screw dislocations with complementary chiralities reverse this detrimental effect in multilayer graphene, enhancing the cross-plane thermal conductivity by more than one order of magnitude relative to the pristine structure. This enhancement originates from a chirality-mediated mechanism in which complementary screw dislocations compensate detrimental interlayer shear and form covalent bridges between adjacent basal planes, transforming screw dislocations from phonon-scattering defects into efficient cross-plane heat-transport channels. The resulting screw-dislocated graphite further exhibits anomalous strain-enhanced thermal transport under both tension and compression. Under 80% tensile strain along the dislocation axis, its thermal conductivity increases by more than 100%, owing to a strain-induced increase in the dislocation-interface tilt angle that extends the effective vertical heat-transfer pathway. Combined with an analytical model that captures the dependence of thermal conductivity on defect topology and applied strain, these findings establish screw-dislocation engineering as a viable strategy for enhancing cross-plane thermal transport in vdW layered materials…",
   "authors": [
-   "Jesús Carrete",
-   "Martí Raya-Moreno"
+   "Huitao Yu",
+   "Zhiqiang Zhao",
+   "Zhuhua Zhang",
+   "Yong‐Wei Zhang",
+   "Jin-Wu Jiang"
   ],
   "cat": "papers",
-  "doi": "10.5281/zenodo.24716914",
+  "doi": "10.1103/8qwx-tv5r",
   "first_seen": "2026-12-06",
-  "focus": "computational",
-  "id": "99ce1a99f16cf1ae",
-  "kind": "preprint",
-  "kw_score": 13,
+  "focus": "",
+  "id": "bfa2a7b874cb2acb",
+  "kind": "paper",
+  "kw_score": 10,
   "matched": [
    "phonon",
+   "robustness",
+   "dislocation",
    "interface",
-   "phonopy",
-   "three-phonon"
+   "interlayer",
+   "strain",
+   "heat",
+   "thermal",
+   "materials"
   ],
-  "mytools": [
-   "phonopy / phono3py"
-  ],
+  "mytools": [],
   "published": "2026-12-04",
-  "relevance": 5,
-  "score": 19,
-  "source": "Watched authors",
+  "relevance": 4,
+  "score": 13,
+  "source": "OpenAlex",
   "summary": {
    "by": "claude",
-   "how": "Isosurfaces are integrated by certified adaptive quadrature. It computes N(E), DOS, Re and Im G, projected and velocity-weighted DOS, and delta-function weights of three-phonon processes. Results are independent of the OpenMP thread count, and the Python package builds its input from phonopy.",
-   "impact": "Directly useful for the phonopy-based workflows (MLPhonon, GaN/AlGaN and BAs lattice dynamics). Its velocity-weighted DOS and three-phonon delta weights could feed the frequency x MFP band discretization in JAX-BTE and the BTE kernels.",
-   "what": "TresSerols is a C++17 library (C, C++ and Fortran interfaces) with a Python package that integrates band structures over the Brillouin zone by tricubic Hermite interpolation, with no smearing.",
-   "why": "It gives accurate, smearing-free densities of states and Green's functions for phonons, electrons or other quasiparticles from values and gradients on a periodic grid."
+   "how": "MLIP-driven NEMD plus an analytical model of how conductivity depends on defect topology and strain. Complementary dislocations cancel interlayer shear and form covalent bridges between basal planes.",
+   "impact": "Relevant methodologically: MLIP-NEMD of dislocation effects on phonon transport parallels the BaTiO3 dislocation, SrTiO3 grain-boundary and GaN/Al2O3 dislocation-core projects. Defect topology can raise rather than lower conductance.",
+   "what": "Machine-learning-potential NEMD shows that paired screw dislocations of complementary chirality raise the cross-plane thermal conductivity of multilayer graphene by more than 10x. Under 80% tensile strain the conductivity rises by more than 100%.",
+   "why": "Isolated screw dislocations in vdW crystals suppress cross-plane heat transport, so a way to reverse this is needed for cross-plane heat dissipation."
   },
   "themes": [
-   "atomistic"
+   "interface"
   ],
-  "title": "TresSerols: Brillouin-zone integration by tricubic interpolation",
-  "url": "https://doi.org/10.5281/zenodo.24716914",
-  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-  "watched": [
-   "Jesús Carrete"
-  ]
+  "title": "Anomalous strain-dependent thermal conductivity in superelastic screw-dislocated graphites",
+  "url": "https://doi.org/10.1103/8qwx-tv5r",
+  "venue": "Physical review. B./Physical review. B",
+  "watched": []
  },
  {
   "abstract": "Chemical disorder in rocksalt (Hf,Zr,Ta,Nb,Ti)C produces heterogeneous local environments that can affect collective thermomechanical response and activated carbon transport differently. We examine this contrast using the unmodified MACE-MP-0 potential, with explicit limits on its transferability. Binary optical phonons are 4-16 meV softer than density-functional perturbation theory, multicomponent lattice parameters exceed density functional theory (DFT) values by 0.14%-0.31%, and binary melting estimates deviate from experiment by -21% to +35%. Thermal expansion of nineteen compositions is nearly additive (α= 5.4-6.7 × 10-6K-1, within ±5% of the binary rule of mixtures), and elastic softening to 2000 K is mode-selective (C11decreases by 18%-37%,C44by 3%-7%). Along a group-IV-rich to group-V-rich composition path, the nominal two-phase melting estimates rise by about 1000 K. A linear composition weighting of the binary errors leaves about 460 K in the same direction, but this sensitivity estimate does not establish robustness to unmeasured multicomponent bias. Twenty static single-vacancy carbon-migration paths have a mean barrier of 2.53 ± 0.40 eV. At 12.5% carbon vacancies, fitted MD Arrhenius barriers are 1.36-1.54 eV, below the sampled ensemble minimum of 1.89 eV. These point estimates do not distinguish local-environment effects from vacancy concentration, correlated motion, finite cell size, or limited diffusion statistics. A matched DFT comparison finds a MACE barrier underestimate of 1.22 eV. The results identify near-additive expansion and mode-selective collective softening, while showing why a static barrier ensemble alone cannot determine the interpretation of finite-concentration carbon transport.",
@@ -365,6 +848,49 @@
   "url": "https://doi.org/10.1088/1361-648x/aec1af",
   "venue": "Journal of Physics Condensed Matter",
   "watched": []
+ },
+ {
+  "abstract": "TresSerols integrates band structures (phonons, electrons or any other quasiparticle) over the Brillouin zone from their values and gradients at the nodes of a periodic grid, with no smearing. Each band is interpolated by tricubic Hermite patches (bicubic in two dimensions, cubic in one), and its isosurfaces are integrated by a certified quadrature on adaptive leaves. It computes: the cumulative count N(E) and the density of states g(E); the Green's function: Re G(E) computed directly rather than as the Hilbert transform of g, and Im G(E) = −π g(E), both per band and summed over the bands. For phonons the bands are integrated in W = ω², and results are given in ω or in W. Touching bands are treated jointly through their effective 2×2 blocks. The acoustic bands at Γ are treated through a model of their 3×3 block (in two dimensions with the flexural branches, in one with the twist). Grids may be three-, two- or one-dimensional, with different numbers of nodes along each axis. It also calculates: projected densities of states and the Green's matrices of supercells, from per-node weights of the eigenvectors; velocity-weighted densities of states, for transport; the sparse delta-function weights of the grid's nodes; the delta-function weights of three-phonon processes. The core is libtres_serols, a C++17 library with C, C++ and Fortran 2018 interfaces. Its results don't depend on the number of OpenMP threads. On top of it sits a Python package, tres_serols, which reads NumPy arrays in place and builds its input from phonopy.",
+  "authors": [
+   "Jesús Carrete",
+   "Martí Raya-Moreno"
+  ],
+  "cat": "papers",
+  "doi": "10.5281/zenodo.24716914",
+  "first_seen": "2026-12-06",
+  "focus": "computational",
+  "id": "99ce1a99f16cf1ae",
+  "kind": "preprint",
+  "kw_score": 13,
+  "matched": [
+   "phonon",
+   "interface",
+   "phonopy",
+   "three-phonon"
+  ],
+  "mytools": [
+   "phonopy / phono3py"
+  ],
+  "published": "2026-12-04",
+  "relevance": 5,
+  "score": 19,
+  "source": "Watched authors",
+  "summary": {
+   "by": "claude",
+   "how": "Isosurfaces are integrated by certified adaptive quadrature. It computes N(E), DOS, Re and Im G, projected and velocity-weighted DOS, and delta-function weights of three-phonon processes. Results are independent of the OpenMP thread count, and the Python package builds its input from phonopy.",
+   "impact": "Directly useful for the phonopy-based workflows (MLPhonon, GaN/AlGaN and BAs lattice dynamics). Its velocity-weighted DOS and three-phonon delta weights could feed the frequency x MFP band discretization in JAX-BTE and the BTE kernels.",
+   "what": "TresSerols is a C++17 library (C, C++ and Fortran interfaces) with a Python package that integrates band structures over the Brillouin zone by tricubic Hermite interpolation, with no smearing.",
+   "why": "It gives accurate, smearing-free densities of states and Green's functions for phonons, electrons or other quasiparticles from values and gradients on a periodic grid."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "TresSerols: Brillouin-zone integration by tricubic interpolation",
+  "url": "https://doi.org/10.5281/zenodo.24716914",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "watched": [
+   "Jesús Carrete"
+  ]
  },
  {
   "abstract": "Non-Newtonian fluids, characterized by shear-rate-dependent viscosity, exhibit complex flow behaviors. This study examines the stagnation point flow and heat transfer characteristics of a tangent hyperbolic fluid, a non-Newtonian fluid model, over a flat plate. The plate surface is maintained at constant temperature and stretches with a linear velocity. The energy equation is modelled, incorporating the time-lag factor via the Cattaneo-Christov (CC) heat flux model, and is further, assisted with the non-uniform heat source/sink effect. The governing equations are transformed into ordinary differential equations (ODEs) using similarity transformations and solved using the Physics-Informed Neural Network (PINN), in which a deep neural network approximates the velocity and temperature field embedding the governing equations and boundary conditions into a composite loss function, trained without labeled data. The accuracy of the model is validated by comparing the computed local Nusselt number values with benchmark results from the literature, demonstrating excellent agreement. The findings of the study show that increasing the Weissenberg number reduces flow velocity and raises temperature, while higher values of the velocity ratio parameter enhance velocity and lower temperature due to stronger convective effects. An increase in the material power-law index leads to diminished velocity and elevated temperature, indicating shear-dependent behavior. Quantitatively, the magnitude of skin friction coefficient decreases by approximately 24.6% with increasing material parameter, while the local Nusselt number decreases by about 5.0%, indicating a reduction in the heat transfer rate. These results provide valuable insights into the control of heat transfer and flow…",
