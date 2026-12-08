@@ -1,5 +1,80 @@
 [
  {
+  "abstract": "Agent Skills for small-molecule and protein therapeutics: cheminformatics, molecular ML, docking and dynamics, protein design platforms, and target-discovery knowledge graphs. Topics: agent-plugins, agent-skills, ai-agents, bioinformatics, cheminformatics, claude-code, computational-chemistry, deep-learning, deepchem, drug-discovery, knowledge-graph, llm, machine-learning, molecular-docking, molecular-dynamics, protein-design, python, rdkit, skills, structural-biology.",
+  "authors": [
+   "K-Dense-AI"
+  ],
+  "cat": "industry",
+  "created": "2026-08-16",
+  "doi": "",
+  "first_seen": "2026-12-08",
+  "focus": "",
+  "id": "fa41c71132498fb8",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "chemistry",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-07",
+  "relevance": 2,
+  "score": -1,
+  "source": "GitHub search",
+  "star_delta": 9,
+  "stars": 80,
+  "summary": {
+   "by": "claude",
+   "how": "A Python skill collection tagged with RDKit, DeepChem, molecular dynamics and docking.",
+   "impact": "Low relevance to the thermal projects, as it targets drug discovery. The skills-for-agents packaging pattern could be a template for first-principles and lattice-dynamics agent workflows.",
+   "what": "A GitHub repository of Agent Skills for drug discovery, covering cheminformatics, molecular ML, docking and dynamics, and protein design, aimed at Claude Code and similar agents.",
+   "why": "To give AI agents reusable skills for therapeutics workflows."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "K-Dense-AI/drug-discovery-agent-skills",
+  "url": "https://github.com/K-Dense-AI/drug-discovery-agent-skills",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But all of that still requires what every prior step forward in the U.S. economy has needed — a skilled workforce. NVIDIA’s Vice President of Physical AI Simulation Rev Lebaredian led a discussion Wednesday, Dec. 2, at GTC Washington, D.C., about reindustrializing the U.S. with representatives from four of NVIDIA’s leading suppliers: Amkor, Corning, Micron Technology and Rockwell Automation. From all of their vantage points, the wave of investment bringing manufacturing capacity back to the U.S. is a huge opportunity for communities nationwide. Read All NVIDIA GTC Washington, D.C., News “Unlike the previous few decades, where the frontier of technology was mostly software, and mostly knowledge-based work, this one actually has a physical manifestation, which creates a great opportunity for us to build out manufacturing and these physical industries back in the United States,” Lebaredian said. “But not with the old techniques. We’re going to use the super intelligence that we’re manufacturing to reindustrialize and do it much better.” Doing it much better means leaning on the insights, automations and reimagining of processes that accelerated computing is enabling. It’s more possible today than ever to manufacture goods in the U.S. at scale, said Jordan Reynolds, senior vice president of lifecycle services at Rockwell Automation. “We have the ability to automate complex manufacturing processes that were never before…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-08",
+  "focus": "",
+  "id": "4bddfc3c691d6c1f",
+  "kind": "news",
+  "kw_score": 6,
+  "matched": [
+   "semiconductor",
+   "packaging",
+   "simulation",
+   "supercomput"
+  ],
+  "mytools": [],
+  "published": "2026-12-07",
+  "relevance": 1,
+  "score": 0,
+  "source": "NVIDIA Blog",
+  "summary": {
+   "by": "claude",
+   "how": "Panel discussion, not a technical report. No thermal or packaging specifics are given in the excerpt.",
+   "impact": "Low relevance: industry context on US semiconductor and advanced packaging manufacturing that may matter for job prospects, with no technical content for the projects.",
+   "what": "A report on a GTC Washington, D.C. panel on reindustrializing US manufacturing with NVIDIA suppliers Amkor, Corning, Micron and Rockwell Automation.",
+   "why": "Returning manufacturing capacity to the US needs a skilled workforce and AI-driven automation."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+  "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+  "venue": "NVIDIA Blog",
+  "watched": []
+ },
+ {
   "abstract": "Solidworks Flow Simulation 2026: computational fluid dynamics add-in for Windows 10/11, with conjugate heat transfer, parametric flow studies, mesh refinement controls and result visualization for mechanical design and thermal engineering teams. Topics: simulation, simulations, solidworks, solidworks-2024, solidworks-2025, solidworks-api, solidworks-flow-simulation-2026, solidworks-flow-simulation-2026-download, solidworks-flow-simulation-2026-free, solidworks-flow-simulation-2026-installer, solidworks-flow-simulation-2026-setup, solidworks-flow-simulation-2026-windows, solidworks-full, solidworks-mac, solidworks-pdm, solidworks-x64, solidworks2019, solidworksapi, solidworksmacro, solidworkspdm.",
   "authors": [
    "madas60"

@@ -1,0 +1,138 @@
+{
+ "summaries": {
+  "8b48ceae8a67927b": {
+   "what": "Kinetic Monte Carlo solution of the Peierls-Boltzmann equation with the Callaway scattering model for diamond interfaces with Si, GaN, Al and Ge. Non-equilibrium thermal resistance is about 40-65% of the total interfacial resistance.",
+   "why": "The contribution of non-equilibrium phonons near diamond interfaces to interfacial thermal resistance is poorly understood, given diamond's strong momentum-conserving Normal scattering.",
+   "how": "Phonon BTE with the Callaway model solved by kinetic Monte Carlo, compared against the relaxation time approximation. Non-equilibrium resistance sits mostly in the non-diamond lead, and Callaway and RTA agree within 10% for interfacial resistance.",
+   "impact": "Directly relevant to the GaN/AlGaN HEMT multiscale project and the JAX-BTE band discretization work: it shows interface-induced phonon non-equilibrium matters for GaN-on-diamond cooling and gives a BTE benchmark for GaN-diamond/GaN-Si interfaces. Also relevant to GaN/Al2O3 interface work.",
+   "relevance": 5
+  },
+  "95c8813b2f17369e": {
+   "what": "SevenNet-Charge reuses the frozen representations of a foundation MLIP and trains only a lightweight electron-density readout. It reaches an NMAE of 0.60% on the Materials Project test set, with inference 10-15 times faster.",
+   "why": "Existing density-prediction models are trained from scratch and tied to one exchange-correlation functional and pseudopotential, and it is unclear whether small density errors yield better property calculations.",
+   "how": "A readout head takes functional and pseudopotential as inputs, so one model covers several DFT settings. It needs about 2.5 times fewer HSE06 labels. Non-self-consistent band gaps and Bader charges match or beat specialist models.",
+   "impact": "Relevant to the MLIP interests in the profile (foundation-model representations, data efficiency, latent-space reuse) and to the MACE/DeePMD workflows for InGaAs and BAs. It is not a thermal transport method itself. Worth reading for the transfer-learning idea.",
+   "relevance": 4
+  },
+  "3126937c0e95e438": {
+   "what": "An interface between VASP and EPW for electron-phonon calculations, using VASP's finite-difference supercell matrix elements with EPW's Wannier interpolation.",
+   "why": "It lets EPW electron-phonon workflows use VASP's exchange-correlation functionals and PAW potentials.",
+   "how": "Validated on two-gap superconductivity in MgB2 and AgBC (anisotropic Migdal-Eliashberg) and on carrier mobility in Si and cubic BN (Boltzmann transport), comparing PBE, r2SCAN and LAK functionals.",
+   "impact": "Moderate relevance: VASP is in the reader's toolset and electron-phonon coupling matters for GaN HEMT and BAs transport, but the abstract covers superconductivity and mobility, not thermal conductivity. Low direct relevance to current projects.",
+   "relevance": 3
+  },
+  "6a78f5b8f6ffb855": {
+   "what": "NEMD and atomistic Green's function phonon calculations of thermal transport in Au nanoparticle junctions linked by substituted benzenedithiol and oligo(phenylene ethynylene) molecules.",
+   "why": "It is unclear whether single-molecule phonon interference signatures stay predictive at curved, multimolecular nanoparticle interfaces.",
+   "how": "NEMD and AGF calculations. Interference-defined trends persist in bridge-type pathways, but higher junction occupancy gives multiple binding topologies and intermolecular coupling, so total conductance is nonadditive.",
+   "impact": "Low-to-moderate relevance: it is a computational interfacial thermal transport study (NEMD plus AGF), loosely related to the GaN/Al2O3 interface work, but the molecular junction system is far from the semiconductor projects.",
+   "relevance": 2
+  },
+  "9da60f38369ef4c5": {
+   "what": "TDTR measurements of graphene/polymer interfacial thermal conductance from 80 to 300 K on polymer/graphene/polymer sandwiches. Room-temperature G is 50-200 MW m-2 K-1 for a-PS, a-PMMA and a-PC.",
+   "why": "Earlier experiments reported very low G inconsistent with theory, leaving the heat transfer mechanism across Gr/polymer interfaces unclear.",
+   "how": "Differential TDTR on engineered sandwich structures. The measured G exceeds the propagon radiation limit, so elastic transmission of propagating modes alone cannot explain it.",
+   "impact": "Mostly experimental, so low priority. The finding that G exceeds the propagon radiation limit is a data point for interfacial transport mechanisms that a computational interface study (GaN/Al2O3) could reference, but it has no direct project use.",
+   "relevance": 2
+  },
+  "7f88a13a6f77bad8": {
+   "what": "A 2D finite-element electro-thermal study of thermoelectric effects and filamentary transport in Ge2Sb2Te5 mushroom phase-change memory cells during Reset and Set.",
+   "why": "To understand how current polarity and thermal boundary conditions determine the programming region in phase-change memory.",
+   "how": "Finite-element electro-thermal simulation with spatially varying activation energy and phase-change dynamics. Reset with current from the top to the 4 nm bottom electrode needs about 3 times less energy than the opposite polarity.",
+   "impact": "Low relevance: a continuum device-scale electro-thermal simulation of memory cells, not phonon-level. Only loosely connected to the device-scale self-heating modeling in the GaN HEMT project.",
+   "relevance": 2
+  },
+  "f4a9aaa47a0f89ed": {
+   "what": "A unified compact analytical model for p-GaN gate AlGaN/GaN HEMTs covering quantum-corrected 2DEG charge, gate capacitance and drain current, with velocity saturation and self-heating included at high field.",
+   "why": "To replace classical abrupt-threshold modeling with a self-consistent physical description of channel formation.",
+   "how": "Lambert-W charge control for weak occupation and a strong-confinement formulation for high charge. Validated against experimentally reported p-GaN HEMTs with different gate stacks.",
+   "impact": "Related to the GaN/AlGaN HEMT project: self-heating is included, but only as a compact-model term. Phonon-derived thermal parameters from the multiscale pipeline could feed such models. Low-to-moderate relevance.",
+   "relevance": 2
+  },
+  "feadc590c1644ac8": {
+   "what": "A critical review of semiconductor technology's impact on electrical and electronic engineering, covering Si, SiC, GaN, 2D semiconductors and advanced CMOS.",
+   "why": "Rising performance demands expose limits of silicon, including scaling, power loss, thermal management and reliability.",
+   "how": "Literature review. Thermal management is one of several themes, with no computational method or data stated.",
+   "impact": "Low relevance: a broad general review that gives only background on the GaN/WBG device context.",
+   "relevance": 1
+  },
+  "cbc5bfdb3f1cde1a": {
+   "what": "A review of high-order adaptive numerical methods (DG, spectral element, isogeometric, hp-adaptivity) for PDEs governing coupled heat transfer and fluid flow in complex geometries.",
+   "why": "Classical second-order schemes suffer dispersive and dissipative errors on unstructured grids, while high-order methods give less error per degree of freedom.",
+   "how": "It covers governing PDE systems, high-order discretizations, interface and conjugate heat transfer coupling, adjoint-based adaptivity, and GPU-accelerated solvers.",
+   "impact": "Low relevance: continuum CFD and heat transfer, not phonon transport. Some overlap in GPU solver and interface coupling ideas with the JAX-BTE and HPC work. The venue is obscure.",
+   "relevance": 2
+  },
+  "687526fe336aa06e": {
+   "what": "Reactive MD driven by a MACE foundation model fine-tuned on a targeted first-principles dataset, simulating early-stage SEI formation on Li(001) with EC/DMC electrolyte over 120 ps at 298-333 K.",
+   "why": "SEI formation governs lithium-metal battery performance but its coupled chemical and structural evolution is hard to resolve atomically.",
+   "how": "Three trajectories per temperature. EC is preferentially consumed, giving a Li2CO3-rich interphase. Li-Li coordination rises from 4.26 to 4.97 with temperature.",
+   "impact": "Not about thermal transport, but a MACE foundation-model fine-tuning example for reactive interfaces, which is relevant to the reader's MACE use and MLIP failure-mode and fine-tuning interests. Low direct project relevance.",
+   "relevance": 3
+  },
+  "dccd0e455caa37c6": {
+   "what": "SnBi2Te4/p-GaN van der Waals heterojunction photodetectors made by mechanical exfoliation, showing a double positive transient current pulse under 355 nm light and a responsivity of 7.25 A/W.",
+   "why": "Conventional UV photodetectors give linear square-wave responses, which limits hardware-level optical encryption.",
+   "how": "Device fabrication and measurement, with a proof-of-concept waveform-based encryption and decoding system.",
+   "impact": "Low relevance: an experimental optoelectronic device paper with no thermal or computational content for the reader's projects.",
+   "relevance": 1
+  },
+  "3febc478cb28b9fa": {
+   "what": "A conceptual proposal for a GPU architecture with a protected admission layer (Computational Admission Unit and Reasoning Obligation Register) that skips unnecessary computation in AI inference.",
+   "why": "Reasoning and agent workloads launch work that becomes unnecessary but still consumes GPU time, HBM bandwidth and energy.",
+   "how": "Conceptual architecture description by an independent author, published on Zenodo. No results are given in the excerpt.",
+   "impact": "Low relevance: an unreviewed conceptual proposal with no thermal analysis stated and no link to the reader's projects.",
+   "relevance": 1
+  },
+  "a1a8fe90f6e9324a": {
+   "what": "DFT+Gutzwiller approximation at finite temperature combined with quasi-harmonic phonon contributions gives equations of state for hcp and fcc iron at mantle conditions in better agreement with experiment.",
+   "why": "Standard DFT is unsatisfactory for iron at mantle conditions because it lacks d-electron correlation.",
+   "how": "Charge-self-consistent DFT+GA electronic free energies plus quasi-harmonic phonons. Correlations stabilize fcc relative to hcp and improve the transition pressure.",
+   "impact": "Low relevance: a geophysics first-principles study. Quasi-harmonic phonon handling is standard and has no direct use in the semiconductor thermal projects.",
+   "relevance": 2
+  },
+  "12a1419ad00d9a4d": {
+   "what": "PRISM, a framework for crystal structure determination from powder X-ray diffraction combining a symmetry predictor and a flow-matching crystal generator inside a closed-loop agent guided by forward diffraction.",
+   "why": "Powder diffraction is an inverse problem, and existing ML solvers are chemically fragmented and open-loop.",
+   "how": "On a 1,000-crystal benchmark, blind PRISM resolves 53.7% of targets within 2 Å packing RMSD. On 206 experimental COD patterns it solves 44.7%, 3.8 times GALLOP-Pawley.",
+   "impact": "Low-to-moderate relevance: it is an example of a closed-loop agent combining ML generation with physics-based verification, which relates to the reader's interest in agent workflows, but it targets crystallography, not lattice dynamics.",
+   "relevance": 2
+  },
+  "aced19e92d3fce93": {
+   "what": "NbSe2 alloying of n-type Pb3Bi2S6 raises electron concentration and effective mass, giving a peak ZT of about 0.26 at 723 K.",
+   "why": "The n-type performance of Pb3Bi2S6 is limited by electronic quality despite its intrinsically low lattice thermal conductivity.",
+   "how": "Synthesis and anisotropic transport measurements for x = 0-0.05, supported by first-principles calculations showing a resonant-like Nb density-of-states feature near the Fermi level.",
+   "impact": "Low relevance: mostly an experimental thermoelectric doping study with no phonon method or data the reader's projects can use directly.",
+   "relevance": 1
+  },
+  "4bddfc3c691d6c1f": {
+   "what": "A report on a GTC Washington, D.C. panel on reindustrializing US manufacturing with NVIDIA suppliers Amkor, Corning, Micron and Rockwell Automation.",
+   "why": "Returning manufacturing capacity to the US needs a skilled workforce and AI-driven automation.",
+   "how": "Panel discussion, not a technical report. No thermal or packaging specifics are given in the excerpt.",
+   "impact": "Low relevance: industry context on US semiconductor and advanced packaging manufacturing that may matter for job prospects, with no technical content for the projects.",
+   "relevance": 1
+  },
+  "fa41c71132498fb8": {
+   "what": "A GitHub repository of Agent Skills for drug discovery, covering cheminformatics, molecular ML, docking and dynamics, and protein design, aimed at Claude Code and similar agents.",
+   "why": "To give AI agents reusable skills for therapeutics workflows.",
+   "how": "A Python skill collection tagged with RDKit, DeepChem, molecular dynamics and docking.",
+   "impact": "Low relevance to the thermal projects, as it targets drug discovery. The skills-for-agents packaging pattern could be a template for first-principles and lattice-dynamics agent workflows.",
+   "relevance": 2
+  },
+  "f837f6beca4a25b7": {
+   "what": "The IEEE APEC 2027 website was updated: March 7-11, 2027, Ernest N. Morial Convention Center, New Orleans.",
+   "why": "APEC is a power electronics conference covering practical and applied topics, including packaging and cooling of WBG devices.",
+   "how": "No deadline found on the page. Registration is open, and the page shows professional education seminars and a plenary session.",
+   "impact": "Fits the GaN HEMT thermal modeling work only as an industry-facing venue. Worth checking for a paper deadline, but it is not clearly a venue for computational phonon work.",
+   "relevance": 2
+  },
+  "24c8164be2b02ea2": {
+   "what": "The SEMI-THERM 2027 website was updated: 43rd Annual Symposium, March 15-18, 2027, San Jose, California. A Call for Papers link is present.",
+   "why": "It is an industry-heavy symposium on electronics thermal management, modeling and cooling.",
+   "how": "Submission of a technical paper or presentation abstract via the Call for Papers page. No deadline sentence was found in the page text.",
+   "impact": "A good fit for the GaN HEMT multiscale thermal modeling project and for networking with electronics cooling industry. Worth checking the call for paper deadline and considering a submission.",
+   "relevance": 4
+  }
+ },
+ "new_items": []
+}
