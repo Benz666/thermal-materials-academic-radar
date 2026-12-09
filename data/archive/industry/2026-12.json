@@ -1,5 +1,255 @@
 [
  {
+  "abstract": "Agent Skills for computational biology — RNA-seq, single-cell, protein structure, molecular dynamics, peptide design, literature mining and publication figures. Turn any AI coding agent into a computational biology assistant. Topics: agent-skills, agent-skills-standard, bioinformatics, claude-code, claude-skills, computational-biology, literature-mining, molecular-dynamics, peptide-design, protein-structure, research-tools, rna-seq, scientific-visualization, single-cell.",
+  "authors": [
+   "ssinder"
+  ],
+  "cat": "industry",
+  "created": "2026-10-25",
+  "doi": "",
+  "first_seen": "2026-12-09",
+  "focus": "",
+  "id": "54cf3c5060ff0970",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "scientific",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 2,
+  "score": -1,
+  "source": "GitHub search",
+  "star_delta": 20,
+  "stars": 97,
+  "summary": {
+   "by": "claude",
+   "how": "Agent-skills packages usable with Claude Code and other coding agents.",
+   "impact": "Low relevance (biology focus), though a possible template for packaging agent skills for VASP, LAMMPS or phonopy workflows.",
+   "what": "GitHub repository of Agent Skills for computational biology (RNA-seq, single-cell, protein structure, molecular dynamics, peptide design, literature mining).",
+   "why": "Aims to turn any AI coding agent into a computational biology assistant."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "ssinder/bioinformatics-agent-skills",
+  "url": "https://github.com/ssinder/bioinformatics-agent-skills",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany has received a repeat order for multiple gallium nitride (GaN) metal-organic chemical vapor deposition (MOCVD) systems from Renesas Electronics Corp of Tokyo, Japan, including its first G10-GaN cluster. It underscores Renesas’ continued investment in GaN power device production to address the rapidly growing demand from AI data centers...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-09",
+  "focus": "",
+  "id": "734a6ad8a67a46e8",
+  "kind": "news",
+  "kw_score": 4,
+  "matched": [
+   "GaN"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 1,
+  "score": -2,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "Equipment order for GaN power device production.",
+   "impact": "Low relevance: an industry demand signal for GaN power devices, which supports the context of the GaN HEMT thermal project.",
+   "what": "Renesas places a repeat order with Aixtron for multiple GaN MOCVD systems, including its first G10-GaN cluster.",
+   "why": "Rapidly growing demand for GaN power devices from AI data centers."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Renesas places repeat order for multiple Aixtron GaN MOCVD systems",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/aixtron-081226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "A warning light is most valuable when it turns on before a small problem becomes a costly failure. Front-end semiconductor process control operates on the same principle. Finding a defect, nonuniformity or process excursion early gives manufacturers an opportunity to investigate before the wafer moves through additional steps, accumulates more value and puts downstream yield at greater risk. The difficulty is that the defects and process variations behind those warning signs are becoming smaller, more varied and harder to interpret. This is an important industry inflection point. AI-driven demand is accelerating manufacturing roadmaps for technologies including gate-all-around logic and advanced memory, particularly high-bandwidth memory. At the same time, manufacturers are working across increasingly diverse materials, surfaces and device structures. For process engineers, the result is not one universal inspection requirement. Some processes create isolated defects, others produce systematic wafer-level signatures, and still others introduce edge, backside or topography conditions that can affect later patterning. For manufacturers, the objective is to apply the right inspection strategy at process steps where that information can support a better manufacturing decision. Moving upstream In the first blog in this two-part series, “ Finding Critical Defects Before They Become Costly Failures: Process Control for Hybrid Bonding and Advanced Packaging ,” we examined this principle in advanced packaging. As devices progress through increasingly complex process flows, finding a critical defect too late can mean continuing to invest manufacturing time and value in a compromised device. The same principle applies upstream in front-end wafer fabrication, but the applications…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-09",
+  "focus": "",
+  "id": "e2cc51049dfbdbc3",
+  "kind": "news",
+  "kw_score": 5,
+  "matched": [
+   "semiconductor",
+   "packaging",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 1,
+  "score": -1,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Applying the right inspection strategy at the process steps where it supports a manufacturing decision.",
+   "impact": "Low relevance: wafer process control with no thermal content.",
+   "what": "Blog on extending advanced inspection and metrology into front-end process control.",
+   "why": "Defects and process variations are getting smaller and harder to interpret as gate-all-around logic and HBM ramp."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Extending Advanced Inspection and Metrology Into Front-End Process Control",
+  "url": "https://semiengineering.com/extending-advanced-inspection-and-metrology-into-front-end-process-control/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Key Takeaways: Multivariate machine learning identifies marginal devices and emerging failure modes that traditional part average testing and statistical process control miss. Deep representation learning and variational autoencoders uncover hidden anomalies in time-series data without requiring manually labeled datasets. Scaling AI-based outlier detection requires integrated manufacturing, inspection, electrical test, and field reliability data, supported by consistent metadata and human oversight. Some of the most consequential outliers in semiconductor manufacturing are no longer just extreme values of individual parameters. Instead, they arise from subtle interactions between multiple parameters, rendering traditional outlier detection methods insufficient. Ideally, marginal behavior is identified at wafer sort, before costly device packaging occurs. To enable that, various machine-learning-based models are filling in the gaps as engineers seek the best way to drive defect density to the lowest DPPM levels. For example, a marginal hybrid bond might demonstrate slightly elevated resistance, a small variation in surface topography, or bonding misalignment. For each, the measurement may be within its respective control limits, but a combination of two or three of these parameters points to a higher risk of interconnect failure for that bond. Two conditions are needed to reveal such outliers — sufficient compute power and a multidimensional analytics platform. “In testing, it’s difficult to tell which combination of tests will find outliers, so the tool must be able to run thousands to tens of thousands of combinations for the multivariate outlier detection,” said Eddy Chen, vice president of ACS R&D and product engineering group at Advantest . “Developments in deep…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-09",
+  "focus": "",
+  "id": "432c7b11588b2fb9",
+  "kind": "news",
+  "kw_score": 5,
+  "matched": [
+   "semiconductor",
+   "packaging",
+   "reliability"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 1,
+  "score": -1,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Multivariate ML, deep representation learning and variational autoencoders on integrated manufacturing, inspection, test and field reliability data.",
+   "impact": "Low relevance: test analytics, not thermal or materials simulation.",
+   "what": "Industry article on multivariate machine-learning outlier detection in semiconductor manufacturing test.",
+   "why": "Traditional part average testing and SPC miss marginal devices that arise from interactions among parameters."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "New Frontiers In Multimodal Analytics",
+  "url": "https://semiengineering.com/new-frontiers-in-multimodal-analytics/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Key Takeaways: A PIC and EIC can each pass test, yet the assembled optical engine can still fall out of spec. Manufacturers are pushing optical test and metrology earlier, but only measurements that predict packaged performance pay off. At CPO volumes, a single bad optical engine can scrap an expensive package, making connected test data essential. Chipmakers spend immense resources identifying good die before committing them to an expensive package, but that gets complicated when AI’s demand for bandwidth pulls silicon photonics into the same package as the switches and accelerators they serve. A photonic integrated circuit (PIC) can pass wafer-level testing, and its companion electrical IC (EIC) can pass electrical test, yet the optical engine built from the two can still fall out of spec once assembled. The cause can be as seemingly insignificant as slight misalignment, mechanical stress during assembly, or a modest temperature shift. But with multiple optical engines integrated into a single expensive package, a failure caught at final test can mean losing far more than just the photonic IC. For manufacturers moving toward co-packaged optics (CPO), that leaves a pair of uncomfortable questions: How much can they know about an optical engine before assembly, and how much of what they know survives it? “Unlike traditional design for test at the IC level, where the focus is primarily on shorts and opens, timing faults and logic errors, photonic design must consider much more,” said John Ferguson, senior director of product management at Siemens EDA . “Multiphysics simulation can help predict reliability risks arising from interactions among optical, electrical, thermal, and mechanical behavior, but there are also electro-optic interactions and associated faults…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-09",
+  "focus": "",
+  "id": "12304e36d9ef9974",
+  "kind": "news",
+  "kw_score": 6,
+  "matched": [
+   "reliability",
+   "multiphysics",
+   "thermal",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 2,
+  "score": 3,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Pushing optical test and metrology earlier; multiphysics simulation of optical, electrical, thermal and mechanical interactions to predict reliability risks.",
+   "impact": "Some relevance to electronics thermal simulation trends (temperature shifts and multiphysics in CPO packaging); low direct relevance to the current projects.",
+   "what": "Industry article on optical test and qualification for co-packaged optics: a PIC and an EIC can each pass test while the assembled optical engine falls out of spec.",
+   "why": "AI bandwidth demand is pulling silicon photonics into the same package as switches and accelerators, so one bad optical engine can scrap an expensive package."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Photonics Qualification Faces High-Volume Test",
+  "url": "https://semiengineering.com/photonics-qualification-faces-high-volume-test/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Infineon Technologies AG of Munich, Germany has joined the Dutch POLARIS ecosystem as an Associate Partner. POLARIS is a National Growth Fund initiative that aims to strengthen radio frequency (RF) technology capabilities in the Netherlands and Europe. Through its participation, Infineon contributes expertise in RF semiconductors, epitaxial growth and industrial manufacturing. The collaboration is designed to support the transfer of RF technologies from research into industrial deployment. Infineon also provides access to knowledge in RF gallium nitride on silicon (GaN-on-Si) and related RF technologies...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-09",
+  "focus": "",
+  "id": "e9e5db70cd20736c",
+  "kind": "news",
+  "kw_score": 6,
+  "matched": [
+   "GaN",
+   "semiconductor"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 1,
+  "score": 0,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "Infineon contributes expertise in RF semiconductors, epitaxial growth and manufacturing, including RF GaN-on-Si.",
+   "impact": "Low relevance: industry news with a minor GaN-on-Si signal for the GaN HEMT project.",
+   "what": "Infineon joins the Dutch POLARIS RF ecosystem as an Associate Partner.",
+   "why": "POLARIS aims to strengthen RF technology capabilities in the Netherlands and Europe."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Infineon becomes Associate Partner in Dutch POLARIS RF ecosystem",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-081226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "Key Takeaways : Agentic AI is rapidly evolving as EDA, data analytics and ATE vendors enable capabilities for their own engineers and their customers. No longer does an engineer need to be an expert on a DFT or ATPG tool. They can architect the solution and let AI tools execute. Agentic AI helps engineers uncover yield excursions faster, streamline analytical workflows and make more informed decisions throughout the product lifecycle. Engineering teams are rapidly adopting agentic AI methods for some test-related work on chips, but they are still relying on deterministic flows to ensure no quality issues slip through the cracks. The chip industry remains conservative when it comes to new technology adoption. Various types of AI are being used for different test applications but only if they have been proven to work flawlessly. So while natural language processing allows engineers to interact with agentic AI more easily, its use so far has been largely confined to repetitive test work. For example, using generative and agentic AI, engineers state what they want to accomplish for DFT, test, or data analysis, and AI translates this intent into specific tasks and automated workflows. But that could change as engineers develop more proof points for AI’s capabilities, and as models are fine-tuned for semiconductor test. Engineers showcased numerous case studies employing agentic AI at the 2026 Test Vision Symposium and 2026 International Test Conference (ITC). “GenAI is a base technology. It’s a neural network that is really good at prediction and executing sequential tasks,” said Reed Axman, senior AI software product manager at Teradyne . “But how do we evolve past that to autonomous workflows? Agentic AI, in contrast, is more like a co-worker. It’s using GenAI and…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-09",
+  "focus": "",
+  "id": "8b77a90c91bef1e0",
+  "kind": "news",
+  "kw_score": 12,
+  "matched": [
+   "fine-tun",
+   "semiconductor",
+   "agentic",
+   "DFT",
+   "workflow",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 2,
+  "score": 9,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Engineers state intent in natural language and AI translates it into tasks and automated workflows; case studies from the 2026 Test Vision Symposium and ITC; deterministic flows are still relied on.",
+   "impact": "Low-to-moderate relevance: context on how conservatively the chip industry adopts agentic AI, useful for industry job interests; not thermal.",
+   "what": "Industry article on agentic AI adoption in semiconductor test and data analytics (EDA, data analytics and ATE vendors).",
+   "why": "Engineers want to find yield excursions faster and streamline analytical workflows."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Agentic AI Accelerates Test And Data Analytics",
+  "url": "https://semiengineering.com/agentic-ai-accelerates-test-and-data-analytics/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
   "abstract": "Agent Skills for small-molecule and protein therapeutics: cheminformatics, molecular ML, docking and dynamics, protein design platforms, and target-discovery knowledge graphs. Topics: agent-plugins, agent-skills, ai-agents, bioinformatics, cheminformatics, claude-code, computational-chemistry, deep-learning, deepchem, drug-discovery, knowledge-graph, llm, machine-learning, molecular-docking, molecular-dynamics, protein-design, python, rdkit, skills, structural-biology.",
   "authors": [
    "K-Dense-AI"

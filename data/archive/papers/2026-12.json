@@ -1,5 +1,878 @@
 [
  {
+  "abstract": "Dielectric capacitors with ultrafast charge/discharge speed and high-power density have been widely utilized in electronic circuits, energy systems, and industrial equipment. However, the bottleneck issue of low energy storage density (Ue) for current material systems greatly impedes their integration in smart devices. Here, we report on observation of nanoscale size-induced antiferroelectric (Pnma) to ferroelectric (R3c-like) phase transition in wide-bandgap DyScO3 crystals and thin films, which is confirmed by atomic-resolution electron microscopy, piezoresponse force microscopy and DFT calculations. Supported by experimental measurement of spontaneous polarization (~65.4 uC/cm2) in the R3c-like phase, our evaluation yields that the theoretical limit of energy-storage density is up to Ue = 299.8 J/cm3 at 7 MV/cm. Specifically, the scaling coefficient of Ue with the maximum electric field for DyScO3 is estimated to be 1.13 times that of the best-performance relaxor ferroelectrics. Our findings establish a novel antiferroelectric system for to achieve higher energy-storage density and enable the design of miniaturized information-storage devices via the inverse size-scaling of ferroelectricity.",
+  "authors": [
+   "Zhiyao Liang",
+   "Yi Wang",
+   "Hongwei Dai",
+   "Xue Ma",
+   "Feng Liu",
+   "Deyang Chen",
+   "Bin Xu",
+   "Kelvin Hong-Liang Zhang",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-09",
+  "focus": "mixed",
+  "id": "064018330e29b71f",
+  "kind": "preprint",
+  "kw_score": 5,
+  "matched": [
+   "wide-bandgap",
+   "DFT"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 1,
+  "score": -1,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Atomic-resolution electron microscopy, piezoresponse force microscopy and DFT; measured spontaneous polarization ~65.4 uC/cm2; estimated Ue up to 299.8 J/cm3 at 7 MV/cm.",
+   "impact": "Low relevance: ferroelectric energy storage; a tangential link to the BaTiO3 work but no phonon or thermal data in the abstract.",
+   "what": "Reports size-induced antiferroelectric-to-ferroelectric phase transition in DyScO3 crystals and thin films with high theoretical energy-storage density.",
+   "why": "Dielectric capacitors are limited by low energy storage density."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Evidence for Size-Induced Ferroelectricity in Antiferroelectric DyScO3",
+  "url": "https://arxiv.org/abs/2612.12360v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Human-AI collaboration in materials synthesis requires advanced instrumentation that integrates expert-directed investigation, automated process control, in situ diagnostics, and adaptable analysis. Here, we develop an agentic chemical vapor deposition (CVD) platform combining a two-zone reactor, automated temperature and gas-flow control, in situ optical microscopy, and Raman spectroscopy. Shared graphical and programmatic interfaces provide human operators and AI agents with access to instrumentation functions and experimental data, while automated recipes and timestamped records link growth conditions with multimodal observations. Three complementary workflows are demonstrated during salt-assisted CVD synthesis of WS₂. First, an AI agent develops and executes an image segmentation workflow in response to an expert-defined request, enabling quantitative measurement of coverage and growth kinetics within a selected video interval without task-specific model training. Second, pretrained DINOv3 embeddings, principal component analysis, and clustering screen a complete growth recording to identify candidate visual-state transitions without manually annotated growth states. Third, an expert-directed temperature-resolved Raman and microscopy study tracks precursor transformations preceding detectable WS₂ formation, including a feature assigned to Na₂W₂O₇. Together, these demonstrations establish an integrated platform for human-AI collaborative studies of 2D material growth. The platform currently combines automated execution and AI-assisted analysis with expert-guided mechanistic interpretation, while providing the synchronized multimodal data needed for future adaptive, agent-guided investigations.",
+  "authors": [
+   "Anamika Sen",
+   "Daniel T. Yimam",
+   "Asraful Haque",
+   "Arindam Bala",
+   "Austin C. Houston",
+   "Alexander A. Puretzky",
+   "Christopher M. Rouleau",
+   "Ivan Vlassiouk",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-09",
+  "focus": "mixed",
+  "id": "94e4cf59c357a441",
+  "kind": "preprint",
+  "kw_score": 5,
+  "matched": [
+   "agentic",
+   "workflow",
+   "materials",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 2,
+  "score": 2,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Two-zone CVD reactor, shared graphical and programmatic interfaces, agent-written image segmentation, DINOv3 embeddings with PCA and clustering, temperature-resolved Raman.",
+   "impact": "Low-to-moderate relevance: an agent/automation design example, but experimental synthesis rather than first-principles or lattice-dynamics workflows.",
+   "what": "Agentic chemical vapor deposition platform combining automated control, in situ microscopy and Raman with AI agents, demonstrated on WS2 growth.",
+   "why": "Human-AI collaboration in materials synthesis needs instruments that give experts and AI agents shared access to control and data."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "An agentic CVD platform for human-AI collaborative investigation of 2D material growth",
+  "url": "https://arxiv.org/abs/2612.12292v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "",
+  "authors": [
+   "Jian Shen",
+   "Shengdong Hu",
+   "Yijun Shi",
+   "Yuan Chen",
+   "Xinghuan Chen",
+   "Liang He",
+   "Guoguang Lu"
+  ],
+  "cat": "papers",
+  "doi": "10.1109/ted.2026.3758193",
+  "first_seen": "2026-12-09",
+  "focus": "",
+  "id": "09eb23cb9160d4f4",
+  "kind": "paper",
+  "kw_score": 5,
+  "matched": [
+   "HEMT",
+   "GaN",
+   "reliability"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 1,
+  "score": -1,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract.",
+   "impact": "Low relevance: GaN device reliability; related to GaN HEMTs but likely electrical, with no thermal modeling detail available.",
+   "what": "Paper on the effect of long-term HTRB stress on the transient reliability of p-GaN HEMTs, per the title. Not stated in the abstract (empty).",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Effect of Long-Term HTRB Stress on the Transient Reliability of p-GaN HEMT",
+  "url": "https://doi.org/10.1109/ted.2026.3758193",
+  "venue": "IEEE Transactions on Electron Devices",
+  "watched": []
+ },
+ {
+  "abstract": "High throughput magnetometry produces large sets of magnetisation isotherms, yet the extraction of the Curie temperature Tc, critical exponents beta and gamma, and the low field cutoff often remains sensitive to subjective analysis choices. We introduce an open-source Python framework that standardises magnetic critical behaviour analysis through a physics-constrained self consistent workflow with explicit uncertainty quantification. The workflow determines the Tc using a Kouvel Fisher analysis and subsequently optimises a global scaling-collapse objective with Tc fixed, which mitigates tradeoffs between temperature and exponents. Uncertainty is quantified using bootstrap resampling and Metropolis Hastings Markov chain Monte Carlo sampling. Optional modules implement Gaussian-process scoring of scaling behaviours, universality diagnostics, and Maxwell relation magnetocaloric effect analysis. Benchmarks across eight bulk and layered magnetic systems recover literature transition temperatures and reveal non-ideal paramagnetic backgrounds in a dual phase alloy. The resulting pipeline reduces analyst dependent variability, improves reproducibility, and provides database ready critical parameters for high-throughput magnetic materials research.",
+  "authors": [
+   "Zhaojie Cheng",
+   "Calisa Carolina da Silva Dias de Oliveira",
+   "Pradyumna Bawankule",
+   "Amilcar Bedoya-Pinto"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-09",
+  "focus": "computational",
+  "id": "9b7624c5f9aca323",
+  "kind": "preprint",
+  "kw_score": 6,
+  "matched": [
+   "high-throughput",
+   "workflow",
+   "database",
+   "materials",
+   "physics"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 1,
+  "score": 0,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Kouvel-Fisher analysis, global scaling-collapse optimisation, bootstrap and MCMC uncertainty, optional Gaussian-process scoring; benchmarked on eight magnetic systems.",
+   "impact": "Low relevance: magnetism data analysis with no link to the phonon or MLIP projects.",
+   "what": "Open-source Python framework that standardises extraction of Curie temperature and critical exponents from magnetisation isotherms.",
+   "why": "Analysis choices make Tc and exponents subjective and hard to reproduce."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Automated extraction of the Curie temperature and critical exponents within a standardised global scaling optimisation framework",
+  "url": "https://arxiv.org/abs/2612.13593v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Focused ion beam (FIB) implantation enables precise positioning of color centers in wide-bandgap semiconductors, yet the microscopic pathway linking collision cascades to stable optically active color centers in SiC remains unresolved. Here, we establish a physically consistent defect-evolution framework for maskless Ga+ FIB-implanted 4H-SiC by correlating collision-cascade statistics, vacancy migration kinetics, and thermally activated defect conversion. Molecular dynamics simulations calibrated by stopping and range of ions in matter reveal that near-surface collision cascades preferentially generate silicon vacancies (VSi) as kinetically trapped metastable species. Room-temperature photoluminescence measurements confirm dominant emission near 910 nm after implantation. Following 800 °C annealing, thermally activated vacancy migration drives conversion into carbon antisite-vacancy complexes (CSiVC), producing strong emission near 680 nm. Cross-sectional transmission electron microscopy verifies that implantation-induced disorder remains confined within an ∼10 nm surface layer, preserving the crystalline host required for radiative activation. These results identify collision-cascade-controlled vacancy statistics as the governing mechanism for controlled color-center formation in FIB-processed 4H-SiC and provide a general framework for nanoscale defect engineering in quantum photonic platforms.",
+  "authors": [
+   "Jie Fu",
+   "Zhi-He Hao",
+   "Jiandong Ye",
+   "Jianhong Zhang",
+   "Xinghua Liu",
+   "Xiufang Chen",
+   "Xiangang Xu",
+   "Weizong Xu",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "10.1063/5.0357936",
+  "first_seen": "2026-12-09",
+  "focus": "mixed",
+  "id": "510ab9c342937f3f",
+  "kind": "paper",
+  "kw_score": 6,
+  "matched": [
+   "wide-bandgap",
+   "SiC",
+   "semiconductor",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 1,
+  "score": 0,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Molecular dynamics calibrated with SRIM, room-temperature photoluminescence, 800 C annealing and cross-sectional TEM.",
+   "impact": "Low relevance: quantum defects in SiC; only a loose connection through MD of wide-bandgap semiconductors, with no thermal transport content.",
+   "what": "Mechanistic study of collision-cascade-driven defect evolution and color-center formation in Ga+ focused-ion-beam implanted 4H-SiC.",
+   "why": "The pathway from collision cascades to stable optically active color centers in SiC is unresolved."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Collision-cascade-driven defect evolution and controlled color-center formation in Ga+ focused ion beam implanted 4H-SiC",
+  "url": "https://doi.org/10.1063/5.0357936",
+  "venue": "Applied Physics Letters",
+  "watched": []
+ },
+ {
+  "abstract": "Droplet formation in microfluidic devices is fundamental to applications ranging from biochemical assays to point-of-care diagnostics, including emerging platforms for athlete health monitoring and sports biomarker analysis. Yet active control of droplet size and frequency remains challenging, particularly in co-flow geometries where thermal modulation has been underexplored. In this work, we numerically investigate thermally mediated droplet generation in a circular co-flow microchannel using the level-set method in comsol Multiphysics. A localized heater induces temperature-dependent variations in the dynamic viscosities of both phases and the interfacial tension, following experimentally validated nonlinear correlations. We systematically examine the effects of temperature difference (ΔT up to 50 K) and flow rate ratio (Q* = 0.17–1.0) at a fixed reference capillary number (Ca0 = 0.005). Five distinct flow regimes are identified: parallel, dripping, jetting, jetting with satellite droplets, and squeezing. In the squeezing regime (Q* = 0.17), increasing ΔT from 0 to 50 K increases droplet volume and length by approximately 25 %, while the formation frequency decreases by about 30 %. This counterintuitive trend is explained by the continuous-phase viscosity reduction, which dominates the simultaneous decrease in interfacial tension, thereby weakening the viscous shear force that drives droplet detachment and delaying breakup. We further introduce a temperature-dependent effective capillary number, Ca(T)/Ca0 = exp(−0.02ΔT), which captures the combined thermal effect and confirms the shift toward a more interfacial-force-dominated regime. The liquid film thickness decreases monotonically with temperature, with a 25 % reduction at the lowest flow rate ratio, highlighting…",
+  "authors": [
+   "Hua Wang"
+  ],
+  "cat": "papers",
+  "doi": "10.1063/5.0355764",
+  "first_seen": "2026-12-09",
+  "focus": "computational",
+  "id": "f21c175e69d1a9ec",
+  "kind": "paper",
+  "kw_score": 6,
+  "matched": [
+   "microchannel",
+   "multiphysics",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 1,
+  "score": 0,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Level-set simulation in COMSOL with a localized heater; temperature difference up to 50 K, flow rate ratio 0.17-1.0; five flow regimes identified.",
+   "impact": "Low relevance: continuum microfluidics, unrelated to the reader's projects.",
+   "what": "Numerical study of thermally mediated droplet generation in a co-flow microchannel.",
+   "why": "Active control of droplet size and frequency is hard in co-flow geometries and thermal modulation is under-explored."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Numerical study of thermally mediated droplet formation in co-flow microchannels for sports-related microfluidic diagnostics",
+  "url": "https://doi.org/10.1063/5.0355764",
+  "venue": "Journal of Applied Physics",
+  "watched": []
+ },
+ {
+  "abstract": "Chemical short-range order in concentrated face-centered-cubic alloys raises the energy of the stacking fault between the two Shockley partials of a dislocation, and the first dislocation that shears an ordered plane creates a diffuse antiphase boundary, which also costs energy. The stacking-fault energy acts on both partials, the DAPB energy only on the trailing one. We carry SRO energies of CrCoNi, from first-principles calculations and from pair-interaction Monte Carlo, into a mesoscale depinning model of a dissociated dislocation with the elastic interactions of real partials, random misfit stresses and fluctuating fault energies. Within this model the mean SRO energies act in only two ways: as a friction stress set by the DAPB energy, and through an effective stacking-fault energy, the stacking-fault energy minus half the DAPB energy. The strength of any SRO state is then that of the random alloy at the effective stacking-fault energy plus the friction, as the simulations confirm. If the effective stacking-fault energy is negative, the partials separate and the trailing one alone sets the strength. Because a higher effective stacking-fault energy weakens pinning, the first dislocation on a plane gains only 81--99% of the friction. The DAPB created by the second dislocation has a much lower energy, so the plane softens once it has been sheared. For dislocations unloaded from their depinning threshold, changes in the stacking-fault energy inferred from the partial spacing track changes in the effective stacking-fault energy. Absolute values, however, are biased by pinning and depend strongly on how the dislocation came to rest. Within the present strengthening model, SRO states with the energetics considered here and with the measured strength increase of aged…",
+  "authors": [
+   "Tero J. Mäkinen",
+   "Mikko J. Alava"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-09",
+  "focus": "computational",
+  "id": "1883723318483f27",
+  "kind": "preprint",
+  "kw_score": 7,
+  "matched": [
+   "softening",
+   "first-principles",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 1,
+  "score": 1,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "SRO energies from first-principles and pair-interaction Monte Carlo fed into a mesoscale dislocation depinning model.",
+   "impact": "Low relevance: mechanical properties of an alloy; only a loose link to the dislocation-core projects (BaTiO3, GaN/Al2O3) and no thermal transport content.",
+   "what": "Mesoscale depinning model showing how chemical short-range order in CrCoNi affects strength, glide-plane softening and partial spacing of dissociated dislocations.",
+   "why": "Short-range order raises stacking-fault energy and creates diffuse antiphase boundaries, and how these act on strength was unresolved."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Chemical short-range order acting on dissociated dislocations: strengthening, glide-plane softening and partial spacing",
+  "url": "https://arxiv.org/abs/2612.12918v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "",
+  "authors": [
+   "Shuxiang Zhou",
+   "Himani Mishra",
+   "Ashini Jayasinghe"
+  ],
+  "cat": "papers",
+  "doi": "10.1103/rtmv-vky3",
+  "first_seen": "2026-12-09",
+  "focus": "computational",
+  "id": "38490dd86dd5b706",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "thermoelectric",
+   "first-principles"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 1,
+  "score": 1,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "First principles, per the title. Not stated in the abstract.",
+   "impact": "Low relevance: thermoelectrics of actinide compounds, unrelated to the current projects; no abstract to judge phonon content.",
+   "what": "First-principles study of anisotropic thermoelectric response in layered AnCo4Al8Si2 (An = Th, U, Np) tuned by f-electron states, per the title. Not stated in the abstract (empty).",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Tuning anisotropic thermoelectric response through f -electron states in layered An Co 4 Al 8 Si 2 ( An = Th, U, Np) from first principles",
+  "url": "https://doi.org/10.1103/rtmv-vky3",
+  "venue": "Physical Review Materials",
+  "watched": []
+ },
+ {
+  "abstract": "Understanding the lattice dynamics during phase transitions and its coupling with phonon thermal transport in polymorphic crystals is crucial for advancing condensed matter physics and thermal management technologies. Herein, we systematically investigate the phase-dependent lattice dynamics and phonon transport properties across the polymorphic phases of In 2 Se 3 by integrating first-principles calculations, machine-learning potential molecular dynamics, and the Wigner transport equation. Our simulations reproduce the transition from the low-temperature layered ferroelectric α -phase to the paraelectric β -phase and capture the tendency of the β -phase to transform into a non-layered structure at elevated temperatures. The lattice thermal conductivity exhibits distinct phase-dependent behavior across the α , β , and γ phases, yet within the α and β polymorphs it is insensitive to the stacking sequence. The impact of four-phonon scattering and wave-like phonon tunneling on the thermal transport in In 2 Se 3 is highly dependent on the specific polymorphic phase. A comprehensive analysis of mode-level phonon dynamics, chemical bonding, and vibrational characteristics further unveils the microscopic mechanisms underlying the distinct thermal transport behaviors. This work not only provides deep insights into the structure-property relationship in the polymorphic crystal In 2 Se 3 , but also establishes a promising paradigm for modulating thermal transport properties through phase engineering in complex polymorphic systems.",
+  "authors": [
+   "Xiaoxia Wang",
+   "Zhunyun 准韵 Tang 汤",
+   "Jin Li",
+   "Chaoyu He",
+   "Mingxing Chen",
+   "Chao Tang",
+   "Tao Ouyang"
+  ],
+  "cat": "papers",
+  "doi": "10.1103/7f4l-43y2",
+  "first_seen": "2026-12-09",
+  "focus": "computational",
+  "id": "e1efa00a89ee42f5",
+  "kind": "paper",
+  "kw_score": 9,
+  "matched": [
+   "phonon",
+   "four-phonon",
+   "first-principles",
+   "thermal",
+   "simulation",
+   "physics"
+  ],
+  "mytools": [],
+  "published": "2026-12-07",
+  "relevance": 4,
+  "score": 12,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "DFT, MLIP-based molecular dynamics and the Wigner transport equation including four-phonon scattering and wave-like phonon tunneling; mode-level and bonding analysis.",
+   "impact": "Squarely in the reader's methodology (MLIP to MD/lattice dynamics to transport, four-phonon and coherence effects, as in MLPhonon and the Phonon Olympics comparison). Worth reading as a workflow example, although the material is not in a current project.",
+   "what": "First-principles, machine-learning-potential MD and Wigner transport equation study of lattice dynamics and thermal conductivity across In2Se3 polymorphs.",
+   "why": "Phase-dependent lattice dynamics and its coupling to phonon transport in polymorphic crystals matters for condensed matter physics and thermal management."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Phase transition dependent lattice dynamics in the polymorphic crystal In 2 Se 3",
+  "url": "https://doi.org/10.1103/7f4l-43y2",
+  "venue": "Physical review. B./Physical review. B",
+  "watched": []
+ },
+ {
+  "abstract": "The vast chemical space of perovskite materials remains a major challenge for systematic exploration, despite recent advances in computational materials discovery. Here, we introduce a generative machine-learning framework that expands the accessible perovskite database by generating 490,000 hypothetical compositions. Our approach employs a tailored generative adversarial network for compositional generation, combined with high-accuracy machine-learning models trained on first-principles data to predict key properties, including formation energy, Goldschmidt tolerance factor, band gap, and metallicity. Comparative benchmarking demonstrates improved predictive performance across the evaluated properties, while interpretability analysis provides insights into the descriptors governing model predictions. A threshold-based screening strategy is subsequently applied to identify candidate compositions by combining thermodynamic, geometric, electronic, and inter-model consistency criteria. This workflow identifies approximately 96,000 compositions satisfying the imposed screening criteria. These results demonstrate the potential of integrating generative models with machine-learning-based property prediction to systematically explore large perovskite compositional spaces for subsequent computational investigation.",
+  "authors": [
+   "Masih Bagheri",
+   "Peyman Sahebsara"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-09",
+  "focus": "computational",
+  "id": "3631d8ae942807b1",
+  "kind": "preprint",
+  "kw_score": 10,
+  "matched": [
+   "interpretab",
+   "benchmark",
+   "first-principles",
+   "workflow",
+   "database",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 2,
+  "score": 7,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "GAN for compositions plus ML models trained on first-principles data (formation energy, tolerance factor, band gap, metallicity), interpretability analysis and threshold screening.",
+   "impact": "Low relevance: no thermal transport or MLIP content; the abstract gives nothing directly usable for the BaTiO3 or SrTiO3 projects.",
+   "what": "Generative adversarial network that produces 490,000 hypothetical perovskite compositions, with ML property predictors screening about 96,000 candidates.",
+   "why": "The perovskite chemical space is too large to explore systematically."
+  },
+  "themes": [
+   "mlip",
+   "atomistic"
+  ],
+  "title": "Large-Scale Screening of Perovskite Compositional Space through Generative Adversarial Networks and Machine Learning Property Prediction",
+  "url": "https://arxiv.org/abs/2612.12548v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Machine-learned interatomic potentials (MLIPs) can accelerate discovery of catalytic materials, but deployment is limited by transfer errors, anomalous relaxations, and uncertainty about a given MLIP’s accuracy for a target task. We present a workflow that allows off-the-shelf adaptation across datasets of varying types and sizes by filtering unreliable model outputs and switching among ensemble strategies as new labels become available. Ten MLIPs spanning multiple architectures are evaluated on eight adsorption benchmark datasets covering metallic, oxide, and large-adsorbate regimes. Accounting for anomalies in zero-shot prediction improves accuracy in some cases, reaching RMSE reductions of up to 31.8% relative to the zero-shot all-MLIP baseline evaluated on the same retained structures. To adapt to a target dataset, we compare mean-residual correction, linear and regularized linear ensembles, and kernel ridge regression. With sparse labels, low-flexibility corrections are often most effective, whereas more expressive ensembles become preferable as data increase; no single method is uniformly best across budgets or datasets. We also test whether the most accurate method can be selected from only a small training set on the target task. Cross-validation usually identifies ensembles within ≈0.2 eV of the retrospectively best choice in the low-data regime and within 0.05 eV at 94.6% of evaluated points at larger budgets. Some methods give uncertainty estimates with good empirical coverage, but the most accurate method for a given task does not necessarily do so. Together, these results show that effective MLIP adaptation requires both inference-time reliability signals and effective selection of the method based on the available data.",
+  "authors": [
+   "Avery F. Hill",
+   "Matthew M. Montemore"
+  ],
+  "cat": "papers",
+  "doi": "10.1063/5.0361467",
+  "first_seen": "2026-12-09",
+  "focus": "computational",
+  "id": "b75a9c8f6ed93059",
+  "kind": "paper",
+  "kw_score": 10,
+  "matched": [
+   "data-efficien",
+   "fine-tun",
+   "uncertainty",
+   "benchmark",
+   "workflow",
+   "MLIP",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 4,
+  "score": 13,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Ten MLIPs evaluated on eight adsorption benchmark datasets; compares mean-residual correction, linear and regularized linear ensembles and kernel ridge regression; cross-validation to pick the method (RMSE reductions up to 31.8%).",
+   "impact": "Relevant to the MLIP failure-mode and data-efficiency interests (InGaAs Deep Potential vs MACE, boron arsenide active learning, AlGaN MLIP pipeline): the anomaly filtering and low-data method selection ideas could transfer, though the tasks are catalytic adsorption, not phonons or thermal conductivity.",
+   "what": "Workflow for adapting off-the-shelf MLIPs to new datasets without fine-tuning, by filtering unreliable outputs and switching among ensemble strategies as labels arrive.",
+   "why": "MLIP deployment is limited by transfer errors, anomalous relaxations and uncertainty about accuracy on a target task."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Data-efficient adaptation of machine-learned interatomic potentials for catalysis without fine-tuning",
+  "url": "https://doi.org/10.1063/5.0361467",
+  "venue": "The Journal of Chemical Physics",
+  "watched": []
+ },
+ {
+  "abstract": "Recent years have witnessed advances in density functional perturbation theory and long-range electrostatic models for layered materials, enabling accurate \\textit{ab initio} carrier transport calculations. However, the spatial characteristics of perturbing potentials and their relation to chemical bonding and phonon-induced bond distortions remain less explored. We investigate the MBene h-Sc₂B₂O₂, comprising a covalently bonded hexagonal B sheet between polar Sc-O layers, through layer- and bond-resolved analysis of perturbing potentials and electron-phonon interaction densities. The polar long-wavelength Sc-O stretching E' LO mode couples strongly to B-plane-localized valence-band-edge states, reminiscent of interlayer EPI in van der Waals heterostructures. Near the B plane, the perturbing potential has a nearly uniform in-plane lattice-periodic part, consistent with the screened dipolar model. For the B-B stretching E' mode, residual potentials within bond interiors depend sensitively on longitudinal bond distortions and are locally nearly in phase quadrature with the planar average of the dipolar potential. Together with electronic and phonon symmetries, interference between bond contributions explains directional intraband and interband coupling. For the K'→ K transition, in-plane and out-of-plane displacement contributions interfere constructively for LA and nearly cancel for TO₃, despite both couplings being symmetry-allowed. Enhanced scattering of heat-carrying LA phonons near Γ accounts for most of the electron-induced reduction in lattice thermal conductivity. At 300 K, electron and hole doping reduce it by 33.4% and 6.0%, respectively, at chemical potentials 0.1 eV inside the bands. Cumulant spectral functions reveal spectral-weight transfer from Fröhlich…",
+  "authors": [
+   "Chinmaya Datt",
+   "Mukhtiyar Singh"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-09",
+  "focus": "computational",
+  "id": "631aadcbfb0c4467",
+  "kind": "preprint",
+  "kw_score": 11,
+  "matched": [
+   "phonon",
+   "heterostructure",
+   "interlayer",
+   "electron-phonon",
+   "heat",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 2,
+  "score": 8,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Density functional perturbation theory with layer- and bond-resolved perturbing potentials and electron-phonon interaction densities; cumulant spectral functions.",
+   "impact": "Low-to-moderate relevance: electron-phonon limited phonon scattering (electron and hole doping reduce lattice thermal conductivity by 33.4% and 6.0% at 300 K) is conceptually related to the lattice-dynamics work, but the material is not in any current project.",
+   "what": "First-principles real-space analysis of electron-phonon coupling in the MBene h-Sc2B2O2, including doping-dependent reduction of lattice thermal conductivity.",
+   "why": "Spatial characteristics of perturbing potentials and their link to bonding and bond distortions are little explored."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Real-space origin of the electron-phonon interaction landscape in a layered polar-covalent MBene: Doping-dependent polaron signatures and transport",
+  "url": "https://arxiv.org/abs/2612.13059v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Cryogenic gallium nitride (GaN) electronics require stable and predictable on-resistance (RON), whereas conventional channel-dominated GaN high-electron-mobility transistors (HEMTs) often exhibit pronounced temperature-dependent conduction. Here, we demonstrate an enhancement-mode (E-mode) GaN metal–insulator–semiconductor HEMT featuring an n+-GaN/ultrathin-AlGaN/AlN tunneling-injection structure with highly stable RON. The ultrathin graded AlGaN barrier enables field-assisted direct tunneling of carriers from the n+-GaN region into the GaN channel, forming a weakly temperature-dependent carrier-injection path that suppresses the temperature dependence of RON. The device exhibits normally-off operation with VTH ∼0.5 V and an ION/IOFF ratio of ∼108. The RON variation is less than 3% over 10–250 K and approximately 8% over 10–300 K. This tunneling-injection strategy provides a route to a stable RON in cryogenic GaN electronics.",
+  "authors": [
+   "Wenwei Zhi",
+   "Sen Huang",
+   "Qimeng Jiang",
+   "Mingyan Wang",
+   "Xinhua Wang",
+   "Xinguo Gao",
+   "Baikai Zhang",
+   "Yi Pei",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "10.1063/5.0358938",
+  "first_seen": "2026-12-09",
+  "focus": "",
+  "id": "260dd314d0820959",
+  "kind": "paper",
+  "kw_score": 11,
+  "matched": [
+   "HEMT",
+   "HEMTs",
+   "GaN",
+   "AlGaN",
+   "AlN",
+   "transistor",
+   "semiconductor"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 1,
+  "score": 5,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Device fabrication and measurement; RON varies less than 3% over 10-250 K and about 8% over 10-300 K, VTH ~0.5 V, ION/IOFF ~1e8.",
+   "impact": "Low relevance: electrical device work with no thermal transport content for the GaN/AlGaN HEMT project.",
+   "what": "Demonstrates an enhancement-mode GaN MIS-HEMT with an n+-GaN/ultrathin-AlGaN/AlN tunneling-injection structure and stable on-resistance.",
+   "why": "Conventional channel-dominated GaN HEMTs show strongly temperature-dependent conduction, a problem for cryogenic electronics."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Ultrathin-barrier tunneling injection enables stable on-resistance from cryogenic to room temperature in enhancement-mode GaN MIS-HEMTs",
+  "url": "https://doi.org/10.1063/5.0358938",
+  "venue": "Applied Physics Letters",
+  "watched": []
+ },
+ {
+  "abstract": "As GaN-based transistors are pushed toward higher powers, the efficient removal of heat becomes the fundamental bottleneck for device miniaturization. Previous studies have demonstrated the superior thermal performance of diamond substrates (4× greater than SiC) when integrated in AlGaN/GaN high electron mobility transistors (HEMTs). The thermal resistance, however, is typically benchmarked under a fully open channel bias, which does not always correspond to the true heating profile. This study leverages wide-field thermoreflectance imaging to experimentally quantify the thermal resistance of GaN HEMTs on SiC and diamond substrates. In contrast to single point measurements, thermoreflectance enables thermal mapping of the entire channel to directly locate and quantify the peak temperature. While the GaN-on-diamond HEMT remains superior under all biasing modes, the thermal advantage is attenuated by ≈10 points when transitioning from an open channel (90% of ID,Sat) to partial pinch-off (30% of ID,Sat). The results demonstrate that the substrate thermal conductivity has less impact on the thermal resistance when the heat source is confined and causes the peak temperature to significantly increase. Furthermore, the thermoreflectance results are compared to gate resistance thermometry and reveal that the gate temperature can underpredict the peak temperature by 79.4% under partial pinch-off (due to a lateral shift in the hotspot). The discrepancy between the peak temperature and gate metal can further exacerbate the benchmarking of the device's transient thermal performance. Overall, thermoreflectance imaging offers excellent spatial resolution to detect changes in the Joule heating profile of GaN HEMTs when biased under extreme fields.",
+  "authors": [
+   "F. Vasquez-Aza",
+   "J. S. Lundh",
+   "D. A. Francis",
+   "Ethan A. Scott",
+   "Patrick E. Hopkins",
+   "M. J. Tadjer",
+   "G. Pavlidis"
+  ],
+  "cat": "papers",
+  "doi": "10.1063/5.0354010",
+  "first_seen": "2026-12-09",
+  "focus": "experimental",
+  "id": "2bfd191d98d17382",
+  "kind": "paper",
+  "kw_score": 14,
+  "matched": [
+   "HEMT",
+   "HEMTs",
+   "GaN-on-diamond",
+   "GaN",
+   "AlGaN",
+   "SiC",
+   "diamond",
+   "transistor",
+   "substrate",
+   "thermoreflectance",
+   "hotspot",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 3,
+  "score": 14,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Experimental thermoreflectance mapping of the whole channel, compared with gate resistance thermometry, from open channel (90% of ID,Sat) to partial pinch-off (30% of ID,Sat).",
+   "impact": "Relevant to the GaN/AlGaN HEMT multiscale thermal modeling project: it gives measured data on hotspot shifts (gate thermometry underpredicts peak temperature by 79.4% at partial pinch-off) and heat-source confinement that a device-scale BTE self-heating model could be validated against. Experimental, so no new method.",
+   "what": "Wide-field thermoreflectance imaging quantifies thermal resistance of AlGaN/GaN HEMTs on SiC and diamond substrates under different bias modes.",
+   "why": "Thermal resistance is usually benchmarked at fully open channel bias, which may not match the true heating profile."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Impact of diamond substrate on bias dependent Joule heating in AlGaN/GaN HEMTs via thermoreflectance imaging",
+  "url": "https://doi.org/10.1063/5.0354010",
+  "venue": "Applied Physics Letters",
+  "watched": [
+   "Patrick E. Hopkins"
+  ]
+ },
+ {
+  "abstract": "The intrinsically low lattice thermal conductivity of Pb3Bi2S6 provides a favorable thermal foundation for thermoelectric conversion, but its n-type performance remains constrained by limited electronic quality. Here, nominal NbSe2 alloying is used to balance charge and heat transport in Pb3−xNbxBi2S6 − 2xSe2x (x = 0–0.05). Anisotropic measurements identify the direction parallel to hot pressing as the more favorable direction for the alloyed series. NbSe2 alloying increases the room-temperature electron concentration and raises the density-of-states effective mass. First-principles calculations indicate that the Nb atom contributes a resonant-like density-of-states feature near the Fermi level, whereas Se substitution has little effect on the band edge. Meanwhile, the point defect scattering further decreases the thermal conductivity and remains comparably low at elevated temperatures. As a result, the peak ZT ∼ 0.26 at 723 K was obtained after NbSe2 alloying. These results demonstrate that carrier-density control and Nb-derived electronic states can improve n-type transport while preserving the intrinsically low lattice thermal conductivity of Pb3Bi2S6.",
+  "authors": [
+   "Dongyang Wang",
+   "Ke Zhao",
+   "Menghao Yan",
+   "Ying Wang",
+   "Yixiao Dong",
+   "Ziyu Wang"
+  ],
+  "cat": "papers",
+  "doi": "10.1063/5.0366208",
+  "first_seen": "2026-12-08",
+  "focus": "computational",
+  "id": "aced19e92d3fce93",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "thermoelectric",
+   "first-principles",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-07",
+  "relevance": 1,
+  "score": 1,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Synthesis and anisotropic transport measurements for x = 0-0.05, supported by first-principles calculations showing a resonant-like Nb density-of-states feature near the Fermi level.",
+   "impact": "Low relevance: mostly an experimental thermoelectric doping study with no phonon method or data the reader's projects can use directly.",
+   "what": "NbSe2 alloying of n-type Pb3Bi2S6 raises electron concentration and effective mass, giving a peak ZT of about 0.26 at 723 K.",
+   "why": "The n-type performance of Pb3Bi2S6 is limited by electronic quality despite its intrinsically low lattice thermal conductivity."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Boosting the thermoelectric performance of n -type Pb3Bi2S6 through introducing resonant level through NbSe2 alloying",
+  "url": "https://doi.org/10.1063/5.0366208",
+  "venue": "Applied Physics Letters",
+  "watched": []
+ },
+ {
+  "abstract": "Conventional ultraviolet photodetectors typically generate linear square-wave photoresponses under illumination, creating a bottleneck for compact hardware-level optical encryption and waveform-based signal encoding. Developing optoelectronic architectures with customizable, nonlinear transient carrier dynamics is therefore essential for next-generation secure communications. Van der Waals (vdW) heterostructures assembled from distinct materials offer a rational design to meet these requirements. In this work, a mechanical exfoliation technique was employed to fabricate SnBi2Te4/p-GaN vdW heterojunction photodetectors to overcome traditional lattice mismatch constraints. From a physical mechanism perspective, the device exhibits an anomalous double positive transient current pulse under 355 nm illumination and a +6 V bias. This behavior originates from the energy band alignment and distinctive transient carrier transport properties. Regarding optoelectronic performance, the heterojunction achieves a steady-state responsivity of 7.25 A/W, an external quantum efficiency of 2532%, alongside an estimated theoretical shot-noise-limited upper-limit specific detectivity of 9.66 × 1011 Jones. Utilizing this bias-dependent transient photoresponse, we demonstrate a proof-of-concept waveform-based optical encryption, encoding, and decoding communication system. Overall, this study presents a viable strategy for exploiting vdW heterostructures combining two-dimensional materials and wide-bandgap semiconductors in secure optoelectronic communication systems.",
+  "authors": [
+   "Xuyang Ge",
+   "Bingjie Ye",
+   "Xinyi Shan",
+   "Huazhen Sun",
+   "Irina Nikolaevna Parkhomenko",
+   "Fadei Fadeevich Komarov",
+   "Jin Wang",
+   "Junjun Xue",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "10.1063/5.0353923",
+  "first_seen": "2026-12-08",
+  "focus": "computational",
+  "id": "dccd0e455caa37c6",
+  "kind": "paper",
+  "kw_score": 8,
+  "matched": [
+   "wide-bandgap",
+   "GaN",
+   "semiconductor",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-07",
+  "relevance": 1,
+  "score": 2,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Device fabrication and measurement, with a proof-of-concept waveform-based encryption and decoding system.",
+   "impact": "Low relevance: an experimental optoelectronic device paper with no thermal or computational content for the reader's projects.",
+   "what": "SnBi2Te4/p-GaN van der Waals heterojunction photodetectors made by mechanical exfoliation, showing a double positive transient current pulse under 355 nm light and a responsivity of 7.25 A/W.",
+   "why": "Conventional UV photodetectors give linear square-wave responses, which limits hardware-level optical encryption."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Enabling optical encrypted communication via SnBi2Te4/GaN van der Waals heterojunctions",
+  "url": "https://doi.org/10.1063/5.0353923",
+  "venue": "Applied Physics Letters",
+  "watched": []
+ },
+ {
+  "abstract": "Key Concept : Stop Computing What Is No Longer Needed Companion Publication : https://zenodo.org/records/24857584 Next-Generation AI Chips for AI Factories: Semiconductor Architecture for GPUs, TPUs, NPUs and Chiplets with Protected Computational Admission, Selective Execution and Hardware-Rooted Computational Authority Problem Space AI factories now run reasoning models, autonomous agents, multi-agent systems and distributed inference across large GPU clusters. These workloads branch, retry, backtrack and self-verify, so part of the work that is launched can become unnecessary while it is queued or running: an answer is accepted on another branch, a dependency changes, or a branch is abandoned. That work still uses GPU time, HBM bandwidth, NVLink traffic and energy. GPU software already reduces repeated work through CUDA Graphs, KV-cache management, prompt and prefix caching, speculative decoding, compiler optimisation and request scheduling and cancellation. This publication does not claim the general idea of avoiding unnecessary computation. It asks a narrower architectural question: Should a GPU execute an operation merely because it has been scheduled, or should physical execution also depend on unresolved computational necessity and currently valid execution authority, checked at the moment GPU resources would be activated? Proposed Architecture The architecture adds a protected admission layer in front of existing GPU arithmetic engines without redesigning them. Its core elements are: Computational Admission Unit (CAU): a protected admission controller that commits one reasoning operation per governed sequence. Reasoning Obligation Register (ROR): protected state recording which reasoning obligations are already accepted and which remain unresolved.…",
+  "authors": [
+   "Sangam Das"
+  ],
+  "cat": "papers",
+  "doi": "10.5281/zenodo.24858014",
+  "first_seen": "2026-12-08",
+  "focus": "mixed",
+  "id": "3febc478cb28b9fa",
+  "kind": "preprint",
+  "kw_score": 8,
+  "matched": [
+   "chiplet",
+   "HBM",
+   "semiconductor",
+   "GPU",
+   "agent"
+  ],
+  "mytools": [
+   "CUDA"
+  ],
+  "published": "2026-12-05",
+  "relevance": 1,
+  "score": 2,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Conceptual architecture description by an independent author, published on Zenodo. No results are given in the excerpt.",
+   "impact": "Low relevance: an unreviewed conceptual proposal with no thermal analysis stated and no link to the reader's projects.",
+   "what": "A conceptual proposal for a GPU architecture with a protected admission layer (Computational Admission Unit and Reasoning Obligation Register) that skips unnecessary computation in AI inference.",
+   "why": "Reasoning and agent workloads launch work that becomes unnecessary but still consumes GPU time, HBM bandwidth and energy."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Next-Generation Conceptual Idea for NVIDIA GPU Architecture for AI Factories: An Independent Conceptual Proposal for Protected Computational Admission, Selective Execution and Energy-Efficient AI Inference Across CUDA, Tensor Cores and NVLink",
+  "url": "https://doi.org/10.5281/zenodo.24858014",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "watched": []
+ },
+ {
+  "abstract": "Semiconductor technology has become fundamental to modern electrical and electronic engineering, enabling systems with improved efficiency, miniaturization, switching speed, power density, functionality, and reliability. The evolution from semiconductor diodes and transistors to metal–oxide–semiconductor field-effect transistors (MOSFETs), integrated circuits, and advanced power semiconductor devices has transformed applications ranging from power conversion and renewable energy to electric vehicles, computing, communication, sensing, and industrial automation. However, increasing performance requirements have exposed limitations in conventional silicon-based technologies, including physical scaling constraints, power losses, thermal-management challenges, and reliability concerns. This critical review examines the evolution and impact of semiconductor technology on modern electrical and electronic engineering, evaluates its role in addressing major engineering challenges, and assesses emerging semiconductor technologies and device architectures capable of overcoming limitations of conventional silicon devices. Particular attention is given to energy efficiency, miniaturization, switching speed, power density, thermal management, and reliability. Recent developments in silicon carbide (SiC), gallium nitride (GaN), two-dimensional semiconductors, advanced CMOS integration, and other emerging technologies are considered in relation to power electronics, renewable energy, electric vehicles, integrated circuits, communication, sensing, and intelligent systems. The literature indicates that semiconductor innovation has substantially improved system performance, but improvements at device level can create new constraints at circuit, packaging, thermal, manufacturing, and…",
+  "authors": [
+   "M. C. Harbor",
+   "R. C. Beremeh",
+   "Busari Abdulrahman Babatunde",
+   "Bamaiyi Emmanuel A.",
+   "David Jatau Rueben",
+   "Bankole Olalekan Saheed"
+  ],
+  "cat": "papers",
+  "doi": "10.70382/ajaias.v14i2.0134",
+  "first_seen": "2026-12-08",
+  "focus": "",
+  "id": "feadc590c1644ac8",
+  "kind": "paper",
+  "kw_score": 9,
+  "matched": [
+   "GaN",
+   "SiC",
+   "Ga2O3",
+   "transistor",
+   "semiconductor",
+   "packaging",
+   "reliability",
+   "oxide",
+   "automation",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-04",
+  "relevance": 1,
+  "score": 3,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Literature review. Thermal management is one of several themes, with no computational method or data stated.",
+   "impact": "Low relevance: a broad general review that gives only background on the GaN/WBG device context.",
+   "what": "A critical review of semiconductor technology's impact on electrical and electronic engineering, covering Si, SiC, GaN, 2D semiconductors and advanced CMOS.",
+   "why": "Rising performance demands expose limits of silicon, including scaling, power loss, thermal management and reliability."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "The Impact of Semiconductor Technology on Modern Electrical and Electronic Engineering: Addressing Efficiency, Miniaturization, and Reliability Challenges",
+  "url": "https://doi.org/10.70382/ajaias.v14i2.0134",
+  "venue": "Journal of African Innovation and Advanced Studies",
+  "watched": []
+ },
+ {
+  "abstract": "Predicting the equations of state of iron at Earth's mantle conditions is a central unsolved question of first-principles geophysics calculations. While density functional theory (DFT) is successful in reproducing experimental observations at Earth's core conditions, its predictions for the mantle remain unsatisfactory. The discrepancy is believed to originate from electronic correlation effects that are lacking in DFT, since the localized character of the iron d-electrons becomes more important at lower pressures. In this work, we explored a computationally efficient approach that corrects DFT by capturing most of the missing correlations generated by the iron d-electrons: the union of DFT and the Gutzwiller approximation (DFT+GA) at finite temperature. Combining the electronic free energies obtained from charge-self-consistent DFT+GA with quasi-harmonic phonon contributions, we obtain the equations of state for both the hcp and fcc phases of iron in substantially better agreement with experiments. Electronic correlations also stabilize fcc iron relative to hcp iron and noticeably improve the predicted fcc-hcp transition pressure compared with DFT calculations including phonon contributions, while quantitative differences remain in the temperature dependence of the phase boundary. These results reinforce the importance of strong electronic correlation effects at planetary interior conditions and establish DFT+GA as a useful computational approach for investigating these systems.",
+  "authors": [
+   "Ina Park",
+   "Junjie Jiang",
+   "Yang Sun",
+   "Samuele Giuli",
+   "Jae-Mo Lihm",
+   "Olivier Gingras",
+   "Renata M. Wentzcovitch"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-08",
+  "focus": "computational",
+  "id": "a1a8fe90f6e9324a",
+  "kind": "preprint",
+  "kw_score": 7,
+  "matched": [
+   "phonon",
+   "first-principles",
+   "DFT",
+   "harmonic"
+  ],
+  "mytools": [],
+  "published": "2026-12-07",
+  "relevance": 2,
+  "score": 4,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Charge-self-consistent DFT+GA electronic free energies plus quasi-harmonic phonons. Correlations stabilize fcc relative to hcp and improve the transition pressure.",
+   "impact": "Low relevance: a geophysics first-principles study. Quasi-harmonic phonon handling is standard and has no direct use in the semiconductor thermal projects.",
+   "what": "DFT+Gutzwiller approximation at finite temperature combined with quasi-harmonic phonon contributions gives equations of state for hcp and fcc iron at mantle conditions in better agreement with experiment.",
+   "why": "Standard DFT is unsatisfactory for iron at mantle conditions because it lacks d-electron correlation."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Capturing many-body electronic correlations in the equations of state of iron at Earth's mantle conditions",
+  "url": "https://arxiv.org/abs/2612.11562v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Determining three-dimensional crystal structures from powder X-ray diffraction (PXRD) is a longstanding inverse problem in chemistry and materials science, because one-dimensional projection erases reflection phases and overlaps diffraction peaks. Existing machine-learning solvers remain chemically fragmented--largely limited to inorganic lattices or rigid frameworks--and rely on open-loop prediction that leaves forward diffraction physics untapped. Here we introduce PRISM, a universal powder-inversion framework spanning flexible organic molecules, inorganic solids and extended periodic networks across all seven crystal systems and 230 space groups. PRISM integrates two deep-learning models--a multimodal crystallographic symmetry predictor and a symmetry-manifold flow-matching crystal generator guided by real-time forward diffraction--within a closed-loop agent that interprets diffraction residuals to revise symmetry hypotheses, resample conformations and refine structures. On a 1,000-crystal benchmark, blind PRISM resolves 53.7% of targets within 2 Å packing RMSD in 53 s, rescues misranked symmetries beyond open-loop generation, responds causally to diffraction cues across pattern distortions and polymorphs, and reaches 69.3% without retraining when external symmetry is supplied. On 206 unseen experimental patterns from the Crystallography Open Database, blind PRISM solves 44.7% of structures--3.8-fold higher than GALLOP-Pawley and 7.1-fold higher than FOX parallel tempering--reaches up to 50.5% with known space groups and identifies reliable solutions with 100.0% precision at 10% coverage (95.1% at 20%). By replacing black-box prediction with verifiable, symmetry-aware physical reasoning, PRISM provides a rapid, self-auditing platform for pharmaceutical solid-form…",
+  "authors": [
+   "Wendi Cai",
+   "Fanyang Mo"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-08",
+  "focus": "computational",
+  "id": "12a1419ad00d9a4d",
+  "kind": "preprint",
+  "kw_score": 7,
+  "matched": [
+   "agentic",
+   "database",
+   "materials",
+   "chemistry",
+   "physics",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-07",
+  "relevance": 2,
+  "score": 4,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "On a 1,000-crystal benchmark, blind PRISM resolves 53.7% of targets within 2 Å packing RMSD. On 206 experimental COD patterns it solves 44.7%, 3.8 times GALLOP-Pawley.",
+   "impact": "Low-to-moderate relevance: it is an example of a closed-loop agent combining ML generation with physics-based verification, which relates to the reader's interest in agent workflows, but it targets crystallography, not lattice dynamics.",
+   "what": "PRISM, a framework for crystal structure determination from powder X-ray diffraction combining a symmetry predictor and a flow-matching crystal generator inside a closed-loop agent guided by forward diffraction.",
+   "why": "Powder diffraction is an inverse problem, and existing ML solvers are chemically fragmented and open-loop."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Universal crystal structure determination from powder diffraction via deep learning and a closed-loop agentic framework",
+  "url": "https://arxiv.org/abs/2612.11138v1",
+  "venue": "arXiv · physics.chem-ph",
+  "watched": []
+ },
+ {
   "abstract": "The error of machine-learning interatomic potentials (MLIPs) is rarely compared with the uncertainty from choosing the structure of a disordered material. Every bridging-vacancy configuration of tobermorite 9 Å, a calcium silicate hydrate, is computed with density functional theory (PBE-D3) at two fixed formulas, with hydrogens searched. Hydrogen orientation alone changes the bulk modulus K of one configuration by 7.2 GPa. The spread of K across configurations, 1.8 and 3.3 GPa, is comparable to the error of four MLIPs on the same structures (bias-removed root-mean-square error 0.7--4.2 GPa). The spread about halves in a 236-atom cell for three potentials and shrinks two- to eightfold if vacancies froze at 453 K. Fine-tuning on this system lowers the force error of all four MLIPs, but two lose 35--54 % of K and the shear modulus G at small stress errors. Benchmarks should use identical enumerated structures, state the ensemble and test the elastic response after fine-tuning.",
   "authors": [
    "Seung Cho",
@@ -396,269 +1269,6 @@
   "watched": []
  },
  {
-  "abstract": "Predicting the equations of state of iron at Earth's mantle conditions is a central unsolved question of first-principles geophysics calculations. While density functional theory (DFT) is successful in reproducing experimental observations at Earth's core conditions, its predictions for the mantle remain unsatisfactory. The discrepancy is believed to originate from electronic correlation effects that are lacking in DFT, since the localized character of the iron d-electrons becomes more important at lower pressures. In this work, we explored a computationally efficient approach that corrects DFT by capturing most of the missing correlations generated by the iron d-electrons: the union of DFT and the Gutzwiller approximation (DFT+GA) at finite temperature. Combining the electronic free energies obtained from charge-self-consistent DFT+GA with quasi-harmonic phonon contributions, we obtain the equations of state for both the hcp and fcc phases of iron in substantially better agreement with experiments. Electronic correlations also stabilize fcc iron relative to hcp iron and noticeably improve the predicted fcc-hcp transition pressure compared with DFT calculations including phonon contributions, while quantitative differences remain in the temperature dependence of the phase boundary. These results reinforce the importance of strong electronic correlation effects at planetary interior conditions and establish DFT+GA as a useful computational approach for investigating these systems.",
-  "authors": [
-   "Ina Park",
-   "Junjie Jiang",
-   "Yang Sun",
-   "Samuele Giuli",
-   "Jae-Mo Lihm",
-   "Olivier Gingras",
-   "Renata M. Wentzcovitch"
-  ],
-  "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-08",
-  "focus": "computational",
-  "id": "a1a8fe90f6e9324a",
-  "kind": "preprint",
-  "kw_score": 7,
-  "matched": [
-   "phonon",
-   "first-principles",
-   "DFT",
-   "harmonic"
-  ],
-  "mytools": [],
-  "published": "2026-12-07",
-  "relevance": 2,
-  "score": 4,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "Charge-self-consistent DFT+GA electronic free energies plus quasi-harmonic phonons. Correlations stabilize fcc relative to hcp and improve the transition pressure.",
-   "impact": "Low relevance: a geophysics first-principles study. Quasi-harmonic phonon handling is standard and has no direct use in the semiconductor thermal projects.",
-   "what": "DFT+Gutzwiller approximation at finite temperature combined with quasi-harmonic phonon contributions gives equations of state for hcp and fcc iron at mantle conditions in better agreement with experiment.",
-   "why": "Standard DFT is unsatisfactory for iron at mantle conditions because it lacks d-electron correlation."
-  },
-  "themes": [
-   "atomistic"
-  ],
-  "title": "Capturing many-body electronic correlations in the equations of state of iron at Earth's mantle conditions",
-  "url": "https://arxiv.org/abs/2612.11562v1",
-  "venue": "arXiv · cond-mat.mtrl-sci",
-  "watched": []
- },
- {
-  "abstract": "Determining three-dimensional crystal structures from powder X-ray diffraction (PXRD) is a longstanding inverse problem in chemistry and materials science, because one-dimensional projection erases reflection phases and overlaps diffraction peaks. Existing machine-learning solvers remain chemically fragmented--largely limited to inorganic lattices or rigid frameworks--and rely on open-loop prediction that leaves forward diffraction physics untapped. Here we introduce PRISM, a universal powder-inversion framework spanning flexible organic molecules, inorganic solids and extended periodic networks across all seven crystal systems and 230 space groups. PRISM integrates two deep-learning models--a multimodal crystallographic symmetry predictor and a symmetry-manifold flow-matching crystal generator guided by real-time forward diffraction--within a closed-loop agent that interprets diffraction residuals to revise symmetry hypotheses, resample conformations and refine structures. On a 1,000-crystal benchmark, blind PRISM resolves 53.7% of targets within 2 Å packing RMSD in 53 s, rescues misranked symmetries beyond open-loop generation, responds causally to diffraction cues across pattern distortions and polymorphs, and reaches 69.3% without retraining when external symmetry is supplied. On 206 unseen experimental patterns from the Crystallography Open Database, blind PRISM solves 44.7% of structures--3.8-fold higher than GALLOP-Pawley and 7.1-fold higher than FOX parallel tempering--reaches up to 50.5% with known space groups and identifies reliable solutions with 100.0% precision at 10% coverage (95.1% at 20%). By replacing black-box prediction with verifiable, symmetry-aware physical reasoning, PRISM provides a rapid, self-auditing platform for pharmaceutical solid-form…",
-  "authors": [
-   "Wendi Cai",
-   "Fanyang Mo"
-  ],
-  "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-08",
-  "focus": "computational",
-  "id": "12a1419ad00d9a4d",
-  "kind": "preprint",
-  "kw_score": 7,
-  "matched": [
-   "agentic",
-   "database",
-   "materials",
-   "chemistry",
-   "physics",
-   "agent"
-  ],
-  "mytools": [],
-  "published": "2026-12-07",
-  "relevance": 2,
-  "score": 4,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "On a 1,000-crystal benchmark, blind PRISM resolves 53.7% of targets within 2 Å packing RMSD. On 206 experimental COD patterns it solves 44.7%, 3.8 times GALLOP-Pawley.",
-   "impact": "Low-to-moderate relevance: it is an example of a closed-loop agent combining ML generation with physics-based verification, which relates to the reader's interest in agent workflows, but it targets crystallography, not lattice dynamics.",
-   "what": "PRISM, a framework for crystal structure determination from powder X-ray diffraction combining a symmetry predictor and a flow-matching crystal generator inside a closed-loop agent guided by forward diffraction.",
-   "why": "Powder diffraction is an inverse problem, and existing ML solvers are chemically fragmented and open-loop."
-  },
-  "themes": [
-   "atomistic"
-  ],
-  "title": "Universal crystal structure determination from powder diffraction via deep learning and a closed-loop agentic framework",
-  "url": "https://arxiv.org/abs/2612.11138v1",
-  "venue": "arXiv · physics.chem-ph",
-  "watched": []
- },
- {
-  "abstract": "The intrinsically low lattice thermal conductivity of Pb3Bi2S6 provides a favorable thermal foundation for thermoelectric conversion, but its n-type performance remains constrained by limited electronic quality. Here, nominal NbSe2 alloying is used to balance charge and heat transport in Pb3−xNbxBi2S6 − 2xSe2x (x = 0–0.05). Anisotropic measurements identify the direction parallel to hot pressing as the more favorable direction for the alloyed series. NbSe2 alloying increases the room-temperature electron concentration and raises the density-of-states effective mass. First-principles calculations indicate that the Nb atom contributes a resonant-like density-of-states feature near the Fermi level, whereas Se substitution has little effect on the band edge. Meanwhile, the point defect scattering further decreases the thermal conductivity and remains comparably low at elevated temperatures. As a result, the peak ZT ∼ 0.26 at 723 K was obtained after NbSe2 alloying. These results demonstrate that carrier-density control and Nb-derived electronic states can improve n-type transport while preserving the intrinsically low lattice thermal conductivity of Pb3Bi2S6.",
-  "authors": [
-   "Dongyang Wang",
-   "Ke Zhao",
-   "Menghao Yan",
-   "Ying Wang",
-   "Yixiao Dong",
-   "Ziyu Wang"
-  ],
-  "cat": "papers",
-  "doi": "10.1063/5.0366208",
-  "first_seen": "2026-12-08",
-  "focus": "computational",
-  "id": "aced19e92d3fce93",
-  "kind": "paper",
-  "kw_score": 7,
-  "matched": [
-   "thermoelectric",
-   "first-principles",
-   "thermal"
-  ],
-  "mytools": [],
-  "published": "2026-12-07",
-  "relevance": 1,
-  "score": 1,
-  "source": "Crossref",
-  "summary": {
-   "by": "claude",
-   "how": "Synthesis and anisotropic transport measurements for x = 0-0.05, supported by first-principles calculations showing a resonant-like Nb density-of-states feature near the Fermi level.",
-   "impact": "Low relevance: mostly an experimental thermoelectric doping study with no phonon method or data the reader's projects can use directly.",
-   "what": "NbSe2 alloying of n-type Pb3Bi2S6 raises electron concentration and effective mass, giving a peak ZT of about 0.26 at 723 K.",
-   "why": "The n-type performance of Pb3Bi2S6 is limited by electronic quality despite its intrinsically low lattice thermal conductivity."
-  },
-  "themes": [
-   "phonon"
-  ],
-  "title": "Boosting the thermoelectric performance of n -type Pb3Bi2S6 through introducing resonant level through NbSe2 alloying",
-  "url": "https://doi.org/10.1063/5.0366208",
-  "venue": "Applied Physics Letters",
-  "watched": []
- },
- {
-  "abstract": "Solid electrolyte interphase (SEI) formation governs the performance and cycle life of lithium-metal batteries, yet its coupled chemical and structural evolution remains difficult to resolve at the atomic scale. Here, we use reactive molecular dynamics driven by a Multi-Atomic Cluster Expansion (MACE) foundation model fine-tuned on a targeted first-principles reference dataset to investigate spontaneous early-stage SEI formation on Li(001) in contact with an equimolar ethylene carbonate/dimethyl carbonate (EC/DMC) electrolyte. Simulations spanning 120 ps at 298.15, 318.15, and 333.15 K, with three independent trajectories per temperature, capture competing decomposition reactions without prescribing reaction pathways. EC is preferentially consumed, yielding a carbonate-rich interphase dominated by Li2CO3 alongside EC- and DMC-derived organic carbonates, with concurrent C2H4 evolution consistent with two-electron EC ring-opening reduction. Elevated temperature enhances radical, gaseous, and DMC-derived product populations while retaining broadly similar dominant product families. Despite these compositional changes, the first-shell Li-O and Li-C coordination numbers remain comparatively insensitive to temperature, whereas Li-Li coordination number increases from 4.26 at 298.15 K to 4.97 at 333.15 K. The progressive slowing of electrolyte decomposition and metallic-lithium consumption indicates the onset of interfacial passivation. These findings connect electrolyte decomposition chemistry with the emerging local structure and passivating behavior of the SEI, demonstrating the potential of fine-tuned foundation models for resolving the collective evolution of reactive nanoscale interfaces beyond the length and time scales routinely accessible to first-principles…",
-  "authors": [
-   "Abibat Adekoya-Olowofela",
-   "Sukriti Manna",
-   "Shola Folarin",
-   "Mikhail Trought",
-   "Benjamin Emley",
-   "Ann Straccia",
-   "Xueping Qin",
-   "Avinesh Ojha",
-   "et al."
-  ],
-  "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-08",
-  "focus": "computational",
-  "id": "687526fe336aa06e",
-  "kind": "preprint",
-  "kw_score": 8,
-  "matched": [
-   "MACE",
-   "fine-tun",
-   "first-principles",
-   "simulation",
-   "chemistry"
-  ],
-  "mytools": [
-   "MACE"
-  ],
-  "published": "2026-12-06",
-  "relevance": 3,
-  "score": 8,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "Three trajectories per temperature. EC is preferentially consumed, giving a Li2CO3-rich interphase. Li-Li coordination rises from 4.26 to 4.97 with temperature.",
-   "impact": "Not about thermal transport, but a MACE foundation-model fine-tuning example for reactive interfaces, which is relevant to the reader's MACE use and MLIP failure-mode and fine-tuning interests. Low direct project relevance.",
-   "what": "Reactive MD driven by a MACE foundation model fine-tuned on a targeted first-principles dataset, simulating early-stage SEI formation on Li(001) with EC/DMC electrolyte over 120 ps at 298-333 K.",
-   "why": "SEI formation governs lithium-metal battery performance but its coupled chemical and structural evolution is hard to resolve atomically."
-  },
-  "themes": [
-   "mlip"
-  ],
-  "title": "Machine-Learned Molecular Dynamics Reveals Temperature-Dependent Solid Electrolyte Interphase Chemistry on Lithium Metal",
-  "url": "https://arxiv.org/abs/2612.09268v1",
-  "venue": "arXiv · cond-mat.mtrl-sci",
-  "watched": []
- },
- {
-  "abstract": "Conventional ultraviolet photodetectors typically generate linear square-wave photoresponses under illumination, creating a bottleneck for compact hardware-level optical encryption and waveform-based signal encoding. Developing optoelectronic architectures with customizable, nonlinear transient carrier dynamics is therefore essential for next-generation secure communications. Van der Waals (vdW) heterostructures assembled from distinct materials offer a rational design to meet these requirements. In this work, a mechanical exfoliation technique was employed to fabricate SnBi2Te4/p-GaN vdW heterojunction photodetectors to overcome traditional lattice mismatch constraints. From a physical mechanism perspective, the device exhibits an anomalous double positive transient current pulse under 355 nm illumination and a +6 V bias. This behavior originates from the energy band alignment and distinctive transient carrier transport properties. Regarding optoelectronic performance, the heterojunction achieves a steady-state responsivity of 7.25 A/W, an external quantum efficiency of 2532%, alongside an estimated theoretical shot-noise-limited upper-limit specific detectivity of 9.66 × 1011 Jones. Utilizing this bias-dependent transient photoresponse, we demonstrate a proof-of-concept waveform-based optical encryption, encoding, and decoding communication system. Overall, this study presents a viable strategy for exploiting vdW heterostructures combining two-dimensional materials and wide-bandgap semiconductors in secure optoelectronic communication systems.",
-  "authors": [
-   "Xuyang Ge",
-   "Bingjie Ye",
-   "Xinyi Shan",
-   "Huazhen Sun",
-   "Irina Nikolaevna Parkhomenko",
-   "Fadei Fadeevich Komarov",
-   "Jin Wang",
-   "Junjun Xue",
-   "et al."
-  ],
-  "cat": "papers",
-  "doi": "10.1063/5.0353923",
-  "first_seen": "2026-12-08",
-  "focus": "computational",
-  "id": "dccd0e455caa37c6",
-  "kind": "paper",
-  "kw_score": 8,
-  "matched": [
-   "wide-bandgap",
-   "GaN",
-   "semiconductor",
-   "materials"
-  ],
-  "mytools": [],
-  "published": "2026-12-07",
-  "relevance": 1,
-  "score": 2,
-  "source": "Crossref",
-  "summary": {
-   "by": "claude",
-   "how": "Device fabrication and measurement, with a proof-of-concept waveform-based encryption and decoding system.",
-   "impact": "Low relevance: an experimental optoelectronic device paper with no thermal or computational content for the reader's projects.",
-   "what": "SnBi2Te4/p-GaN van der Waals heterojunction photodetectors made by mechanical exfoliation, showing a double positive transient current pulse under 355 nm light and a responsivity of 7.25 A/W.",
-   "why": "Conventional UV photodetectors give linear square-wave responses, which limits hardware-level optical encryption."
-  },
-  "themes": [
-   "device"
-  ],
-  "title": "Enabling optical encrypted communication via SnBi2Te4/GaN van der Waals heterojunctions",
-  "url": "https://doi.org/10.1063/5.0353923",
-  "venue": "Applied Physics Letters",
-  "watched": []
- },
- {
-  "abstract": "Key Concept : Stop Computing What Is No Longer Needed Companion Publication : https://zenodo.org/records/24857584 Next-Generation AI Chips for AI Factories: Semiconductor Architecture for GPUs, TPUs, NPUs and Chiplets with Protected Computational Admission, Selective Execution and Hardware-Rooted Computational Authority Problem Space AI factories now run reasoning models, autonomous agents, multi-agent systems and distributed inference across large GPU clusters. These workloads branch, retry, backtrack and self-verify, so part of the work that is launched can become unnecessary while it is queued or running: an answer is accepted on another branch, a dependency changes, or a branch is abandoned. That work still uses GPU time, HBM bandwidth, NVLink traffic and energy. GPU software already reduces repeated work through CUDA Graphs, KV-cache management, prompt and prefix caching, speculative decoding, compiler optimisation and request scheduling and cancellation. This publication does not claim the general idea of avoiding unnecessary computation. It asks a narrower architectural question: Should a GPU execute an operation merely because it has been scheduled, or should physical execution also depend on unresolved computational necessity and currently valid execution authority, checked at the moment GPU resources would be activated? Proposed Architecture The architecture adds a protected admission layer in front of existing GPU arithmetic engines without redesigning them. Its core elements are: Computational Admission Unit (CAU): a protected admission controller that commits one reasoning operation per governed sequence. Reasoning Obligation Register (ROR): protected state recording which reasoning obligations are already accepted and which remain unresolved.…",
-  "authors": [
-   "Sangam Das"
-  ],
-  "cat": "papers",
-  "doi": "10.5281/zenodo.24858014",
-  "first_seen": "2026-12-08",
-  "focus": "mixed",
-  "id": "3febc478cb28b9fa",
-  "kind": "preprint",
-  "kw_score": 8,
-  "matched": [
-   "chiplet",
-   "HBM",
-   "semiconductor",
-   "GPU",
-   "agent"
-  ],
-  "mytools": [
-   "CUDA"
-  ],
-  "published": "2026-12-05",
-  "relevance": 1,
-  "score": 2,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "Conceptual architecture description by an independent author, published on Zenodo. No results are given in the excerpt.",
-   "impact": "Low relevance: an unreviewed conceptual proposal with no thermal analysis stated and no link to the reader's projects.",
-   "what": "A conceptual proposal for a GPU architecture with a protected admission layer (Computational Admission Unit and Reasoning Obligation Register) that skips unnecessary computation in AI inference.",
-   "why": "Reasoning and agent workloads launch work that becomes unnecessary but still consumes GPU time, HBM bandwidth and energy."
-  },
-  "themes": [
-   "device"
-  ],
-  "title": "Next-Generation Conceptual Idea for NVIDIA GPU Architecture for AI Factories: An Independent Conceptual Proposal for Protected Computational Admission, Selective Execution and Energy-Efficient AI Inference Across CUDA, Tensor Cores and NVLink",
-  "url": "https://doi.org/10.5281/zenodo.24858014",
-  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-  "watched": []
- },
- {
   "abstract": "We performed a 2D finite-element electro-thermal computational study of thermoelectric effects and filamentary electronic transport in Ge2Sb2Te5 mushroom phase-change memory cells during Reset and Set operations, accounting for spatial activation energy variations in amorphous Ge2Sb2Te5 and phase-change dynamics. Reset operations with current going from the top electrode to the narrow (4 nm) bottom electrode require ∼3 × less energy and power and ∼2 × lower current to achieve the same Reset resistance, compared to the opposite polarity, due to thermoelectric effects. Filamentary conduction, electrical breakdown, thermal runaway, and local crystallization of amorphous Ge2Sb2Te5 depend on current polarity and thermal boundary conditions and determine the location, shape, and volume of the programming region, which may be significantly smaller than the semi-cylindrical mushroom region. The programming volume does not scale with contact dimensions larger than 10 nm. Larger contact areas introduce increased device-to-device and cycle-to-cycle variability due to filamentary conduction but are expected to lead to higher reliability and endurance.",
   "authors": [
    "Md Samzid Bin Hafiz",
@@ -740,56 +1350,6 @@
   "watched": []
  },
  {
-  "abstract": "Semiconductor technology has become fundamental to modern electrical and electronic engineering, enabling systems with improved efficiency, miniaturization, switching speed, power density, functionality, and reliability. The evolution from semiconductor diodes and transistors to metal–oxide–semiconductor field-effect transistors (MOSFETs), integrated circuits, and advanced power semiconductor devices has transformed applications ranging from power conversion and renewable energy to electric vehicles, computing, communication, sensing, and industrial automation. However, increasing performance requirements have exposed limitations in conventional silicon-based technologies, including physical scaling constraints, power losses, thermal-management challenges, and reliability concerns. This critical review examines the evolution and impact of semiconductor technology on modern electrical and electronic engineering, evaluates its role in addressing major engineering challenges, and assesses emerging semiconductor technologies and device architectures capable of overcoming limitations of conventional silicon devices. Particular attention is given to energy efficiency, miniaturization, switching speed, power density, thermal management, and reliability. Recent developments in silicon carbide (SiC), gallium nitride (GaN), two-dimensional semiconductors, advanced CMOS integration, and other emerging technologies are considered in relation to power electronics, renewable energy, electric vehicles, integrated circuits, communication, sensing, and intelligent systems. The literature indicates that semiconductor innovation has substantially improved system performance, but improvements at device level can create new constraints at circuit, packaging, thermal, manufacturing, and…",
-  "authors": [
-   "M. C. Harbor",
-   "R. C. Beremeh",
-   "Busari Abdulrahman Babatunde",
-   "Bamaiyi Emmanuel A.",
-   "David Jatau Rueben",
-   "Bankole Olalekan Saheed"
-  ],
-  "cat": "papers",
-  "doi": "10.70382/ajaias.v14i2.0134",
-  "first_seen": "2026-12-08",
-  "focus": "",
-  "id": "feadc590c1644ac8",
-  "kind": "paper",
-  "kw_score": 9,
-  "matched": [
-   "GaN",
-   "SiC",
-   "Ga2O3",
-   "transistor",
-   "semiconductor",
-   "packaging",
-   "reliability",
-   "oxide",
-   "automation",
-   "thermal",
-   "materials"
-  ],
-  "mytools": [],
-  "published": "2026-12-04",
-  "relevance": 1,
-  "score": 3,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "Literature review. Thermal management is one of several themes, with no computational method or data stated.",
-   "impact": "Low relevance: a broad general review that gives only background on the GaN/WBG device context.",
-   "what": "A critical review of semiconductor technology's impact on electrical and electronic engineering, covering Si, SiC, GaN, 2D semiconductors and advanced CMOS.",
-   "why": "Rising performance demands expose limits of silicon, including scaling, power loss, thermal management and reliability."
-  },
-  "themes": [
-   "device"
-  ],
-  "title": "The Impact of Semiconductor Technology on Modern Electrical and Electronic Engineering: Addressing Efficiency, Miniaturization, and Reliability Challenges",
-  "url": "https://doi.org/10.70382/ajaias.v14i2.0134",
-  "venue": "Journal of African Innovation and Advanced Studies",
-  "watched": []
- },
- {
   "abstract": "Heat transfer and fluid flow through complex geometries jointly affect the performance and thermomechanical durability of gas-turbine heat exchangers, nuclear reactor cooling channels, thermoelectric coolers, fire-exposed composites, and hypersonic heat shields. These processes involve nonlinear convective transport in tandem with diffusive conduction, radiative or phase-change physics across curved, multiscale solid–fluid interfaces, all of which incur the need for precise wall heat flux, Nusselt number, Stanton number predictions. Classical second-order finite-difference and finite-volume schemes suffer rapid dispersive and dissipative errors on unstructured or stretched grids, while high-order methods provide an order of magnitude (or more) less error per degree of freedom and exponential convergence under self-adaptive hp-refinement (Method). This review covers five coupled domains: the governing nonlinear PDE systems for thermal-fluid interactions, including compressible Navier–Stokes, Boussinesq buoyancy, multiphase formulations (Korteweg, Cahn–Hilliard), and thermoelectric coupling; high-order spatial discretizations such as discontinuous Galerkin, spectral element, hybridizable DG, flux reconstruction, isogeometric analysis, and radial basis function finite differences, along with treated viscous operator techniques such as SIPG, Bassi–Rebay, LDG, and hyperbolic reformulations; geometry and interface strategies including curvilinear meshes, unfitted and immersed boundary formulations, and monolithic, partitioned, and unified conjugate heat transfer (CHT) coupling; goal-oriented adjoint-DWR estimation and space-time hp-adaptive strategies; and high-performance, low-memory sum-factorization ones, multigrid preconditioning, and GPU-accelerated benchmarks.…",
   "authors": [
    "Rida Zainab",
@@ -834,98 +1394,6 @@
   "title": "High-Order Adaptive Numerical Methods for Nonlinear Partial Differential Equations Governing Coupled Heat Transfer and Fluid Flow in Complex Geometries",
   "url": "https://doi.org/10.71317/kjard.2.12.2026.1197",
   "venue": "Kashmir Journal of Academic Research and Development",
-  "watched": []
- },
- {
-  "abstract": "According to the Hohenberg-Kohn theorem, the ground-state electron density determines all ground-state properties of materials. Computing this density with Kohn-Sham density functional theory (DFT) scales cubically with system size. Existing machine-learning models trained from scratch on Materials Project PBE densities now reach normalized mean absolute errors (NMAEs) below 0.7%, yet whether such small differences in density error translate into faster or more accurate property calculations has rarely been tested, and each model remains tied to the exchange-correlation functional and pseudopotential of its training data. Here we present SevenNet-Charge, which reuses the frozen representations of a foundation machine-learned interatomic potential (MLIP), pretrained on the energies and forces of millions of structures, and trains only a lightweight density readout. On the Materials Project test set, SevenNet-Charge reaches the NMAE value of 0.60%, and non-self-consistent band gaps and Bader charges derived from its density (mean absolute errors of 0.062 eV and 0.027 e) are as accurate as or more accurate than those from specialist models, while inference is 10-15 times faster. Because the readout takes the functional and pseudopotential as inputs, a single model covers multiple DFT settings and requires about 2.5 times fewer HSE06 labels while achieving lower errors than those reported for existing models. These results establish foundation MLIPs as an efficient basis for electron density prediction.",
-  "authors": [
-   "Yerim Chae",
-   "Sung Eun Jerng",
-   "Jung-Hoon Lee",
-   "Yang Jeong Park"
-  ],
-  "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-08",
-  "focus": "computational",
-  "id": "95c8813b2f17369e",
-  "kind": "preprint",
-  "kw_score": 10,
-  "matched": [
-   "SevenNet",
-   "data-efficien",
-   "DFT",
-   "MLIP",
-   "materials"
-  ],
-  "mytools": [],
-  "published": "2026-12-07",
-  "relevance": 4,
-  "score": 13,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "A readout head takes functional and pseudopotential as inputs, so one model covers several DFT settings. It needs about 2.5 times fewer HSE06 labels. Non-self-consistent band gaps and Bader charges match or beat specialist models.",
-   "impact": "Relevant to the MLIP interests in the profile (foundation-model representations, data efficiency, latent-space reuse) and to the MACE/DeePMD workflows for InGaAs and BAs. It is not a thermal transport method itself. Worth reading for the transfer-learning idea.",
-   "what": "SevenNet-Charge reuses the frozen representations of a foundation MLIP and trains only a lightweight electron-density readout. It reaches an NMAE of 0.60% on the Materials Project test set, with inference 10-15 times faster.",
-   "why": "Existing density-prediction models are trained from scratch and tied to one exchange-correlation functional and pseudopotential, and it is unclear whether small density errors yield better property calculations."
-  },
-  "themes": [
-   "mlip"
-  ],
-  "title": "Frozen foundation interatomic potentials enable fast and data-efficient electron density prediction",
-  "url": "https://arxiv.org/abs/2612.10687v1",
-  "venue": "arXiv · cond-mat.mtrl-sci",
-  "watched": []
- },
- {
-  "abstract": "Abstract We present an interface between the Vienna Ab initio Simulation Package (VASP) and the EPW software for calculating materials properties governed by electron-phonon interactions. By leveraging VASP’s finite-difference supercell approach to compute electron-phonon matrix elements with EPW’s Wannier fine-grid interpolation, the interface enables accurate modeling of temperature-dependent and phonon-assisted processes with VASP’s diverse exchange-correlation functionals and projector augmented-wave (PAW) potentials. The functionality is validated through analysis of two-gap superconductivity in the prototypical MgB 2 and the recently predicted AgBC using the anisotropic Migdal-Eliashberg formalism, as well as carrier mobility in nonpolar Si and polar cubic BN using Boltzmann transport theory. In addition, we assess the influence of exchange-correlation functionals on these properties by comparing calculations performed with the Perdew-Burke-Ernzerhof (PBE), the revised regularized strongly constrained and appropriately normed (r 2 SCAN), and the Lebeda-Aschebrock-Kümmel (LAK) functionals.",
-  "authors": [
-   "Danylo Radevych",
-   "Aidan Thorn",
-   "Manuel Engel",
-   "Aleksey N. Kolmogorov",
-   "Sabyasachi Tiwari",
-   "Georg Kresse",
-   "Feliciano Giustino",
-   "Elena R. Margine"
-  ],
-  "cat": "papers",
-  "doi": "10.1038/s41524-026-02305-5",
-  "first_seen": "2026-12-08",
-  "focus": "computational",
-  "id": "3126937c0e95e438",
-  "kind": "paper",
-  "kw_score": 10,
-  "matched": [
-   "phonon",
-   "interface",
-   "electron-phonon",
-   "first-principles",
-   "VASP",
-   "simulation",
-   "materials"
-  ],
-  "mytools": [
-   "VASP"
-  ],
-  "published": "2026-12-07",
-  "relevance": 3,
-  "score": 10,
-  "source": "Crossref",
-  "summary": {
-   "by": "claude",
-   "how": "Validated on two-gap superconductivity in MgB2 and AgBC (anisotropic Migdal-Eliashberg) and on carrier mobility in Si and cubic BN (Boltzmann transport), comparing PBE, r2SCAN and LAK functionals.",
-   "impact": "Moderate relevance: VASP is in the reader's toolset and electron-phonon coupling matters for GaN HEMT and BAs transport, but the abstract covers superconductivity and mobility, not thermal conductivity. Low direct relevance to current projects.",
-   "what": "An interface between VASP and EPW for electron-phonon calculations, using VASP's finite-difference supercell matrix elements with EPW's Wannier interpolation.",
-   "why": "It lets EPW electron-phonon workflows use VASP's exchange-correlation functionals and PAW potentials."
-  },
-  "themes": [
-   "atomistic"
-  ],
-  "title": "EPW-VASP interface for first-principles calculations of electron-phonon interactions",
-  "url": "https://doi.org/10.1038/s41524-026-02305-5",
-  "venue": "npj Computational Materials",
   "watched": []
  },
  {
@@ -1023,6 +1491,147 @@
   "title": "Unexpectedly Efficient Thermal Transport across Graphene/Polymer Interfaces Revealed by Temperature-Dependent Measurements",
   "url": "https://doi.org/10.1021/acsami.6c18445",
   "venue": "ACS Applied Materials & Interfaces",
+  "watched": []
+ },
+ {
+  "abstract": "Solid electrolyte interphase (SEI) formation governs the performance and cycle life of lithium-metal batteries, yet its coupled chemical and structural evolution remains difficult to resolve at the atomic scale. Here, we use reactive molecular dynamics driven by a Multi-Atomic Cluster Expansion (MACE) foundation model fine-tuned on a targeted first-principles reference dataset to investigate spontaneous early-stage SEI formation on Li(001) in contact with an equimolar ethylene carbonate/dimethyl carbonate (EC/DMC) electrolyte. Simulations spanning 120 ps at 298.15, 318.15, and 333.15 K, with three independent trajectories per temperature, capture competing decomposition reactions without prescribing reaction pathways. EC is preferentially consumed, yielding a carbonate-rich interphase dominated by Li2CO3 alongside EC- and DMC-derived organic carbonates, with concurrent C2H4 evolution consistent with two-electron EC ring-opening reduction. Elevated temperature enhances radical, gaseous, and DMC-derived product populations while retaining broadly similar dominant product families. Despite these compositional changes, the first-shell Li-O and Li-C coordination numbers remain comparatively insensitive to temperature, whereas Li-Li coordination number increases from 4.26 at 298.15 K to 4.97 at 333.15 K. The progressive slowing of electrolyte decomposition and metallic-lithium consumption indicates the onset of interfacial passivation. These findings connect electrolyte decomposition chemistry with the emerging local structure and passivating behavior of the SEI, demonstrating the potential of fine-tuned foundation models for resolving the collective evolution of reactive nanoscale interfaces beyond the length and time scales routinely accessible to first-principles…",
+  "authors": [
+   "Abibat Adekoya-Olowofela",
+   "Sukriti Manna",
+   "Shola Folarin",
+   "Mikhail Trought",
+   "Benjamin Emley",
+   "Ann Straccia",
+   "Xueping Qin",
+   "Avinesh Ojha",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-08",
+  "focus": "computational",
+  "id": "687526fe336aa06e",
+  "kind": "preprint",
+  "kw_score": 8,
+  "matched": [
+   "MACE",
+   "fine-tun",
+   "first-principles",
+   "simulation",
+   "chemistry"
+  ],
+  "mytools": [
+   "MACE"
+  ],
+  "published": "2026-12-06",
+  "relevance": 3,
+  "score": 8,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Three trajectories per temperature. EC is preferentially consumed, giving a Li2CO3-rich interphase. Li-Li coordination rises from 4.26 to 4.97 with temperature.",
+   "impact": "Not about thermal transport, but a MACE foundation-model fine-tuning example for reactive interfaces, which is relevant to the reader's MACE use and MLIP failure-mode and fine-tuning interests. Low direct project relevance.",
+   "what": "Reactive MD driven by a MACE foundation model fine-tuned on a targeted first-principles dataset, simulating early-stage SEI formation on Li(001) with EC/DMC electrolyte over 120 ps at 298-333 K.",
+   "why": "SEI formation governs lithium-metal battery performance but its coupled chemical and structural evolution is hard to resolve atomically."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Machine-Learned Molecular Dynamics Reveals Temperature-Dependent Solid Electrolyte Interphase Chemistry on Lithium Metal",
+  "url": "https://arxiv.org/abs/2612.09268v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Abstract We present an interface between the Vienna Ab initio Simulation Package (VASP) and the EPW software for calculating materials properties governed by electron-phonon interactions. By leveraging VASP’s finite-difference supercell approach to compute electron-phonon matrix elements with EPW’s Wannier fine-grid interpolation, the interface enables accurate modeling of temperature-dependent and phonon-assisted processes with VASP’s diverse exchange-correlation functionals and projector augmented-wave (PAW) potentials. The functionality is validated through analysis of two-gap superconductivity in the prototypical MgB 2 and the recently predicted AgBC using the anisotropic Migdal-Eliashberg formalism, as well as carrier mobility in nonpolar Si and polar cubic BN using Boltzmann transport theory. In addition, we assess the influence of exchange-correlation functionals on these properties by comparing calculations performed with the Perdew-Burke-Ernzerhof (PBE), the revised regularized strongly constrained and appropriately normed (r 2 SCAN), and the Lebeda-Aschebrock-Kümmel (LAK) functionals.",
+  "authors": [
+   "Danylo Radevych",
+   "Aidan Thorn",
+   "Manuel Engel",
+   "Aleksey N. Kolmogorov",
+   "Sabyasachi Tiwari",
+   "Georg Kresse",
+   "Feliciano Giustino",
+   "Elena R. Margine"
+  ],
+  "cat": "papers",
+  "doi": "10.1038/s41524-026-02305-5",
+  "first_seen": "2026-12-08",
+  "focus": "computational",
+  "id": "3126937c0e95e438",
+  "kind": "paper",
+  "kw_score": 10,
+  "matched": [
+   "phonon",
+   "interface",
+   "electron-phonon",
+   "first-principles",
+   "VASP",
+   "simulation",
+   "materials"
+  ],
+  "mytools": [
+   "VASP"
+  ],
+  "published": "2026-12-07",
+  "relevance": 3,
+  "score": 10,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Validated on two-gap superconductivity in MgB2 and AgBC (anisotropic Migdal-Eliashberg) and on carrier mobility in Si and cubic BN (Boltzmann transport), comparing PBE, r2SCAN and LAK functionals.",
+   "impact": "Moderate relevance: VASP is in the reader's toolset and electron-phonon coupling matters for GaN HEMT and BAs transport, but the abstract covers superconductivity and mobility, not thermal conductivity. Low direct relevance to current projects.",
+   "what": "An interface between VASP and EPW for electron-phonon calculations, using VASP's finite-difference supercell matrix elements with EPW's Wannier interpolation.",
+   "why": "It lets EPW electron-phonon workflows use VASP's exchange-correlation functionals and PAW potentials."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "EPW-VASP interface for first-principles calculations of electron-phonon interactions",
+  "url": "https://doi.org/10.1038/s41524-026-02305-5",
+  "venue": "npj Computational Materials",
+  "watched": []
+ },
+ {
+  "abstract": "According to the Hohenberg-Kohn theorem, the ground-state electron density determines all ground-state properties of materials. Computing this density with Kohn-Sham density functional theory (DFT) scales cubically with system size. Existing machine-learning models trained from scratch on Materials Project PBE densities now reach normalized mean absolute errors (NMAEs) below 0.7%, yet whether such small differences in density error translate into faster or more accurate property calculations has rarely been tested, and each model remains tied to the exchange-correlation functional and pseudopotential of its training data. Here we present SevenNet-Charge, which reuses the frozen representations of a foundation machine-learned interatomic potential (MLIP), pretrained on the energies and forces of millions of structures, and trains only a lightweight density readout. On the Materials Project test set, SevenNet-Charge reaches the NMAE value of 0.60%, and non-self-consistent band gaps and Bader charges derived from its density (mean absolute errors of 0.062 eV and 0.027 e) are as accurate as or more accurate than those from specialist models, while inference is 10-15 times faster. Because the readout takes the functional and pseudopotential as inputs, a single model covers multiple DFT settings and requires about 2.5 times fewer HSE06 labels while achieving lower errors than those reported for existing models. These results establish foundation MLIPs as an efficient basis for electron density prediction.",
+  "authors": [
+   "Yerim Chae",
+   "Sung Eun Jerng",
+   "Jung-Hoon Lee",
+   "Yang Jeong Park"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-08",
+  "focus": "computational",
+  "id": "95c8813b2f17369e",
+  "kind": "preprint",
+  "kw_score": 10,
+  "matched": [
+   "SevenNet",
+   "data-efficien",
+   "DFT",
+   "MLIP",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-07",
+  "relevance": 4,
+  "score": 13,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "A readout head takes functional and pseudopotential as inputs, so one model covers several DFT settings. It needs about 2.5 times fewer HSE06 labels. Non-self-consistent band gaps and Bader charges match or beat specialist models.",
+   "impact": "Relevant to the MLIP interests in the profile (foundation-model representations, data efficiency, latent-space reuse) and to the MACE/DeePMD workflows for InGaAs and BAs. It is not a thermal transport method itself. Worth reading for the transfer-learning idea.",
+   "what": "SevenNet-Charge reuses the frozen representations of a foundation MLIP and trains only a lightweight electron-density readout. It reaches an NMAE of 0.60% on the Materials Project test set, with inference 10-15 times faster.",
+   "why": "Existing density-prediction models are trained from scratch and tied to one exchange-correlation functional and pseudopotential, and it is unclear whether small density errors yield better property calculations."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Frozen foundation interatomic potentials enable fast and data-efficient electron density prediction",
+  "url": "https://arxiv.org/abs/2612.10687v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
   "watched": []
  },
  {

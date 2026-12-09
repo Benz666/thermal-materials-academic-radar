@@ -1,40 +1,115 @@
 [
  {
-  "abstract": "Industry-heavy thermal modeling and cooling symposium; good for job networking. No deadline sentences found on the page.",
+  "abstract": "Fall (Boston, Dec) abstracts ~June; Spring abstracts ~Oct. Spring 2027 is Seattle, Apr 5–9 (abstracts closed). Deadline-related text on the page: April 5 - 9, 2027 Seattle, Washington Abstract Submissions Open Dec.",
   "always": true,
   "authors": [],
   "cat": "conferences",
-  "conf_name": "SEMI-THERM",
+  "conf_name": "MRS Spring / Fall Meeting",
   "doi": "",
-  "first_seen": "2026-12-08",
+  "first_seen": "2026-12-09",
   "fit": "submit",
   "focus": "",
-  "id": "24c8164be2b02ea2",
+  "id": "21a81da2e15b34c4",
   "kind": "conference",
-  "kw_score": 4,
+  "kw_score": 3,
+  "matched": [],
+  "mytools": [],
+  "page_excerpt": "Annual Meetings | Materials Research Society Search Close Search Welcome My Account Logout Login Annual Meetings Advancing collaboration at the cutting edge of scientific discovery MRS Meetings serve as an international stage for the examination and dissemination of current and emerging materials research. At the heart of the Meetings portfolio are the Spring and Fall Meetings. Researchers from all scientific fields, backgrounds and employment sectors—from students to Nobel Laureates—converge at these events to exchange technical information, engage in broader impact programming, network with friends and colleagues and contribute to the advancement of materials research. Large-scale exhibits add to the interactive Meeting experience, as companies from around the world present innovative products and services to the scientific community, and in turn, gather information to develop new products and partnership that drive innovation. While Spring and Fall Meetings are at the core of the Meetings portfolio, MRS continues to enhance its service to the global materials community by endorsing and co-sponsoring standalone technical workshops and conferences. Upcoming Annual Meetings The MRS Spring and Fall Meetings are essential for discovering and presenting the latest developments in materials research and technology. The Fall Meeting, held annually in Boston, Massachusetts, is a premier event in the field. These Meetings reflect the growing global, cross-disciplinary collaboration ",
+  "published": "2026-12-09",
+  "relevance": 2,
+  "score": 0,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "Page text shows 'Abstract Submissions Open Dec.' without further detail; the radar note says Spring 2027 abstracts are closed.",
+   "impact": "Possible venue for phonon and MLIP work, but Spring 2027 abstracts appear closed; watch for Fall 2027 (Boston) abstracts around June.",
+   "what": "MRS Spring/Fall Meeting page updated; Spring 2027 is in Seattle, April 5-9.",
+   "why": "Major materials research meeting with thermal transport and AI-for-materials symposia."
+  },
+  "themes": [],
+  "title": "MRS Spring / Fall Meeting — website updated",
+  "url": "https://www.mrs.org/meetings-events",
+  "venue": "Materials (thermal transport, MLIP / AI-for-materials symposia)",
+  "watched": []
+ },
+ {
+  "abstract": "Main IEEE electronics-cooling venue, co-located with ECTC; GaN/HEMT thermal and cooling sessions. No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "IEEE ITherm",
+  "doi": "",
+  "first_seen": "2026-12-09",
+  "fit": "submit",
+  "focus": "",
+  "id": "5fdce676649a98ed",
+  "kind": "conference",
+  "kw_score": 8,
   "matched": [
+   "HEMT",
+   "GaN",
    "cooling",
    "thermal"
   ],
   "mytools": [],
-  "page_excerpt": "SEMI-THERM | Thermal Engineering top of page 43rd Annual Symposium March 15 - 18, 2027 San Jose, California Attend, Exhibit or Sponsor - Join SEMI-THERM 2027 Global thermal community SEMI-THERM is a global community dedicated to advancing the science and practice of electronics thermal management. We connect engineers, researchers, students, and technology leaders through technical exchange, collaboration, and professional development. Learn More ANNUAL SYMPOSIUM The SEMI-THERM Symposium & Exhibition brings together the global thermal management community to explore the latest advances in semiconductor and electronics cooling. Through technical presentations, workshops, exhibits, and networking, industry professionals, researchers, and students connect to share knowledge, solve challenges, and drive innovation. ​ ​ View 2027 Exhibitors Event Registration Submit a technical paper or presentation abstract Learn More Call for Papers Explore thermal innovations and connect with industry leaders Learn More Attend Showcase your latest thermal solutions Learn More Exhibit Support innovation and connect with the global thermal management community. Learn More Sponsor 2027 Sponsors Industry partners enabling technical exchange, education, and innovation. Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futures Thermal Futures Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futures Thermal Futures Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Future",
-  "published": "2026-12-08",
+  "page_excerpt": "IEEE ITherm Conference – The Intersociety Conference on Thermal and Thermomechanical Phenomena in Electronic Systems Skip to content support@ieee-itherm.net support@ieee-itherm.net LinkedIn IEEE ITherm Conference The Intersociety Conference on Thermal and Thermomechanical Phenomena in Electronic Systems Draft Paper Submission Draft Paper Submission Deadline: January 4, 2027 To submit a paper, please visit https://www.xcdsystem.com/itherm Requirements for Draft Papers MS Word Template… Read More Celebrating ITherm’s 25th Conference: A Summary of the 2026 Meeting 2026 Richard Chu Award Winner & Past Recipients 2026 ITherm Paper Award Winners & Prior Recipients 2026 Student Awards Winners… Read More IMPORTANT DATES January 4, 2027 – Draft Paper Submission Deadline September 28, 2026 – Abstract Deadline Submission Portal is Open",
+  "published": "2026-12-09",
   "relevance": 4,
-  "score": 7,
+  "score": 11,
   "source": "Conference watch",
   "summary": {
    "by": "claude",
-   "how": "Submission of a technical paper or presentation abstract via the Call for Papers page. No deadline sentence was found in the page text.",
-   "impact": "A good fit for the GaN HEMT multiscale thermal modeling project and for networking with electronics cooling industry. Worth checking the call for paper deadline and considering a submission.",
-   "what": "The SEMI-THERM 2027 website was updated: 43rd Annual Symposium, March 15-18, 2027, San Jose, California. A Call for Papers link is present.",
-   "why": "It is an industry-heavy symposium on electronics thermal management, modeling and cooling."
+   "how": "Draft paper submission deadline January 4, 2027 via xcdsystem.com/itherm; the abstract deadline was September 28, 2026 and the portal is open.",
+   "impact": "Good fit for the GaN/AlGaN HEMT multiscale thermal modeling project and for industry-oriented thermal work; worth submitting if a draft can be ready by January 4, 2027 (check whether the passed abstract deadline blocks submission).",
+   "what": "IEEE ITherm, the main electronics thermal and thermomechanical conference; website updated with the draft-paper deadline.",
+   "why": "Main IEEE electronics-cooling venue, with GaN/HEMT thermal and cooling sessions."
   },
   "themes": [
-   "industry"
+   "device"
   ],
-  "title": "SEMI-THERM — website updated",
-  "url": "https://www.semi-therm.org/",
-  "venue": "Semiconductor thermal measurement, modeling & management",
+  "title": "IEEE ITherm — website updated",
+  "url": "https://www.ieee-itherm.net/",
+  "venue": "Electronics thermal & thermomechanical phenomena",
+  "watched": []
+ },
+ {
+  "abstract": "Short workshop papers on MLIP interpretability, data efficiency or agents; NeurIPS is usually in North America in December. Deadline-related text on the page: Deadline is December 12th, 2026.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "AI4Mat workshop (NeurIPS)",
+  "doi": "",
+  "first_seen": "2026-12-09",
+  "fit": "submit",
+  "focus": "",
+  "id": "a579c1cf002c1526",
+  "kind": "conference",
+  "kw_score": 9,
+  "matched": [
+   "interpretab",
+   "data-efficien",
+   "MLIP",
+   "agent"
+  ],
+  "mytools": [],
+  "page_excerpt": "AI4Mat-NeurIPS 2026 Search this site Embedded Files Skip to main content Skip to navigation AI4Mat-NeurIPS 2026 AI4Mat: AI for Accelerated Materials Design December 12, 2026 @ NeurIPS 2026 (Sydney, Australia) About the Workshop The AI for Accelerated Materials Discovery (AI4Mat) Workshop at NeurIPS 2026 provides an inclusive and collaborative platform where AI researchers and material scientists converge to tackle the cutting-edge challenges in AI-driven materials discovery and development. Our goal is to foster a vibrant exchange of ideas, breaking down barriers between disciplines and encouraging insightful discussions among experts from diverse disciplines and curious newcomers to the field. The workshop embraces a broad definition of materials design encompassing matter in various forms, such as crystalline and amorphous solid-state materials, glasses, molecules, nanomaterials, and devices. By taking a comprehensive look at automated materials discovery spanning AI-guided design, synthesis and automated material characterization, we hope to create an opportunity for deep, thoughtful discussion among researchers working on these interdisciplinary topics, and highlight ongoing challenges in the field. Covering materials such as : AI4Mat was first held at NeurIPS 2022, bringing together materials scientists and AI researchers into a common forum with productive discussion on major research challenges at the intersection of AI and materials science. Since then, AI4Mat has est",
+  "published": "2026-12-09",
+  "relevance": 2,
+  "score": 6,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "Workshop on December 12, 2026 at NeurIPS 2026 in Sydney, Australia; page text mentions a deadline of December 12th, 2026. Submission format is not stated in the excerpt.",
+   "impact": "Topically fits MLIP interpretability, data efficiency and agent work, but it is held outside the US and the date is three days away, so submitting is not practical.",
+   "what": "AI4Mat workshop at NeurIPS 2026 on AI for accelerated materials design; website updated.",
+   "why": "Brings AI researchers and materials scientists together on AI-driven materials discovery."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "AI4Mat workshop (NeurIPS) — website updated",
+  "url": "https://sites.google.com/view/ai4mat",
+  "venue": "ML for materials (MLIP, data efficiency, agents)",
   "watched": []
  },
  {
@@ -73,6 +148,44 @@
   "title": "IEEE APEC — website updated",
   "url": "https://apec-conf.org/",
   "venue": "Applied power electronics",
+  "watched": []
+ },
+ {
+  "abstract": "Industry-heavy thermal modeling and cooling symposium; good for job networking. No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "SEMI-THERM",
+  "doi": "",
+  "first_seen": "2026-12-08",
+  "fit": "submit",
+  "focus": "",
+  "id": "24c8164be2b02ea2",
+  "kind": "conference",
+  "kw_score": 4,
+  "matched": [
+   "cooling",
+   "thermal"
+  ],
+  "mytools": [],
+  "page_excerpt": "SEMI-THERM | Thermal Engineering top of page 43rd Annual Symposium March 15 - 18, 2027 San Jose, California Attend, Exhibit or Sponsor - Join SEMI-THERM 2027 Global thermal community SEMI-THERM is a global community dedicated to advancing the science and practice of electronics thermal management. We connect engineers, researchers, students, and technology leaders through technical exchange, collaboration, and professional development. Learn More ANNUAL SYMPOSIUM The SEMI-THERM Symposium & Exhibition brings together the global thermal management community to explore the latest advances in semiconductor and electronics cooling. Through technical presentations, workshops, exhibits, and networking, industry professionals, researchers, and students connect to share knowledge, solve challenges, and drive innovation. ​ ​ View 2027 Exhibitors Event Registration Submit a technical paper or presentation abstract Learn More Call for Papers Explore thermal innovations and connect with industry leaders Learn More Attend Showcase your latest thermal solutions Learn More Exhibit Support innovation and connect with the global thermal management community. Learn More Sponsor 2027 Sponsors Industry partners enabling technical exchange, education, and innovation. Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futures Thermal Futures Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futures Thermal Futures Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Future",
+  "published": "2026-12-08",
+  "relevance": 4,
+  "score": 7,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "Submission of a technical paper or presentation abstract via the Call for Papers page. No deadline sentence was found in the page text.",
+   "impact": "A good fit for the GaN HEMT multiscale thermal modeling project and for networking with electronics cooling industry. Worth checking the call for paper deadline and considering a submission.",
+   "what": "The SEMI-THERM 2027 website was updated: 43rd Annual Symposium, March 15-18, 2027, San Jose, California. A Call for Papers link is present.",
+   "why": "It is an industry-heavy symposium on electronics thermal management, modeling and cooling."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "SEMI-THERM — website updated",
+  "url": "https://www.semi-therm.org/",
+  "venue": "Semiconductor thermal measurement, modeling & management",
   "watched": []
  },
  {
