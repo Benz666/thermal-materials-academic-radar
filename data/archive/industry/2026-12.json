@@ -1,5 +1,266 @@
 [
  {
+  "abstract": "Thermo_pw is a driver of quantum-ESPRESSO routines for the automatic computation of ab-initio material properties. Topics: density-functional-theory, materials-science, quantum-espresso.",
+  "authors": [
+   "dalcorso"
+  ],
+  "cat": "industry",
+  "created": "2017-02-14",
+  "doi": "",
+  "first_seen": "2026-12-10",
+  "focus": "",
+  "id": "2178eae677a77852",
+  "kind": "repo",
+  "kw_score": 1,
+  "matched": [
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-09",
+  "relevance": 2,
+  "score": -2,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 65,
+  "summary": {
+   "by": "claude",
+   "how": "Fortran code built around Quantum ESPRESSO; topics are density-functional theory and materials science.",
+   "impact": "Low relevance: the reader uses VASP and phonopy/phono3py, though thermo_pw automates quasi-harmonic and phonon-based property workflows that could be a reference for automation.",
+   "what": "GitHub repository thermo_pw, a driver of Quantum ESPRESSO routines for automatic ab-initio computation of material properties.",
+   "why": "Not stated."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "dalcorso/thermo_pw",
+  "url": "https://github.com/dalcorso/thermo_pw",
+  "venue": "GitHub · Fortran",
+  "watched": []
+ },
+ {
+  "abstract": "Cellular automata code for alloy nucleation and solidification written with Kokkos Topics: additive-manufacturing, cellular-automata, computational-materials-science, kokkos, microstructure.",
+  "authors": [
+   "llnl"
+  ],
+  "cat": "industry",
+  "created": "2021-06-04",
+  "doi": "",
+  "first_seen": "2026-12-10",
+  "focus": "",
+  "id": "86bf95f864057a4a",
+  "kind": "repo",
+  "kw_score": 1,
+  "matched": [
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-09",
+  "relevance": 1,
+  "score": -5,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 101,
+  "summary": {
+   "by": "claude",
+   "how": "C++ with Kokkos for performance portability; topics include additive manufacturing and microstructure.",
+   "impact": "Low relevance: microstructure solidification modeling, not phonon transport. Kokkos portability is only loosely related to the reader's CUDA/OpenMP/JAX HPC work.",
+   "what": "LLNL ExaCA, a Kokkos cellular-automata code for alloy nucleation and solidification.",
+   "why": "Not stated."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "llnl/ExaCA",
+  "url": "https://github.com/llnl/ExaCA",
+  "venue": "GitHub · C++",
+  "watched": []
+ },
+ {
+  "abstract": "Chiplet integration and synchronized AI workloads have taken away the slack that once let you treat signal and power integrity as separate, solvable problems. This paper shows why these effects now couple, and how to close them before tapeout. What you’ll take away See why chiplet integration ties crosstalk, reflection, loss, skew, and droop into one problem you can no longer budget separately Understand how synchronized AI switching makes NEXT, FEXT, and power-supply-induced jitter add up instead of averaging out Learn to resolve loss and reflection in layout geometry, and co-simulate SI and PI from the floorplan forward with Sigrity X Read more here . The post Signal And Power Integrity In The Era Of AI And Chiplets appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-10",
+  "focus": "",
+  "id": "29a8af5a7530d9e7",
+  "kind": "news",
+  "kw_score": 8,
+  "matched": [
+   "chiplet",
+   "semiconductor"
+  ],
+  "mytools": [],
+  "published": "2026-12-09",
+  "relevance": 1,
+  "score": 2,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Vendor white paper (gated); methods not detailed in the excerpt.",
+   "impact": "Low relevance: electrical rather than thermal, though it indicates co-design trends in chiplet packaging.",
+   "what": "White paper on coupled signal and power integrity for chiplet and AI systems, with SI/PI co-simulation from the floorplan stage using Cadence Sigrity X.",
+   "why": "Chiplet integration and synchronized AI switching couple crosstalk, loss, skew and power droop that were once budgeted separately."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Signal And Power Integrity In The Era Of AI And Chiplets",
+  "url": "https://semiengineering.com/signal-and-power-integrity-in-the-era-of-ai-and-chiplets/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Synopsys’ Sandeep Mehndiratta chats with founders and industry experts about what it takes to build a successful chip startup , and why early customer validation alongside engineering that extends beyond the chip is key. Cadence’s Rajesh Pamujula shows how PCIe’s TEE Device Interface Security Protocol enables trusted device assignment and works with Integrity and Data Encryption in systems implementing the Arm Confidential Compute Architecture. Siemens’ John McMillan explains why the production part approval process is critical for fabs that must prove stable, repeatable manufacturing processes for automotive -grade and industrial silicon. Rambus’ Nicole Petta and Scott Best examine why the NSA is urging faster adoption of post-quantum cryptography and the importance of cryptographic agility, hardware security and long-term system resilience, with significant implications for the semiconductor industry. Keysight’s Janne Linkola checks out how to test and validate Wi-Fi 8 , which, instead of increasing peak speed, focuses on improving reliability, with lower and more predictable latency, fewer dropped packets, and smoother roaming. Arm’s Varshita Parthasarathy shows how ExecuTorch can be used to extend the PyTorch workflow to on-device inference and optimize it for target hardware. SEMI’s Cassandra Melvin shares highlights from the latest SEMICON Europa , where leaders discussed supply and demand challenges, geopolitical tension, and why Europe should build on strengths in research, equipment, and materials. Plus, check out the blogs featured in the latest Automotive, Security & Edge AI and Test, Measurement & Analytics newsletters: Synopsys’s Zoe Zhang and Wenjun Ni describe the shift beyond traditional CNNs toward bird’s-eye-view fusion , transformer architectures,…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-10",
+  "focus": "",
+  "id": "20e178e8234d6f93",
+  "kind": "news",
+  "kw_score": 10,
+  "matched": [
+   "semiconductor",
+   "reliability",
+   "agentic",
+   "workflow",
+   "automation",
+   "materials",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-09",
+  "relevance": 1,
+  "score": 4,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Links to vendor blog posts.",
+   "impact": "Low relevance: no thermal or materials-modeling content in the excerpt.",
+   "what": "Semiconductor Engineering blog roundup for Dec. 9 covering chip startups, PCIe security, automotive PPAP, post-quantum cryptography, Wi-Fi 8 testing, ExecuTorch and SEMICON Europa.",
+   "why": "Not stated."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Blog Review: Dec. 9",
+  "url": "https://semiengineering.com/blog-review-dec-9-3/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Highlights DPA4.5, DPA4C, and Long-Range / Short-Range Physics DPA4.5 models & JAX support : Introduces DPA4.5 presets for pt_expt and JAX with per-block cutoffs and mixing depth, measured neighborhood density normalization, inversion-equivariant readouts, experimental merge-aware MoE training, compact canonical graph deployment, and JAX training/graph inference including forces, virials, and native-spin magnetic forces ( #6163 , #6173 ). DPA4 / DPA4C architecture & performance : Adds named model presets ( #6009 ), fixed radial presets ( #6016 ), multi-block attention and compressed deployment for DPA4C ( #6127 ), latent-charge long-range modeling (LES/SOG) for DPA4C ( #6116 ), and analytical short-range ZBL/NLH bridging with contact-based clamping ( #6045 , #6147 ). Faster inference and training : Delivers substantial DPA4/DPA4C CUDA and LAMMPS inference optimizations ( #6001 , #6110 , #6111 , #6160 ), SO(2) workspace reuse ( #6058 ), batched foreach EMA updates ( #6129 ), and shorter PyTorch CUDA operator compile times ( #6044 ). New Modeling, Statistics, and Data Capabilities New targets & backbones : Adds PyTorch charge density prediction ( #5999 ) and the Uni-Mol v1 backbone with self-supervised pretraining ( #6019 ). Statistics & training workflows : Adds isolated-atom energy references ( preset_out_bias / vacuum_ref ) ( #6022 ), OpenMD and Domain_cluster preset bias tables ( #6103 ), exact full-scan output statistics via streaming QR ( #6011 ), recursive LMDB inputs and weighted training groups ( #6096 ), checkpointed training data progress resumption ( #6093 ), independent per-rank task sampling ( #6137 ), and initializing native-spin fine-tuning from spin-free models ( #6094 ). LAMMPS, ASE, and Offline Agent Skills LAMMPS & Kokkos : Adds Cartesian native-spin…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-10",
+  "focus": "",
+  "id": "9b4acb1340f271d8",
+  "kind": "tool",
+  "kw_score": 11,
+  "matched": [
+   "physics",
+   "agent"
+  ],
+  "mytools": [
+   "LAMMPS",
+   "DeePMD-kit",
+   "JAX",
+   "CUDA",
+   "ASE / pymatgen"
+  ],
+  "published": "2026-12-09",
+  "relevance": 5,
+  "score": 17,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Adds JAX training and graph inference including forces and virials, native-spin magnetic forces, charge-density prediction, Uni-Mol v1 backbone, streaming-QR output statistics, LMDB inputs, and offline agent skills for LAMMPS and ASE.",
+   "impact": "Directly relevant to the reader's Deep Potential models for InGaAs and the AlGaN MLIP pipeline: JAX support, faster LAMMPS/CUDA inference and fine-tuning workflows are worth testing. The agent skills may also be of interest for automated workflows. New open-source MLIP code.",
+   "what": "Release v3.2.1 of DeePMD-kit adding DPA4.5 and DPA4C model presets with PyTorch and JAX support, long-range (LES/SOG) and short-range ZBL modeling, and faster CUDA and LAMMPS inference.",
+   "why": "Not stated in the release notes beyond better architecture, speed and training workflows."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "DeePMD-kit v3.2.1",
+  "url": "https://github.com/deepmodeling/deepmd-kit/releases/tag/v3.2.1",
+  "venue": "DeePMD-kit",
+  "watched": []
+ },
+ {
+  "abstract": "AI is driving extraordinary demand for compute, but delivering more processing power requires overcoming constraints across the entire infrastructure stack. Power, cooling, memory, interconnects, thermal effects, and growing system complexity can all prevent AI infrastructure from reaching its full potential. This white paper explores how a silicon-to-systems approach can help data center designers and compute providers maximize performance per watt, manage growing complexity, and deliver more usable compute capacity from chip to rack. What you’ll learn: Why performance per watt is becoming a critical metric for AI infrastructure How system-level bottlenecks can limit compute performance How to optimize performance across the compute stack Why advanced packaging, chiplets, and co-packaged optics increase the need for co-design How multiphysics simulation and digital twins can improve efficiency How silicon-to-systems engineering can increase usable compute capacity Read more here . The post Optimize AI Data Center Compute From Chip to Rack appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-10",
+  "focus": "",
+  "id": "e4312c06b6b1d2d3",
+  "kind": "news",
+  "kw_score": 17,
+  "matched": [
+   "chiplet",
+   "semiconductor",
+   "packaging",
+   "cooling",
+   "multiphysics",
+   "thermal",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-09",
+  "relevance": 2,
+  "score": 14,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "White paper (gated download); no technical results given in the summary.",
+   "impact": "Marginal industry-trend context for electronics thermal management and thermal simulation jobs; no technical content for the reader's projects. Low relevance.",
+   "what": "A vendor white paper on a silicon-to-systems approach for AI data-center compute, covering power, cooling, thermal effects, advanced packaging, chiplets and multiphysics simulation or digital twins.",
+   "why": "AI compute demand is constrained by power, cooling, memory and interconnects across the infrastructure stack."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Optimize AI Data Center Compute From Chip to Rack",
+  "url": "https://semiengineering.com/optimize-ai-data-center-compute-from-chip-to-rack/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany has received a repeat order for multiple gallium nitride (GaN) metal-organic chemical vapor deposition (MOCVD) systems from Renesas Electronics Corp of Tokyo, Japan, including its first G10-GaN cluster. It underscores Renesas’ continued investment in GaN power device production to address the rapidly growing demand from AI data centers...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-09",
+  "focus": "",
+  "id": "734a6ad8a67a46e8",
+  "kind": "news",
+  "kw_score": 4,
+  "matched": [
+   "GaN"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 1,
+  "score": -2,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "Equipment order for GaN power device production.",
+   "impact": "Low relevance: an industry demand signal for GaN power devices, which supports the context of the GaN HEMT thermal project.",
+   "what": "Renesas places a repeat order with Aixtron for multiple GaN MOCVD systems, including its first G10-GaN cluster.",
+   "why": "Rapidly growing demand for GaN power devices from AI data centers."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Renesas places repeat order for multiple Aixtron GaN MOCVD systems",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/aixtron-081226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
   "abstract": "Agent Skills for computational biology — RNA-seq, single-cell, protein structure, molecular dynamics, peptide design, literature mining and publication figures. Turn any AI coding agent into a computational biology assistant. Topics: agent-skills, agent-skills-standard, bioinformatics, claude-code, claude-skills, computational-biology, literature-mining, molecular-dynamics, peptide-design, protein-structure, research-tools, rna-seq, scientific-visualization, single-cell.",
   "authors": [
    "ssinder"
@@ -36,39 +297,6 @@
   "title": "ssinder/bioinformatics-agent-skills",
   "url": "https://github.com/ssinder/bioinformatics-agent-skills",
   "venue": "GitHub · Python",
-  "watched": []
- },
- {
-  "abstract": "Deposition equipment maker Aixtron SE of Herzogenrath, near Aachen, Germany has received a repeat order for multiple gallium nitride (GaN) metal-organic chemical vapor deposition (MOCVD) systems from Renesas Electronics Corp of Tokyo, Japan, including its first G10-GaN cluster. It underscores Renesas’ continued investment in GaN power device production to address the rapidly growing demand from AI data centers...",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-09",
-  "focus": "",
-  "id": "734a6ad8a67a46e8",
-  "kind": "news",
-  "kw_score": 4,
-  "matched": [
-   "GaN"
-  ],
-  "mytools": [],
-  "published": "2026-12-08",
-  "relevance": 1,
-  "score": -2,
-  "source": "Semiconductor Today",
-  "summary": {
-   "by": "claude",
-   "how": "Equipment order for GaN power device production.",
-   "impact": "Low relevance: an industry demand signal for GaN power devices, which supports the context of the GaN HEMT thermal project.",
-   "what": "Renesas places a repeat order with Aixtron for multiple GaN MOCVD systems, including its first G10-GaN cluster.",
-   "why": "Rapidly growing demand for GaN power devices from AI data centers."
-  },
-  "themes": [
-   "industry"
-  ],
-  "title": "Renesas places repeat order for multiple Aixtron GaN MOCVD systems",
-  "url": "https://www.semiconductor-today.com/news_items/2026/dec/aixtron-081226.shtml",
-  "venue": "Semiconductor Today",
   "watched": []
  },
  {
@@ -142,6 +370,40 @@
   "watched": []
  },
  {
+  "abstract": "Infineon Technologies AG of Munich, Germany has joined the Dutch POLARIS ecosystem as an Associate Partner. POLARIS is a National Growth Fund initiative that aims to strengthen radio frequency (RF) technology capabilities in the Netherlands and Europe. Through its participation, Infineon contributes expertise in RF semiconductors, epitaxial growth and industrial manufacturing. The collaboration is designed to support the transfer of RF technologies from research into industrial deployment. Infineon also provides access to knowledge in RF gallium nitride on silicon (GaN-on-Si) and related RF technologies...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-09",
+  "focus": "",
+  "id": "e9e5db70cd20736c",
+  "kind": "news",
+  "kw_score": 6,
+  "matched": [
+   "GaN",
+   "semiconductor"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 1,
+  "score": 0,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "Infineon contributes expertise in RF semiconductors, epitaxial growth and manufacturing, including RF GaN-on-Si.",
+   "impact": "Low relevance: industry news with a minor GaN-on-Si signal for the GaN HEMT project.",
+   "what": "Infineon joins the Dutch POLARIS RF ecosystem as an Associate Partner.",
+   "why": "POLARIS aims to strengthen RF technology capabilities in the Netherlands and Europe."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Infineon becomes Associate Partner in Dutch POLARIS RF ecosystem",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-081226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
   "abstract": "Key Takeaways: A PIC and EIC can each pass test, yet the assembled optical engine can still fall out of spec. Manufacturers are pushing optical test and metrology earlier, but only measurements that predict packaged performance pay off. At CPO volumes, a single bad optical engine can scrap an expensive package, making connected test data essential. Chipmakers spend immense resources identifying good die before committing them to an expensive package, but that gets complicated when AI’s demand for bandwidth pulls silicon photonics into the same package as the switches and accelerators they serve. A photonic integrated circuit (PIC) can pass wafer-level testing, and its companion electrical IC (EIC) can pass electrical test, yet the optical engine built from the two can still fall out of spec once assembled. The cause can be as seemingly insignificant as slight misalignment, mechanical stress during assembly, or a modest temperature shift. But with multiple optical engines integrated into a single expensive package, a failure caught at final test can mean losing far more than just the photonic IC. For manufacturers moving toward co-packaged optics (CPO), that leaves a pair of uncomfortable questions: How much can they know about an optical engine before assembly, and how much of what they know survives it? “Unlike traditional design for test at the IC level, where the focus is primarily on shorts and opens, timing faults and logic errors, photonic design must consider much more,” said John Ferguson, senior director of product management at Siemens EDA . “Multiphysics simulation can help predict reliability risks arising from interactions among optical, electrical, thermal, and mechanical behavior, but there are also electro-optic interactions and associated faults…",
   "authors": [],
   "cat": "industry",
@@ -175,40 +437,6 @@
   "title": "Photonics Qualification Faces High-Volume Test",
   "url": "https://semiengineering.com/photonics-qualification-faces-high-volume-test/",
   "venue": "Semiconductor Engineering",
-  "watched": []
- },
- {
-  "abstract": "Infineon Technologies AG of Munich, Germany has joined the Dutch POLARIS ecosystem as an Associate Partner. POLARIS is a National Growth Fund initiative that aims to strengthen radio frequency (RF) technology capabilities in the Netherlands and Europe. Through its participation, Infineon contributes expertise in RF semiconductors, epitaxial growth and industrial manufacturing. The collaboration is designed to support the transfer of RF technologies from research into industrial deployment. Infineon also provides access to knowledge in RF gallium nitride on silicon (GaN-on-Si) and related RF technologies...",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-09",
-  "focus": "",
-  "id": "e9e5db70cd20736c",
-  "kind": "news",
-  "kw_score": 6,
-  "matched": [
-   "GaN",
-   "semiconductor"
-  ],
-  "mytools": [],
-  "published": "2026-12-08",
-  "relevance": 1,
-  "score": 0,
-  "source": "Semiconductor Today",
-  "summary": {
-   "by": "claude",
-   "how": "Infineon contributes expertise in RF semiconductors, epitaxial growth and manufacturing, including RF GaN-on-Si.",
-   "impact": "Low relevance: industry news with a minor GaN-on-Si signal for the GaN HEMT project.",
-   "what": "Infineon joins the Dutch POLARIS RF ecosystem as an Associate Partner.",
-   "why": "POLARIS aims to strengthen RF technology capabilities in the Netherlands and Europe."
-  },
-  "themes": [
-   "industry"
-  ],
-  "title": "Infineon becomes Associate Partner in Dutch POLARIS RF ecosystem",
-  "url": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-081226.shtml",
-  "venue": "Semiconductor Today",
   "watched": []
  },
  {
