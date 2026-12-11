@@ -1,5 +1,84 @@
 [
  {
+  "abstract": "You presented at SHTC 2025; core venue for phonon transport and device thermal modeling. Deadline-related text on the page: Submit Abstract Abstract submission deadline has been extended to Tuesday December 15 .",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "ASME Summer Heat Transfer Conference (SHTC)",
+  "doi": "",
+  "first_seen": "2026-12-11",
+  "fit": "submit",
+  "focus": "",
+  "id": "41b7cdd712eca61f",
+  "kind": "conference",
+  "kw_score": 6,
+  "matched": [
+   "phonon",
+   "heat",
+   "thermal"
+  ],
+  "mytools": [],
+  "page_excerpt": "SHTC 2027 | Summer Heat Transfer Conference Skip to content FEDSM ES Authors/Organizers LOGIN Menu Summer Heat Transfer Conference In-Person Event Hilton Orlando Orlando, FL, USA August 1–4, 2027 Need Help? Submit Abstract Abstract submission deadline has been extended to Tuesday December 15 . Submit Now Join your colleagues at the 2027 Summer Heat Transfer Conference The conference will bring together international researchers and engineers focusing on heat and mass transfer in a variety of applications. The program of SHTC 2027 will include technical paper sessions, plenary lectures, committee meetings and social events. The objectives of the meeting are to provide a forum for presentation of state-of-the-art research and opportunities for technical interactions among participants. Tracks AI/ML & Data-Driven Thermal Sciences Data Center/Buildings Thermal Management Phase Change Phenomena Thermal Energy Storage & Waste Heat Recovery Heat Transfer in Energy Systems Thermophysical Properties Theory and Fundamental Research Nanoscale Thermal Transport Heat Transfer Equipment Aerospace Heat Transfer Gas Turbine Heat Transfer Transport Phenomena in Manufacturing and Materials Processing Heat Transfer in Electronic Equipment Heat and Mass Transfer in Biotechnology Computational Heat Transfer ASME Symposium Celebrating Professor Yildiz Bayazitoglu Posters Important Dates Dec 15 December 15, 2026 Abstract Submission DEADLINE EXTENDED Dec 22 December 22, 2026 Notification of Abstract",
+  "published": "2026-12-11",
+  "relevance": 5,
+  "score": 12,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "Abstract submission through the ASME portal; deadline December 15, 2026 (4 days away), notification December 22.",
+   "impact": "Strong fit for the GaN/AlGaN HEMT multiscale modeling, JAX-BTE band discretization or interfacial transport work (nanoscale transport and electronics tracks); you presented at SHTC 2025. Worth submitting an abstract before December 15.",
+   "what": "ASME Summer Heat Transfer Conference (SHTC) 2027, Hilton Orlando, FL, USA, August 1-4, 2027; abstract deadline extended to December 15, 2026 and abstract notification December 22, 2026.",
+   "why": "Forum for heat and mass transfer research, with tracks including Nanoscale Thermal Transport, AI/ML and Data-Driven Thermal Sciences, Computational Heat Transfer, Heat Transfer in Electronic Equipment and Theory and Fundamental Research."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "ASME Summer Heat Transfer Conference (SHTC) — website updated",
+  "url": "https://event.asme.org/SHTC",
+  "venue": "Heat transfer · nanoscale thermal transport",
+  "watched": []
+ },
+ {
+  "abstract": "Short workshop papers on MLIP interpretability, data efficiency or agents; NeurIPS is usually in North America in December. Deadline-related text on the page: Deadline is December 12th, 2026.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "AI4Mat workshop (NeurIPS)",
+  "doi": "",
+  "first_seen": "2026-12-11",
+  "fit": "submit",
+  "focus": "",
+  "id": "46e978b890ba0aee",
+  "kind": "conference",
+  "kw_score": 9,
+  "matched": [
+   "interpretab",
+   "data-efficien",
+   "MLIP",
+   "agent"
+  ],
+  "mytools": [],
+  "page_excerpt": "AI4Mat-NeurIPS 2026 Search this site Embedded Files Skip to main content Skip to navigation AI4Mat-NeurIPS 2026 AI4Mat: AI for Accelerated Materials Design December 12, 2026 @ NeurIPS 2026 - Hall 2 (Sydney, Australia) About the Workshop The AI for Accelerated Materials Discovery (AI4Mat) Workshop at NeurIPS 2026 provides an inclusive and collaborative platform where AI researchers and material scientists converge to tackle the cutting-edge challenges in AI-driven materials discovery and development. Our goal is to foster a vibrant exchange of ideas, breaking down barriers between disciplines and encouraging insightful discussions among experts from diverse disciplines and curious newcomers to the field. The workshop embraces a broad definition of materials design encompassing matter in various forms, such as crystalline and amorphous solid-state materials, glasses, molecules, nanomaterials, and devices. By taking a comprehensive look at automated materials discovery spanning AI-guided design, synthesis and automated material characterization, we hope to create an opportunity for deep, thoughtful discussion among researchers working on these interdisciplinary topics, and highlight ongoing challenges in the field. Covering materials such as : AI4Mat was first held at NeurIPS 2022, bringing together materials scientists and AI researchers into a common forum with productive discussion on major research challenges at the intersection of AI and materials science. Since then, AI4Ma",
+  "published": "2026-12-11",
+  "relevance": 2,
+  "score": 6,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "Short workshop papers; the deadline given on the page is December 12, 2026 (one day away). The excerpt shows the workshop itself is listed on December 12, so the date may be the event, not a submission deadline, and I could not confirm submission details.",
+   "impact": "Topic fits MLIP interpretability/data efficiency/agents, but the event is outside the US (Sydney) and the timing is unclear or too short for a submission; likely not worth pursuing.",
+   "what": "AI4Mat workshop at NeurIPS 2026 (AI for accelerated materials design); website updated. The page excerpt states December 12, 2026 and lists the venue as Sydney, Australia; the abstract text says the deadline is December 12th, 2026.",
+   "why": "Platform for AI researchers and materials scientists on AI-driven discovery, synthesis and characterization."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "AI4Mat workshop (NeurIPS) — website updated",
+  "url": "https://sites.google.com/view/ai4mat",
+  "venue": "ML for materials (MLIP, data efficiency, agents)",
+  "watched": []
+ },
+ {
   "abstract": "Fall (Boston, Dec) abstracts ~June; Spring abstracts ~Oct. Spring 2027 is Seattle, Apr 5–9 (abstracts closed). Deadline-related text on the page: April 5 - 9, 2027 Seattle, Washington Abstract Submissions Open Dec.",
   "always": true,
   "authors": [],
@@ -30,46 +109,6 @@
   "title": "MRS Spring / Fall Meeting — website updated",
   "url": "https://www.mrs.org/meetings-events",
   "venue": "Materials (thermal transport, MLIP / AI-for-materials symposia)",
-  "watched": []
- },
- {
-  "abstract": "Main IEEE electronics-cooling venue, co-located with ECTC; GaN/HEMT thermal and cooling sessions. No deadline sentences found on the page.",
-  "always": true,
-  "authors": [],
-  "cat": "conferences",
-  "conf_name": "IEEE ITherm",
-  "doi": "",
-  "first_seen": "2026-12-09",
-  "fit": "submit",
-  "focus": "",
-  "id": "5fdce676649a98ed",
-  "kind": "conference",
-  "kw_score": 8,
-  "matched": [
-   "HEMT",
-   "GaN",
-   "cooling",
-   "thermal"
-  ],
-  "mytools": [],
-  "page_excerpt": "IEEE ITherm Conference – The Intersociety Conference on Thermal and Thermomechanical Phenomena in Electronic Systems Skip to content support@ieee-itherm.net support@ieee-itherm.net LinkedIn IEEE ITherm Conference The Intersociety Conference on Thermal and Thermomechanical Phenomena in Electronic Systems Draft Paper Submission Draft Paper Submission Deadline: January 4, 2027 To submit a paper, please visit https://www.xcdsystem.com/itherm Requirements for Draft Papers MS Word Template… Read More Celebrating ITherm’s 25th Conference: A Summary of the 2026 Meeting 2026 Richard Chu Award Winner & Past Recipients 2026 ITherm Paper Award Winners & Prior Recipients 2026 Student Awards Winners… Read More IMPORTANT DATES January 4, 2027 – Draft Paper Submission Deadline September 28, 2026 – Abstract Deadline Submission Portal is Open",
-  "published": "2026-12-09",
-  "relevance": 4,
-  "score": 11,
-  "source": "Conference watch",
-  "summary": {
-   "by": "claude",
-   "how": "Draft paper submission deadline January 4, 2027 via xcdsystem.com/itherm; the abstract deadline was September 28, 2026 and the portal is open.",
-   "impact": "Good fit for the GaN/AlGaN HEMT multiscale thermal modeling project and for industry-oriented thermal work; worth submitting if a draft can be ready by January 4, 2027 (check whether the passed abstract deadline blocks submission).",
-   "what": "IEEE ITherm, the main electronics thermal and thermomechanical conference; website updated with the draft-paper deadline.",
-   "why": "Main IEEE electronics-cooling venue, with GaN/HEMT thermal and cooling sessions."
-  },
-  "themes": [
-   "device"
-  ],
-  "title": "IEEE ITherm — website updated",
-  "url": "https://www.ieee-itherm.net/",
-  "venue": "Electronics thermal & thermomechanical phenomena",
   "watched": []
  },
  {
@@ -110,6 +149,46 @@
   "title": "AI4Mat workshop (NeurIPS) — website updated",
   "url": "https://sites.google.com/view/ai4mat",
   "venue": "ML for materials (MLIP, data efficiency, agents)",
+  "watched": []
+ },
+ {
+  "abstract": "Main IEEE electronics-cooling venue, co-located with ECTC; GaN/HEMT thermal and cooling sessions. No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "IEEE ITherm",
+  "doi": "",
+  "first_seen": "2026-12-09",
+  "fit": "submit",
+  "focus": "",
+  "id": "5fdce676649a98ed",
+  "kind": "conference",
+  "kw_score": 8,
+  "matched": [
+   "HEMT",
+   "GaN",
+   "cooling",
+   "thermal"
+  ],
+  "mytools": [],
+  "page_excerpt": "IEEE ITherm Conference – The Intersociety Conference on Thermal and Thermomechanical Phenomena in Electronic Systems Skip to content support@ieee-itherm.net support@ieee-itherm.net LinkedIn IEEE ITherm Conference The Intersociety Conference on Thermal and Thermomechanical Phenomena in Electronic Systems Draft Paper Submission Draft Paper Submission Deadline: January 4, 2027 To submit a paper, please visit https://www.xcdsystem.com/itherm Requirements for Draft Papers MS Word Template… Read More Celebrating ITherm’s 25th Conference: A Summary of the 2026 Meeting 2026 Richard Chu Award Winner & Past Recipients 2026 ITherm Paper Award Winners & Prior Recipients 2026 Student Awards Winners… Read More IMPORTANT DATES January 4, 2027 – Draft Paper Submission Deadline September 28, 2026 – Abstract Deadline Submission Portal is Open",
+  "published": "2026-12-09",
+  "relevance": 4,
+  "score": 11,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "Draft paper submission deadline January 4, 2027 via xcdsystem.com/itherm; the abstract deadline was September 28, 2026 and the portal is open.",
+   "impact": "Good fit for the GaN/AlGaN HEMT multiscale thermal modeling project and for industry-oriented thermal work; worth submitting if a draft can be ready by January 4, 2027 (check whether the passed abstract deadline blocks submission).",
+   "what": "IEEE ITherm, the main electronics thermal and thermomechanical conference; website updated with the draft-paper deadline.",
+   "why": "Main IEEE electronics-cooling venue, with GaN/HEMT thermal and cooling sessions."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "IEEE ITherm — website updated",
+  "url": "https://www.ieee-itherm.net/",
+  "venue": "Electronics thermal & thermomechanical phenomena",
   "watched": []
  },
  {

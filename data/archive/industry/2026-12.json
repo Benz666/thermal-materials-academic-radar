@@ -1,40 +1,144 @@
 [
  {
-  "abstract": "Thermo_pw is a driver of quantum-ESPRESSO routines for the automatic computation of ab-initio material properties. Topics: density-functional-theory, materials-science, quantum-espresso.",
-  "authors": [
-   "dalcorso"
-  ],
+  "abstract": "Silicon photonics is critical for high-bandwidth AI accelerators and data centers, yet traditional physical verification relies on fractured layout polygons that obscure optical design intent. This white paper examines how advanced Calibre verification workflows reconstruct curved geometries, extract true centerlines and width profiles, and execute comprehensive physical verification. By bridging layout representation and optical physics, IC design teams can eliminate design rule violations, prevent signal degradation, and achieve first-pass silicon photonics tape-out success. What you’ll learn: How fractured layout polygons obscure crucial optical geometry and degrade photonic simulation accuracy. Advanced techniques for reconstructing true physical waveguides, centerlines, and width profiles in Calibre. Methodologies for achieving first-pass tape-out success and reliable optical performance in advanced silicon photonics designs. Who should read this: Photonic integrated circuit (PIC) designers and layout engineers Physical verification and sign-off engineers Engineering managers and R&D leaders scaling silicon photonics for AI and high-speed networking Read the white paper . The post From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow appeared first on Semiconductor Engineering .",
+  "authors": [],
   "cat": "industry",
-  "created": "2017-02-14",
   "doi": "",
-  "first_seen": "2026-12-10",
+  "first_seen": "2026-12-11",
   "focus": "",
-  "id": "2178eae677a77852",
-  "kind": "repo",
-  "kw_score": 1,
+  "id": "594591e3a1438f99",
+  "kind": "news",
+  "kw_score": 4,
   "matched": [
-   "materials"
+   "semiconductor",
+   "simulation",
+   "physics"
   ],
   "mytools": [],
-  "published": "2026-12-09",
-  "relevance": 2,
+  "published": "2026-12-11",
+  "relevance": 1,
   "score": -2,
-  "source": "GitHub search",
-  "star_delta": null,
-  "stars": 65,
+  "source": "Semiconductor Engineering",
   "summary": {
    "by": "claude",
-   "how": "Fortran code built around Quantum ESPRESSO; topics are density-functional theory and materials science.",
-   "impact": "Low relevance: the reader uses VASP and phonopy/phono3py, though thermo_pw automates quasi-harmonic and phonon-based property workflows that could be a reference for automation.",
-   "what": "GitHub repository thermo_pw, a driver of Quantum ESPRESSO routines for automatic ab-initio computation of material properties.",
-   "why": "Not stated."
+   "how": "Calibre workflows for waveguide reconstruction and design rule checks aimed at first-pass tape-out.",
+   "impact": "Low relevance: EDA verification, no thermal content.",
+   "what": "White paper on Calibre physical verification for silicon photonics, reconstructing curved geometries, centerlines and width profiles.",
+   "why": "Fractured layout polygons obscure optical design intent and degrade verification and simulation accuracy."
   },
   "themes": [
    "industry"
   ],
-  "title": "dalcorso/thermo_pw",
-  "url": "https://github.com/dalcorso/thermo_pw",
-  "venue": "GitHub · Fortran",
+  "title": "From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow",
+  "url": "https://semiengineering.com/from-polygons-back-to-geometry-completing-the-silicon-photonics-verification-flow/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Say “AI” in a business strategy session inside a semiconductor company and everyone in the room mentally pictures the same thing: giant chips with hundreds to thousands of TOPS. The first examples that come to mind: the central ADAS (advanced driver assistance) computer in an automotive SoC, or a giant inference chip in a datacenter buildout. A four-figure bill of materials. A serious cooling budget. A team of machine-learning specialists arguing about transformer variants. If teams that don’t build that type of big box chips conclude that AI isn’t for them, they’ve made an oversight. That conclusion is wrong, and it gets more expensive every quarter. Take the automotive market as an example. While the financial markets focus at the top of the spectrum (ADAS, self-driving), AI has been quietly moving into every other socket in the car (infotainment, cabin sensing, radar, audio, battery management) with workloads that need one TOPS, or five, or twenty, running today on DSPs bolted to limited hardwired accelerators that would be better served by something far more programmable. And the same thing is happening well beyond the car, in printers, washing machines, hearing aids, sensor hubs and network gateways. You don’t need a moonshot to add AI to your product, just the right tool in the right socket. The whole spectrum is in play Look past the news headlines and you find the middle and lower end of the AI compute spectrum isn’t a niche, it’s where most of the volume sockets are found. Don’t believe me? Look at what the microcontroller folks are doing. Since early 2023 ST, NXP, Renesas and Infineon have all put NPUs (neural processing units, the blocks that run the AI math) into their mainstream MCU catalogs. In September Analog Devices agreed to pay 1.35 billion for Alif…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-11",
+  "focus": "",
+  "id": "11f437fee6198dc6",
+  "kind": "news",
+  "kw_score": 6,
+  "matched": [
+   "semiconductor",
+   "cooling",
+   "automation",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-10",
+  "relevance": 1,
+  "score": 0,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Market argument with examples such as MCU vendors adding NPUs and Analog Devices' reported Alif acquisition.",
+   "impact": "Low relevance: little thermal content, only general semiconductor industry trend.",
+   "what": "Opinion piece arguing that low- and mid-range AI compute (1-20 TOPS NPUs in MCUs, automotive sockets, appliances) is where most volume lies.",
+   "why": "Companies not building large AI chips may wrongly conclude AI is not for them."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "A Little AI Goes A Long Way",
+  "url": "https://semiengineering.com/a-little-ai-goes-a-long-way/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Solid-state thermoelectric chamber gives engineers -40°C thermal cycling at their own lab bench, with setpoint stability measured in thousandths of a degree. AUSTIN, Texas, December 10, 2026 – Sheetak, Inc., an American manufacturer of thermoelectric coolers and precision thermal control […] The post Sheetak Launches Next-Gen QOOLSENSE™ Benchtop Thermal Test Chamber with -40°C to 90°C Range appeared first on Electronics Cooling .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-11",
+  "focus": "",
+  "id": "a890cf21201f0d2a",
+  "kind": "news",
+  "kw_score": 6,
+  "matched": [
+   "thermoelectric",
+   "cooling",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-09",
+  "relevance": 1,
+  "score": 0,
+  "source": "Electronics Cooling",
+  "summary": {
+   "by": "claude",
+   "how": "Thermoelectric cooler-based chamber; product announcement from Austin, Texas dated December 10, 2026.",
+   "impact": "Low relevance: commercial test equipment, no connection to the computational projects.",
+   "what": "Sheetak announced the QOOLSENSE benchtop thermal test chamber (-40 to 90 C) based on solid-state thermoelectric cooling.",
+   "why": "Gives engineers thermal cycling at the lab bench with setpoint stability in thousandths of a degree."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Sheetak Launches Next-Gen QOOLSENSE™ Benchtop Thermal Test Chamber with -40°C to 90°C Range",
+  "url": "https://www.electronics-cooling.com/2026/12/sheetak-launches-next-gen-qoolsense-benchtop-thermal-test-chamber-with-40c-to-90c-range/",
+  "venue": "Electronics Cooling",
+  "watched": []
+ },
+ {
+  "abstract": "For a decade, high bandwidth memory has followed a reliable script: stack more DRAM dies, widen the interface, raise the data rate, and ship a new generation every couple of years. That script is now being rewritten. As agentic AI workloads lean harder on bandwidth and capacity for long contexts and KV caches, the question is no longer just how fast the next HBM generation will be, but instead where the memory sits, who designs the logic beneath it, and how it is packaged. Four emerging directions, known as cHBM, SPHBM, zHBM and ZAM, answer those questions differently, and together they sketch the memory architecture of the next decade. The pressure behind the change Today’s HBM sits beside the processor on a silicon interposer. It delivers enormous bandwidth, but every bit still crosses a die-to-die interface, a PHY and an interposer trace before it is used. This architecture increases energy consumption and latency, and the interposer limits how many stacks a package can host. At the same time, reticle limits cap compute die size, so adding bandwidth and capacity means adding more memory around the edge of the package. Moving the data can consume more energy than computing on it. cHBM: The base die becomes a design surface Custom HBM, or cHBM, treats the logic base die as something to be designed rather than a fixed interface. Hyperscalers and GPU vendors want memory controller functions, specialized IP or protocol adaptation placed on the base die. The benefits are tangible: lower power, lower latency, better thermals and more compute-die area left for compute. The tension is commercial as much as technical. Compute vendors want to commoditize the DRAM, while DRAM suppliers want to own the base die and the logic on it. Expect that business negotiation to shape…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-11",
+  "focus": "",
+  "id": "8c7b272c1a4d3f71",
+  "kind": "news",
+  "kw_score": 9,
+  "matched": [
+   "HBM",
+   "substrate",
+   "GPU",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-10",
+  "relevance": 2,
+  "score": 6,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Discusses custom base dies, packaging and placement changes; mentions lower power, lower latency and better thermals for cHBM. No thermal numbers stated in the excerpt.",
+   "impact": "Industry context for 3D/advanced-packaging thermal management demand; no direct project link.",
+   "what": "Industry article on next-generation HBM directions: cHBM, SPHBM, zHBM and ZAM.",
+   "why": "Agentic AI workloads need more bandwidth and capacity, and data movement across die-to-die interfaces and interposers costs energy and latency."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "The Future Of Memory: Where HBM Goes Next",
+  "url": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/",
+  "venue": "Semiconductor Engineering",
   "watched": []
  },
  {
@@ -73,6 +177,44 @@
   "title": "llnl/ExaCA",
   "url": "https://github.com/llnl/ExaCA",
   "venue": "GitHub · C++",
+  "watched": []
+ },
+ {
+  "abstract": "Thermo_pw is a driver of quantum-ESPRESSO routines for the automatic computation of ab-initio material properties. Topics: density-functional-theory, materials-science, quantum-espresso.",
+  "authors": [
+   "dalcorso"
+  ],
+  "cat": "industry",
+  "created": "2017-02-14",
+  "doi": "",
+  "first_seen": "2026-12-10",
+  "focus": "",
+  "id": "2178eae677a77852",
+  "kind": "repo",
+  "kw_score": 1,
+  "matched": [
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-09",
+  "relevance": 2,
+  "score": -2,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 65,
+  "summary": {
+   "by": "claude",
+   "how": "Fortran code built around Quantum ESPRESSO; topics are density-functional theory and materials science.",
+   "impact": "Low relevance: the reader uses VASP and phonopy/phono3py, though thermo_pw automates quasi-harmonic and phonon-based property workflows that could be a reference for automation.",
+   "what": "GitHub repository thermo_pw, a driver of Quantum ESPRESSO routines for automatic ab-initio computation of material properties.",
+   "why": "Not stated."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "dalcorso/thermo_pw",
+  "url": "https://github.com/dalcorso/thermo_pw",
+  "venue": "GitHub · Fortran",
   "watched": []
  },
  {
@@ -149,6 +291,45 @@
   "watched": []
  },
  {
+  "abstract": "AI is driving extraordinary demand for compute, but delivering more processing power requires overcoming constraints across the entire infrastructure stack. Power, cooling, memory, interconnects, thermal effects, and growing system complexity can all prevent AI infrastructure from reaching its full potential. This white paper explores how a silicon-to-systems approach can help data center designers and compute providers maximize performance per watt, manage growing complexity, and deliver more usable compute capacity from chip to rack. What you’ll learn: Why performance per watt is becoming a critical metric for AI infrastructure How system-level bottlenecks can limit compute performance How to optimize performance across the compute stack Why advanced packaging, chiplets, and co-packaged optics increase the need for co-design How multiphysics simulation and digital twins can improve efficiency How silicon-to-systems engineering can increase usable compute capacity Read more here . The post Optimize AI Data Center Compute From Chip to Rack appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-10",
+  "focus": "",
+  "id": "e4312c06b6b1d2d3",
+  "kind": "news",
+  "kw_score": 17,
+  "matched": [
+   "chiplet",
+   "semiconductor",
+   "packaging",
+   "cooling",
+   "multiphysics",
+   "thermal",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-09",
+  "relevance": 2,
+  "score": 14,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "White paper (gated download); no technical results given in the summary.",
+   "impact": "Marginal industry-trend context for electronics thermal management and thermal simulation jobs; no technical content for the reader's projects. Low relevance.",
+   "what": "A vendor white paper on a silicon-to-systems approach for AI data-center compute, covering power, cooling, thermal effects, advanced packaging, chiplets and multiphysics simulation or digital twins.",
+   "why": "AI compute demand is constrained by power, cooling, memory and interconnects across the infrastructure stack."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Optimize AI Data Center Compute From Chip to Rack",
+  "url": "https://semiengineering.com/optimize-ai-data-center-compute-from-chip-to-rack/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
   "abstract": "Highlights DPA4.5, DPA4C, and Long-Range / Short-Range Physics DPA4.5 models & JAX support : Introduces DPA4.5 presets for pt_expt and JAX with per-block cutoffs and mixing depth, measured neighborhood density normalization, inversion-equivariant readouts, experimental merge-aware MoE training, compact canonical graph deployment, and JAX training/graph inference including forces, virials, and native-spin magnetic forces ( #6163 , #6173 ). DPA4 / DPA4C architecture & performance : Adds named model presets ( #6009 ), fixed radial presets ( #6016 ), multi-block attention and compressed deployment for DPA4C ( #6127 ), latent-charge long-range modeling (LES/SOG) for DPA4C ( #6116 ), and analytical short-range ZBL/NLH bridging with contact-based clamping ( #6045 , #6147 ). Faster inference and training : Delivers substantial DPA4/DPA4C CUDA and LAMMPS inference optimizations ( #6001 , #6110 , #6111 , #6160 ), SO(2) workspace reuse ( #6058 ), batched foreach EMA updates ( #6129 ), and shorter PyTorch CUDA operator compile times ( #6044 ). New Modeling, Statistics, and Data Capabilities New targets & backbones : Adds PyTorch charge density prediction ( #5999 ) and the Uni-Mol v1 backbone with self-supervised pretraining ( #6019 ). Statistics & training workflows : Adds isolated-atom energy references ( preset_out_bias / vacuum_ref ) ( #6022 ), OpenMD and Domain_cluster preset bias tables ( #6103 ), exact full-scan output statistics via streaming QR ( #6011 ), recursive LMDB inputs and weighted training groups ( #6096 ), checkpointed training data progress resumption ( #6093 ), independent per-rank task sampling ( #6137 ), and initializing native-spin fine-tuning from spin-free models ( #6094 ). LAMMPS, ASE, and Offline Agent Skills LAMMPS & Kokkos : Adds Cartesian native-spin…",
   "authors": [],
   "cat": "industry",
@@ -186,45 +367,6 @@
   "title": "DeePMD-kit v3.2.1",
   "url": "https://github.com/deepmodeling/deepmd-kit/releases/tag/v3.2.1",
   "venue": "DeePMD-kit",
-  "watched": []
- },
- {
-  "abstract": "AI is driving extraordinary demand for compute, but delivering more processing power requires overcoming constraints across the entire infrastructure stack. Power, cooling, memory, interconnects, thermal effects, and growing system complexity can all prevent AI infrastructure from reaching its full potential. This white paper explores how a silicon-to-systems approach can help data center designers and compute providers maximize performance per watt, manage growing complexity, and deliver more usable compute capacity from chip to rack. What you’ll learn: Why performance per watt is becoming a critical metric for AI infrastructure How system-level bottlenecks can limit compute performance How to optimize performance across the compute stack Why advanced packaging, chiplets, and co-packaged optics increase the need for co-design How multiphysics simulation and digital twins can improve efficiency How silicon-to-systems engineering can increase usable compute capacity Read more here . The post Optimize AI Data Center Compute From Chip to Rack appeared first on Semiconductor Engineering .",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-10",
-  "focus": "",
-  "id": "e4312c06b6b1d2d3",
-  "kind": "news",
-  "kw_score": 17,
-  "matched": [
-   "chiplet",
-   "semiconductor",
-   "packaging",
-   "cooling",
-   "multiphysics",
-   "thermal",
-   "simulation"
-  ],
-  "mytools": [],
-  "published": "2026-12-09",
-  "relevance": 2,
-  "score": 14,
-  "source": "Semiconductor Engineering",
-  "summary": {
-   "by": "claude",
-   "how": "White paper (gated download); no technical results given in the summary.",
-   "impact": "Marginal industry-trend context for electronics thermal management and thermal simulation jobs; no technical content for the reader's projects. Low relevance.",
-   "what": "A vendor white paper on a silicon-to-systems approach for AI data-center compute, covering power, cooling, thermal effects, advanced packaging, chiplets and multiphysics simulation or digital twins.",
-   "why": "AI compute demand is constrained by power, cooling, memory and interconnects across the infrastructure stack."
-  },
-  "themes": [
-   "device"
-  ],
-  "title": "Optimize AI Data Center Compute From Chip to Rack",
-  "url": "https://semiengineering.com/optimize-ai-data-center-compute-from-chip-to-rack/",
-  "venue": "Semiconductor Engineering",
   "watched": []
  },
  {

@@ -1,0 +1,152 @@
+{
+ "summaries": {
+  "131cc4863372a728": {
+   "what": "Extends ab initio many-body theory of electrons and phonons to include cubic anharmonicity, deriving an electron-phonon Hamiltonian with the bare dynamical matrix and three-phonon interaction, and from it coupled Boltzmann equations for phonons and electrons.",
+   "why": "The textbook Born-Oppenheimer-based Hamiltonian multiply counts diagrams beyond leading order and reproduces ab initio results only in the static limit.",
+   "how": "Expands the full electron-nuclear Hamiltonian around equilibrium and resums phonon self-energy diagrams into irreducible vertices and kernels, identifying three cubic-anharmonicity channels (renormalized three-phonon scattering, anharmonically corrected electron-phonon scattering, Debye-Waller channel). The Debye-Waller channel scales quadratically with k-points, like GW scattering rates.",
+   "impact": "Theory-level reference for phonon BTE with electron-phonon coupling; relevant background for the GaN/AlGaN HEMT and BAs phonon-BTE pipelines, though no direct workflow change (Not stated in the abstract whether any numerical results are given).",
+   "relevance": 3
+  },
+  "7e06fd191df15aec": {
+   "what": "First-principles study of single-layer CdAsSe3 combining phonon calculations, first-principles MD and Boltzmann transport theory for its thermoelectric properties.",
+   "why": "Searching for 2D materials with intrinsically low lattice thermal conductivity and good carrier transport for thermoelectrics.",
+   "how": "DFT with phonon and FPMD stability checks, HSE06/GGA band gaps (1.833/0.920 eV), Boltzmann transport. Reports strong anharmonicity, lattice kappa of about 2.2 W/m/K at 300 K and max ZT of 1.66 (p) and 1.72 (n) at 500 K.",
+   "impact": "Low relevance: standard DFT+BTE screening of a 2D thermoelectric, no new method for GaN, InGaAs, BAs or MLIP work.",
+   "relevance": 2
+  },
+  "f8b5a49716d556ce": {
+   "what": "Describes a DFT/DFPT approach with Wannier interpolation of bands and electron-phonon matrix elements and a conjugate-gradient Boltzmann solver, applied to n-doped silicon.",
+   "why": "Needs an efficient and accurate way to sample the Brillouin zone for carrier scattering and thermoelectric transport.",
+   "how": "DFT/DFPT, Wannier interpolation, conjugate-gradient solution of the Boltzmann equation; computes electronic thermal and electrical conductivity, Lorenz number and Seebeck coefficient including phonon drag over a range of temperatures and carrier concentrations.",
+   "impact": "Low relevance: electron-transport workflow in silicon; only loosely related to the phonon-focused projects (possible background for electron-phonon coupling in GaN HEMT). Zenodo record, not peer reviewed.",
+   "relevance": 2
+  },
+  "ae714968cf65a6de": {
+   "what": "DFT+NEGF study of electronic, thermal and thermoelectric transport and I-V behavior of a MoS2 biphenylene network.",
+   "why": "Extending the biphenylene-network topology beyond carbon to explore anisotropic nanoelectronic devices.",
+   "how": "DFT with non-equilibrium Green's function. Phonon thermal conductance at room temperature is 0.28 nW/K (armchair) and 0.23 nW/K (zigzag); zT peaks 0.27 and 0.19; current ratio armchair/zigzag about 7e4 with negative differential conductance along zigzag.",
+   "impact": "Low relevance: 2D nanoelectronics/thermoelectrics with no link to the listed projects.",
+   "relevance": 1
+  },
+  "a7bb345163b0b46d": {
+   "what": "Proposes a reproducible model problem for intrinsic thermal rectification: steady gray phonon BTE (relaxation-time) in a square cell with an off-center circular pore and temperature-dependent mean free path.",
+   "why": "Rectification needs both spatial asymmetry and a temperature-dependent transport law; a verified benchmark is needed for nonlinear BTE solvers and nanoporous rectifier design.",
+   "how": "Discrete ordinates method with iterative sweeping; validated against a 1D two-stream solver across Knudsen numbers and reciprocity in symmetric 2D cases; scans give a design map of the rectification index. Specific maximum values are not stated in the abstract text provided.",
+   "impact": "Useful as a verification case for the deterministic BTE solver (JAX-BTE) with nonlinear boundary/temperature dependence; gray model limits direct transfer to band-discretization work.",
+   "relevance": 4
+  },
+  "1bbbab46bb5d91f3": {
+   "what": "Develops a neuroevolution potential (NEP) for the Cu/Cu2O interface and uses NEMD to study thermal boundary resistance versus temperature, orientation, strain and oxide thickness.",
+   "why": "Copper oxidation in hybrid bonding creates Cu/Cu2O interfaces that add thermal boundary resistance in 3D ICs.",
+   "how": "NEP validated against DFT on lattice thermal conductivity, phonon dispersion and RDF; NEMD results: higher temperature lowers TBR via greater phonon DOS overlap, Cu2O(110) has the lowest TBR, compressive strain and thinner oxide improve heat transfer.",
+   "impact": "Directly parallel to the GaN/Al2O3 interface and MLIP-to-interfacial-conductance work: MLIP validation against phonon dispersion/kappa plus NEMD TBR analysis; also industry link to advanced packaging thermal management.",
+   "relevance": 5
+  },
+  "51e8ce467eb6c42e": {
+   "what": "Presents TurboMACE, an inference engine for trained MACE potentials enabling simulations of millions of atoms on a single GPU.",
+   "why": "Force evaluation time and memory limit the scale of MLIP simulations.",
+   "how": "Precomputes distance-dependent interactions, generates model-specific code for angular interactions, reuses memory across atom groups, and batches/tiles for ASE and i-PI. Reports 14.5x throughput in a 32-bead water i-PI run and 25.74 million atoms of SrTiO3 on one A100 80 GB (2.9x Symmetrix-XL; mace-torch with cuEquivariance reached 61,000 atoms).",
+   "impact": "Highly relevant: MACE is used for InGaAs and the work could scale NEMD/MD for GaN interfaces, SrTiO3 grain boundaries and BaTiO3 dislocations. Check code availability (Not stated in the abstract).",
+   "relevance": 5
+  },
+  "951a41a325681e3d": {
+   "what": "First-principles study of orthorhombic goldene covering structure, mechanics, G0W0 electronic structure, thermoelectric and GW+BSE optical properties.",
+   "why": "Metallenes such as goldene have recently been synthesized, opening new 2D material directions.",
+   "how": "Stability by cohesive energy, phonon dispersion and AIMD; G0W0 gives Fermi velocity about 1.01e6 m/s; thermoelectric analysis shows electron-dominated transport; GW+BSE for optical response.",
+   "impact": "Low relevance: 2D metal electronic/optical properties, no thermal transport method of use to the current projects.",
+   "relevance": 1
+  },
+  "17d7a831b996507a": {
+   "what": "Couples an eight-output neural network surrogate with analytical surface plasmon polariton dispersion to map double-pulse femtosecond irradiation regimes in nickel.",
+   "why": "Finding optimal operating regimes across coupled optical, thermal and plasmonic metrics is computationally demanding.",
+   "how": "Feedforward surrogate reproduces thermophysical and dielectric quantities across wavelength 248-1030 nm and delay 0-10 ps, including electron-phonon thermalization on a 1-2 ps scale; melting thresholds about 0.06-0.16 J/cm2 agree with prior results; identifies five operating regimes.",
+   "impact": "Low relevance: ultrafast laser-metal physics; only loosely connected via electron-phonon coupling and surrogate modeling.",
+   "relevance": 1
+  },
+  "6d47d879555d9226": {
+   "what": "AutoPhysicist-T, an LLM-based 25-stage agentic workflow that traces evidence from research question to manuscript for theoretical physics.",
+   "why": "Make the evidence behind theory claims traceable and auditable in LLM-assisted research.",
+   "how": "Bounded retrieval from arXiv and INSPIRE-HEP, stages covering planning, derivation, computation, evidence synthesis and review, with budgeted automatic progression and recovery from some failures; tested on two holographic QCD case studies; GPLv3 software.",
+   "impact": "Agent workflow design ideas (evidence tracking, bounded recovery) could transfer to automated lattice-dynamics/MD pipelines like MLPhonon, but the domain is high-energy theory, not materials.",
+   "relevance": 3
+  },
+  "395f08f543ce927d": {
+   "what": "SOFIA, an LLM agent that turns natural-language objectives into Brownian dynamics and DPD workflows in HOOMD-blue via an MCP server with validated templates, pre-flight checks and HPC access.",
+   "why": "Setting up simulations and judging whether results can be trusted relies heavily on human expertise.",
+   "how": "Evaluated on DPD solvent calibration, colloidal gels, invalid requests and fault diagnosis with four commercial LLMs; detected all ten faulted trajectories (exact cause in six) and caught all seven wrong automated verdicts; errors mostly came from protocol choices (stopping criteria, run length, system size) rather than agent code.",
+   "impact": "Relevant template for agents automating LAMMPS/phonopy workflows (MCP server, templates, physical validation, stopping criteria); the soft-matter domain differs from the reader's projects.",
+   "relevance": 4
+  },
+  "11518a40cd6eb2c3": {
+   "what": "MIRAP, a family of universal interatomic potentials co-designed with a GPU-accelerated MD engine.",
+   "why": "Cost and memory of universal MLIPs limit time and length scales, partly because potentials are designed independently of the engine.",
+   "how": "Memory-saving operations and runtime specialization of trained models; trained on OMat24; up to 80x faster than same-accuracy potentials on the same GPU and simulations above ten billion atoms on 128 GPUs; accuracy matches or exceeds existing models on materials, molecules and alloys.",
+   "impact": "Relevant to scaling MLIP-driven thermal MD (GaN interfaces, InGaAs alloys, BAs); worth checking code availability and whether it supports heat-flux/phonon workflows (Not stated in the abstract).",
+   "relevance": 4
+  },
+  "cda5981a4c99bec3": {
+   "what": "Extends the LESS quantum embedding framework to double-hybrid-in-DFT embedding with local MP2/double-hybrid acceleration.",
+   "why": "Double-hybrid MP2-like terms are too costly for realistic chemical environments.",
+   "how": "Benchmarks on organic, enzymatic and zeolite reactions with 171-238 QM atoms; about 0.1 kcal/mol uncertainty at 4-8 core hours, two orders of magnitude over conventional double-hybrid DFT.",
+   "impact": "Low relevance: quantum chemistry of reactions, not phonon or solid-state thermal transport.",
+   "relevance": 1
+  },
+  "f4441dd45c6be776": {
+   "what": "MagPES-MACE, an E(3)-equivariant MACE-based potential conditioned on atomic magnetic initialization, predicting energy, forces and local magnetic moments, plus magnetic-history-conditioned MD.",
+   "why": "Geometry-only MLIPs cannot distinguish multiple self-consistent electronic solutions for the same structure, relevant to magnetic and reducible oxide systems.",
+   "how": "Feature-wise linear modulation conditioning; tested on O2/Fe-N-C, O2/Mn1Au(111) and Au/CeO2.",
+   "impact": "Methodological interest as an MLIP failure-mode and extension study (multiple electronic states), though the systems are catalytic and magnetic; not directly tied to the thermal projects.",
+   "relevance": 3
+  },
+  "49b341ddae06ae04": {
+   "what": "Mini review of structure-engineering strategies for flexible polymer-based thermal interface materials.",
+   "why": "Flexible electronics need TIMs that dissipate heat while tolerating bending and compression, but higher conductivity usually costs compliance.",
+   "how": "Surveys hot pressing, template assembly, 3D printing, field and flow alignment, vacuum filtration, electrospinning, multilayer stacking and interfacial bridging, and discusses device-level thermal management and reliability.",
+   "impact": "Low relevance: experimental polymer composite review; marginal industry background on TIMs.",
+   "relevance": 1
+  },
+  "8c7b272c1a4d3f71": {
+   "what": "Industry article on next-generation HBM directions: cHBM, SPHBM, zHBM and ZAM.",
+   "why": "Agentic AI workloads need more bandwidth and capacity, and data movement across die-to-die interfaces and interposers costs energy and latency.",
+   "how": "Discusses custom base dies, packaging and placement changes; mentions lower power, lower latency and better thermals for cHBM. No thermal numbers stated in the excerpt.",
+   "impact": "Industry context for 3D/advanced-packaging thermal management demand; no direct project link.",
+   "relevance": 2
+  },
+  "11f437fee6198dc6": {
+   "what": "Opinion piece arguing that low- and mid-range AI compute (1-20 TOPS NPUs in MCUs, automotive sockets, appliances) is where most volume lies.",
+   "why": "Companies not building large AI chips may wrongly conclude AI is not for them.",
+   "how": "Market argument with examples such as MCU vendors adding NPUs and Analog Devices' reported Alif acquisition.",
+   "impact": "Low relevance: little thermal content, only general semiconductor industry trend.",
+   "relevance": 1
+  },
+  "a890cf21201f0d2a": {
+   "what": "Sheetak announced the QOOLSENSE benchtop thermal test chamber (-40 to 90 C) based on solid-state thermoelectric cooling.",
+   "why": "Gives engineers thermal cycling at the lab bench with setpoint stability in thousandths of a degree.",
+   "how": "Thermoelectric cooler-based chamber; product announcement from Austin, Texas dated December 10, 2026.",
+   "impact": "Low relevance: commercial test equipment, no connection to the computational projects.",
+   "relevance": 1
+  },
+  "594591e3a1438f99": {
+   "what": "White paper on Calibre physical verification for silicon photonics, reconstructing curved geometries, centerlines and width profiles.",
+   "why": "Fractured layout polygons obscure optical design intent and degrade verification and simulation accuracy.",
+   "how": "Calibre workflows for waveguide reconstruction and design rule checks aimed at first-pass tape-out.",
+   "impact": "Low relevance: EDA verification, no thermal content.",
+   "relevance": 1
+  },
+  "46e978b890ba0aee": {
+   "what": "AI4Mat workshop at NeurIPS 2026 (AI for accelerated materials design); website updated. The page excerpt states December 12, 2026 and lists the venue as Sydney, Australia; the abstract text says the deadline is December 12th, 2026.",
+   "why": "Platform for AI researchers and materials scientists on AI-driven discovery, synthesis and characterization.",
+   "how": "Short workshop papers; the deadline given on the page is December 12, 2026 (one day away). The excerpt shows the workshop itself is listed on December 12, so the date may be the event, not a submission deadline, and I could not confirm submission details.",
+   "impact": "Topic fits MLIP interpretability/data efficiency/agents, but the event is outside the US (Sydney) and the timing is unclear or too short for a submission; likely not worth pursuing.",
+   "relevance": 2
+  },
+  "41b7cdd712eca61f": {
+   "what": "ASME Summer Heat Transfer Conference (SHTC) 2027, Hilton Orlando, FL, USA, August 1-4, 2027; abstract deadline extended to December 15, 2026 and abstract notification December 22, 2026.",
+   "why": "Forum for heat and mass transfer research, with tracks including Nanoscale Thermal Transport, AI/ML and Data-Driven Thermal Sciences, Computational Heat Transfer, Heat Transfer in Electronic Equipment and Theory and Fundamental Research.",
+   "how": "Abstract submission through the ASME portal; deadline December 15, 2026 (4 days away), notification December 22.",
+   "impact": "Strong fit for the GaN/AlGaN HEMT multiscale modeling, JAX-BTE band discretization or interfacial transport work (nanoscale transport and electronics tracks); you presented at SHTC 2025. Worth submitting an abstract before December 15.",
+   "relevance": 5
+  }
+ },
+ "new_items": []
+}
