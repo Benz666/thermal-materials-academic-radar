@@ -1,41 +1,35 @@
 [
  {
-  "abstract": "You presented at SHTC 2025; core venue for phonon transport and device thermal modeling. Deadline-related text on the page: Submit Abstract Abstract submission deadline has been extended to Tuesday December 15 .",
+  "abstract": "Large ASME venue with nano/micro-scale heat transfer tracks; abstracts usually due Feb–Mar. No deadline sentences found on the page.",
   "always": true,
   "authors": [],
   "cat": "conferences",
-  "conf_name": "ASME Summer Heat Transfer Conference (SHTC)",
+  "conf_name": "ASME IMECE",
   "doi": "",
-  "first_seen": "2026-12-11",
+  "first_seen": "2026-12-12",
   "fit": "submit",
   "focus": "",
-  "id": "41b7cdd712eca61f",
+  "id": "a23faf9567f904f7",
   "kind": "conference",
-  "kw_score": 6,
-  "matched": [
-   "phonon",
-   "heat",
-   "thermal"
-  ],
+  "kw_score": 3,
+  "matched": [],
   "mytools": [],
-  "page_excerpt": "SHTC 2027 | Summer Heat Transfer Conference Skip to content FEDSM ES Authors/Organizers LOGIN Menu Summer Heat Transfer Conference In-Person Event Hilton Orlando Orlando, FL, USA August 1–4, 2027 Need Help? Submit Abstract Abstract submission deadline has been extended to Tuesday December 15 . Submit Now Join your colleagues at the 2027 Summer Heat Transfer Conference The conference will bring together international researchers and engineers focusing on heat and mass transfer in a variety of applications. The program of SHTC 2027 will include technical paper sessions, plenary lectures, committee meetings and social events. The objectives of the meeting are to provide a forum for presentation of state-of-the-art research and opportunities for technical interactions among participants. Tracks AI/ML & Data-Driven Thermal Sciences Data Center/Buildings Thermal Management Phase Change Phenomena Thermal Energy Storage & Waste Heat Recovery Heat Transfer in Energy Systems Thermophysical Properties Theory and Fundamental Research Nanoscale Thermal Transport Heat Transfer Equipment Aerospace Heat Transfer Gas Turbine Heat Transfer Transport Phenomena in Manufacturing and Materials Processing Heat Transfer in Electronic Equipment Heat and Mass Transfer in Biotechnology Computational Heat Transfer ASME Symposium Celebrating Professor Yildiz Bayazitoglu Posters Important Dates Dec 15 December 15, 2026 Abstract Submission DEADLINE EXTENDED Dec 22 December 22, 2026 Notification of Abstract",
-  "published": "2026-12-11",
-  "relevance": 5,
-  "score": 12,
+  "page_excerpt": "2027 IMECE® International Mechanical Engineering Congress & Exposition® Skip to content ASME International® Authors/Organizers LOGIN Menu International Mechanical Engineering Congress & Exposition® Advancing Global Solutions: Convergence to Transformative Impact In-Person Event Orange County Convention Center Orlando, Florida, USA October 31 – November 4, 2027 Conference: October 31 - November 4, 2027 Exhibition: November 1 - 3, 2027 Need Help? Submit Abstract IMECE 2027 ASME's International Mechanical Engineering Congress & Exposition (IMECE) is the only event where research leaders from academia, government, and industry converge to make connections and share insights for innovation across engineering disciplines. Present Your Research or Attend to: Meet your next R&D partner or employer in academia, industry, or government Unlock new research ideas and deepen your expertise across nearly 20 technical tracks Build your résumé and your organization's brand Share your insights with ASME’s largest and most diverse conference community Don't miss your chance to connect with 2,000+ research leaders, advance your career, and innovate at the intersection of engineering disciplines. Event Resources How to Submit an Abstract Tutorial How to Review Abstracts Tutorial How to Submit a Draft Paper Tutorial How to Review a Draft Paper iThenticate Guidelines IMECE 2026 ASME Journals Connect ASME Open Journal of Engineering ASME Privacy Policy Terms of Use Related Sites ASME.org © 2026 The",
+  "published": "2026-12-12",
+  "relevance": 3,
+  "score": 3,
   "source": "Conference watch",
   "summary": {
    "by": "claude",
-   "how": "Abstract submission through the ASME portal; deadline December 15, 2026 (4 days away), notification December 22.",
-   "impact": "Strong fit for the GaN/AlGaN HEMT multiscale modeling, JAX-BTE band discretization or interfacial transport work (nanoscale transport and electronics tracks); you presented at SHTC 2025. Worth submitting an abstract before December 15.",
-   "what": "ASME Summer Heat Transfer Conference (SHTC) 2027, Hilton Orlando, FL, USA, August 1-4, 2027; abstract deadline extended to December 15, 2026 and abstract notification December 22, 2026.",
-   "why": "Forum for heat and mass transfer research, with tracks including Nanoscale Thermal Transport, AI/ML and Data-Driven Thermal Sciences, Computational Heat Transfer, Heat Transfer in Electronic Equipment and Theory and Fundamental Research."
+   "how": "In-person event with abstract submission through ASME; no deadline was found on the page (abstracts are usually due Feb–Mar).",
+   "impact": "Worth considering for phonon transport or multiscale thermal modeling work (GaN HEMT, JAX-BTE), as a US venue in reach for a Notre Dame ME student. Watch for the abstract deadline.",
+   "what": "ASME IMECE 2027 will be held October 31 – November 4, 2027 at the Orange County Convention Center, Orlando, Florida; the page was updated.",
+   "why": "A large ASME venue with nearly 20 technical tracks, including nano/micro-scale heat transfer tracks."
   },
-  "themes": [
-   "industry"
-  ],
-  "title": "ASME Summer Heat Transfer Conference (SHTC) — website updated",
-  "url": "https://event.asme.org/SHTC",
-  "venue": "Heat transfer · nanoscale thermal transport",
+  "themes": [],
+  "title": "ASME IMECE — website updated",
+  "url": "https://event.asme.org/IMECE",
+  "venue": "Mechanical engineering congress (heat transfer tracks)",
   "watched": []
  },
  {
@@ -76,6 +70,45 @@
   "title": "AI4Mat workshop (NeurIPS) — website updated",
   "url": "https://sites.google.com/view/ai4mat",
   "venue": "ML for materials (MLIP, data efficiency, agents)",
+  "watched": []
+ },
+ {
+  "abstract": "You presented at SHTC 2025; core venue for phonon transport and device thermal modeling. Deadline-related text on the page: Submit Abstract Abstract submission deadline has been extended to Tuesday December 15 .",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "ASME Summer Heat Transfer Conference (SHTC)",
+  "doi": "",
+  "first_seen": "2026-12-11",
+  "fit": "submit",
+  "focus": "",
+  "id": "41b7cdd712eca61f",
+  "kind": "conference",
+  "kw_score": 6,
+  "matched": [
+   "phonon",
+   "heat",
+   "thermal"
+  ],
+  "mytools": [],
+  "page_excerpt": "SHTC 2027 | Summer Heat Transfer Conference Skip to content FEDSM ES Authors/Organizers LOGIN Menu Summer Heat Transfer Conference In-Person Event Hilton Orlando Orlando, FL, USA August 1–4, 2027 Need Help? Submit Abstract Abstract submission deadline has been extended to Tuesday December 15 . Submit Now Join your colleagues at the 2027 Summer Heat Transfer Conference The conference will bring together international researchers and engineers focusing on heat and mass transfer in a variety of applications. The program of SHTC 2027 will include technical paper sessions, plenary lectures, committee meetings and social events. The objectives of the meeting are to provide a forum for presentation of state-of-the-art research and opportunities for technical interactions among participants. Tracks AI/ML & Data-Driven Thermal Sciences Data Center/Buildings Thermal Management Phase Change Phenomena Thermal Energy Storage & Waste Heat Recovery Heat Transfer in Energy Systems Thermophysical Properties Theory and Fundamental Research Nanoscale Thermal Transport Heat Transfer Equipment Aerospace Heat Transfer Gas Turbine Heat Transfer Transport Phenomena in Manufacturing and Materials Processing Heat Transfer in Electronic Equipment Heat and Mass Transfer in Biotechnology Computational Heat Transfer ASME Symposium Celebrating Professor Yildiz Bayazitoglu Posters Important Dates Dec 15 December 15, 2026 Abstract Submission DEADLINE EXTENDED Dec 22 December 22, 2026 Notification of Abstract",
+  "published": "2026-12-11",
+  "relevance": 5,
+  "score": 12,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "Abstract submission through the ASME portal; deadline December 15, 2026 (4 days away), notification December 22.",
+   "impact": "Strong fit for the GaN/AlGaN HEMT multiscale modeling, JAX-BTE band discretization or interfacial transport work (nanoscale transport and electronics tracks); you presented at SHTC 2025. Worth submitting an abstract before December 15.",
+   "what": "ASME Summer Heat Transfer Conference (SHTC) 2027, Hilton Orlando, FL, USA, August 1-4, 2027; abstract deadline extended to December 15, 2026 and abstract notification December 22, 2026.",
+   "why": "Forum for heat and mass transfer research, with tracks including Nanoscale Thermal Transport, AI/ML and Data-Driven Thermal Sciences, Computational Heat Transfer, Heat Transfer in Electronic Equipment and Theory and Fundamental Research."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "ASME Summer Heat Transfer Conference (SHTC) — website updated",
+  "url": "https://event.asme.org/SHTC",
+  "venue": "Heat transfer · nanoscale thermal transport",
   "watched": []
  },
  {

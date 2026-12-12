@@ -1,5 +1,269 @@
 [
  {
+  "abstract": "Flexible implementation of cell lists to map the calculations of particle-pair dependent functions, such as forces, energies, neighbor lists, etc. Topics: minimum-distances, molecular-dynamics, molecular-dynamics-simulation.",
+  "authors": [
+   "m3g"
+  ],
+  "cat": "industry",
+  "created": "2021-06-05",
+  "doi": "",
+  "first_seen": "2026-12-12",
+  "focus": "",
+  "id": "4da664566a859404",
+  "kind": "repo",
+  "kw_score": 1,
+  "matched": [
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-11",
+  "relevance": 2,
+  "score": -2,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 103,
+  "summary": {
+   "by": "claude",
+   "how": "Julia library on GitHub; benchmarks are Not stated in the abstract.",
+   "impact": "Low relevance: neighbor-list tooling is loosely related to MD and MLIP inference speed, but the project uses Julia rather than the Python/JAX stack.",
+   "what": "CellListMap.jl, a flexible Julia implementation of cell lists for pair-dependent computations such as forces, energies and neighbor lists.",
+   "why": "Speed up particle-pair calculations in MD-type codes."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "m3g/CellListMap.jl",
+  "url": "https://github.com/m3g/CellListMap.jl",
+  "venue": "GitHub · Julia",
+  "watched": []
+ },
+ {
+  "abstract": "A high performace ReaxFF/AIMD trajectory analysis tool based on graph theory. Topics: computational-chemistry, graph-algorithms, molecular-dynamics, post-process, reaxff.",
+  "authors": [
+   "tgraphite"
+  ],
+  "cat": "industry",
+  "created": "2025-03-29",
+  "doi": "",
+  "first_seen": "2026-12-12",
+  "focus": "",
+  "id": "895d01c2636053cb",
+  "kind": "repo",
+  "kw_score": 1,
+  "matched": [
+   "chemistry"
+  ],
+  "mytools": [],
+  "published": "2026-12-12",
+  "relevance": 1,
+  "score": -5,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 90,
+  "summary": {
+   "by": "claude",
+   "how": "C++ tool using graph algorithms on GitHub; details Not stated in the abstract.",
+   "impact": "Low relevance: reactive chemistry analysis, not phonon transport.",
+   "what": "reax_tools, a C++ graph-theory based analysis tool for ReaxFF/AIMD trajectories.",
+   "why": "Post-process reactive MD trajectories efficiently."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "tgraphite/reax_tools",
+  "url": "https://github.com/tgraphite/reax_tools",
+  "venue": "GitHub · C++",
+  "watched": []
+ },
+ {
+  "abstract": "Agent Skills for computational biology — RNA-seq, single-cell, protein structure, molecular dynamics, peptide design, literature mining and publication figures. Turn any AI coding agent into a computational biology assistant. Topics: agent-skills, agent-skills-standard, bioinformatics, claude-code, claude-skills, computational-biology, literature-mining, molecular-dynamics, peptide-design, protein-structure, research-tools, rna-seq, scientific-visualization, single-cell.",
+  "authors": [
+   "ssinder"
+  ],
+  "cat": "industry",
+  "created": "2026-10-25",
+  "doi": "",
+  "first_seen": "2026-12-12",
+  "focus": "",
+  "id": "da9550c5e3b31d24",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "scientific",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 2,
+  "score": -1,
+  "source": "GitHub search",
+  "star_delta": 8,
+  "stars": 105,
+  "summary": {
+   "by": "claude",
+   "how": "A GitHub Python repository in the agent-skills standard format, for Claude Code.",
+   "impact": "Low relevance: biology focus; only the skill-packaging pattern is of mild interest for building materials-simulation agents.",
+   "what": "Agent skills repository for computational biology (RNA-seq, single-cell, protein structure, MD, peptide design, literature mining).",
+   "why": "Turn AI coding agents into computational biology assistants."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "ssinder/bioinformatics-agent-skills",
+  "url": "https://github.com/ssinder/bioinformatics-agent-skills",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "NWChem: Open Source High-Performance Computational Chemistry Topics: chemistry, computational-chemistry, density-functional-theory, electronic-structure-calculations, hartree-fock, molecular-simulation, nwchem, parallel-computing, quantum-chemistry.",
+  "authors": [
+   "nwchemgit"
+  ],
+  "cat": "industry",
+  "created": "2017-11-19",
+  "doi": "",
+  "first_seen": "2026-12-12",
+  "focus": "",
+  "id": "232598883375ac36",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "simulation",
+   "chemistry"
+  ],
+  "mytools": [],
+  "published": "2026-12-11",
+  "relevance": 1,
+  "score": -4,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 632,
+  "summary": {
+   "by": "claude",
+   "how": "Fortran code on GitHub; no new release or feature is stated.",
+   "impact": "Low relevance: molecular quantum chemistry code, not part of the VASP/LAMMPS/phonopy toolchain.",
+   "what": "NWChem, an open-source high-performance computational chemistry package (DFT, Hartree-Fock, quantum chemistry).",
+   "why": "Provide parallel electronic structure and molecular simulation."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "nwchemgit/nwchem",
+  "url": "https://github.com/nwchemgit/nwchem",
+  "venue": "GitHub · Fortran",
+  "watched": []
+ },
+ {
+  "abstract": "Warp v1.20.1 Warp v1.20.1 is a bugfix release following v1.20.0. Bug fix wp.launch() no longer raises a wp.WarpDeterminismError reporting an internal Warp error when a deterministic CUDA kernel reads an array field from an element of a struct array, such as items[i].values ( #2537 ). This error blocked Newton's camera sensor from rendering with determinism enabled. Kernels that also perform deterministic atomic updates in their forward pass still raise this error. That case remains open in #2537 .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-12",
+  "focus": "",
+  "id": "9a90928076d79b8b",
+  "kind": "tool",
+  "kw_score": 6,
+  "matched": [],
+  "mytools": [
+   "CUDA"
+  ],
+  "published": "2026-12-12",
+  "relevance": 2,
+  "score": 3,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Bug fix for issue #2537; kernels that also do deterministic atomic updates in the forward pass still raise the error.",
+   "impact": "Low relevance: Warp is a GPU Python framework, a possible alternative to JAX/CUDA for phonon solvers, but this release is a minor bugfix.",
+   "what": "NVIDIA Warp v1.20.1 bugfix release.",
+   "why": "Fix wp.launch() raising a spurious WarpDeterminismError for deterministic CUDA kernels that read array fields from struct-array elements."
+  },
+  "themes": [],
+  "title": "NVIDIA Warp v1.20.1",
+  "url": "https://github.com/NVIDIA/warp/releases/tag/v1.20.1",
+  "venue": "NVIDIA Warp",
+  "watched": []
+ },
+ {
+  "abstract": "Carborundum Universal Ltd (CUMI) of Chennai, India and Infineon Technologies AG of Munich, Germany have announced a strategic partnership to establish the largest silicon carbide (SiC) substrate wafer fabrication plant in India, supplying to compound semiconductor device manufacturers...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-12",
+  "focus": "",
+  "id": "5ca92bcdf6f80a24",
+  "kind": "news",
+  "kw_score": 7,
+  "matched": [
+   "SiC",
+   "semiconductor",
+   "substrate"
+  ],
+  "mytools": [],
+  "published": "2026-12-11",
+  "relevance": 1,
+  "score": 1,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "Strategic partnership; further terms are Not stated in the abstract.",
+   "impact": "Low relevance: industry supply-chain news on SiC; context for wide-bandgap power electronics hiring and market trends only.",
+   "what": "CUMI (India) and Infineon announced a partnership to build the largest SiC substrate wafer fabrication plant in India.",
+   "why": "Expand SiC substrate supply for compound semiconductor device makers."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "CUMI partners with Infineon to manufacture silicon carbide substrates in India",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-cumi-111226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "Reference-audited AI coding-agent skill library for computational chemistry, materials modeling, atomistic simulation, scientific ML, and related workflows. Topics: ai-agents, calphad, cheminformatics, claude-code, codex, computational-chemistry, density-functional-theory, electrochemistry, machine-learning-potentials, materials-science, molecular-dynamics, phase-field, scientific-machine-learning.",
+  "authors": [
+   "SFETNI"
+  ],
+  "cat": "industry",
+  "created": "2026-05-24",
+  "doi": "",
+  "first_seen": "2026-12-12",
+  "focus": "",
+  "id": "78fce67799b02942",
+  "kind": "repo",
+  "kw_score": 9,
+  "matched": [
+   "workflow",
+   "atomistic",
+   "simulation",
+   "materials",
+   "chemistry",
+   "scientific",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-11",
+  "relevance": 4,
+  "score": 12,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 31,
+  "summary": {
+   "by": "claude",
+   "how": "A GitHub Python repository of agent skills; topics include machine-learning-potentials, DFT and molecular dynamics. Details of coverage are Not stated in the abstract.",
+   "impact": "Relevant to the interest in agents for first-principles and MD workflows; worth browsing for ideas to apply to MLPhonon and LAMMPS/phonopy automation, but its quality is unverified.",
+   "what": "Open-source library of reference-audited skills for AI coding agents (Claude Code, Codex) covering computational chemistry, materials modeling, atomistic simulation, MLIPs and scientific ML.",
+   "why": "Give coding agents vetted domain knowledge for simulation workflows."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "SFETNI/Deep-Matter-Chem-Skills",
+  "url": "https://github.com/SFETNI/Deep-Matter-Chem-Skills",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
   "abstract": "Silicon photonics is critical for high-bandwidth AI accelerators and data centers, yet traditional physical verification relies on fractured layout polygons that obscure optical design intent. This white paper examines how advanced Calibre verification workflows reconstruct curved geometries, extract true centerlines and width profiles, and execute comprehensive physical verification. By bridging layout representation and optical physics, IC design teams can eliminate design rule violations, prevent signal degradation, and achieve first-pass silicon photonics tape-out success. What you’ll learn: How fractured layout polygons obscure crucial optical geometry and degrade photonic simulation accuracy. Advanced techniques for reconstructing true physical waveguides, centerlines, and width profiles in Calibre. Methodologies for achieving first-pass tape-out success and reliable optical performance in advanced silicon photonics designs. Who should read this: Photonic integrated circuit (PIC) designers and layout engineers Physical verification and sign-off engineers Engineering managers and R&D leaders scaling silicon photonics for AI and high-speed networking Read the white paper . The post From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow appeared first on Semiconductor Engineering .",
   "authors": [],
   "cat": "industry",

@@ -1,5 +1,549 @@
 [
  {
+  "abstract": "",
+  "authors": [
+   "Marwan Elias"
+  ],
+  "cat": "papers",
+  "doi": "10.22052/jns.2027.01.018",
+  "first_seen": "2026-12-12",
+  "focus": "computational",
+  "id": "6a568a5ba7717bf7",
+  "kind": "paper",
+  "kw_score": 6,
+  "matched": [
+   "thermoelectric"
+  ],
+  "mytools": [],
+  "published": "2027-01-01",
+  "relevance": 1,
+  "score": 0,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract.",
+   "impact": "Low relevance as far as can be judged from the title; InAs is related to InGaAs but no details are available.",
+   "what": "Paper on thermoelectric modelling and design screening of quantum-confined InAs spherical shells (title only; no abstract provided).",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Thermoelectric Modelling and Design Screening of Quantum-Confined InAs Spherical Shells",
+  "url": "https://doi.org/10.22052/jns.2027.01.018",
+  "venue": "Journal of Nanostructures",
+  "watched": []
+ },
+ {
+  "abstract": "The migration of impurity atoms on the surface of β-Ga2O3 is critical for both device reliability and process optimization. Here, density functional theory calculations and the nudged elastic band method were employed to investigate the intrinsic bonding properties and anisotropic migration behavior of H and Cl adsorbed on the low-index (100), (001), and (010) surfaces of β-Ga2O3. The study revealed that these two adsorbed impurities exhibit distinct bonding modes: H preferentially forms polar O–H bonds at O-capped sites and acts as an electron acceptor, whereas Cl tends to adsorb at unsaturated Ga sites, forming a weakly polar Ga–Cl bonding configuration. Both impurities exhibit strong surface-orientation-dependent migration kinetics: the β-Ga2O3 (001) surface serves as a kinetically preferred migration pathway with the lowest energy barrier, whereas the (010) surface exhibits significant migration suppression due to severe structural distortion and intense electronic rearrangement. Cl maintains a rigid closed-shell anion Cl-δ state in all configurations, with negligible charge changes (less than 0.04 e), resulting in lower migration barriers for Cl than for H on the (001) and (010) surfaces, indicating a stronger thermally activated migration tendency. This study elucidates the fundamental relationship between bond polarity, charge transfer, and migration barriers and provides fundamental physical insights into impurity transport behavior and surface electron regulation in wide-bandgap β-Ga2O3 materials.",
+  "authors": [
+   "Tongtong Wang",
+   "E Zhou",
+   "Yuchao Yan",
+   "Taiqiao Liu",
+   "Jiaren Feng",
+   "Jiwei Jiang",
+   "Ning Xia",
+   "Hui Zhang",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "10.1063/5.0348771",
+  "first_seen": "2026-12-12",
+  "focus": "computational",
+  "id": "64917a33780ab57e",
+  "kind": "paper",
+  "kw_score": 8,
+  "matched": [
+   "wide-bandgap",
+   "Ga2O3",
+   "reliability",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-11",
+  "relevance": 1,
+  "score": 2,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "The (001) surface has the lowest migration barrier and (010) suppresses migration; Cl has lower barriers than H on (001) and (010).",
+   "impact": "Low relevance: about surface impurity kinetics, not thermal transport; only a tangential link to wide-bandgap power devices like the GaN HEMT project.",
+   "what": "DFT and nudged-elastic-band study of H and Cl impurity bonding and migration on the (100), (001) and (010) surfaces of β-Ga2O3.",
+   "why": "Impurity migration affects device reliability and process optimization in Ga2O3."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Divergent bonding characteristics and crystal-orientation-dependent impurity migration on β -Ga2O3 surfaces",
+  "url": "https://doi.org/10.1063/5.0348771",
+  "venue": "Journal of Applied Physics",
+  "watched": []
+ },
+ {
+  "abstract": "We present large-scale ab initio phonon calculations for the molecular quantum spin liquid X[Pd(dmit)2]2. An unusually low average phonon velocity ( 700 {m/s}) and optical modes below 10 cm^{-1} confine the Debye T^{3} regime to T < 2 K. As the transfer-integral anisotropy approaches the maximally frustrated regime (t'/t → 1), the lattice stiffens, ruling out lattice softening as the origin of the spin-liquid state. By quantifying the additional suppression of the thermal conductivity from experimental data, we observe a power-law behavior consistent with two-dimensional magnetic excitations with a nodal, approximately linear (Dirac-like) spectrum.",
+  "authors": [
+   "Shigeki Fujiyama",
+   "Kohei Ueda",
+   "Yuichi Otsuka"
+  ],
+  "cat": "papers",
+  "doi": "10.1103/6xlt-x7f2",
+  "first_seen": "2026-12-12",
+  "focus": "computational",
+  "id": "24ab85a1c5acccac",
+  "kind": "paper",
+  "kw_score": 8,
+  "matched": [
+   "phonon",
+   "softening",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-10",
+  "relevance": 3,
+  "score": 8,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Average phonon velocity of about 700 m/s and optical modes below 10 cm^-1 limit the Debye T^3 regime to T < 2 K; the lattice stiffens as t'/t approaches 1; residual κ suppression follows a power law consistent with 2D Dirac-like magnetic excitations.",
+   "impact": "Moderate relevance: a careful first-principles phonon baseline used to separate phonon from non-phonon heat carriers is a useful template, though the material is far from the GaN/BAs projects.",
+   "what": "Large-scale ab initio phonon calculations for the molecular quantum spin liquid X[Pd(dmit)2]2, combined with analysis of experimental thermal conductivity.",
+   "why": "Determine whether lattice softening explains the spin-liquid state and isolate the magnetic contribution to heat transport."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Power-law suppression of phonon thermal transport by magnetic excitations in a molecular quantum spin liquid",
+  "url": "https://doi.org/10.1103/6xlt-x7f2",
+  "venue": "Physical review. B./Physical review. B",
+  "watched": []
+ },
+ {
+  "abstract": "The molecular dynamics (MD) simulations were utilized to investigate the mechanical, elastic and thermal properties of FeNiCoCrAl high-entropy alloys (HEAs) at the atomic level. Two configurations were analyzed, initial model and a model four times larger, that satisfy the Born stability criteria, confirming their mechanical stability. The initial and fourth times larger models exhibit the highest Young’s moduli of 161.627 and 160.622GPa, respectively, indicating their considerable stiffness. Furthermore, the Kleinman parameter changes little with model size, showing that the calculated descriptor is insensitive to size change. However, the four-times-larger model retains higher flow stress during post-peak deformation, indicating improved resistance to strain-induced softening over the investigated strain range. Lattice rearrangement and increased model size reduce hardness, shear resistance, and increase elastic anisotropy in the larger atomic model. Furthermore, thermophysical analysis indicates that the two configurations exhibit melting temperatures of 1449.24 and 1438.04K, respectively. Overall, these findings underscore the importance of tailoring the mechanical properties of FCC high entropy alloys, highlighting their potential for advanced structural engineering applications. J. Bangladesh Acad. Sci. 50(4); 875–891: December 2026",
+  "authors": [
+   "Jenifer Yesmin Yangshi",
+   "Most. Meftaul Zannzti Kemi",
+   "Md Shahajan Ali",
+   "M. R. Khan",
+   "Md Shahajan Ali"
+  ],
+  "cat": "papers",
+  "doi": "10.3329/jbas.v50i4.95283",
+  "first_seen": "2026-12-12",
+  "focus": "computational",
+  "id": "e88f6e4dda5870c0",
+  "kind": "paper",
+  "kw_score": 8,
+  "matched": [
+   "softening",
+   "strain",
+   "thermal",
+   "atomistic",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-10",
+  "relevance": 1,
+  "score": 2,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Born stability criteria, Young's moduli of about 161.6 and 160.6 GPa, melting temperatures of 1449.24 and 1438.04 K; the interatomic potential is Not stated in the abstract.",
+   "impact": "Low relevance: mechanical properties of an alloy, no thermal transport or MLIP content.",
+   "what": "MD study of mechanical, elastic and thermal (melting) properties of FeNiCoCrAl high-entropy alloys for two model sizes.",
+   "why": "Understand how model size affects mechanical properties of FCC HEAs."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Atomistic modeling study of mechanical properties in FeNiCoCrAl high-entropy alloys for advanced engineering applications",
+  "url": "https://doi.org/10.3329/jbas.v50i4.95283",
+  "venue": "Journal of Bangladesh Academy of Sciences",
+  "watched": []
+ },
+ {
+  "abstract": "Two-dimensional Zintl EuZn2Sb2 is investigated as a thermoelectric material using first-principles calculations combined with Boltzmann transport theory. The lattice thermal conductivity is intrinsically low, with the directly calculated iterative-LBTE value decreasing from 0.1548 W m−1 K−1 at 300 K to 0.0731 W m−1 K−1 at 700 K. After effective-thickness normalization for the periodically repeated slab geometry, the effective lattice thermal conductivity, κLeff, decreases from 0.4645 to 0.2192 W m−1 K−1 over the same temperature range. Mode-resolved in-plane phonon group-velocity and phonon-lifetime analyses provide microscopic insight into phonon propagation and scattering, while the branch-resolved decomposition shows that optical modes contribute approximately 79−80% of the RTA lattice thermal conductivity over 300−700 K. Electronic transport calculations employing carrier-type-specific relaxation times reveal a pronounced asymmetry between hole- and electron-doped regimes. The optimized n-type region exhibits maximum ZT values of 1.145, 2.637, and 4.287 at 300, 500, and 700 K, respectively, whereas the corresponding p-type values are 0.295, 0.385, and 0.740. At 700 K, the peak n-type response combines a Seebeck coefficient of approximately −338.3 μV K−1, an electrical conductivity of 241.7 S cm−1, an electronic thermal conductivity of 0.232 W m−1 K−1, and a power factor of 27.7 μW cm−1 K−2. The predicted peak ZT of 4.287 is substantially higher than the experimentally reported maximum of approximately 0.92 for bulk EuZn2Sb2, although the comparison involves an optimized electron-doped regime rather than the experimentally observed p-type bulk state. The high calculated thermoelectric performance results from the combined balance of large thermopower, retained…",
+  "authors": [
+   "Emre Bölen"
+  ],
+  "cat": "papers",
+  "doi": "10.1021/acsaem.6c02963",
+  "first_seen": "2026-12-12",
+  "focus": "computational",
+  "id": "d62188f9dce3cdf2",
+  "kind": "paper",
+  "kw_score": 9,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "first-principles",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-10",
+  "relevance": 3,
+  "score": 9,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Iterative LBTE κ of 0.1548 to 0.0731 W/m/K (300–700 K, slab geometry), effective thickness normalization, optical modes give about 79–80% of RTA κ, predicted n-type ZT up to 4.287 at 700 K.",
+   "impact": "Moderate relevance: a phonon BTE workflow with mode-resolved analysis and a slab-thickness normalization caveat, which relates to the BTE side of the GaN/BAs work. The very high predicted ZT should be read with caution.",
+   "what": "First-principles plus Boltzmann transport study of 2D Zintl EuZn2Sb2, with iterative LBTE lattice thermal conductivity and mode-resolved phonon analysis.",
+   "why": "Evaluate its thermoelectric potential and the balance of electronic and phonon contributions."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "High Thermoelectric Performance in Two-Dimensional Zintl EuZn2Sb2: Balance of Electronic and Phonon Contributions",
+  "url": "https://doi.org/10.1021/acsaem.6c02963",
+  "venue": "ACS Applied Energy Materials",
+  "watched": []
+ },
+ {
+  "abstract": "First-principles DFT calculations are used to investigate for the first time, the structural, electronic, mechanical, thermal, optical, and thermoelectric properties of the double half-Heusler alloy YNbRh2Bi2. The compound crystallizes in a dynamically and thermodynamically stable orthorhombic phase (space group Pmn21, No. 31), confirmed by a formation energy of -0.86 eV atom-1 and the absence of imaginary phonon modes. HSE06 calculations reveal semiconducting behavior with an indirect band gap of 1.08 eV. The alloy is mechanically stable and ductile in character (B/G = 3.63) with a low lattice thermal conductivity (Kph) of 3.53 Wm-1K-1 at 300 K and a moderate Debye temperature (ΘD) of 307 K. Strong dielectric and optical absorption across the visible to UV range indicates suitability for optoelectronic devices. Thermoelectric analysis reveals a high Seebeck coefficient (S) of 528 μVK-1 at 50 K and a rising ZT, reaching 0.56 at 1000 K, establishing YNbRh2Bi2 as a promising thermoelectric and optoelectronic material. J. Bangladesh Acad. Sci. 50(4); 735–759: December 2026",
+  "authors": [
+   "Chaity Talukder",
+   "Nusrat Jahan",
+   "Md Ashraf Ali"
+  ],
+  "cat": "papers",
+  "doi": "10.3329/jbas.v50i4.95275",
+  "first_seen": "2026-12-12",
+  "focus": "computational",
+  "id": "8087bca53848e3b3",
+  "kind": "paper",
+  "kw_score": 10,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "first-principles",
+   "DFT",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-10",
+  "relevance": 2,
+  "score": 7,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "DFT with HSE06 (1.08 eV indirect gap), phonon stability check, lattice thermal conductivity 3.53 W/m/K at 300 K, ZT 0.56 at 1000 K.",
+   "impact": "Low relevance: a routine screening-style DFT study with no new method; the Debye-type κ estimate is not useful for the MLIP/BTE projects.",
+   "what": "First-principles study of the double half-Heusler YNbRh2Bi2 covering structure, electronic, mechanical, thermal, optical and thermoelectric properties.",
+   "why": "Explore a new compound as a thermoelectric and optoelectronic material."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Exploring the physical properties of double half-heusler YNbRh2Bi2 for thermoelectric device applications: A DFT scheme",
+  "url": "https://doi.org/10.3329/jbas.v50i4.95275",
+  "venue": "Journal of Bangladesh Academy of Sciences",
+  "watched": []
+ },
+ {
+  "abstract": "In this analysis, we evaluated the structural, optoelectronic, and thermoelectric properties of Ca2AlBO6 (B = Nb, Ta) double perovskites under different hydrostatic pressures (0–60 GPa) using the FP-LAPW approach within WIEN2k and semi-classical Boltzmann transport theory. The PBEsol-GGA computed structural optimizations and determined tolerance factor 0.975, confirming high structural stability. TB-mBJ based electronic calculations demonstrate a robust direct bandgap (Γ-Γ), identifying ambient Ca2AlNbO6 as a wide-bandgap semiconductor (3.011 eV) and Ca2AlTaO6 as an insulator (4.879 eV). Hydrostatic pressure systematically broadens both bandgaps without triggering structural phase transitions. Optical assessments reveal complete visible transparency paired with strong ultraviolet absorption (>), minimal reflection (R<10%), and high photoconductivity. The evaluated thermoelectric parameters indicate intrinsic p-type behavior with strong thermopower and stable room-tempera efficiency (). These physical attributes highlight both materials as promising candidates for pressure-tunable UV optoelectronics and thermal energy harvesting. J. Bangladesh Acad. Sci. 50(4); 815–829: December 2026",
+  "authors": [
+   "Minhazul Islam Nayem",
+   "Sahadat Jaman",
+   "Sayem Ul Alam",
+   "Mohammad Abdur Rashid"
+  ],
+  "cat": "papers",
+  "doi": "10.3329/jbas.v50i4.93710",
+  "first_seen": "2026-12-12",
+  "focus": "computational",
+  "id": "1972271da6b8e5e6",
+  "kind": "paper",
+  "kw_score": 12,
+  "matched": [
+   "thermoelectric",
+   "wide-bandgap",
+   "semiconductor",
+   "DFT",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-10",
+  "relevance": 1,
+  "score": 6,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "PBEsol structure, TB-mBJ band gaps (3.011 eV for Nb, 4.879 eV for Ta), semi-classical Boltzmann transport.",
+   "impact": "Low relevance: no phonon or lattice thermal transport work and no link to the GaN, InGaAs or BAs projects.",
+   "what": "FP-LAPW (WIEN2k) DFT study of Ca2AlBO6 (B = Nb, Ta) double perovskites under 0–60 GPa pressure.",
+   "why": "Assess pressure-tunable optoelectronic and thermoelectric behavior."
+  },
+  "themes": [
+   "device",
+   "phonon"
+  ],
+  "title": "Pressure-Induced Behavior on the Optoelectronic and Thermoelectric Performance of Ca2AlBO6 (B = Nb, Ta): A DFT Analysis",
+  "url": "https://doi.org/10.3329/jbas.v50i4.93710",
+  "venue": "Journal of Bangladesh Academy of Sciences",
+  "watched": []
+ },
+ {
+  "abstract": "Zinc oxide (ZnO) nanowires are candidate thermoelectric materials because their diameter influences lattice thermal conductivity (κl). We combine equilibrium molecular dynamics (LAMMPS, Green–Kubo), DFT + U calculations (Quantum ESPRESSO), and Boltzmann transport (BoltzTraP2) to evaluate κl, electronic transport coefficients, and the thermoelectric figure of merit (ZT) of [0001] ZnO nanowires with diameters ranging from 10 to 40 nm over the temperature range of 300–1000 K. At 300 K, κl decreases from 50.7 W·m−1·K−1 for bulk ZnO to 38.8 and 23.1 W·m−1·K−1 for the 40 and 10 nm nanowires, respectively, corresponding to reductions of approximately 23–55%. At 1000 K, the reduction decreases to approximately 7–26%. A gray Matthiessen model provides a phenomenological description of the diameter dependence, with an effective phonon mean free path of 12 nm at 300 K and 3.6 nm at 1000 K, illustrating the competition between boundary and Umklapp scattering. At the residual carrier concentration of 6 × 1016 cm−3, the electronic thermal conductivity remains below 0.004% of the total thermal conductivity, and ZT remains of the order of 10−4, reaching a maximum of approximately 5.4 × 10−4 at 1000 K. A single-parabolic-band analysis indicates that increasing the carrier concentration to approximately 1019 cm−3 could increase ZT by about one order of magnitude under the considered conditions.",
+  "authors": [
+   "Youmali Sanwogou",
+   "Hoavo Hova",
+   "Viorel Chihaia",
+   "Aurelian Marcu"
+  ],
+  "cat": "papers",
+  "doi": "10.3390/nano16241633",
+  "first_seen": "2026-12-12",
+  "focus": "computational",
+  "id": "c94a29d1f267a537",
+  "kind": "paper",
+  "kw_score": 14,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "oxide",
+   "LAMMPS",
+   "first-principles",
+   "DFT",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [
+   "LAMMPS"
+  ],
+  "published": "2026-12-10",
+  "relevance": 2,
+  "score": 11,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "κl drops from 50.7 W/m/K (bulk) to 38.8 (40 nm) and 23.1 (10 nm) at 300 K; a gray Matthiessen model gives effective MFP of 12 nm at 300 K and 3.6 nm at 1000 K; ZT is only about 1e-4 to 5.4e-4 at residual carrier density.",
+   "impact": "Low-to-moderate relevance: size-dependent κ via MD and a Matthiessen MFP model is loosely related to the JAX-BTE band discretization project, but the method is standard and uses an empirical potential.",
+   "what": "Combined Green–Kubo MD (LAMMPS), DFT+U and BoltzTraP2 study of [0001] ZnO nanowires, 10–40 nm diameter, 300–1000 K.",
+   "why": "Nanowire diameter tunes lattice thermal conductivity, which matters for thermoelectric performance."
+  },
+  "themes": [
+   "atomistic",
+   "phonon"
+  ],
+  "title": "Diameter-Dependent Thermal and Thermoelectric Transport Properties of ZnO Nanowires: A Combined Molecular Dynamics and First-Principles Study",
+  "url": "https://doi.org/10.3390/nano16241633",
+  "venue": "Nanomaterials",
+  "watched": []
+ },
+ {
+  "abstract": "Ultrafast double-pulse laser irradiation provides a versatile methodology of tailoring transient electronic excitation, lattice heating, and surface plasmon polariton propagation on transition-metal surfaces, however, identifying optimal operating regimes across coupled optical, thermal and plasmonic metrics remains computationally demanding. In this work, we investigate the multiscale response of bulk nickel across irradiation wavelengths λ_L e [248, 1030] nm and interpulse delays Δτ e [0, 10] ps up to the melting threshold by coupling an eight-output deep neural network surrogate with analytical air-Ni SPP dispersion relations. An efficient feedforward surrogate reproduces all eight thermophysical and transient dielectric quantities across dense parameter grids with high precision, resolving the spectral crossover from ultraviolet/visible 3d to sp interband absorption to near-infrared Drude-dominated metallic reflection alongside electron-phonon thermalization dynamics on the ~1-2 ps timescale. Moreover, the predicted melting thresholds (~0.06-0.16\\ {J/cm}^2), absorptivity profiles and relaxation dynamics agree quantitatively with established single- and double-pulse experimental and theoretical results across ultraviolet to near-infrared regimes. The evaluation of normalized indices across the (λL, Δτ) plane reveals five physically distinct multi-objective operating regimes characterising energy-efficient surface structuring, non-equilibrium hot-electron and magneto-plasmonic modulation, pulse-to-pulse coupling stability and coherent multi-cycle SPP propagation for uniform laser-induced periodic surface structures and tightly confined near field sensing.",
+  "authors": [
+   "George D. Tsibidis"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-11",
+  "focus": "mixed",
+  "id": "17d7a831b996507a",
+  "kind": "preprint",
+  "kw_score": 7,
+  "matched": [
+   "phonon",
+   "multiscale",
+   "electron-phonon",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-10",
+  "relevance": 1,
+  "score": 1,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Feedforward surrogate reproduces thermophysical and dielectric quantities across wavelength 248-1030 nm and delay 0-10 ps, including electron-phonon thermalization on a 1-2 ps scale; melting thresholds about 0.06-0.16 J/cm2 agree with prior results; identifies five operating regimes.",
+   "impact": "Low relevance: ultrafast laser-metal physics; only loosely connected via electron-phonon coupling and surrogate modeling.",
+   "what": "Couples an eight-output neural network surrogate with analytical surface plasmon polariton dispersion to map double-pulse femtosecond irradiation regimes in nickel.",
+   "why": "Finding optimal operating regimes across coupled optical, thermal and plasmonic metrics is computationally demanding."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Tailoring Ultrafast Optothermal and Surface Plasmon Polariton Regimes in Nickel via Double-Pulse Femtosecond Excitation and Neural Surrogate Modelling",
+  "url": "https://arxiv.org/abs/2612.17102v1",
+  "venue": "arXiv · physics.optics",
+  "watched": []
+ },
+ {
+  "abstract": "Double-hybrid (DH) density functionals provide the highest rung of density functional theory (DFT) accuracy, but their second-order Møller–Plesset (MP2)-like term can be computationally prohibitive when including realistic chemical environments. Here, we extend our local embedded subsystem (LESS) framework, previously introduced for projector- and Huzinaga-equation-based quantum embedding for hybrid DFT-in-generalized gradient approximation (GGA), by implementing DH-in-DFT embedding with hybrid or GGA DFT environments. We also combine it with local MP2 (LMP2) and local DH (LDH) acceleration and analyze the performance of the resulting LDH-in-GGA and LESS-accelerated LDH-in-GGA variants compared to LESS DH-in-GGA. Benchmarks are reported for environment-inclusive organo-, enzymatic, and zeolite-catalyzed reactions (171–238 quantum mechanical atoms), all exhibiting high DFT uncertainties at lower rungs. The LESS acceleration retains only 50%–60% of the atomic orbital and 20%–40% of the density-fitting basis functions for the high-level DH part, while yielding uncertainties of only about 0.1 kcal/mol. Combined with mixed basis sets, LESS DH-in-GGA surpasses the speed of LMP2-based LDH for these realistic environment sizes, requiring 4–8 core hours, i.e., two orders of magnitude speedup over conventional DH DFT. Importantly, the cost of the DH part in LESS DH-in-DFT becomes comparable to or less than the full system low-level DFT computation, even with GGA environment models. Our additional motivation emerges from the lower complexity of LESS Huzinaga embedding from the perspective of implementing derivative and spectroscopic properties. This technical benefit, in combination with its outstanding accuracy-over-cost performance, makes LESS-based quantum embedding highly…",
+  "authors": [
+   "Dénes Berta",
+   "József Csóka",
+   "Gyula Samu",
+   "Péter R. Nagy"
+  ],
+  "cat": "papers",
+  "doi": "10.1063/5.0361453",
+  "first_seen": "2026-12-11",
+  "focus": "computational",
+  "id": "cda5981a4c99bec3",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "benchmark",
+   "generaliz",
+   "embedding",
+   "DFT",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-10",
+  "relevance": 1,
+  "score": 1,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Benchmarks on organic, enzymatic and zeolite reactions with 171-238 QM atoms; about 0.1 kcal/mol uncertainty at 4-8 core hours, two orders of magnitude over conventional double-hybrid DFT.",
+   "impact": "Low relevance: quantum chemistry of reactions, not phonon or solid-state thermal transport.",
+   "what": "Extends the LESS quantum embedding framework to double-hybrid-in-DFT embedding with local MP2/double-hybrid acceleration.",
+   "why": "Double-hybrid MP2-like terms are too costly for realistic chemical environments."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Double-hybrid quality reactivity in converged quantum environments at GGA-like speed: Comparing local correlation and local quantum embedding accelerators",
+  "url": "https://doi.org/10.1063/5.0361453",
+  "venue": "The Journal of Chemical Physics",
+  "watched": []
+ },
+ {
+  "abstract": "The growing power density and mechanical complexity of flexible electronics are placing new demands on thermal interface materials (TIMs). Unlike their counterparts in rigid devices, TIMs for flexible electronics must dissipate heat efficiently while accommodating repeated bending, stretching, twisting, and compression. These requirements create an inherent challenge: increasing thermal conductivity often compromises mechanical compliance, whereas deformation can disrupt conductive networks and interfacial contact. Structural engineering provides an effective route to reconcile these competing demands by regulating filler orientation, network continuity, and heat-transfer pathways without relying solely on high filler loading. This review discusses the thermal transport principles underlying flexible polymer-based TIMs and examines recent progress in structure-engineering strategies, including hot pressing, template-assisted assembly, 3D printing, field-induced alignment, vacuum filtration, electrospinning, multilayer stacking, phase-separation-assisted assembly, flow-induced alignment, and in-situ interfacial bridging. Particular attention is given to how these approaches govern through-plane heat transport, mechanical compliance, and thermal stability under deformation. Recent developments in device-level thermal management are further discussed, highlighting the growing importance of interfacial contact and structural reliability beyond intrinsic thermal conductivity. Finally, remaining challenges in scalable manufacturing, long-term reliability, sustainability, and data-driven materials design are considered. These developments suggest a transition in flexible TIMs from simply enhancing thermal conductivity toward engineering mechanically adaptive and…",
+  "authors": [
+   "Tao Jiang",
+   "Jin Chen",
+   "Jiaqing Xiao",
+   "Jinhong Yu",
+   "Xinfeng Wu",
+   "Bin Sun"
+  ],
+  "cat": "papers",
+  "doi": "10.1007/s44562-026-00029-y",
+  "first_seen": "2026-12-11",
+  "focus": "",
+  "id": "49b341ddae06ae04",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "TIMs",
+   "reliability",
+   "interface",
+   "filler",
+   "polymer",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-09",
+  "relevance": 1,
+  "score": 1,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Surveys hot pressing, template assembly, 3D printing, field and flow alignment, vacuum filtration, electrospinning, multilayer stacking and interfacial bridging, and discusses device-level thermal management and reliability.",
+   "impact": "Low relevance: experimental polymer composite review; marginal industry background on TIMs.",
+   "what": "Mini review of structure-engineering strategies for flexible polymer-based thermal interface materials.",
+   "why": "Flexible electronics need TIMs that dissipate heat while tolerating bending and compression, but higher conductivity usually costs compliance."
+  },
+  "themes": [
+   "device",
+   "interface"
+  ],
+  "title": "Structure-engineered thermal interface materials for flexible electronics: a mini review",
+  "url": "https://doi.org/10.1007/s44562-026-00029-y",
+  "venue": "Thermal Functional Materials",
+  "watched": []
+ },
+ {
+  "abstract": "The rapid development of two-dimensional (2D) materials has been largely dominated by non-metallic systems. However, recent progress in the synthesis of metallenes, including goldene, has opened new directions for exploration. Here, we present a comprehensive first-principles study of the structural, mechanical, electronic, thermoelectric, and optical properties of orthorhombic goldene. Structural stability is confirmed by cohesive energy, phonon dispersion, and ab initio molecular dynamics (AIMD) simulations. The system exhibits mechanical flexibility with a relatively low Young’s modulus. Quasiparticle corrections within the G 0 W 0 framework reveal orbital-selective electronic states, with a calculated Fermi velocity (~1.01 × 10 6 m/s) comparable to graphene, indicating strong potential for high electrical conductivity. Thermoelectric analysis shows electron-dominated transport with enhanced performance at elevated temperatures. The optical response is metallic at low energies because of the dominant intraband Drude contribution, while the GW+BSE calculations reveal a strongly anisotropic interband response with excitonic features and finite-energy transition onsets. Anisotropic optical loss features are found in the visible-to-ultraviolet region, reflecting the direction-dependent optical response of metallic goldene. These results establish orthorhombic goldene as a promising platform for anisotropic optoelectronic and plasmonic applications.",
+  "authors": [
+   "M. S. Khan",
+   "Archana Kumari Sharma",
+   "Sunny Khan",
+   "Ziaul Raza Khan",
+   "Mohd. Shahid Khan",
+   "Sana Zafar"
+  ],
+  "cat": "papers",
+  "doi": "10.1088/1402-4896/aecbc2",
+  "first_seen": "2026-12-11",
+  "focus": "computational",
+  "id": "951a41a325681e3d",
+  "kind": "paper",
+  "kw_score": 8,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "first-principles",
+   "simulation",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 1,
+  "score": 2,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Stability by cohesive energy, phonon dispersion and AIMD; G0W0 gives Fermi velocity about 1.01e6 m/s; thermoelectric analysis shows electron-dominated transport; GW+BSE for optical response.",
+   "impact": "Low relevance: 2D metal electronic/optical properties, no thermal transport method of use to the current projects.",
+   "what": "First-principles study of orthorhombic goldene covering structure, mechanics, G0W0 electronic structure, thermoelectric and GW+BSE optical properties.",
+   "why": "Metallenes such as goldene have recently been synthesized, opening new 2D material directions."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Electronic, thermoelectric and excitonic optical properties of orthorhombic goldene from GW+BSE calculations",
+  "url": "https://doi.org/10.1088/1402-4896/aecbc2",
+  "venue": "Physica Scripta",
+  "watched": []
+ },
+ {
+  "abstract": "Motivated by the experimental realization of the two-dimensional (2D) carbon biphenylene network (BPN), the theoretical extension of the BPN topology to various groups of elements was successfully implemented. In this work, we performed first principles and quantum transport calculations to reveal the electronic, thermal, and thermoelectric performance and current-voltage (I-V) behavior of the pristine MoS2-BPN by using density functional theory (DFT) combined with non-equilibrium Green's function (NEGF) formalism. At room temperature, the phonon thermal conductance is remarkably low along both the armchair and zigzag orientations, with values of 0.28 nW K-1 and 0.23 nW K-1, respectively. The directional dependence of the electronic and thermal transport properties is clearly reflected in the thermoelectric figure of merit (zT) values, which reach first peaks at 0.27 and 0.19 along the armchair and zigzag directions, respectively. The current-voltage (I-V) characteristics demonstrate an exceptionally strong transport anisotropy, characterized by a substantial current ratio of Iarmchair/Izigzag ≈ 7 × 104. Furthermore, while the current along the armchair direction increases steadily with the applied bias, transport along the zigzag direction is characterized by a pronounced intrinsic negative differential conductance (NDC). This contrast highlights fundamentally distinct charge transport mechanisms along the two orthogonal axes. As a consequence, different directions of this BPN phase of MoS2 can be tailored for distinct nanoelectronic applications, where the armchair and zigzag axes serve as a reliable current switch and an active NDC device, respectively.",
+  "authors": [
+   "Gözde Özbal Sargın"
+  ],
+  "cat": "papers",
+  "doi": "10.1039/d6cp02180h",
+  "first_seen": "2026-12-11",
+  "focus": "computational",
+  "id": "ae714968cf65a6de",
+  "kind": "paper",
+  "kw_score": 10,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "first-principles",
+   "DFT",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-09",
+  "relevance": 1,
+  "score": 4,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "DFT with non-equilibrium Green's function. Phonon thermal conductance at room temperature is 0.28 nW/K (armchair) and 0.23 nW/K (zigzag); zT peaks 0.27 and 0.19; current ratio armchair/zigzag about 7e4 with negative differential conductance along zigzag.",
+   "impact": "Low relevance: 2D nanoelectronics/thermoelectrics with no link to the listed projects.",
+   "what": "DFT+NEGF study of electronic, thermal and thermoelectric transport and I-V behavior of a MoS2 biphenylene network.",
+   "why": "Extending the biphenylene-network topology beyond carbon to explore anisotropic nanoelectronic devices."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Direction-dependent quantum transport properties of MoS 2 integrated into biphenylene configuration",
+  "url": "https://doi.org/10.1039/d6cp02180h",
+  "venue": "Physical Chemistry Chemical Physics",
+  "watched": []
+ },
+ {
   "abstract": "We investigate the control of spin-selective Floquet topology and anomalous transverse responses in a compensated honeycomb antiferromagnet illuminated by counter-rotating bichromatic circularly polarized light. The relative phase and amplitude of the second harmonic reshape the Floquet mass, causing the two staggered-exchange spin sectors to undergo distinct band inversions. Exact one-period evolution yields C=0,1,2 Chern phases, including two C=1 states in which opposite conserved spin sectors carry the chiral boundary channel. Valley-gap transitions, full-zone ribbon spectra, and quasienergy-gap winding calculations consistently characterize these topological sectors. We further study the anomalous Hall, Nernst, and thermal Hall response kernels of the light-dressed effective bands. Their spin- and valley-dependent profiles reveal how optical control redistributes Berry curvature, producing different finite-doping responses even for configurations with identical total Chern numbers. The low-temperature limits recover the Chern-band Hall and Wiedemann--Franz relations within the equilibrium-occupation approximation. These results link phase-controlled spin-selective topology to the geometric structure of transverse thermoelectric and thermal responses.",
   "authors": [
    "Mudasir Shah",
@@ -114,44 +658,6 @@
   "watched": []
  },
  {
-  "abstract": "Ultrafast double-pulse laser irradiation provides a versatile methodology of tailoring transient electronic excitation, lattice heating, and surface plasmon polariton propagation on transition-metal surfaces, however, identifying optimal operating regimes across coupled optical, thermal and plasmonic metrics remains computationally demanding. In this work, we investigate the multiscale response of bulk nickel across irradiation wavelengths λ_L e [248, 1030] nm and interpulse delays Δτ e [0, 10] ps up to the melting threshold by coupling an eight-output deep neural network surrogate with analytical air-Ni SPP dispersion relations. An efficient feedforward surrogate reproduces all eight thermophysical and transient dielectric quantities across dense parameter grids with high precision, resolving the spectral crossover from ultraviolet/visible 3d to sp interband absorption to near-infrared Drude-dominated metallic reflection alongside electron-phonon thermalization dynamics on the ~1-2 ps timescale. Moreover, the predicted melting thresholds (~0.06-0.16\\ {J/cm}^2), absorptivity profiles and relaxation dynamics agree quantitatively with established single- and double-pulse experimental and theoretical results across ultraviolet to near-infrared regimes. The evaluation of normalized indices across the (λL, Δτ) plane reveals five physically distinct multi-objective operating regimes characterising energy-efficient surface structuring, non-equilibrium hot-electron and magneto-plasmonic modulation, pulse-to-pulse coupling stability and coherent multi-cycle SPP propagation for uniform laser-induced periodic surface structures and tightly confined near field sensing.",
-  "authors": [
-   "George D. Tsibidis"
-  ],
-  "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-11",
-  "focus": "mixed",
-  "id": "17d7a831b996507a",
-  "kind": "preprint",
-  "kw_score": 7,
-  "matched": [
-   "phonon",
-   "multiscale",
-   "electron-phonon",
-   "thermal"
-  ],
-  "mytools": [],
-  "published": "2026-12-10",
-  "relevance": 1,
-  "score": 1,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "Feedforward surrogate reproduces thermophysical and dielectric quantities across wavelength 248-1030 nm and delay 0-10 ps, including electron-phonon thermalization on a 1-2 ps scale; melting thresholds about 0.06-0.16 J/cm2 agree with prior results; identifies five operating regimes.",
-   "impact": "Low relevance: ultrafast laser-metal physics; only loosely connected via electron-phonon coupling and surrogate modeling.",
-   "what": "Couples an eight-output neural network surrogate with analytical surface plasmon polariton dispersion to map double-pulse femtosecond irradiation regimes in nickel.",
-   "why": "Finding optimal operating regimes across coupled optical, thermal and plasmonic metrics is computationally demanding."
-  },
-  "themes": [
-   "atomistic"
-  ],
-  "title": "Tailoring Ultrafast Optothermal and Surface Plasmon Polariton Regimes in Nickel via Double-Pulse Femtosecond Excitation and Neural Surrogate Modelling",
-  "url": "https://arxiv.org/abs/2612.17102v1",
-  "venue": "arXiv · physics.optics",
-  "watched": []
- },
- {
   "abstract": "We present \\AutoPhysicist{}, a large language model (LLM)-based workflow designed to make the evidence behind theoretical physics claims traceable from the research question to the manuscript. Starting from a \\TeX{} source package, a PDF, or an arXiv identifier, it builds a literature context through bounded retrieval from arXiv and INSPIRE-HEP. It records the research question, assumptions, closest applicable prior work, and the minimum evidence required to assess the proposed contribution. Its 25 stages cover research planning, derivation, data acquisition and computation where applicable, evidence synthesis, manuscript preparation, and review. The workflow retains source materials, intermediate artifacts, and execution records. Evidence Synthesis links proposed claims to the material examined and results obtained, identifying outstanding checks. Depending on the evidence, the output may be a paper draft, an exploratory manuscript, or a research report. For completed runs, Final Report summarizes deliverables, support for retained claims, and open questions. The application supports interactive operation, automatic progression under a budget, and bounded recovery from selected technical failures. We evaluated the workflow in two end-to-end case studies in holographic QCD, on baryon-number susceptibilities and longitudinal vector-meson modes. Each run produced an exploratory report documenting the checks performed, the conclusions they support, and remaining open questions. Scientific output quality depends on the model, available sources, and checks performed. Model-assisted reviews document the basis for their conclusions but do not replace independent scientific assessment. The software is licensed under the GNU General Public License, version~3 or later.",
   "authors": [
    "Xun Chen",
@@ -190,6 +696,128 @@
   "title": "AutoPhysicist-T: An Evidence-Guided Agentic Workflow for Theoretical Physics",
   "url": "https://arxiv.org/abs/2612.16988v1",
   "venue": "arXiv · hep-ph",
+  "watched": []
+ },
+ {
+  "abstract": "Abstract Geometry-only machine learning potentials do not provide an explicit label for distinguishing multiple self-consistent electronic solutions associated with identical or closely related atomic structures. This limitation is particularly relevant for magnetic catalytic and reducible oxide systems, where different spin-polarized or localized-electron states may exhibit distinct energies, forces, and local magnetic moments. Here, we introduce MagPES-MACE, an E(3)-equivariant interatomic potential in which atomic magnetic initialization is incorporated as a continuous conditioning variable through feature-wise linear modulation. The model jointly predicts total energy, atomic forces, and converged local magnetic moments. Building on these outputs, we introduce magnetic-history-conditioned molecular dynamics (MHC-MD), in which the predicted moments are recursively reused as the conditioning inputs for the subsequent time step, allowing branch-associated magnetic information to evolve along the trajectory. We demonstrate the framework across three representative systems with different electronic-state characteristics. We validate the framework on O2/Fe–N–C single-atom catalysts for static branch resolution and finite-temperature magnetic propagation, on the O2/Mn1Au(111) single-atom alloy system to assess the applicability of the same architecture to a chemically distinct adsorbate environment after system-specific training, and on Au/CeO2 for short-time tracking of Ce-centered localization states. Across these systems, MagPES-MACE reproduces branch-dependent energy, force, and magnetic-moment relationships while retaining the symmetry properties of the underlying equivariant model. The proposed framework provides a practical route for constructing…",
+  "authors": [
+   "Zhihong Wu",
+   "Jin-Cheng Liu"
+  ],
+  "cat": "papers",
+  "doi": "10.1021/acs.jctc.6c01679",
+  "first_seen": "2026-12-11",
+  "focus": "computational",
+  "id": "f4441dd45c6be776",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "MACE",
+   "DFT"
+  ],
+  "mytools": [
+   "MACE"
+  ],
+  "published": "2026-12-10",
+  "relevance": 3,
+  "score": 7,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Feature-wise linear modulation conditioning; tested on O2/Fe-N-C, O2/Mn1Au(111) and Au/CeO2.",
+   "impact": "Methodological interest as an MLIP failure-mode and extension study (multiple electronic states), though the systems are catalytic and magnetic; not directly tied to the thermal projects.",
+   "what": "MagPES-MACE, an E(3)-equivariant MACE-based potential conditioned on atomic magnetic initialization, predicting energy, forces and local magnetic moments, plus magnetic-history-conditioned MD.",
+   "why": "Geometry-only MLIPs cannot distinguish multiple self-consistent electronic solutions for the same structure, relevant to magnetic and reducible oxide systems."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Magnetic-Moment-Conditioned Machine Learning Potentials for Electronic-State-Dependent Surfaces in Catalytic Systems",
+  "url": "https://doi.org/10.1021/acs.jctc.6c01679",
+  "venue": "Journal of Chemical Theory and Computation",
+  "watched": []
+ },
+ {
+  "abstract": "The exploration of two-dimensional (2D) materials with intrinsically low lattice thermal conductivity and excellent carrier transport has become an effective strategy for developing high-performance thermoelectric materials. In this work, we systematically investigate the structural stability, electronic structure, carrier transport, and thermoelectric properties of single-layer (1L) CdAsSe3 using first-principles calculations combined with Boltzmann transport theory. Both phonon calculations and first-principles molecular dynamics (FPMD) simulations indicate good dynamical stability of 1L-CdAsSe3 within the simulated scope, although high-temperature structural stability warrants caution. In addition, electronic structure calculations reveal that 1L-CdAsSe3 is a direct bandgap semiconductor with a bandgap of 1.833 eV at the HSE06 level and 0.920 eV at the GGA level. In addition, strong lattice anharmonicity results in a low lattice thermal conductivity of only ∼2.2 W m-1 K-1 at 300 K. The combination of efficient carrier transport and suppressed phonon transport leads to outstanding thermoelectric performance, yielding maximum ZT values of 1.66 for p-type and 1.72 for n-type doping at 500 K. These findings demonstrate that 1L-CdAsSe3 is a promising 2D ternary thermoelectric material and provide valuable design guidelines for engineering electron and phonon transport in layered thermoelectric materials.",
+  "authors": [
+   "Won Seok Yun",
+   "Sang Wook Han",
+   "Myoung-Jae Lee"
+  ],
+  "cat": "papers",
+  "doi": "10.1039/d6cp03912j",
+  "first_seen": "2026-12-11",
+  "focus": "computational",
+  "id": "7e06fd191df15aec",
+  "kind": "paper",
+  "kw_score": 11,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "anharmonic",
+   "semiconductor",
+   "first-principles",
+   "thermal",
+   "simulation",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-09",
+  "relevance": 2,
+  "score": 8,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "DFT with phonon and FPMD stability checks, HSE06/GGA band gaps (1.833/0.920 eV), Boltzmann transport. Reports strong anharmonicity, lattice kappa of about 2.2 W/m/K at 300 K and max ZT of 1.66 (p) and 1.72 (n) at 500 K.",
+   "impact": "Low relevance: standard DFT+BTE screening of a 2D thermoelectric, no new method for GaN, InGaAs, BAs or MLIP work.",
+   "what": "First-principles study of single-layer CdAsSe3 combining phonon calculations, first-principles MD and Boltzmann transport theory for its thermoelectric properties.",
+   "why": "Searching for 2D materials with intrinsically low lattice thermal conductivity and good carrier transport for thermoelectrics."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "High thermoelectric performance of single-layer CdAsSe 3 enabled by strong anharmonic phonon scattering",
+  "url": "https://doi.org/10.1039/d6cp03912j",
+  "venue": "Physical Chemistry Chemical Physics",
+  "watched": []
+ },
+ {
+  "abstract": "We use density functional theory and density functionalperturbation theory for an accurate description of the electronic andvibrational properties of a system, including electron-phononinteractions; carriers’ scattering rates are computed using standardperturbation theory. We exploit Wannier interpolation (both forelectronic bands and electron-phonon matrix elements) for an efficientsampling of the Brillouin zone, and the solution of the Boltzmannequation is achieved via a fast and stable conjugate gradient scheme. Wediscuss the application of this approach to n-doped silicon. In particular,we discuss a number of thermoelectric properties such as thermal andelectrical conductivities of electrons, Lorenz number and Seebeckcoefficient, including the phonon drag effect, in a range of temperaturesand carrier concentration",
+  "authors": [
+   "Sharof Rashidov Toşpölatov Oğabek Uluğbek öğli"
+  ],
+  "cat": "papers",
+  "doi": "10.5281/zenodo.24990703",
+  "first_seen": "2026-12-11",
+  "focus": "computational",
+  "id": "f8b5a49716d556ce",
+  "kind": "preprint",
+  "kw_score": 11,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "electron-phonon",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-09",
+  "relevance": 2,
+  "score": 8,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "DFT/DFPT, Wannier interpolation, conjugate-gradient solution of the Boltzmann equation; computes electronic thermal and electrical conductivity, Lorenz number and Seebeck coefficient including phonon drag over a range of temperatures and carrier concentrations.",
+   "impact": "Low relevance: electron-transport workflow in silicon; only loosely related to the phonon-focused projects (possible background for electron-phonon coupling in GaN HEMT). Zenodo record, not peer reviewed.",
+   "what": "Describes a DFT/DFPT approach with Wannier interpolation of bands and electron-phonon matrix elements and a conjugate-gradient Boltzmann solver, applied to n-doped silicon.",
+   "why": "Needs an efficient and accurate way to sample the Brillouin zone for carrier scattering and thermoelectric transport."
+  },
+  "themes": [
+   "phonon",
+   "atomistic"
+  ],
+  "title": "PLANE-SPECIFIC RESISTIVITY AND TEMPERATURE DEPENDENCE",
+  "url": "https://doi.org/10.5281/zenodo.24990703",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "watched": []
  },
  {
@@ -280,131 +908,85 @@
   "watched": []
  },
  {
-  "abstract": "Double-hybrid (DH) density functionals provide the highest rung of density functional theory (DFT) accuracy, but their second-order Møller–Plesset (MP2)-like term can be computationally prohibitive when including realistic chemical environments. Here, we extend our local embedded subsystem (LESS) framework, previously introduced for projector- and Huzinaga-equation-based quantum embedding for hybrid DFT-in-generalized gradient approximation (GGA), by implementing DH-in-DFT embedding with hybrid or GGA DFT environments. We also combine it with local MP2 (LMP2) and local DH (LDH) acceleration and analyze the performance of the resulting LDH-in-GGA and LESS-accelerated LDH-in-GGA variants compared to LESS DH-in-GGA. Benchmarks are reported for environment-inclusive organo-, enzymatic, and zeolite-catalyzed reactions (171–238 quantum mechanical atoms), all exhibiting high DFT uncertainties at lower rungs. The LESS acceleration retains only 50%–60% of the atomic orbital and 20%–40% of the density-fitting basis functions for the high-level DH part, while yielding uncertainties of only about 0.1 kcal/mol. Combined with mixed basis sets, LESS DH-in-GGA surpasses the speed of LMP2-based LDH for these realistic environment sizes, requiring 4–8 core hours, i.e., two orders of magnitude speedup over conventional DH DFT. Importantly, the cost of the DH part in LESS DH-in-DFT becomes comparable to or less than the full system low-level DFT computation, even with GGA environment models. Our additional motivation emerges from the lower complexity of LESS Huzinaga embedding from the perspective of implementing derivative and spectroscopic properties. This technical benefit, in combination with its outstanding accuracy-over-cost performance, makes LESS-based quantum embedding highly…",
+  "abstract": "ABSTRACT Thermal rectification—unequal heat‐flux magnitudes under a reversed temperature bias—can arise in nanoscale solids when spatial symmetry breaking is combined with a temperature‐dependent transport law. We propose a simple, fully specified model problem for intrinsic rectification based on the steady gray phonon Boltzmann transport equation (BTE) in the relaxation‐time approximation. The model problem is a square unit cell containing a single circular pore whose center is shifted along the transport direction, with diffuse isothermal boundaries at and and periodicity in . The BTE is discretized using a discrete ordinates method () and solved by iterative sweeping. After validating a 1D two‐stream solver across Knudsen numbers and verifying reciprocity in symmetric 2D configurations, we introduce a controlled nonlinearity through a temperature‐dependent mean free path . Using the rectification index (so indicates stronger reverse conduction), we show that both symmetric geometries and constant‐ cases give , whereas the combination of pore asymmetry and yields finite rectification. For and Kn, a compact design map identifies the largest‐ case within the explored parameter set at and , achieving . The geometry, nondimensionalization, boundary models, and scan tables provided here form a reproducible reference for verifying nonlinear BTE solvers and for guiding the inverse design of nanoporous thermal rectifiers.",
   "authors": [
-   "Dénes Berta",
-   "József Csóka",
-   "Gyula Samu",
-   "Péter R. Nagy"
+   "Othman Soubai",
+   "Younes Abouelhanoune",
+   "Mohammed Taibi"
   ],
   "cat": "papers",
-  "doi": "10.1063/5.0361453",
+  "doi": "10.1002/jhmt.70003",
   "first_seen": "2026-12-11",
   "focus": "computational",
-  "id": "cda5981a4c99bec3",
+  "id": "a7bb345163b0b46d",
   "kind": "paper",
-  "kw_score": 7,
+  "kw_score": 9,
   "matched": [
-   "benchmark",
-   "generaliz",
-   "embedding",
-   "DFT",
-   "simulation"
+   "phonon",
+   "BTE",
+   "heat",
+   "thermal"
   ],
   "mytools": [],
   "published": "2026-12-10",
-  "relevance": 1,
-  "score": 1,
+  "relevance": 4,
+  "score": 12,
   "source": "Crossref",
   "summary": {
    "by": "claude",
-   "how": "Benchmarks on organic, enzymatic and zeolite reactions with 171-238 QM atoms; about 0.1 kcal/mol uncertainty at 4-8 core hours, two orders of magnitude over conventional double-hybrid DFT.",
-   "impact": "Low relevance: quantum chemistry of reactions, not phonon or solid-state thermal transport.",
-   "what": "Extends the LESS quantum embedding framework to double-hybrid-in-DFT embedding with local MP2/double-hybrid acceleration.",
-   "why": "Double-hybrid MP2-like terms are too costly for realistic chemical environments."
+   "how": "Discrete ordinates method with iterative sweeping; validated against a 1D two-stream solver across Knudsen numbers and reciprocity in symmetric 2D cases; scans give a design map of the rectification index. Specific maximum values are not stated in the abstract text provided.",
+   "impact": "Useful as a verification case for the deterministic BTE solver (JAX-BTE) with nonlinear boundary/temperature dependence; gray model limits direct transfer to band-discretization work.",
+   "what": "Proposes a reproducible model problem for intrinsic thermal rectification: steady gray phonon BTE (relaxation-time) in a square cell with an off-center circular pore and temperature-dependent mean free path.",
+   "why": "Rectification needs both spatial asymmetry and a temperature-dependent transport law; a verified benchmark is needed for nonlinear BTE solvers and nanoporous rectifier design."
   },
   "themes": [
-   "mlip"
+   "bte"
   ],
-  "title": "Double-hybrid quality reactivity in converged quantum environments at GGA-like speed: Comparing local correlation and local quantum embedding accelerators",
-  "url": "https://doi.org/10.1063/5.0361453",
-  "venue": "The Journal of Chemical Physics",
+  "title": "Thermal Rectification in Asymmetric Nanoporous Unit Cells: A Nonlinear Gray Phonon‐Boltzmann Transport Equation Model",
+  "url": "https://doi.org/10.1002/jhmt.70003",
+  "venue": "ASME Journal of Heat and Mass Transfer",
   "watched": []
  },
  {
-  "abstract": "Abstract Geometry-only machine learning potentials do not provide an explicit label for distinguishing multiple self-consistent electronic solutions associated with identical or closely related atomic structures. This limitation is particularly relevant for magnetic catalytic and reducible oxide systems, where different spin-polarized or localized-electron states may exhibit distinct energies, forces, and local magnetic moments. Here, we introduce MagPES-MACE, an E(3)-equivariant interatomic potential in which atomic magnetic initialization is incorporated as a continuous conditioning variable through feature-wise linear modulation. The model jointly predicts total energy, atomic forces, and converged local magnetic moments. Building on these outputs, we introduce magnetic-history-conditioned molecular dynamics (MHC-MD), in which the predicted moments are recursively reused as the conditioning inputs for the subsequent time step, allowing branch-associated magnetic information to evolve along the trajectory. We demonstrate the framework across three representative systems with different electronic-state characteristics. We validate the framework on O2/Fe–N–C single-atom catalysts for static branch resolution and finite-temperature magnetic propagation, on the O2/Mn1Au(111) single-atom alloy system to assess the applicability of the same architecture to a chemically distinct adsorbate environment after system-specific training, and on Au/CeO2 for short-time tracking of Ce-centered localization states. Across these systems, MagPES-MACE reproduces branch-dependent energy, force, and magnetic-moment relationships while retaining the symmetry properties of the underlying equivariant model. The proposed framework provides a practical route for constructing…",
+  "abstract": "We extend the {\\em ab initio} many-body theory of electrons and phonons, previously formulated within the harmonic approximation, to include cubic anharmonicity. Starting from the full electron-nuclear Hamiltonian and expanding around equilibrium, we derive an electron-phonon Hamiltonian featuring the bare (frozen-electron) dynamical matrix and three-phonon interaction, in contrast to the textbook first-principles Hamiltonian, which involves Born-Oppenheimer (BO) quantities. We show that the textbook Hamiltonian leads to multiple counting of diagrams when the electron-phonon interaction is treated beyond leading order, and that, even at leading order, it reproduces the {\\em ab initio} results only in the static limit. We then resum the phonon self-energy diagrams in terms of irreducible vertices and kernels, identifying three distinct contributions associated with cubic anharmonicity: three-phonon scattering with a dynamically renormalized vertex; electron-phonon scattering with an anharmonically corrected, nonlocal coupling; and a Debye-Waller channel in which an electron scatters by exchanging two phonons. From the resulting self-energy, we derive coupled Boltzmann equations for phonons and electrons, highlighting the need to include the Debye-Waller channel alongside the conventional three-phonon and Fan-Migdal processes for a consistent treatment of cubic anharmonicity. Notably, the Debye-Waller channel has the same quadratic scaling with the number of k-points as GW scattering rates.",
   "authors": [
-   "Zhihong Wu",
-   "Jin-Cheng Liu"
+   "Alessandro Moreci",
+   "Enrico Perfetto",
+   "Gianluca Stefanucci"
   ],
   "cat": "papers",
-  "doi": "10.1021/acs.jctc.6c01679",
+  "doi": "",
   "first_seen": "2026-12-11",
   "focus": "computational",
-  "id": "f4441dd45c6be776",
-  "kind": "paper",
-  "kw_score": 7,
+  "id": "131cc4863372a728",
+  "kind": "preprint",
+  "kw_score": 13,
   "matched": [
-   "MACE",
-   "DFT"
+   "phonon",
+   "anharmonic",
+   "three-phonon",
+   "electron-phonon",
+   "first-principles",
+   "harmonic"
   ],
-  "mytools": [
-   "MACE"
-  ],
+  "mytools": [],
   "published": "2026-12-10",
   "relevance": 3,
-  "score": 7,
-  "source": "Crossref",
+  "score": 13,
+  "source": "arXiv",
   "summary": {
    "by": "claude",
-   "how": "Feature-wise linear modulation conditioning; tested on O2/Fe-N-C, O2/Mn1Au(111) and Au/CeO2.",
-   "impact": "Methodological interest as an MLIP failure-mode and extension study (multiple electronic states), though the systems are catalytic and magnetic; not directly tied to the thermal projects.",
-   "what": "MagPES-MACE, an E(3)-equivariant MACE-based potential conditioned on atomic magnetic initialization, predicting energy, forces and local magnetic moments, plus magnetic-history-conditioned MD.",
-   "why": "Geometry-only MLIPs cannot distinguish multiple self-consistent electronic solutions for the same structure, relevant to magnetic and reducible oxide systems."
+   "how": "Expands the full electron-nuclear Hamiltonian around equilibrium and resums phonon self-energy diagrams into irreducible vertices and kernels, identifying three cubic-anharmonicity channels (renormalized three-phonon scattering, anharmonically corrected electron-phonon scattering, Debye-Waller channel). The Debye-Waller channel scales quadratically with k-points, like GW scattering rates.",
+   "impact": "Theory-level reference for phonon BTE with electron-phonon coupling; relevant background for the GaN/AlGaN HEMT and BAs phonon-BTE pipelines, though no direct workflow change (Not stated in the abstract whether any numerical results are given).",
+   "what": "Extends ab initio many-body theory of electrons and phonons to include cubic anharmonicity, deriving an electron-phonon Hamiltonian with the bare dynamical matrix and three-phonon interaction, and from it coupled Boltzmann equations for phonons and electrons.",
+   "why": "The textbook Born-Oppenheimer-based Hamiltonian multiply counts diagrams beyond leading order and reproduces ab initio results only in the static limit."
   },
   "themes": [
-   "mlip"
+   "atomistic"
   ],
-  "title": "Magnetic-Moment-Conditioned Machine Learning Potentials for Electronic-State-Dependent Surfaces in Catalytic Systems",
-  "url": "https://doi.org/10.1021/acs.jctc.6c01679",
-  "venue": "Journal of Chemical Theory and Computation",
-  "watched": []
- },
- {
-  "abstract": "The growing power density and mechanical complexity of flexible electronics are placing new demands on thermal interface materials (TIMs). Unlike their counterparts in rigid devices, TIMs for flexible electronics must dissipate heat efficiently while accommodating repeated bending, stretching, twisting, and compression. These requirements create an inherent challenge: increasing thermal conductivity often compromises mechanical compliance, whereas deformation can disrupt conductive networks and interfacial contact. Structural engineering provides an effective route to reconcile these competing demands by regulating filler orientation, network continuity, and heat-transfer pathways without relying solely on high filler loading. This review discusses the thermal transport principles underlying flexible polymer-based TIMs and examines recent progress in structure-engineering strategies, including hot pressing, template-assisted assembly, 3D printing, field-induced alignment, vacuum filtration, electrospinning, multilayer stacking, phase-separation-assisted assembly, flow-induced alignment, and in-situ interfacial bridging. Particular attention is given to how these approaches govern through-plane heat transport, mechanical compliance, and thermal stability under deformation. Recent developments in device-level thermal management are further discussed, highlighting the growing importance of interfacial contact and structural reliability beyond intrinsic thermal conductivity. Finally, remaining challenges in scalable manufacturing, long-term reliability, sustainability, and data-driven materials design are considered. These developments suggest a transition in flexible TIMs from simply enhancing thermal conductivity toward engineering mechanically adaptive and…",
-  "authors": [
-   "Tao Jiang",
-   "Jin Chen",
-   "Jiaqing Xiao",
-   "Jinhong Yu",
-   "Xinfeng Wu",
-   "Bin Sun"
-  ],
-  "cat": "papers",
-  "doi": "10.1007/s44562-026-00029-y",
-  "first_seen": "2026-12-11",
-  "focus": "",
-  "id": "49b341ddae06ae04",
-  "kind": "paper",
-  "kw_score": 7,
-  "matched": [
-   "TIMs",
-   "reliability",
-   "interface",
-   "filler",
-   "polymer",
-   "thermal",
-   "materials"
-  ],
-  "mytools": [],
-  "published": "2026-12-09",
-  "relevance": 1,
-  "score": 1,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "Surveys hot pressing, template assembly, 3D printing, field and flow alignment, vacuum filtration, electrospinning, multilayer stacking and interfacial bridging, and discusses device-level thermal management and reliability.",
-   "impact": "Low relevance: experimental polymer composite review; marginal industry background on TIMs.",
-   "what": "Mini review of structure-engineering strategies for flexible polymer-based thermal interface materials.",
-   "why": "Flexible electronics need TIMs that dissipate heat while tolerating bending and compression, but higher conductivity usually costs compliance."
-  },
-  "themes": [
-   "device",
-   "interface"
-  ],
-  "title": "Structure-engineered thermal interface materials for flexible electronics: a mini review",
-  "url": "https://doi.org/10.1007/s44562-026-00029-y",
-  "venue": "Thermal Functional Materials",
+  "title": "{\\em Ab Initio} Many Body Perturbation Theory of Electrons and Phonons with Cubic Anharmonicity",
+  "url": "https://arxiv.org/abs/2612.16327v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
   "watched": []
  },
  {
@@ -453,90 +1035,6 @@
   "watched": []
  },
  {
-  "abstract": "The rapid development of two-dimensional (2D) materials has been largely dominated by non-metallic systems. However, recent progress in the synthesis of metallenes, including goldene, has opened new directions for exploration. Here, we present a comprehensive first-principles study of the structural, mechanical, electronic, thermoelectric, and optical properties of orthorhombic goldene. Structural stability is confirmed by cohesive energy, phonon dispersion, and ab initio molecular dynamics (AIMD) simulations. The system exhibits mechanical flexibility with a relatively low Young’s modulus. Quasiparticle corrections within the G 0 W 0 framework reveal orbital-selective electronic states, with a calculated Fermi velocity (~1.01 × 10 6 m/s) comparable to graphene, indicating strong potential for high electrical conductivity. Thermoelectric analysis shows electron-dominated transport with enhanced performance at elevated temperatures. The optical response is metallic at low energies because of the dominant intraband Drude contribution, while the GW+BSE calculations reveal a strongly anisotropic interband response with excitonic features and finite-energy transition onsets. Anisotropic optical loss features are found in the visible-to-ultraviolet region, reflecting the direction-dependent optical response of metallic goldene. These results establish orthorhombic goldene as a promising platform for anisotropic optoelectronic and plasmonic applications.",
-  "authors": [
-   "M. S. Khan",
-   "Archana Kumari Sharma",
-   "Sunny Khan",
-   "Ziaul Raza Khan",
-   "Mohd. Shahid Khan",
-   "Sana Zafar"
-  ],
-  "cat": "papers",
-  "doi": "10.1088/1402-4896/aecbc2",
-  "first_seen": "2026-12-11",
-  "focus": "computational",
-  "id": "951a41a325681e3d",
-  "kind": "paper",
-  "kw_score": 8,
-  "matched": [
-   "thermoelectric",
-   "phonon",
-   "first-principles",
-   "simulation",
-   "materials"
-  ],
-  "mytools": [],
-  "published": "2026-12-08",
-  "relevance": 1,
-  "score": 2,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "Stability by cohesive energy, phonon dispersion and AIMD; G0W0 gives Fermi velocity about 1.01e6 m/s; thermoelectric analysis shows electron-dominated transport; GW+BSE for optical response.",
-   "impact": "Low relevance: 2D metal electronic/optical properties, no thermal transport method of use to the current projects.",
-   "what": "First-principles study of orthorhombic goldene covering structure, mechanics, G0W0 electronic structure, thermoelectric and GW+BSE optical properties.",
-   "why": "Metallenes such as goldene have recently been synthesized, opening new 2D material directions."
-  },
-  "themes": [
-   "phonon"
-  ],
-  "title": "Electronic, thermoelectric and excitonic optical properties of orthorhombic goldene from GW+BSE calculations",
-  "url": "https://doi.org/10.1088/1402-4896/aecbc2",
-  "venue": "Physica Scripta",
-  "watched": []
- },
- {
-  "abstract": "ABSTRACT Thermal rectification—unequal heat‐flux magnitudes under a reversed temperature bias—can arise in nanoscale solids when spatial symmetry breaking is combined with a temperature‐dependent transport law. We propose a simple, fully specified model problem for intrinsic rectification based on the steady gray phonon Boltzmann transport equation (BTE) in the relaxation‐time approximation. The model problem is a square unit cell containing a single circular pore whose center is shifted along the transport direction, with diffuse isothermal boundaries at and and periodicity in . The BTE is discretized using a discrete ordinates method () and solved by iterative sweeping. After validating a 1D two‐stream solver across Knudsen numbers and verifying reciprocity in symmetric 2D configurations, we introduce a controlled nonlinearity through a temperature‐dependent mean free path . Using the rectification index (so indicates stronger reverse conduction), we show that both symmetric geometries and constant‐ cases give , whereas the combination of pore asymmetry and yields finite rectification. For and Kn, a compact design map identifies the largest‐ case within the explored parameter set at and , achieving . The geometry, nondimensionalization, boundary models, and scan tables provided here form a reproducible reference for verifying nonlinear BTE solvers and for guiding the inverse design of nanoporous thermal rectifiers.",
-  "authors": [
-   "Othman Soubai",
-   "Younes Abouelhanoune",
-   "Mohammed Taibi"
-  ],
-  "cat": "papers",
-  "doi": "10.1002/jhmt.70003",
-  "first_seen": "2026-12-11",
-  "focus": "computational",
-  "id": "a7bb345163b0b46d",
-  "kind": "paper",
-  "kw_score": 9,
-  "matched": [
-   "phonon",
-   "BTE",
-   "heat",
-   "thermal"
-  ],
-  "mytools": [],
-  "published": "2026-12-10",
-  "relevance": 4,
-  "score": 12,
-  "source": "Crossref",
-  "summary": {
-   "by": "claude",
-   "how": "Discrete ordinates method with iterative sweeping; validated against a 1D two-stream solver across Knudsen numbers and reciprocity in symmetric 2D cases; scans give a design map of the rectification index. Specific maximum values are not stated in the abstract text provided.",
-   "impact": "Useful as a verification case for the deterministic BTE solver (JAX-BTE) with nonlinear boundary/temperature dependence; gray model limits direct transfer to band-discretization work.",
-   "what": "Proposes a reproducible model problem for intrinsic thermal rectification: steady gray phonon BTE (relaxation-time) in a square cell with an off-center circular pore and temperature-dependent mean free path.",
-   "why": "Rectification needs both spatial asymmetry and a temperature-dependent transport law; a verified benchmark is needed for nonlinear BTE solvers and nanoporous rectifier design."
-  },
-  "themes": [
-   "bte"
-  ],
-  "title": "Thermal Rectification in Asymmetric Nanoporous Unit Cells: A Nonlinear Gray Phonon‐Boltzmann Transport Equation Model",
-  "url": "https://doi.org/10.1002/jhmt.70003",
-  "venue": "ASME Journal of Heat and Mass Transfer",
-  "watched": []
- },
- {
   "abstract": "Copper oxidation during hybrid bonding inevitably forms Cu/Cu 2 O heterogeneous interfaces, introducing additional thermal boundary resistance (TBR) and degrading heat dissipation in advanced three-dimensional integrated circuits. In this work, a dedicated neuroevolution potential (NEP) is developed for the Cu/Cu 2 O interfacial system and validated against density functional theory calculations in terms of lattice thermal conductivity, phonon dispersion, and radial distribution functions. Based on the validated potential, non-equilibrium molecular dynamics simulations are performed to investigate the effects of temperature, crystal orientation, uniaxial strain, and Cu 2 O thickness on interfacial thermal transport. The results show that increasing temperature significantly reduces the TBR by enhancing the phonon density of states overlap across the interface. The Cu 2 O(110) orientation exhibits the lowest TBR owing to enhanced low-frequency phonon transport induced by orientation-dependent inelastic phonon scattering. In addition, compressive strain and a reduced oxide thickness effectively improve interfacial heat transfer by strengthening phonon coupling and suppressing phonon scattering. This work provides a reliable machine-learning potential for atomistic simulations of Cu/Cu 2 O interfaces and offers theoretical guidance for thermal management and process optimization of Cu–Cu hybrid bonding.",
   "authors": [
    "Yang Xi",
@@ -582,170 +1080,6 @@
   "title": "Investigating thermal transport across oxide layers at hybrid bonding metal interfaces via machine learning potentials",
   "url": "https://doi.org/10.1038/s41524-026-02403-4",
   "venue": "npj Computational Materials",
-  "watched": []
- },
- {
-  "abstract": "Motivated by the experimental realization of the two-dimensional (2D) carbon biphenylene network (BPN), the theoretical extension of the BPN topology to various groups of elements was successfully implemented. In this work, we performed first principles and quantum transport calculations to reveal the electronic, thermal, and thermoelectric performance and current-voltage (I-V) behavior of the pristine MoS2-BPN by using density functional theory (DFT) combined with non-equilibrium Green's function (NEGF) formalism. At room temperature, the phonon thermal conductance is remarkably low along both the armchair and zigzag orientations, with values of 0.28 nW K-1 and 0.23 nW K-1, respectively. The directional dependence of the electronic and thermal transport properties is clearly reflected in the thermoelectric figure of merit (zT) values, which reach first peaks at 0.27 and 0.19 along the armchair and zigzag directions, respectively. The current-voltage (I-V) characteristics demonstrate an exceptionally strong transport anisotropy, characterized by a substantial current ratio of Iarmchair/Izigzag ≈ 7 × 104. Furthermore, while the current along the armchair direction increases steadily with the applied bias, transport along the zigzag direction is characterized by a pronounced intrinsic negative differential conductance (NDC). This contrast highlights fundamentally distinct charge transport mechanisms along the two orthogonal axes. As a consequence, different directions of this BPN phase of MoS2 can be tailored for distinct nanoelectronic applications, where the armchair and zigzag axes serve as a reliable current switch and an active NDC device, respectively.",
-  "authors": [
-   "Gözde Özbal Sargın"
-  ],
-  "cat": "papers",
-  "doi": "10.1039/d6cp02180h",
-  "first_seen": "2026-12-11",
-  "focus": "computational",
-  "id": "ae714968cf65a6de",
-  "kind": "paper",
-  "kw_score": 10,
-  "matched": [
-   "thermoelectric",
-   "phonon",
-   "first-principles",
-   "DFT",
-   "thermal"
-  ],
-  "mytools": [],
-  "published": "2026-12-09",
-  "relevance": 1,
-  "score": 4,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "DFT with non-equilibrium Green's function. Phonon thermal conductance at room temperature is 0.28 nW/K (armchair) and 0.23 nW/K (zigzag); zT peaks 0.27 and 0.19; current ratio armchair/zigzag about 7e4 with negative differential conductance along zigzag.",
-   "impact": "Low relevance: 2D nanoelectronics/thermoelectrics with no link to the listed projects.",
-   "what": "DFT+NEGF study of electronic, thermal and thermoelectric transport and I-V behavior of a MoS2 biphenylene network.",
-   "why": "Extending the biphenylene-network topology beyond carbon to explore anisotropic nanoelectronic devices."
-  },
-  "themes": [
-   "phonon"
-  ],
-  "title": "Direction-dependent quantum transport properties of MoS 2 integrated into biphenylene configuration",
-  "url": "https://doi.org/10.1039/d6cp02180h",
-  "venue": "Physical Chemistry Chemical Physics",
-  "watched": []
- },
- {
-  "abstract": "The exploration of two-dimensional (2D) materials with intrinsically low lattice thermal conductivity and excellent carrier transport has become an effective strategy for developing high-performance thermoelectric materials. In this work, we systematically investigate the structural stability, electronic structure, carrier transport, and thermoelectric properties of single-layer (1L) CdAsSe3 using first-principles calculations combined with Boltzmann transport theory. Both phonon calculations and first-principles molecular dynamics (FPMD) simulations indicate good dynamical stability of 1L-CdAsSe3 within the simulated scope, although high-temperature structural stability warrants caution. In addition, electronic structure calculations reveal that 1L-CdAsSe3 is a direct bandgap semiconductor with a bandgap of 1.833 eV at the HSE06 level and 0.920 eV at the GGA level. In addition, strong lattice anharmonicity results in a low lattice thermal conductivity of only ∼2.2 W m-1 K-1 at 300 K. The combination of efficient carrier transport and suppressed phonon transport leads to outstanding thermoelectric performance, yielding maximum ZT values of 1.66 for p-type and 1.72 for n-type doping at 500 K. These findings demonstrate that 1L-CdAsSe3 is a promising 2D ternary thermoelectric material and provide valuable design guidelines for engineering electron and phonon transport in layered thermoelectric materials.",
-  "authors": [
-   "Won Seok Yun",
-   "Sang Wook Han",
-   "Myoung-Jae Lee"
-  ],
-  "cat": "papers",
-  "doi": "10.1039/d6cp03912j",
-  "first_seen": "2026-12-11",
-  "focus": "computational",
-  "id": "7e06fd191df15aec",
-  "kind": "paper",
-  "kw_score": 11,
-  "matched": [
-   "thermoelectric",
-   "phonon",
-   "anharmonic",
-   "semiconductor",
-   "first-principles",
-   "thermal",
-   "simulation",
-   "materials"
-  ],
-  "mytools": [],
-  "published": "2026-12-09",
-  "relevance": 2,
-  "score": 8,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "DFT with phonon and FPMD stability checks, HSE06/GGA band gaps (1.833/0.920 eV), Boltzmann transport. Reports strong anharmonicity, lattice kappa of about 2.2 W/m/K at 300 K and max ZT of 1.66 (p) and 1.72 (n) at 500 K.",
-   "impact": "Low relevance: standard DFT+BTE screening of a 2D thermoelectric, no new method for GaN, InGaAs, BAs or MLIP work.",
-   "what": "First-principles study of single-layer CdAsSe3 combining phonon calculations, first-principles MD and Boltzmann transport theory for its thermoelectric properties.",
-   "why": "Searching for 2D materials with intrinsically low lattice thermal conductivity and good carrier transport for thermoelectrics."
-  },
-  "themes": [
-   "phonon"
-  ],
-  "title": "High thermoelectric performance of single-layer CdAsSe 3 enabled by strong anharmonic phonon scattering",
-  "url": "https://doi.org/10.1039/d6cp03912j",
-  "venue": "Physical Chemistry Chemical Physics",
-  "watched": []
- },
- {
-  "abstract": "We use density functional theory and density functionalperturbation theory for an accurate description of the electronic andvibrational properties of a system, including electron-phononinteractions; carriers’ scattering rates are computed using standardperturbation theory. We exploit Wannier interpolation (both forelectronic bands and electron-phonon matrix elements) for an efficientsampling of the Brillouin zone, and the solution of the Boltzmannequation is achieved via a fast and stable conjugate gradient scheme. Wediscuss the application of this approach to n-doped silicon. In particular,we discuss a number of thermoelectric properties such as thermal andelectrical conductivities of electrons, Lorenz number and Seebeckcoefficient, including the phonon drag effect, in a range of temperaturesand carrier concentration",
-  "authors": [
-   "Sharof Rashidov Toşpölatov Oğabek Uluğbek öğli"
-  ],
-  "cat": "papers",
-  "doi": "10.5281/zenodo.24990703",
-  "first_seen": "2026-12-11",
-  "focus": "computational",
-  "id": "f8b5a49716d556ce",
-  "kind": "preprint",
-  "kw_score": 11,
-  "matched": [
-   "thermoelectric",
-   "phonon",
-   "electron-phonon",
-   "thermal"
-  ],
-  "mytools": [],
-  "published": "2026-12-09",
-  "relevance": 2,
-  "score": 8,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "DFT/DFPT, Wannier interpolation, conjugate-gradient solution of the Boltzmann equation; computes electronic thermal and electrical conductivity, Lorenz number and Seebeck coefficient including phonon drag over a range of temperatures and carrier concentrations.",
-   "impact": "Low relevance: electron-transport workflow in silicon; only loosely related to the phonon-focused projects (possible background for electron-phonon coupling in GaN HEMT). Zenodo record, not peer reviewed.",
-   "what": "Describes a DFT/DFPT approach with Wannier interpolation of bands and electron-phonon matrix elements and a conjugate-gradient Boltzmann solver, applied to n-doped silicon.",
-   "why": "Needs an efficient and accurate way to sample the Brillouin zone for carrier scattering and thermoelectric transport."
-  },
-  "themes": [
-   "phonon",
-   "atomistic"
-  ],
-  "title": "PLANE-SPECIFIC RESISTIVITY AND TEMPERATURE DEPENDENCE",
-  "url": "https://doi.org/10.5281/zenodo.24990703",
-  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-  "watched": []
- },
- {
-  "abstract": "We extend the {\\em ab initio} many-body theory of electrons and phonons, previously formulated within the harmonic approximation, to include cubic anharmonicity. Starting from the full electron-nuclear Hamiltonian and expanding around equilibrium, we derive an electron-phonon Hamiltonian featuring the bare (frozen-electron) dynamical matrix and three-phonon interaction, in contrast to the textbook first-principles Hamiltonian, which involves Born-Oppenheimer (BO) quantities. We show that the textbook Hamiltonian leads to multiple counting of diagrams when the electron-phonon interaction is treated beyond leading order, and that, even at leading order, it reproduces the {\\em ab initio} results only in the static limit. We then resum the phonon self-energy diagrams in terms of irreducible vertices and kernels, identifying three distinct contributions associated with cubic anharmonicity: three-phonon scattering with a dynamically renormalized vertex; electron-phonon scattering with an anharmonically corrected, nonlocal coupling; and a Debye-Waller channel in which an electron scatters by exchanging two phonons. From the resulting self-energy, we derive coupled Boltzmann equations for phonons and electrons, highlighting the need to include the Debye-Waller channel alongside the conventional three-phonon and Fan-Migdal processes for a consistent treatment of cubic anharmonicity. Notably, the Debye-Waller channel has the same quadratic scaling with the number of k-points as GW scattering rates.",
-  "authors": [
-   "Alessandro Moreci",
-   "Enrico Perfetto",
-   "Gianluca Stefanucci"
-  ],
-  "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-11",
-  "focus": "computational",
-  "id": "131cc4863372a728",
-  "kind": "preprint",
-  "kw_score": 13,
-  "matched": [
-   "phonon",
-   "anharmonic",
-   "three-phonon",
-   "electron-phonon",
-   "first-principles",
-   "harmonic"
-  ],
-  "mytools": [],
-  "published": "2026-12-10",
-  "relevance": 3,
-  "score": 13,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "Expands the full electron-nuclear Hamiltonian around equilibrium and resums phonon self-energy diagrams into irreducible vertices and kernels, identifying three cubic-anharmonicity channels (renormalized three-phonon scattering, anharmonically corrected electron-phonon scattering, Debye-Waller channel). The Debye-Waller channel scales quadratically with k-points, like GW scattering rates.",
-   "impact": "Theory-level reference for phonon BTE with electron-phonon coupling; relevant background for the GaN/AlGaN HEMT and BAs phonon-BTE pipelines, though no direct workflow change (Not stated in the abstract whether any numerical results are given).",
-   "what": "Extends ab initio many-body theory of electrons and phonons to include cubic anharmonicity, deriving an electron-phonon Hamiltonian with the bare dynamical matrix and three-phonon interaction, and from it coupled Boltzmann equations for phonons and electrons.",
-   "why": "The textbook Born-Oppenheimer-based Hamiltonian multiply counts diagrams beyond leading order and reproduces ab initio results only in the static limit."
-  },
-  "themes": [
-   "atomistic"
-  ],
-  "title": "{\\em Ab Initio} Many Body Perturbation Theory of Electrons and Phonons with Cubic Anharmonicity",
-  "url": "https://arxiv.org/abs/2612.16327v1",
-  "venue": "arXiv · cond-mat.mtrl-sci",
   "watched": []
  },
  {
