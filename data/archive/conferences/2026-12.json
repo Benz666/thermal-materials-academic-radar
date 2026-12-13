@@ -1,5 +1,45 @@
 [
  {
+  "abstract": "Thermal reliability of GaN/SiC devices. No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "IEEE IRPS",
+  "doi": "",
+  "first_seen": "2026-12-13",
+  "fit": "network",
+  "focus": "",
+  "id": "35f92f676d48eea6",
+  "kind": "conference",
+  "kw_score": 6,
+  "matched": [
+   "GaN",
+   "SiC",
+   "reliability",
+   "thermal"
+  ],
+  "mytools": [],
+  "page_excerpt": "IEEE - IRPS - International Reliability Physics Symposium 0 Skip to Content Open Menu Close Menu Open Menu Close Menu IRPS 2027 Mar. 21–25, 2027, Town and Country Resort , San Diego, CA CALL FOR PAPERS Attendee Registration Hotel Information Patrons/Exhibitors Registration 2027 Corporate Patrons Become a Patron IRPS gratefully acknowledges the generous support of our 2027 corporate patrons Platinum Patron Philanthropic Partner Gold Patrons Silver Patrons Bronze Patrons Co-Sponsored by About IRPS For 60 years, IRPS has been the premiere conference for engineers and scientists to present new and original work in the area of microelectronics reliability. Drawing participants from the United States, Europe, Asia, and all other parts of the world… Learn More",
+  "published": "2026-12-13",
+  "relevance": 2,
+  "score": 3,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the page excerpt; no submission deadline was found on the page.",
+   "impact": "Possibly worth watching for the GaN/AlGaN HEMT self-heating project, given reliability and thermal topics. It is a reliability venue rather than a computational one, so fit is uncertain until the call and deadlines are posted.",
+   "what": "IEEE IRPS 2027 (International Reliability Physics Symposium) website updated; the event is Mar. 21-25, 2027 in San Diego, CA, with a call for papers.",
+   "why": "IRPS is the main conference for microelectronics reliability; the item was flagged for thermal reliability of GaN/SiC devices."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "IEEE IRPS — website updated",
+  "url": "https://www.irps.org/",
+  "venue": "Reliability physics",
+  "watched": []
+ },
+ {
   "abstract": "Large ASME venue with nano/micro-scale heat transfer tracks; abstracts usually due Feb–Mar. No deadline sentences found on the page.",
   "always": true,
   "authors": [],

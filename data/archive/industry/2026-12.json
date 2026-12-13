@@ -1,40 +1,75 @@
 [
  {
-  "abstract": "Flexible implementation of cell lists to map the calculations of particle-pair dependent functions, such as forces, energies, neighbor lists, etc. Topics: minimum-distances, molecular-dynamics, molecular-dynamics-simulation.",
+  "abstract": "Xatu solves the Bethe-Salpeter equation in solids to obtain the exciton spectrum Topics: absorption, bethe-salpeter, condensed-matter-physics, density-functional-theory, dft, electronic-structure, excitons, localized-orbitals, optics, solid-state-physics, tight-binding, wavefunction.",
   "authors": [
-   "m3g"
+   "xatu-code"
   ],
   "cat": "industry",
-  "created": "2021-06-05",
+  "created": "2020-06-22",
   "doi": "",
-  "first_seen": "2026-12-12",
+  "first_seen": "2026-12-13",
   "focus": "",
-  "id": "4da664566a859404",
+  "id": "621bc4fa1c5133a4",
   "kind": "repo",
   "kw_score": 1,
   "matched": [
-   "simulation"
+   "physics"
   ],
   "mytools": [],
-  "published": "2026-12-11",
-  "relevance": 2,
-  "score": -2,
+  "published": "2026-12-12",
+  "relevance": 1,
+  "score": -5,
   "source": "GitHub search",
   "star_delta": null,
-  "stars": 103,
+  "stars": 32,
   "summary": {
    "by": "claude",
-   "how": "Julia library on GitHub; benchmarks are Not stated in the abstract.",
-   "impact": "Low relevance: neighbor-list tooling is loosely related to MD and MLIP inference speed, but the project uses Julia rather than the Python/JAX stack.",
-   "what": "CellListMap.jl, a flexible Julia implementation of cell lists for pair-dependent computations such as forces, energies and neighbor lists.",
-   "why": "Speed up particle-pair calculations in MD-type codes."
+   "how": "Bethe-Salpeter equation with localized orbitals (DFT/tight-binding based), C++ implementation on GitHub.",
+   "impact": "Low relevance. It is an excitonic optics code, not for phonons, lattice dynamics or MLIPs, so it is not directly useful for the thermal-transport projects.",
+   "what": "Xatu, an open-source C++ code that solves the Bethe-Salpeter equation in solids to obtain exciton spectra, using localized orbitals and tight-binding.",
+   "why": "Not stated in the abstract beyond providing exciton spectra and optical absorption from electronic-structure inputs."
   },
   "themes": [
    "industry"
   ],
-  "title": "m3g/CellListMap.jl",
-  "url": "https://github.com/m3g/CellListMap.jl",
-  "venue": "GitHub · Julia",
+  "title": "xatu-code/xatu",
+  "url": "https://github.com/xatu-code/xatu",
+  "venue": "GitHub · C++",
+  "watched": []
+ },
+ {
+  "abstract": "This is the second update to the 30 September 2026 stable release that fixes bugs and addresses issues that were backported from the development version since the first update. The following individual changes are included: remove obsolete github workflows that are now replaced by buildbot runs, tweak the remaining ones for speed updated discussion of release process and the steps used to guarantee source code integrity create an explicit table of DLL exports to stay within the 64k symbol count limit for a DLL file on Windows. backport other bugfixes from PR #5293 backport bugfixes from PR #5040 backport fixes for memory corruption and truncated element weights of the ML-IAP SO3 descriptor with KOKKOS from PR #5293 backport fix for NaN forces from a 0/0 in the derivative of the MEAM screening function (seen with meam/kk in mixed precision on GPUs) from PR #5293 backport fix for wrong energies of the INTEL bond, angle, and improper styles with the Intel oneAPI compilers, the error for different newton settings with the INTEL bonded styles, and the documentation of their per-atom energies from PR #5293 backport the selection of flang or gfortran in the oneapi.cmake preset, if ifx is not available, from PR #5293 backport the use of the scalar code instead of the SSE code without SSE4.1 in the INTEL package and the replacement of variable length arrays in pppm/disp/intel from PR #5293 backport of bugfixes from PR #5307 backport AMOEBA/HIPPO fixes from PR #5258 : the reciprocal-space force and virial between induced dipoles and permanent multipoles were missing when pewald-alpha equals ewald-alpha (the default; also with the GPU package), wrong polarization virial with single precision FFTs, uninitialized predictor coefficients for polar-predict gear and aspc , and…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-13",
+  "focus": "",
+  "id": "7f6631c2fd9ece36",
+  "kind": "tool",
+  "kw_score": 7,
+  "matched": [
+   "GPU"
+  ],
+  "mytools": [
+   "LAMMPS"
+  ],
+  "published": "2026-12-13",
+  "relevance": 3,
+  "score": 7,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Backports from PRs #5293, #5040, #5307 and #5258, including fixes for memory corruption and truncated element weights in the ML-IAP SO3 descriptor with KOKKOS, NaN forces in the MEAM screening derivative (meam/kk, mixed precision on GPU), wrong energies in INTEL bonded styles, and AMOEBA/HIPPO fixes.",
+   "impact": "Relevant to the LAMMPS-based MLIP/MD workflows (InGaAs, BAs, GaN/Al₂O₃). The ML-IAP KOKKOS fixes matter if ML-IAP models are run on GPU; updating the stable build is advisable. The abstract does not state whether the Deep Potential or MACE interfaces are affected.",
+   "what": "LAMMPS stable release update 2 (stable_30Sep2026_update2) with backported bugfixes.",
+   "why": "Fix bugs found since the first update to the 30 September 2026 stable release."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "LAMMPS Update 2 for Stable release 30 September 2026",
+  "url": "https://github.com/lammps/lammps/releases/tag/stable_30Sep2026_update2",
+  "venue": "LAMMPS",
   "watched": []
  },
  {
@@ -73,45 +108,6 @@
   "title": "tgraphite/reax_tools",
   "url": "https://github.com/tgraphite/reax_tools",
   "venue": "GitHub · C++",
-  "watched": []
- },
- {
-  "abstract": "Agent Skills for computational biology — RNA-seq, single-cell, protein structure, molecular dynamics, peptide design, literature mining and publication figures. Turn any AI coding agent into a computational biology assistant. Topics: agent-skills, agent-skills-standard, bioinformatics, claude-code, claude-skills, computational-biology, literature-mining, molecular-dynamics, peptide-design, protein-structure, research-tools, rna-seq, scientific-visualization, single-cell.",
-  "authors": [
-   "ssinder"
-  ],
-  "cat": "industry",
-  "created": "2026-10-25",
-  "doi": "",
-  "first_seen": "2026-12-12",
-  "focus": "",
-  "id": "da9550c5e3b31d24",
-  "kind": "repo",
-  "kw_score": 2,
-  "matched": [
-   "scientific",
-   "agent"
-  ],
-  "mytools": [],
-  "published": "2026-12-08",
-  "relevance": 2,
-  "score": -1,
-  "source": "GitHub search",
-  "star_delta": 8,
-  "stars": 105,
-  "summary": {
-   "by": "claude",
-   "how": "A GitHub Python repository in the agent-skills standard format, for Claude Code.",
-   "impact": "Low relevance: biology focus; only the skill-packaging pattern is of mild interest for building materials-simulation agents.",
-   "what": "Agent skills repository for computational biology (RNA-seq, single-cell, protein structure, MD, peptide design, literature mining).",
-   "why": "Turn AI coding agents into computational biology assistants."
-  },
-  "themes": [
-   "industry"
-  ],
-  "title": "ssinder/bioinformatics-agent-skills",
-  "url": "https://github.com/ssinder/bioinformatics-agent-skills",
-  "venue": "GitHub · Python",
   "watched": []
  },
  {
@@ -154,34 +150,80 @@
   "watched": []
  },
  {
-  "abstract": "Warp v1.20.1 Warp v1.20.1 is a bugfix release following v1.20.0. Bug fix wp.launch() no longer raises a wp.WarpDeterminismError reporting an internal Warp error when a deterministic CUDA kernel reads an array field from an element of a struct array, such as items[i].values ( #2537 ). This error blocked Newton's camera sensor from rendering with determinism enabled. Kernels that also perform deterministic atomic updates in their forward pass still raise this error. That case remains open in #2537 .",
-  "authors": [],
+  "abstract": "Flexible implementation of cell lists to map the calculations of particle-pair dependent functions, such as forces, energies, neighbor lists, etc. Topics: minimum-distances, molecular-dynamics, molecular-dynamics-simulation.",
+  "authors": [
+   "m3g"
+  ],
   "cat": "industry",
+  "created": "2021-06-05",
   "doi": "",
   "first_seen": "2026-12-12",
   "focus": "",
-  "id": "9a90928076d79b8b",
-  "kind": "tool",
-  "kw_score": 6,
-  "matched": [],
-  "mytools": [
-   "CUDA"
+  "id": "4da664566a859404",
+  "kind": "repo",
+  "kw_score": 1,
+  "matched": [
+   "simulation"
   ],
-  "published": "2026-12-12",
+  "mytools": [],
+  "published": "2026-12-11",
   "relevance": 2,
-  "score": 3,
-  "source": "GitHub releases",
+  "score": -2,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 103,
   "summary": {
    "by": "claude",
-   "how": "Bug fix for issue #2537; kernels that also do deterministic atomic updates in the forward pass still raise the error.",
-   "impact": "Low relevance: Warp is a GPU Python framework, a possible alternative to JAX/CUDA for phonon solvers, but this release is a minor bugfix.",
-   "what": "NVIDIA Warp v1.20.1 bugfix release.",
-   "why": "Fix wp.launch() raising a spurious WarpDeterminismError for deterministic CUDA kernels that read array fields from struct-array elements."
+   "how": "Julia library on GitHub; benchmarks are Not stated in the abstract.",
+   "impact": "Low relevance: neighbor-list tooling is loosely related to MD and MLIP inference speed, but the project uses Julia rather than the Python/JAX stack.",
+   "what": "CellListMap.jl, a flexible Julia implementation of cell lists for pair-dependent computations such as forces, energies and neighbor lists.",
+   "why": "Speed up particle-pair calculations in MD-type codes."
   },
-  "themes": [],
-  "title": "NVIDIA Warp v1.20.1",
-  "url": "https://github.com/NVIDIA/warp/releases/tag/v1.20.1",
-  "venue": "NVIDIA Warp",
+  "themes": [
+   "industry"
+  ],
+  "title": "m3g/CellListMap.jl",
+  "url": "https://github.com/m3g/CellListMap.jl",
+  "venue": "GitHub · Julia",
+  "watched": []
+ },
+ {
+  "abstract": "Agent Skills for computational biology — RNA-seq, single-cell, protein structure, molecular dynamics, peptide design, literature mining and publication figures. Turn any AI coding agent into a computational biology assistant. Topics: agent-skills, agent-skills-standard, bioinformatics, claude-code, claude-skills, computational-biology, literature-mining, molecular-dynamics, peptide-design, protein-structure, research-tools, rna-seq, scientific-visualization, single-cell.",
+  "authors": [
+   "ssinder"
+  ],
+  "cat": "industry",
+  "created": "2026-10-25",
+  "doi": "",
+  "first_seen": "2026-12-12",
+  "focus": "",
+  "id": "da9550c5e3b31d24",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "scientific",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-08",
+  "relevance": 2,
+  "score": -1,
+  "source": "GitHub search",
+  "star_delta": 8,
+  "stars": 105,
+  "summary": {
+   "by": "claude",
+   "how": "A GitHub Python repository in the agent-skills standard format, for Claude Code.",
+   "impact": "Low relevance: biology focus; only the skill-packaging pattern is of mild interest for building materials-simulation agents.",
+   "what": "Agent skills repository for computational biology (RNA-seq, single-cell, protein structure, MD, peptide design, literature mining).",
+   "why": "Turn AI coding agents into computational biology assistants."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "ssinder/bioinformatics-agent-skills",
+  "url": "https://github.com/ssinder/bioinformatics-agent-skills",
+  "venue": "GitHub · Python",
   "watched": []
  },
  {
@@ -217,6 +259,37 @@
   "title": "CUMI partners with Infineon to manufacture silicon carbide substrates in India",
   "url": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-cumi-111226.shtml",
   "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "Warp v1.20.1 Warp v1.20.1 is a bugfix release following v1.20.0. Bug fix wp.launch() no longer raises a wp.WarpDeterminismError reporting an internal Warp error when a deterministic CUDA kernel reads an array field from an element of a struct array, such as items[i].values ( #2537 ). This error blocked Newton's camera sensor from rendering with determinism enabled. Kernels that also perform deterministic atomic updates in their forward pass still raise this error. That case remains open in #2537 .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-12",
+  "focus": "",
+  "id": "9a90928076d79b8b",
+  "kind": "tool",
+  "kw_score": 6,
+  "matched": [],
+  "mytools": [
+   "CUDA"
+  ],
+  "published": "2026-12-12",
+  "relevance": 2,
+  "score": 3,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Bug fix for issue #2537; kernels that also do deterministic atomic updates in the forward pass still raise the error.",
+   "impact": "Low relevance: Warp is a GPU Python framework, a possible alternative to JAX/CUDA for phonon solvers, but this release is a minor bugfix.",
+   "what": "NVIDIA Warp v1.20.1 bugfix release.",
+   "why": "Fix wp.launch() raising a spurious WarpDeterminismError for deterministic CUDA kernels that read array fields from struct-array elements."
+  },
+  "themes": [],
+  "title": "NVIDIA Warp v1.20.1",
+  "url": "https://github.com/NVIDIA/warp/releases/tag/v1.20.1",
+  "venue": "NVIDIA Warp",
   "watched": []
  },
  {

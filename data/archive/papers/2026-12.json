@@ -1,5 +1,254 @@
 [
  {
+  "abstract": "Accurate prediction of ultrafast laser ablation of metals remains challenging because of coupled uncertainties in optical energy deposition and electron–lattice energy transfer. In this study, a refined Two-Temperature Model-Molecular Dynamics (TTM-MD) framework is used to examine these effects for copper by integrating a wave-based electromagnetic (EM) formulation for laser absorption, hydrodynamic material transport, and systematically evaluating the influence of electron-phonon coupling. The EM model captures the fluence-dependent optical response and produces stronger near-surface energy localization than the conventional Beer-Lambert approximation, enhancing energy coupling into the target. The choice of electron-phonon coupling is also critical; for pulse durations of 0.3-1.0 ps and fluences of 1500-2000 mJ/cm², depending on the electron-phonon coupling model from literature, the predicted ablation depths differ by ~2-11%, with the formulation yielding stronger electron-phonon energy transfer producing greater ablation depths. Validation against experimental data for a 1 ps pulse over 1120-2000 mJ/cm² shows that the proposed framework agrees with the trend and approximate magnitude of the measured ablation depth, with predicted values of ~14 nm and ~28 nm at 1500 and 2000 mJ/cm², respectively. These findings demonstrate that the predicted ablation response is sensitive to the descriptions of electromagnetic absorption, electron-phonon energy transfer, and material transport, highlighting the importance of their consistent treatment in TTM-MD simulations.",
+  "authors": [
+   "Saad Been Mosharof",
+   "Risma Rizqiana Haq",
+   "Mishfaqur Rahman",
+   "Syed Tawsif Islam",
+   "Shahereen Chowdhury",
+   "K. Arafat Rahman"
+  ],
+  "cat": "papers",
+  "doi": "10.1088/1361-651x/aecd05",
+  "first_seen": "2026-12-13",
+  "focus": "mixed",
+  "id": "ca81257ee48e06f1",
+  "kind": "paper",
+  "kw_score": 5,
+  "matched": [
+   "phonon",
+   "electron-phonon",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-10",
+  "relevance": 2,
+  "score": 2,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "TTM-MD with an EM formulation in place of Beer-Lambert; several literature electron-phonon coupling models compared, changing ablation depth by about 2-11% (0.3-1.0 ps, 1500-2000 mJ/cm²). Checked against experiment for a 1 ps pulse (predicted ~14 nm at 1500 and ~28 nm at 2000 mJ/cm²).",
+   "impact": "Low-to-moderate relevance. Electron-phonon coupling treatment in MD is loosely related to the interface and energy-transfer work, but this is a metal ablation study with no semiconductor or MLIP content.",
+   "what": "A refined two-temperature model coupled to MD (TTM-MD) for ultrafast laser ablation of copper, adding a wave-based electromagnetic absorption model and hydrodynamic transport.",
+   "why": "Predicting ablation is hard because of coupled uncertainties in optical energy deposition and electron-lattice energy transfer."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "A refined two-temperature molecular dynamics model for ultrafast laser ablation of copper",
+  "url": "https://doi.org/10.1088/1361-651x/aecd05",
+  "venue": "Modelling and Simulation in Materials Science and Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "We investigate anomalous heat transport in the one-dimensional β-Fermi--Pasta--Ulam--Tsingou chain in the weakly anharmonic regime using large-scale equilibrium molecular dynamics. By resolving the heat current into phonon-mode contributions, we show that its long-time autocorrelation is controlled by diagonal mode correlations, whose decay is quantitatively determined by the corresponding phonon damping rates. Extrapolation to the thermodynamic limit gives Γₖ propto (βT)⁴/³ k⁵/³, with a subleading k² correction. The latter produces an extended pre-asymptotic regime, C(t) ∼ t⁻⁴/⁵, before the asymptotic decay C(t) ∼ t⁻³/⁵ is reached, leading to κ(N) ∼ N²/⁵ + O(N¹/⁵). At weak anharmonicity, off-diagonal mode correlations persist up to a characteristic time τₒd ∼ (βT)⁻², while increasingly large systems are required to resolve the long-wavelength phonon contribution. Weak anharmonicity therefore does not introduce a distinct asymptotic transport mechanism, but shifts the onset of the phonon-dominated regime to progressively longer times and larger length scales.",
+  "authors": [
+   "Kiratholly Nandakumar Madhav Sharma",
+   "Stefano Mossa",
+   "Jean‐Louis Barrat",
+   "Markus Holzmann"
+  ],
+  "cat": "papers",
+  "doi": "10.1103/bsjh-q7gr",
+  "first_seen": "2026-12-13",
+  "focus": "",
+  "id": "ec7a2a9b2ac52c41",
+  "kind": "paper",
+  "kw_score": 6,
+  "matched": [
+   "phonon",
+   "anharmonic",
+   "extrapolation",
+   "heat"
+  ],
+  "mytools": [],
+  "published": "2026-12-11",
+  "relevance": 3,
+  "score": 6,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Large-scale equilibrium MD with mode-resolved heat current. Reported: phonon damping Γk ∝ (βT)^(4/3) k^(5/3) with a k² correction, giving κ(N) ∼ N^(2/5) and a pre-asymptotic C(t) ∼ t^(-4/5) before the asymptotic t^(-3/5) decay.",
+   "impact": "Moderate relevance to the phonon-BTE work (JAX-BTE, MLPhonon): mode-resolved heat-current analysis and phonon damping rates give a clean reference for when the BTE/phonon picture holds and how finite-size effects enter. It is a 1D toy model, not a materials study.",
+   "what": "Equilibrium MD study of anomalous heat transport in the weakly anharmonic 1D β-Fermi-Pasta-Ulam-Tsingou chain, resolving the heat current into phonon-mode contributions.",
+   "why": "Clarify how weak anharmonicity affects the long-time heat-current autocorrelation and the size scaling of thermal conductivity."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Heat transport in weakly anharmonic Fermi-Pasta-Ulam-Tsingou chains",
+  "url": "https://doi.org/10.1103/bsjh-q7gr",
+  "venue": "Physical Review Research",
+  "watched": []
+ },
+ {
+  "abstract": "",
+  "authors": [
+   "Mehwish Jan",
+   "Adnan Qayoum"
+  ],
+  "cat": "papers",
+  "doi": "10.1016/j.ijthermalsci.2026.111601",
+  "first_seen": "2026-12-13",
+  "focus": "computational",
+  "id": "9b3bc4bba38ecffc",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "microchannel",
+   "cooling"
+  ],
+  "mytools": [],
+  "published": "2026-12-13",
+  "relevance": 1,
+  "score": 1,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Numerical simulation of microchannel heat sinks; no further details provided (no abstract).",
+   "impact": "Low relevance. It is device/package-level cooling CFD with no phonon or atomistic content; at most a loose industry-trend signal for electronics cooling.",
+   "what": "Numerical study of semi-circular pin fins on thermo-hydraulic performance in straight and wavy microchannel heat sinks for electronic cooling.",
+   "why": "Not stated in the abstract (no abstract provided)."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Numerical study of semi-circular pin fins on thermo-hydraulic performance in straight and wavy microchannel heat sinks for electronic cooling applications",
+  "url": "https://doi.org/10.1016/j.ijthermalsci.2026.111601",
+  "venue": "International Journal of Thermal Sciences",
+  "watched": []
+ },
+ {
+  "abstract": "In electronic cooling applications, liquid-liquid Taylor flows offer a viable method for heat dissipation. The thermohydraulic performance of a two-phase Taylor flow microchannel heat sink (MCHS) based on water (continuous) and oil (dispersed) with disruptive element of different shapes and orientations was investigated numerically. The parameters of practical interest, such as the global Nusselt number, pressure drop, and thermal performance factor (TPF), were evaluated to quantify the heat transfer characteristics of the MCHS for Ca = 0.0044 to 0.022 (with different obstacle configurations. The numerical studies were carried out by considering different configurations of disruptive element, including cylindrical, triangular, elliptical with horizontal and vertical major axes, and square with different orientations, including one side horizontal position, and one with diagonal horizontal position, etc. Among all these obstruction geometries, the elliptical geometry with horizontal major axis (EHMA) yielded the highest TPF. Nusselt number and TPF (Lc=25µm) Ca=0.022 for the EHMA obstruction were 151% and 260% higher those for the case without any obstruction. This superior performance of the EHMA configuration is due to the alignment of the ellipse’s major axis along the flow, resulting in lower pressure drop across the microchannel compared to other configurations. However, when improvement in the Nusselt number is explicitly considered, the square obstacle geometry with horizontal diagonal (SDH) has the highest Nusselt number owing to the increase in dispersed phase shear length in contact with the hot wall and the presence of two additional secondary recirculation zones. Furthermore, the effect of size of the EHMA obstacle (Lc from 25 to 50µm) showed that increase…",
+  "authors": [
+   "K. V. N. Girish Kumar",
+   "A. Verma",
+   "S. Srinivasa Rao",
+   "V. R. K. Raju"
+  ],
+  "cat": "papers",
+  "doi": "10.47176/jafm.20.2.4847",
+  "first_seen": "2026-12-13",
+  "focus": "computational",
+  "id": "d9676519636a22e4",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "microchannel",
+   "cooling",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2027-02-01",
+  "relevance": 1,
+  "score": 1,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Numerical simulations over Ca = 0.0044 to 0.022. The elliptical obstacle with horizontal major axis gave the highest thermal performance factor; Nusselt number and TPF were 151% and 260% higher than with no obstruction (Lc=25 µm, Ca=0.022).",
+   "impact": "Low relevance. Continuum CFD for microchannel cooling; not connected to the phonon/MLIP projects beyond general electronics-cooling context.",
+   "what": "Numerical study of liquid-liquid (water/oil) Taylor flow in a microchannel heat sink with obstructions of different shapes and orientations.",
+   "why": "Improve heat dissipation in electronic cooling by enhancing heat transfer with two-phase Taylor flow."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Hydrodynamic Mechanics of Obstruction Shape and Orientation on Thermal Enhancement in Liquid-liquid Taylor Microflows",
+  "url": "https://doi.org/10.47176/jafm.20.2.4847",
+  "venue": "Journal of Applied Fluid Mechanics",
+  "watched": []
+ },
+ {
+  "abstract": "Invar 36, a Fe-Ni alloy with ultra-low thermal expansion (< 2 × 10−6 K−1), is essential for precision engineering but challenging to process conventionally. Despite extensive research on Invar’s thermomechanical behavior, no prior molecular dynamics (MD) studies have investigated its processing under laser powder bed fusion (LPBF) conditions, leaving a critical gap in understanding the nanoscale mechanisms that govern its microstructural and mechanical evolution. This study presents a comprehensive multi-layer MD simulation framework for LPBF of Invar 36 processed under varying laser powers (80 μW and 120 μW) with in-silico tensile and nanoindentation testing linked to LPBF thermal histories. A Voronoi polycrystalline substrate (20 grains, 412,519 atoms) and multi-layer Fe-Ni nano powder array (6 nm diameter particles) are subjected to three successive laser melting and solidification cycles, capturing cumulative thermal evolution, microstructural development, and mechanical response. Under the nanosecond-scale thermal cycling resolved by MD simulations, 120 μW processing achieves higher peak temperatures (2,700 K vs 2,180 K), faster initial cooling (3.4 vs 2.8 K/ps), and notably, 18% lower thermal gradients (107 vs 131 Knm−1), trends consistent with reduced defect formation and modestly lower residual stresses under the conditions studied. The 80 μW condition produces fine-grained structures (~33 grains) with grain-boundary-mediated deformation and a slightly higher ultimate tensile strength of 4.1 GPa at a simulated strain rate of 1010 s−1, but exhibits lower ductility, with faster post-peak softening and fracture at 0.82 strain. In contrast, 120 μW generates coarser grains (~18 grains) with 13.4% higher fracture strain (0.93) and higher simulated hardness (11.2 vs…",
+  "authors": [
+   "Shorup Chanda",
+   "Rafi Bin Dastagir",
+   "K. Arafat Rahman",
+   "Shahereen Chowdhury"
+  ],
+  "cat": "papers",
+  "doi": "10.1088/1361-651x/aecd04",
+  "first_seen": "2026-12-13",
+  "focus": "computational",
+  "id": "348fe050c751f5cc",
+  "kind": "paper",
+  "kw_score": 10,
+  "matched": [
+   "softening",
+   "substrate",
+   "cooling",
+   "strain",
+   "thermal",
+   "atomistic",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-10",
+  "relevance": 2,
+  "score": 7,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "A Voronoi polycrystalline substrate (20 grains, 412,519 atoms) and 6 nm Fe-Ni nanoparticles undergo three melt/solidify cycles. Reported: peak temperature 2,700 K vs 2,180 K and 18% lower thermal gradient at 120 μW; the 80 μW case gives UTS of 4.1 GPa at a strain rate of 10^10 s^-1 but lower ductility.",
+   "impact": "Low relevance. It is classical MD of processing and mechanics, not phonon transport; the abstract does not say which interatomic potential is used.",
+   "what": "Multi-layer molecular dynamics simulation of laser powder bed fusion of Invar 36 at two laser powers (80 and 120 μW), with in-silico tensile and nanoindentation tests.",
+   "why": "No prior MD study had examined Invar 36 under LPBF conditions, leaving the nanoscale mechanisms of microstructure and mechanical evolution unclear."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Strength-ductility trade-offs in multi-layer laser powder bed fusion of Invar 36: an atomistic investigation",
+  "url": "https://doi.org/10.1088/1361-651x/aecd04",
+  "venue": "Modelling and Simulation in Materials Science and Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Two-dimensional (2D) hexaphosphate are novel layered materials with excellent photoelectric performance. In this paper, thermoelectric properties of 2D hexaphosphate BiInX 6 (X=P, As) are systematicly evaluated using the first-principles and Boltzmann transport theory. The band structure calculated based on the HSE06 functional shows that both BiInP 6 and BiInAs 6 are direct band-gap semiconductors. A highly twofold degeneracy appearing at the Γ point gives a high Seebeck coefficient, and the extremely high electron mobility makes the electronic conductivity very high, which helps to improve the power factor. Due to the large atomic mass, the phonon group velocity of BiInX 6 is low, and the large Grüneisen parameter indicates that the phonon anharmonic scattering is strong, which makes BiInX 6 present a very low lattice thermal conductivity. Good electron transport performance and extremely low lattice thermal conductivity make BiInX 6 (X=P, As) have excellent thermoelectric properties. In optimized n-type doping, the thermoelectric figure of merit (ZT) of BiInP 6 along the Armchair direction at 500K reaches 3.36, and the ZT value of BiInAs 6 along the Zigzag direction is as high as 3.53. The excellent thermoelectric performance of BiInX 6 (X=P, As) in the medium temperature range indicates that they can be applied in the field of industrial waste heat recovery.",
+  "authors": [
+   "Xie Guo-Feng",
+   "YANG Hen-Yu",
+   "Wu-Xing Zhou"
+  ],
+  "cat": "papers",
+  "doi": "10.1088/1674-1056/aecd65",
+  "first_seen": "2026-12-13",
+  "focus": "computational",
+  "id": "872c1d0e553a6700",
+  "kind": "paper",
+  "kw_score": 13,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "anharmonic",
+   "semiconductor",
+   "first-principles",
+   "Grüneisen",
+   "heat",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-11",
+  "relevance": 2,
+  "score": 10,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "DFT (HSE06) with Boltzmann transport theory; phonon group velocities and Grüneisen parameters used to explain low lattice thermal conductivity. Reported ZT is 3.36 for BiInP6 (armchair, 500 K) and 3.53 for BiInAs6 (zigzag) under optimized n-type doping.",
+   "impact": "Low relevance to the current projects; it is a standard anharmonic-phonon workflow (phono3py/ALAMODE-style) on a thermoelectric material, with no MLIP or interface content. The ZT values are unvalidated predictions.",
+   "what": "First-principles plus Boltzmann transport study of thermoelectric properties of 2D hexaphosphates BiInX6 (X=P, As), using HSE06 band structures.",
+   "why": "Seeks layered materials with high power factor and very low lattice thermal conductivity for medium-temperature waste-heat recovery."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "First-principles study of the thermoelectric performance of two-dimensional hexaphosphate BiInX 6 (X=P, As)",
+  "url": "https://doi.org/10.1088/1674-1056/aecd65",
+  "venue": "Chinese Physics B",
+  "watched": []
+ },
+ {
   "abstract": "",
   "authors": [
    "Marwan Elias"
@@ -81,45 +330,6 @@
   "watched": []
  },
  {
-  "abstract": "We present large-scale ab initio phonon calculations for the molecular quantum spin liquid X[Pd(dmit)2]2. An unusually low average phonon velocity ( 700 {m/s}) and optical modes below 10 cm^{-1} confine the Debye T^{3} regime to T < 2 K. As the transfer-integral anisotropy approaches the maximally frustrated regime (t'/t → 1), the lattice stiffens, ruling out lattice softening as the origin of the spin-liquid state. By quantifying the additional suppression of the thermal conductivity from experimental data, we observe a power-law behavior consistent with two-dimensional magnetic excitations with a nodal, approximately linear (Dirac-like) spectrum.",
-  "authors": [
-   "Shigeki Fujiyama",
-   "Kohei Ueda",
-   "Yuichi Otsuka"
-  ],
-  "cat": "papers",
-  "doi": "10.1103/6xlt-x7f2",
-  "first_seen": "2026-12-12",
-  "focus": "computational",
-  "id": "24ab85a1c5acccac",
-  "kind": "paper",
-  "kw_score": 8,
-  "matched": [
-   "phonon",
-   "softening",
-   "thermal"
-  ],
-  "mytools": [],
-  "published": "2026-12-10",
-  "relevance": 3,
-  "score": 8,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "Average phonon velocity of about 700 m/s and optical modes below 10 cm^-1 limit the Debye T^3 regime to T < 2 K; the lattice stiffens as t'/t approaches 1; residual κ suppression follows a power law consistent with 2D Dirac-like magnetic excitations.",
-   "impact": "Moderate relevance: a careful first-principles phonon baseline used to separate phonon from non-phonon heat carriers is a useful template, though the material is far from the GaN/BAs projects.",
-   "what": "Large-scale ab initio phonon calculations for the molecular quantum spin liquid X[Pd(dmit)2]2, combined with analysis of experimental thermal conductivity.",
-   "why": "Determine whether lattice softening explains the spin-liquid state and isolate the magnetic contribution to heat transport."
-  },
-  "themes": [
-   "mlip"
-  ],
-  "title": "Power-law suppression of phonon thermal transport by magnetic excitations in a molecular quantum spin liquid",
-  "url": "https://doi.org/10.1103/6xlt-x7f2",
-  "venue": "Physical review. B./Physical review. B",
-  "watched": []
- },
- {
   "abstract": "The molecular dynamics (MD) simulations were utilized to investigate the mechanical, elastic and thermal properties of FeNiCoCrAl high-entropy alloys (HEAs) at the atomic level. Two configurations were analyzed, initial model and a model four times larger, that satisfy the Born stability criteria, confirming their mechanical stability. The initial and fourth times larger models exhibit the highest Young’s moduli of 161.627 and 160.622GPa, respectively, indicating their considerable stiffness. Furthermore, the Kleinman parameter changes little with model size, showing that the calculated descriptor is insensitive to size change. However, the four-times-larger model retains higher flow stress during post-peak deformation, indicating improved resistance to strain-induced softening over the investigated strain range. Lattice rearrangement and increased model size reduce hardness, shear resistance, and increase elastic anisotropy in the larger atomic model. Furthermore, thermophysical analysis indicates that the two configurations exhibit melting temperatures of 1449.24 and 1438.04K, respectively. Overall, these findings underscore the importance of tailoring the mechanical properties of FCC high entropy alloys, highlighting their potential for advanced structural engineering applications. J. Bangladesh Acad. Sci. 50(4); 875–891: December 2026",
   "authors": [
    "Jenifer Yesmin Yangshi",
@@ -159,85 +369,6 @@
   ],
   "title": "Atomistic modeling study of mechanical properties in FeNiCoCrAl high-entropy alloys for advanced engineering applications",
   "url": "https://doi.org/10.3329/jbas.v50i4.95283",
-  "venue": "Journal of Bangladesh Academy of Sciences",
-  "watched": []
- },
- {
-  "abstract": "Two-dimensional Zintl EuZn2Sb2 is investigated as a thermoelectric material using first-principles calculations combined with Boltzmann transport theory. The lattice thermal conductivity is intrinsically low, with the directly calculated iterative-LBTE value decreasing from 0.1548 W m−1 K−1 at 300 K to 0.0731 W m−1 K−1 at 700 K. After effective-thickness normalization for the periodically repeated slab geometry, the effective lattice thermal conductivity, κLeff, decreases from 0.4645 to 0.2192 W m−1 K−1 over the same temperature range. Mode-resolved in-plane phonon group-velocity and phonon-lifetime analyses provide microscopic insight into phonon propagation and scattering, while the branch-resolved decomposition shows that optical modes contribute approximately 79−80% of the RTA lattice thermal conductivity over 300−700 K. Electronic transport calculations employing carrier-type-specific relaxation times reveal a pronounced asymmetry between hole- and electron-doped regimes. The optimized n-type region exhibits maximum ZT values of 1.145, 2.637, and 4.287 at 300, 500, and 700 K, respectively, whereas the corresponding p-type values are 0.295, 0.385, and 0.740. At 700 K, the peak n-type response combines a Seebeck coefficient of approximately −338.3 μV K−1, an electrical conductivity of 241.7 S cm−1, an electronic thermal conductivity of 0.232 W m−1 K−1, and a power factor of 27.7 μW cm−1 K−2. The predicted peak ZT of 4.287 is substantially higher than the experimentally reported maximum of approximately 0.92 for bulk EuZn2Sb2, although the comparison involves an optimized electron-doped regime rather than the experimentally observed p-type bulk state. The high calculated thermoelectric performance results from the combined balance of large thermopower, retained…",
-  "authors": [
-   "Emre Bölen"
-  ],
-  "cat": "papers",
-  "doi": "10.1021/acsaem.6c02963",
-  "first_seen": "2026-12-12",
-  "focus": "computational",
-  "id": "d62188f9dce3cdf2",
-  "kind": "paper",
-  "kw_score": 9,
-  "matched": [
-   "thermoelectric",
-   "phonon",
-   "first-principles",
-   "thermal"
-  ],
-  "mytools": [],
-  "published": "2026-12-10",
-  "relevance": 3,
-  "score": 9,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "Iterative LBTE κ of 0.1548 to 0.0731 W/m/K (300–700 K, slab geometry), effective thickness normalization, optical modes give about 79–80% of RTA κ, predicted n-type ZT up to 4.287 at 700 K.",
-   "impact": "Moderate relevance: a phonon BTE workflow with mode-resolved analysis and a slab-thickness normalization caveat, which relates to the BTE side of the GaN/BAs work. The very high predicted ZT should be read with caution.",
-   "what": "First-principles plus Boltzmann transport study of 2D Zintl EuZn2Sb2, with iterative LBTE lattice thermal conductivity and mode-resolved phonon analysis.",
-   "why": "Evaluate its thermoelectric potential and the balance of electronic and phonon contributions."
-  },
-  "themes": [
-   "phonon"
-  ],
-  "title": "High Thermoelectric Performance in Two-Dimensional Zintl EuZn2Sb2: Balance of Electronic and Phonon Contributions",
-  "url": "https://doi.org/10.1021/acsaem.6c02963",
-  "venue": "ACS Applied Energy Materials",
-  "watched": []
- },
- {
-  "abstract": "First-principles DFT calculations are used to investigate for the first time, the structural, electronic, mechanical, thermal, optical, and thermoelectric properties of the double half-Heusler alloy YNbRh2Bi2. The compound crystallizes in a dynamically and thermodynamically stable orthorhombic phase (space group Pmn21, No. 31), confirmed by a formation energy of -0.86 eV atom-1 and the absence of imaginary phonon modes. HSE06 calculations reveal semiconducting behavior with an indirect band gap of 1.08 eV. The alloy is mechanically stable and ductile in character (B/G = 3.63) with a low lattice thermal conductivity (Kph) of 3.53 Wm-1K-1 at 300 K and a moderate Debye temperature (ΘD) of 307 K. Strong dielectric and optical absorption across the visible to UV range indicates suitability for optoelectronic devices. Thermoelectric analysis reveals a high Seebeck coefficient (S) of 528 μVK-1 at 50 K and a rising ZT, reaching 0.56 at 1000 K, establishing YNbRh2Bi2 as a promising thermoelectric and optoelectronic material. J. Bangladesh Acad. Sci. 50(4); 735–759: December 2026",
-  "authors": [
-   "Chaity Talukder",
-   "Nusrat Jahan",
-   "Md Ashraf Ali"
-  ],
-  "cat": "papers",
-  "doi": "10.3329/jbas.v50i4.95275",
-  "first_seen": "2026-12-12",
-  "focus": "computational",
-  "id": "8087bca53848e3b3",
-  "kind": "paper",
-  "kw_score": 10,
-  "matched": [
-   "thermoelectric",
-   "phonon",
-   "first-principles",
-   "DFT",
-   "thermal"
-  ],
-  "mytools": [],
-  "published": "2026-12-10",
-  "relevance": 2,
-  "score": 7,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "DFT with HSE06 (1.08 eV indirect gap), phonon stability check, lattice thermal conductivity 3.53 W/m/K at 300 K, ZT 0.56 at 1000 K.",
-   "impact": "Low relevance: a routine screening-style DFT study with no new method; the Debye-type κ estimate is not useful for the MLIP/BTE projects.",
-   "what": "First-principles study of the double half-Heusler YNbRh2Bi2 covering structure, electronic, mechanical, thermal, optical and thermoelectric properties.",
-   "why": "Explore a new compound as a thermoelectric and optoelectronic material."
-  },
-  "themes": [
-   "phonon"
-  ],
-  "title": "Exploring the physical properties of double half-heusler YNbRh2Bi2 for thermoelectric device applications: A DFT scheme",
-  "url": "https://doi.org/10.3329/jbas.v50i4.95275",
   "venue": "Journal of Bangladesh Academy of Sciences",
   "watched": []
  },
@@ -283,6 +414,124 @@
   "title": "Pressure-Induced Behavior on the Optoelectronic and Thermoelectric Performance of Ca2AlBO6 (B = Nb, Ta): A DFT Analysis",
   "url": "https://doi.org/10.3329/jbas.v50i4.93710",
   "venue": "Journal of Bangladesh Academy of Sciences",
+  "watched": []
+ },
+ {
+  "abstract": "First-principles DFT calculations are used to investigate for the first time, the structural, electronic, mechanical, thermal, optical, and thermoelectric properties of the double half-Heusler alloy YNbRh2Bi2. The compound crystallizes in a dynamically and thermodynamically stable orthorhombic phase (space group Pmn21, No. 31), confirmed by a formation energy of -0.86 eV atom-1 and the absence of imaginary phonon modes. HSE06 calculations reveal semiconducting behavior with an indirect band gap of 1.08 eV. The alloy is mechanically stable and ductile in character (B/G = 3.63) with a low lattice thermal conductivity (Kph) of 3.53 Wm-1K-1 at 300 K and a moderate Debye temperature (ΘD) of 307 K. Strong dielectric and optical absorption across the visible to UV range indicates suitability for optoelectronic devices. Thermoelectric analysis reveals a high Seebeck coefficient (S) of 528 μVK-1 at 50 K and a rising ZT, reaching 0.56 at 1000 K, establishing YNbRh2Bi2 as a promising thermoelectric and optoelectronic material. J. Bangladesh Acad. Sci. 50(4); 735–759: December 2026",
+  "authors": [
+   "Chaity Talukder",
+   "Nusrat Jahan",
+   "Md Ashraf Ali"
+  ],
+  "cat": "papers",
+  "doi": "10.3329/jbas.v50i4.95275",
+  "first_seen": "2026-12-12",
+  "focus": "computational",
+  "id": "8087bca53848e3b3",
+  "kind": "paper",
+  "kw_score": 10,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "first-principles",
+   "DFT",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-10",
+  "relevance": 2,
+  "score": 7,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "DFT with HSE06 (1.08 eV indirect gap), phonon stability check, lattice thermal conductivity 3.53 W/m/K at 300 K, ZT 0.56 at 1000 K.",
+   "impact": "Low relevance: a routine screening-style DFT study with no new method; the Debye-type κ estimate is not useful for the MLIP/BTE projects.",
+   "what": "First-principles study of the double half-Heusler YNbRh2Bi2 covering structure, electronic, mechanical, thermal, optical and thermoelectric properties.",
+   "why": "Explore a new compound as a thermoelectric and optoelectronic material."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Exploring the physical properties of double half-heusler YNbRh2Bi2 for thermoelectric device applications: A DFT scheme",
+  "url": "https://doi.org/10.3329/jbas.v50i4.95275",
+  "venue": "Journal of Bangladesh Academy of Sciences",
+  "watched": []
+ },
+ {
+  "abstract": "We present large-scale ab initio phonon calculations for the molecular quantum spin liquid X[Pd(dmit)2]2. An unusually low average phonon velocity ( 700 {m/s}) and optical modes below 10 cm^{-1} confine the Debye T^{3} regime to T < 2 K. As the transfer-integral anisotropy approaches the maximally frustrated regime (t'/t → 1), the lattice stiffens, ruling out lattice softening as the origin of the spin-liquid state. By quantifying the additional suppression of the thermal conductivity from experimental data, we observe a power-law behavior consistent with two-dimensional magnetic excitations with a nodal, approximately linear (Dirac-like) spectrum.",
+  "authors": [
+   "Shigeki Fujiyama",
+   "Kohei Ueda",
+   "Yuichi Otsuka"
+  ],
+  "cat": "papers",
+  "doi": "10.1103/6xlt-x7f2",
+  "first_seen": "2026-12-12",
+  "focus": "computational",
+  "id": "24ab85a1c5acccac",
+  "kind": "paper",
+  "kw_score": 8,
+  "matched": [
+   "phonon",
+   "softening",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-10",
+  "relevance": 3,
+  "score": 8,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Average phonon velocity of about 700 m/s and optical modes below 10 cm^-1 limit the Debye T^3 regime to T < 2 K; the lattice stiffens as t'/t approaches 1; residual κ suppression follows a power law consistent with 2D Dirac-like magnetic excitations.",
+   "impact": "Moderate relevance: a careful first-principles phonon baseline used to separate phonon from non-phonon heat carriers is a useful template, though the material is far from the GaN/BAs projects.",
+   "what": "Large-scale ab initio phonon calculations for the molecular quantum spin liquid X[Pd(dmit)2]2, combined with analysis of experimental thermal conductivity.",
+   "why": "Determine whether lattice softening explains the spin-liquid state and isolate the magnetic contribution to heat transport."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Power-law suppression of phonon thermal transport by magnetic excitations in a molecular quantum spin liquid",
+  "url": "https://doi.org/10.1103/6xlt-x7f2",
+  "venue": "Physical review. B./Physical review. B",
+  "watched": []
+ },
+ {
+  "abstract": "Two-dimensional Zintl EuZn2Sb2 is investigated as a thermoelectric material using first-principles calculations combined with Boltzmann transport theory. The lattice thermal conductivity is intrinsically low, with the directly calculated iterative-LBTE value decreasing from 0.1548 W m−1 K−1 at 300 K to 0.0731 W m−1 K−1 at 700 K. After effective-thickness normalization for the periodically repeated slab geometry, the effective lattice thermal conductivity, κLeff, decreases from 0.4645 to 0.2192 W m−1 K−1 over the same temperature range. Mode-resolved in-plane phonon group-velocity and phonon-lifetime analyses provide microscopic insight into phonon propagation and scattering, while the branch-resolved decomposition shows that optical modes contribute approximately 79−80% of the RTA lattice thermal conductivity over 300−700 K. Electronic transport calculations employing carrier-type-specific relaxation times reveal a pronounced asymmetry between hole- and electron-doped regimes. The optimized n-type region exhibits maximum ZT values of 1.145, 2.637, and 4.287 at 300, 500, and 700 K, respectively, whereas the corresponding p-type values are 0.295, 0.385, and 0.740. At 700 K, the peak n-type response combines a Seebeck coefficient of approximately −338.3 μV K−1, an electrical conductivity of 241.7 S cm−1, an electronic thermal conductivity of 0.232 W m−1 K−1, and a power factor of 27.7 μW cm−1 K−2. The predicted peak ZT of 4.287 is substantially higher than the experimentally reported maximum of approximately 0.92 for bulk EuZn2Sb2, although the comparison involves an optimized electron-doped regime rather than the experimentally observed p-type bulk state. The high calculated thermoelectric performance results from the combined balance of large thermopower, retained…",
+  "authors": [
+   "Emre Bölen"
+  ],
+  "cat": "papers",
+  "doi": "10.1021/acsaem.6c02963",
+  "first_seen": "2026-12-12",
+  "focus": "computational",
+  "id": "d62188f9dce3cdf2",
+  "kind": "paper",
+  "kw_score": 9,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "first-principles",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-10",
+  "relevance": 3,
+  "score": 9,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Iterative LBTE κ of 0.1548 to 0.0731 W/m/K (300–700 K, slab geometry), effective thickness normalization, optical modes give about 79–80% of RTA κ, predicted n-type ZT up to 4.287 at 700 K.",
+   "impact": "Moderate relevance: a phonon BTE workflow with mode-resolved analysis and a slab-thickness normalization caveat, which relates to the BTE side of the GaN/BAs work. The very high predicted ZT should be read with caution.",
+   "what": "First-principles plus Boltzmann transport study of 2D Zintl EuZn2Sb2, with iterative LBTE lattice thermal conductivity and mode-resolved phonon analysis.",
+   "why": "Evaluate its thermoelectric potential and the balance of electronic and phonon contributions."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "High Thermoelectric Performance in Two-Dimensional Zintl EuZn2Sb2: Balance of Electronic and Phonon Contributions",
+  "url": "https://doi.org/10.1021/acsaem.6c02963",
+  "venue": "ACS Applied Energy Materials",
   "watched": []
  },
  {

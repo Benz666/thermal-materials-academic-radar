@@ -1,0 +1,68 @@
+{
+ "summaries": {
+  "872c1d0e553a6700": {
+   "what": "First-principles plus Boltzmann transport study of thermoelectric properties of 2D hexaphosphates BiInX6 (X=P, As), using HSE06 band structures.",
+   "why": "Seeks layered materials with high power factor and very low lattice thermal conductivity for medium-temperature waste-heat recovery.",
+   "how": "DFT (HSE06) with Boltzmann transport theory; phonon group velocities and Grüneisen parameters used to explain low lattice thermal conductivity. Reported ZT is 3.36 for BiInP6 (armchair, 500 K) and 3.53 for BiInAs6 (zigzag) under optimized n-type doping.",
+   "impact": "Low relevance to the current projects; it is a standard anharmonic-phonon workflow (phono3py/ALAMODE-style) on a thermoelectric material, with no MLIP or interface content. The ZT values are unvalidated predictions.",
+   "relevance": 2
+  },
+  "348fe050c751f5cc": {
+   "what": "Multi-layer molecular dynamics simulation of laser powder bed fusion of Invar 36 at two laser powers (80 and 120 μW), with in-silico tensile and nanoindentation tests.",
+   "why": "No prior MD study had examined Invar 36 under LPBF conditions, leaving the nanoscale mechanisms of microstructure and mechanical evolution unclear.",
+   "how": "A Voronoi polycrystalline substrate (20 grains, 412,519 atoms) and 6 nm Fe-Ni nanoparticles undergo three melt/solidify cycles. Reported: peak temperature 2,700 K vs 2,180 K and 18% lower thermal gradient at 120 μW; the 80 μW case gives UTS of 4.1 GPa at a strain rate of 10^10 s^-1 but lower ductility.",
+   "impact": "Low relevance. It is classical MD of processing and mechanics, not phonon transport; the abstract does not say which interatomic potential is used.",
+   "relevance": 2
+  },
+  "9b3bc4bba38ecffc": {
+   "what": "Numerical study of semi-circular pin fins on thermo-hydraulic performance in straight and wavy microchannel heat sinks for electronic cooling.",
+   "why": "Not stated in the abstract (no abstract provided).",
+   "how": "Numerical simulation of microchannel heat sinks; no further details provided (no abstract).",
+   "impact": "Low relevance. It is device/package-level cooling CFD with no phonon or atomistic content; at most a loose industry-trend signal for electronics cooling.",
+   "relevance": 1
+  },
+  "d9676519636a22e4": {
+   "what": "Numerical study of liquid-liquid (water/oil) Taylor flow in a microchannel heat sink with obstructions of different shapes and orientations.",
+   "why": "Improve heat dissipation in electronic cooling by enhancing heat transfer with two-phase Taylor flow.",
+   "how": "Numerical simulations over Ca = 0.0044 to 0.022. The elliptical obstacle with horizontal major axis gave the highest thermal performance factor; Nusselt number and TPF were 151% and 260% higher than with no obstruction (Lc=25 µm, Ca=0.022).",
+   "impact": "Low relevance. Continuum CFD for microchannel cooling; not connected to the phonon/MLIP projects beyond general electronics-cooling context.",
+   "relevance": 1
+  },
+  "ec7a2a9b2ac52c41": {
+   "what": "Equilibrium MD study of anomalous heat transport in the weakly anharmonic 1D β-Fermi-Pasta-Ulam-Tsingou chain, resolving the heat current into phonon-mode contributions.",
+   "why": "Clarify how weak anharmonicity affects the long-time heat-current autocorrelation and the size scaling of thermal conductivity.",
+   "how": "Large-scale equilibrium MD with mode-resolved heat current. Reported: phonon damping Γk ∝ (βT)^(4/3) k^(5/3) with a k² correction, giving κ(N) ∼ N^(2/5) and a pre-asymptotic C(t) ∼ t^(-4/5) before the asymptotic t^(-3/5) decay.",
+   "impact": "Moderate relevance to the phonon-BTE work (JAX-BTE, MLPhonon): mode-resolved heat-current analysis and phonon damping rates give a clean reference for when the BTE/phonon picture holds and how finite-size effects enter. It is a 1D toy model, not a materials study.",
+   "relevance": 3
+  },
+  "ca81257ee48e06f1": {
+   "what": "A refined two-temperature model coupled to MD (TTM-MD) for ultrafast laser ablation of copper, adding a wave-based electromagnetic absorption model and hydrodynamic transport.",
+   "why": "Predicting ablation is hard because of coupled uncertainties in optical energy deposition and electron-lattice energy transfer.",
+   "how": "TTM-MD with an EM formulation in place of Beer-Lambert; several literature electron-phonon coupling models compared, changing ablation depth by about 2-11% (0.3-1.0 ps, 1500-2000 mJ/cm²). Checked against experiment for a 1 ps pulse (predicted ~14 nm at 1500 and ~28 nm at 2000 mJ/cm²).",
+   "impact": "Low-to-moderate relevance. Electron-phonon coupling treatment in MD is loosely related to the interface and energy-transfer work, but this is a metal ablation study with no semiconductor or MLIP content.",
+   "relevance": 2
+  },
+  "7f6631c2fd9ece36": {
+   "what": "LAMMPS stable release update 2 (stable_30Sep2026_update2) with backported bugfixes.",
+   "why": "Fix bugs found since the first update to the 30 September 2026 stable release.",
+   "how": "Backports from PRs #5293, #5040, #5307 and #5258, including fixes for memory corruption and truncated element weights in the ML-IAP SO3 descriptor with KOKKOS, NaN forces in the MEAM screening derivative (meam/kk, mixed precision on GPU), wrong energies in INTEL bonded styles, and AMOEBA/HIPPO fixes.",
+   "impact": "Relevant to the LAMMPS-based MLIP/MD workflows (InGaAs, BAs, GaN/Al₂O₃). The ML-IAP KOKKOS fixes matter if ML-IAP models are run on GPU; updating the stable build is advisable. The abstract does not state whether the Deep Potential or MACE interfaces are affected.",
+   "relevance": 3
+  },
+  "621bc4fa1c5133a4": {
+   "what": "Xatu, an open-source C++ code that solves the Bethe-Salpeter equation in solids to obtain exciton spectra, using localized orbitals and tight-binding.",
+   "why": "Not stated in the abstract beyond providing exciton spectra and optical absorption from electronic-structure inputs.",
+   "how": "Bethe-Salpeter equation with localized orbitals (DFT/tight-binding based), C++ implementation on GitHub.",
+   "impact": "Low relevance. It is an excitonic optics code, not for phonons, lattice dynamics or MLIPs, so it is not directly useful for the thermal-transport projects.",
+   "relevance": 1
+  },
+  "35f92f676d48eea6": {
+   "what": "IEEE IRPS 2027 (International Reliability Physics Symposium) website updated; the event is Mar. 21-25, 2027 in San Diego, CA, with a call for papers.",
+   "why": "IRPS is the main conference for microelectronics reliability; the item was flagged for thermal reliability of GaN/SiC devices.",
+   "how": "Not stated in the page excerpt; no submission deadline was found on the page.",
+   "impact": "Possibly worth watching for the GaN/AlGaN HEMT self-heating project, given reliability and thermal topics. It is a reliability venue rather than a computational one, so fit is uncertain until the call and deadlines are posted.",
+   "relevance": 2
+  }
+ },
+ "new_items": []
+}
