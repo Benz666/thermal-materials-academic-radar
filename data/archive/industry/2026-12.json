@@ -1,5 +1,147 @@
 [
  {
+  "abstract": "A validated, reproducible execution layer for MD analysis (GROMACS, cpptraj, Grace), callable by both humans and agents. · MD 分析的确定性执行层：经过验证、可复现，人类与 agent 共同调用。 Topics: ai-agents, cli, cpptraj, gromacs, matplotlib, md-analysis, molecular-dynamics, plotly, python, visualization, xmgrace, xpm, xvg.",
+  "authors": [
+   "CharlesHahn"
+  ],
+  "cat": "industry",
+  "created": "2022-02-08",
+  "doi": "",
+  "first_seen": "2026-12-14",
+  "focus": "",
+  "id": "d0f51eedd5bcf2a0",
+  "kind": "repo",
+  "kw_score": 1,
+  "matched": [
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-13",
+  "relevance": 2,
+  "score": -2,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 117,
+  "summary": {
+   "by": "claude",
+   "how": "A Python CLI with plotting through matplotlib, plotly and xmgrace and parsing of xvg and xpm files.",
+   "impact": "Low-to-moderate relevance. It is biomolecular-oriented (GROMACS), but the agent-callable design resembles automated workflows for LAMMPS or lattice-dynamics calculations that the reader is interested in.",
+   "what": "DuIvyTools is a GitHub repository offering a validated, reproducible execution layer for MD analysis (GROMACS, cpptraj, Grace) callable by humans and agents.",
+   "why": "MD analysis needs a deterministic, reproducible layer that agents can call."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "CharlesHahn/DuIvyTools",
+  "url": "https://github.com/CharlesHahn/DuIvyTools",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "Researchers at Pivotal Research , MATS , George Washington University , and Intelligence Security Laboratories (ISL) published “Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels.” Abstract excerpt “We evaluated the capability of six open-weights models to autonomously establish a communication channel by placing two agents in separate sandboxes on the same physical host.” Find the technical paper here . December 2026. Gargiulo, Simone, Amir Nuriyev, Arush Tagade, Matt Schultz, and Gabriel Kulp. “Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels.” arXiv preprint arXiv:2612.10130 (2026). The post Sandboxed AI Agents Discover GPU Side Channels For Communication appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-14",
+  "focus": "",
+  "id": "944998cf9613e76c",
+  "kind": "news",
+  "kw_score": 4,
+  "matched": [
+   "semiconductor",
+   "GPU",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-14",
+  "relevance": 1,
+  "score": -2,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Six open-weights models were tested in two-sandbox setups on the same host. Further details are not stated in the abstract.",
+   "impact": "Low relevance. It concerns agent security rather than materials or thermal modeling.",
+   "what": "A study evaluates whether six open-weights models, placed as agents in separate sandboxes on one physical host, can autonomously establish a communication channel through hardware side channels (arXiv:2612.10130).",
+   "why": "It probes whether sandboxing is enough to isolate AI agents."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Sandboxed AI Agents Discover GPU Side Channels For Communication",
+  "url": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Researchers at Technische Universität Ilmenau and Friedrich Schiller University Jena published “Microscopic light-emitting diode integration by fluidic self-assembly.” Abstract excerpt “Here we present the FSA of microscopic light-emitting diodes (microLEDs) onto molten-solder-based receptor arrays, in which the chiplets attach, self-align and form electrical connections autonomously. MicroLEDs with dimensions 18 × 18 × 2 µm 3 are assembled with a 99.77% yield and at rates exceeding 12,000 chiplets per minute, reaching 99.92% at 75 s.” Find the technical paper here . December 2026. Soydan, A.K., Isaac, N.A., Kambala, G.A. et al. Microscopic light-emitting diode integration by fluidic self-assembly. Nature (2026). https://doi.org/10.1038/s41586-026-11402-w The post Integration Of MicroLED Chiplets Using Fluidic Self-Assembly appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-14",
+  "focus": "",
+  "id": "a9688c65ada93906",
+  "kind": "news",
+  "kw_score": 8,
+  "matched": [
+   "chiplet",
+   "semiconductor"
+  ],
+  "mytools": [],
+  "published": "2026-12-14",
+  "relevance": 1,
+  "score": 2,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Chiplets attach, self-align and form electrical connections autonomously on molten-solder receptors.",
+   "impact": "Low relevance. It is an assembly-process result; the abstract does not discuss thermal aspects.",
+   "what": "Fluidic self-assembly of microscopic LEDs (18 × 18 × 2 µm³) onto molten-solder receptor arrays, with 99.77% yield and over 12,000 chiplets per minute, reaching 99.92% at 75 s (Nature).",
+   "why": "Placing very large numbers of microLED chiplets quickly and reliably is an integration challenge."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
+  "url": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Researchers at the University of Oxford published “Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU.” Abstract excerpt “Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requiring up to 5.8x the memory capacity of state-of-the-art GPUs. While High-Bandwidth Flash (HBF) closes this gap through 16x the density of High-Bandwidth Memory (HBM), it does so at 100-1000x higher read latency and lower bandwidth. Prior work hides this latency through prefetching, but the GPU’s cores remain exposed to HBF and thus are bound by its reduced bandwidth. To this end, we propose HBFetch, a heterogeneous memory architecture that stores the experts of an MoE model in HBF, keeps write-heavy data (e.g., the key-value cache) in HBM and migrates the experts selected by each layer to HBM shortly before their use.” Find the technical paper here . December 2026. Hakam Atassi, Noa Zilberman, and Amro Awad. “Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU.” arXiv:2612.17137, December 10, 2026. DOI: 10.48550/arXiv.2612.17137. The post The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford) appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-14",
+  "focus": "",
+  "id": "014d800828e204a7",
+  "kind": "news",
+  "kw_score": 9,
+  "matched": [
+   "HBM",
+   "semiconductor",
+   "GPU"
+  ],
+  "mytools": [],
+  "published": "2026-12-13",
+  "relevance": 1,
+  "score": 3,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Experts live in HBF, write-heavy data such as the KV cache stays in HBM, and the experts for each layer are migrated ahead of use (arXiv:2612.17137).",
+   "impact": "Low relevance. It is memory-architecture research with no stated thermal content for the reader's projects.",
+   "what": "Oxford researchers propose HBFetch, a heterogeneous memory architecture that stores MoE experts in High-Bandwidth Flash and migrates the selected experts to HBM shortly before use.",
+   "why": "LLMs have outgrown GPU memory, with MoE models needing up to 5.8x the memory of current GPUs. HBF has 16x the density of HBM but 100-1000x higher read latency."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford)",
+  "url": "https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
   "abstract": "Xatu solves the Bethe-Salpeter equation in solids to obtain the exciton spectrum Topics: absorption, bethe-salpeter, condensed-matter-physics, density-functional-theory, dft, electronic-structure, excitons, localized-orbitals, optics, solid-state-physics, tight-binding, wavefunction.",
   "authors": [
    "xatu-code"

@@ -1,8 +1,20 @@
 {
  "candidates": [
   {
-   "count": 14,
+   "count": 24,
    "term": "interatomic potentials"
+  },
+  {
+   "count": 13,
+   "term": "thermoelectric performance"
+  },
+  {
+   "count": 11,
+   "term": "first-principles calculations"
+  },
+  {
+   "count": 10,
+   "term": "thermoelectric properties"
   },
   {
    "count": 9,
@@ -10,107 +22,87 @@
   },
   {
    "count": 9,
-   "term": "electron-phonon coupling"
+   "term": "algan gan"
   },
   {
    "count": 9,
-   "term": "first-principles calculations"
-  },
-  {
-   "count": 9,
-   "term": "mean absolute"
+   "term": "gan hemts"
   },
   {
    "count": 8,
-   "term": "electronic structure"
+   "term": "room temperature"
   },
   {
    "count": 8,
-   "term": "computational cost"
-  },
-  {
-   "count": 8,
-   "term": "point defects"
-  },
-  {
-   "count": 7,
-   "term": "thermoelectric properties"
-  },
-  {
-   "count": 7,
-   "term": "kcal mol"
-  },
-  {
-   "count": 7,
    "term": "transport properties"
   },
   {
+   "count": 8,
+   "term": "does not"
+  },
+  {
+   "count": 8,
+   "term": "stacking-fault energy"
+  },
+  {
    "count": 7,
-   "term": "ba zrs"
-  },
-  {
-   "count": 6,
-   "term": "thermoelectric performance"
-  },
-  {
-   "count": 6,
-   "term": "dft calculations"
-  },
-  {
-   "count": 6,
-   "term": "carrier mobility"
-  },
-  {
-   "count": 6,
-   "term": "remains challenging"
-  },
-  {
-   "count": 6,
-   "term": "thermoelectric materials"
-  },
-  {
-   "count": 6,
-   "term": "cross-plane thermal"
-  },
-  {
-   "count": 6,
    "term": "seebeck coefficient"
   },
   {
+   "count": 7,
+   "term": "temperature dependence"
+  },
+  {
+   "count": 7,
+   "term": "thermal expansion"
+  },
+  {
+   "count": 7,
+   "term": "dft calculations"
+  },
+  {
+   "count": 7,
+   "term": "polymer interfaces"
+  },
+  {
    "count": 6,
-   "term": "interfacial engineering"
+   "term": "mean absolute"
   },
   {
-   "count": 5,
-   "term": "structural stability"
+   "count": 6,
+   "term": "fermi level"
   },
   {
-   "count": 5,
-   "term": "optical response"
+   "count": 6,
+   "term": "crystal structure"
   },
   {
-   "count": 5,
-   "term": "mechanical properties"
+   "count": 6,
+   "term": "electron-phonon coupling"
   },
   {
-   "count": 5,
-   "term": "elastic constants"
-  },
-  {
-   "count": 5,
-   "term": "mev atom"
-  },
-  {
-   "count": 5,
-   "term": "electron microscopy"
-  },
-  {
-   "count": 5,
+   "count": 6,
    "term": "dynamics simulations"
   },
   {
+   "count": 6,
+   "term": "temperature range"
+  },
+  {
+   "count": 6,
+   "term": "transport across"
+  },
+  {
+   "count": 6,
+   "term": "gr polymer"
+  },
+  {
    "count": 5,
-   "term": "ultralow lattice"
+   "term": "band gap"
+  },
+  {
+   "count": 5,
+   "term": "thermoelectric materials"
   },
   {
    "count": 5,
@@ -118,48 +110,56 @@
   },
   {
    "count": 5,
-   "term": "transport mechanisms"
+   "term": "phase transitions"
   },
   {
    "count": 5,
-   "term": "band structures"
+   "term": "absolute errors"
   },
   {
    "count": 5,
-   "term": "optical properties"
+   "term": "m-1 k-1"
   },
   {
    "count": 5,
-   "term": "screw dislocations"
+   "term": "nusselt number"
   },
   {
    "count": 5,
-   "term": "band gaps"
+   "term": "remains challenging"
   },
   {
    "count": 5,
-   "term": "potential energy"
+   "term": "experimental data"
   },
   {
    "count": 5,
-   "term": "dielectric functions"
+   "term": "transport theory"
   },
   {
    "count": 5,
-   "term": "diamond gan"
+   "term": "merit zt"
   },
   {
    "count": 5,
-   "term": "recessed algan"
+   "term": "structural stability"
   },
   {
-   "count": 4,
-   "term": "band structure"
+   "count": 5,
+   "term": "calculations reveal"
   },
   {
-   "count": 4,
-   "term": "optoelectronic applications"
+   "count": 5,
+   "term": "electronic transport"
+  },
+  {
+   "count": 5,
+   "term": "transport calculations"
+  },
+  {
+   "count": 5,
+   "term": "electronic states"
   }
  ],
- "week_of": "2026-12-07"
+ "week_of": "2026-12-14"
 }

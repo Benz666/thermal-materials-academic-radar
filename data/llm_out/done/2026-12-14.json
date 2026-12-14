@@ -1,0 +1,96 @@
+{
+ "summaries": {
+  "4716d4c59a03e713": {
+   "what": "First-principles calculations with the linearized phonon BTE, including three- and four-phonon scattering, give the thermal conductivity of α- and β-MgSiO4H2 under high pressure. The α phase (20 GPa) is 19.04 W/m/K at 300 K and 4.28 W/m/K at 1000 K; the β phase (65 GPa) is 33.84 and 6.10 W/m/K.",
+   "why": "The thermal transport of these hydrous minerals was uncharacterized, though it is needed to constrain the thermal evolution of Earth's mantle.",
+   "how": "Anharmonic lattice dynamics plus the BTE with three- and four-phonon processes. Four-phonon scattering lowers κ by an average of 23.78% (α) and 37.97% (β) over 200-1000 K. Hydration also lowers κ relative to MgSiO3.",
+   "impact": "Methodologically relevant to the GaN/AlGaN HEMT and boron arsenide projects, since it shows when four-phonon scattering matters in a first-principles BTE workflow. The material (geophysics) is far from the reader's systems.",
+   "relevance": 3
+  },
+  "e5c6d98b1de70a23": {
+   "what": "Benchmark of the MACE family of foundation potentials on surface thermodynamics across ~2,500 bulk oxide compositions, ~12,500 surface terminations and ~1.35 million surface configurations.",
+   "why": "The zero-shot transferability of bulk-trained foundation potentials to surfaces is an open question.",
+   "how": "Compared with DFT. Static surface energies have MAE of ~10 meV/Å² (as printed in the abstract). Relaxed surface energies are underestimated. Errors in the transition chemical potential between competing surfaces are ~1 eV. Rankings of stoichiometric reconstructions at fixed composition are preserved with high fidelity.",
+   "impact": "Relevant to the MLIP failure-mode interest and to MACE use in the InGaAs and GaN projects. It is a caution for the GaN/Al2O3 interface and surface work: energy errors can be small while the ranking of competing structures is wrong. Oxide-focused, so not directly on thermal transport.",
+   "relevance": 4
+  },
+  "4f07bfe140cdcfab": {
+   "what": "Determinant quantum Monte Carlo calculation of orbital magnetization in the standard and modified Haldane models coupled to Holstein phonons.",
+   "why": "Theories of orbital magnetism in interacting systems rely on approximations (Hartree-Fock, DMFT), so unbiased benchmarks are needed.",
+   "how": "Magnetism appears only when electron-phonon coupling drives a charge-density-wave transition. The standard model becomes an orbital antiferromagnet and the modified model an orbital ferromagnet. A Hubbard repulsion first enhances then destroys it.",
+   "impact": "Low relevance. It is a model-Hamiltonian many-body study with no link to the reader's phonon thermal transport or MLIP projects.",
+   "relevance": 1
+  },
+  "be1186ba5fb01da2": {
+   "what": "Finite-temperature structural phase transitions and dielectric properties of BaTiO3 simulated with MLIPs trained on the fly during ab initio MD, in the NpT ensemble with PBE.",
+   "why": "Phase stability and dielectric properties of BaTiO3 have mostly been studied separately rather than in one framework.",
+   "how": "The predicted tetragonal-to-cubic transition is 575 K versus 393 K in experiment. PBE likely over-stabilizes ferroelectric distortions, while PBEsol underestimates the transition temperatures. Dielectric peaks appear at each transition, and local-polarization analysis shows mixed order-disorder and displacive character.",
+   "impact": "Useful for the BaTiO3 dislocation project as an example of on-the-fly MLIP MD for BaTiO3 and of functional-dependent transition temperatures. It does not address thermal conductivity or dislocations.",
+   "relevance": 3
+  },
+  "569c7a7479b2c88c": {
+   "what": "Analytical scaling theory and finite-element validation for geometry optimization of thermoelectric MetaLegs (geometry-modulated legs with metal contacts), including interfacial Peltier heat.",
+   "why": "Leg geometry gives a route to better thermoelectric performance beyond intrinsic material optimization.",
+   "how": "Performance is governed by the conductance-retention factor g. Under convection, output power has a maximum at an optimal g that depends on the Biot number and material TE properties.",
+   "impact": "Low relevance. It is device-scale continuum thermoelectric design with no phonon or MLIP content.",
+   "relevance": 1
+  },
+  "e7985b32c0cabe34": {
+   "what": "DFT study of the columnar-ordered halide double perovskite Cs2AgPdBr5 (structural, electronic, mechanical, optical and thermoelectric properties).",
+   "why": "This new perovskite family may be useful for optoelectronic and thermoelectric devices.",
+   "how": "HSE06 band gap is 1.35 eV. Lattice thermal conductivity at 300 K is 0.43 W/m/K. Maximum n-type ZT is 0.809 at room temperature. The abstract does not state the method for κ.",
+   "impact": "Low relevance. It is a routine DFT thermoelectric screening of a material outside the reader's systems.",
+   "relevance": 2
+  },
+  "f9fbcf6885f3fdb0": {
+   "what": "Comparison of ten graph neural network architectures (including CHGNet, M3GNet, NequIP, MACE-like equivariant models, Equiformer and others) for predicting room-temperature lattice thermal conductivity from an AFLOW dataset.",
+   "why": "Lattice thermal conductivity depends strongly on structure, composition, bonding and anharmonicity, which makes rapid screening hard.",
+   "how": "5280 compounds were curated and a fixed subset of 2640 was evaluated with five-fold cross-validation grouped by formula. M3GNet has the best R² (0.6249) and MAE (2.84 W/m/K), CHGNet the best conductivity-band accuracy (80.83%). Explainability methods point to heavy, soft species and halide bonding. Performance is internal cross-validation only.",
+   "impact": "Of moderate interest as a data-driven κ baseline against which MLIP plus BTE workflows (MLPhonon, InGaAs, BAs) can be compared. An R² of ~0.62 shows the gap to first-principles accuracy.",
+   "relevance": 3
+  },
+  "990fb17c0bdc5a19": {
+   "what": "MLIPAudit, an open modular benchmarking suite and leaderboard for MLIPs on organic molecules, molecular liquids, proteins and peptides. It is on GitHub and PyPI (Apache 2.0), and the leaderboard is on HuggingFace.",
+   "why": "There is no standardized framework for comparing MLIP performance across downstream tasks.",
+   "how": "Includes precomputed results for published models and tools to evaluate user models in the same pipeline. Illustrated with UMA-s-1p1-omol, MACE-OFF-23, MACE-MP-0 and MACE-POLAR-1.",
+   "impact": "A new open-source benchmark framework for MLIPs, with a pipeline design that is a useful reference for the Phonon Olympics comparison. Its tasks are molecular and biomolecular, not phonons or solids.",
+   "relevance": 4
+  },
+  "e54e5dc6c35cbb3d": {
+   "what": "An E(n)-equivariant GNN predicts 13C and 1H NMR shielding using atomic descriptors from pretrained MLIPs (eSEN) as node features.",
+   "why": "The aim is accurate NMR shielding prediction for larger molecules from a model trained on small molecules.",
+   "how": "Trained on QM9NMR. With eSEN descriptors the 13C MAE for 12 drug molecules falls from 16.33 to 1.69 ppm, and errors stay low for molecules with up to 136 heavy atoms.",
+   "impact": "Low relevance to the projects, but a data point that pretrained MLIP latent descriptors transfer to other properties, which relates to the reader's latent-space analysis interest.",
+   "relevance": 2
+  },
+  "014d800828e204a7": {
+   "what": "Oxford researchers propose HBFetch, a heterogeneous memory architecture that stores MoE experts in High-Bandwidth Flash and migrates the selected experts to HBM shortly before use.",
+   "why": "LLMs have outgrown GPU memory, with MoE models needing up to 5.8x the memory of current GPUs. HBF has 16x the density of HBM but 100-1000x higher read latency.",
+   "how": "Experts live in HBF, write-heavy data such as the KV cache stays in HBM, and the experts for each layer are migrated ahead of use (arXiv:2612.17137).",
+   "impact": "Low relevance. It is memory-architecture research with no stated thermal content for the reader's projects.",
+   "relevance": 1
+  },
+  "a9688c65ada93906": {
+   "what": "Fluidic self-assembly of microscopic LEDs (18 × 18 × 2 µm³) onto molten-solder receptor arrays, with 99.77% yield and over 12,000 chiplets per minute, reaching 99.92% at 75 s (Nature).",
+   "why": "Placing very large numbers of microLED chiplets quickly and reliably is an integration challenge.",
+   "how": "Chiplets attach, self-align and form electrical connections autonomously on molten-solder receptors.",
+   "impact": "Low relevance. It is an assembly-process result; the abstract does not discuss thermal aspects.",
+   "relevance": 1
+  },
+  "944998cf9613e76c": {
+   "what": "A study evaluates whether six open-weights models, placed as agents in separate sandboxes on one physical host, can autonomously establish a communication channel through hardware side channels (arXiv:2612.10130).",
+   "why": "It probes whether sandboxing is enough to isolate AI agents.",
+   "how": "Six open-weights models were tested in two-sandbox setups on the same host. Further details are not stated in the abstract.",
+   "impact": "Low relevance. It concerns agent security rather than materials or thermal modeling.",
+   "relevance": 1
+  },
+  "d0f51eedd5bcf2a0": {
+   "what": "DuIvyTools is a GitHub repository offering a validated, reproducible execution layer for MD analysis (GROMACS, cpptraj, Grace) callable by humans and agents.",
+   "why": "MD analysis needs a deterministic, reproducible layer that agents can call.",
+   "how": "A Python CLI with plotting through matplotlib, plotly and xmgrace and parsing of xvg and xpm files.",
+   "impact": "Low-to-moderate relevance. It is biomolecular-oriented (GROMACS), but the agent-callable design resembles automated workflows for LAMMPS or lattice-dynamics calculations that the reader is interested in.",
+   "relevance": 2
+  }
+ },
+ "new_items": []
+}
