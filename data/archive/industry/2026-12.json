@@ -1,5 +1,235 @@
 [
  {
+  "abstract": "A Python package for estimating diffusion properties from molecular dynamics simulations. Topics: diffusion, molecular-dynamics, python.",
+  "authors": [
+   "kinisi-dev"
+  ],
+  "cat": "industry",
+  "created": "2020-01-17",
+  "doi": "",
+  "first_seen": "2026-12-15",
+  "focus": "",
+  "id": "e86eba01b2553aab",
+  "kind": "repo",
+  "kw_score": 1,
+  "matched": [
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-14",
+  "relevance": 2,
+  "score": -2,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 89,
+  "summary": {
+   "by": "claude",
+   "how": "Python package; repository topics are diffusion, molecular-dynamics and python.",
+   "impact": "Low relevance: diffusion analysis, not thermal transport, though it could be a convenient post-processing tool for MLIP MD trajectories.",
+   "what": "kinisi, a Python package for estimating diffusion properties from molecular dynamics simulations.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "kinisi-dev/kinisi",
+  "url": "https://github.com/kinisi-dev/kinisi",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "Together with its subsidiary Transphorm Inc, Renesas Electronics Corp of Tokyo, Japan has filed counterclaims against Navitas Semiconductor Corp of Torrance, CA, USA in response to the lawsuits filed in the US District Court for the Eastern District of Texas by Navitas against Renesas on 10 August 10 and 12 November, asserting six patents covering foundational innovations in gallium nitride (GaN) and advanced power-module technologies. Renesas is seeking, among other things, an injunction barring Navitas from making, using, selling, offering to sell or importing certain GaN products, including its GaNFast, GaNSense, GaNSafe, GaNSlim, Integrated GaN, and Discrete GaN FET families of products, and GeneSiC SiCPAK power modules...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-15",
+  "focus": "",
+  "id": "0553a286f65fa19e",
+  "kind": "news",
+  "kw_score": 6,
+  "matched": [
+   "GaN",
+   "semiconductor"
+  ],
+  "mytools": [],
+  "published": "2026-12-14",
+  "relevance": 1,
+  "score": 0,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "Legal filings; the injunction sought covers Navitas GaNFast, GaNSense, GaNSafe, GaNSlim, Integrated GaN and Discrete GaN FET families and GeneSiC SiCPAK modules.",
+   "impact": "Low relevance to the research; industry context on the GaN power market that relates to the GaN HEMT project.",
+   "what": "Renesas and its subsidiary Transphorm filed counterclaims against Navitas in response to Navitas lawsuits in the US District Court for the Eastern District of Texas, asserting six patents on GaN and power-module technologies and seeking an injunction on certain GaN products.",
+   "why": "Response to Navitas suits filed on 10 August and 12 November."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Renesas files counterclaims against Navitas",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/renesas-mavitas-141226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "Researchers at University of Southern California (USC) , Stanford University , and Yale University published “Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory.” Abstract “As computation and memory demands for AI workloads grow, 2.5D accelerators offer a scalable alternative to low-yield monolithic dies. While prior work has focused on reducing data communication, on-chip SRAM dominates energy and area costs during LLM inference. 2T GainCell (GC) memories are a promising alternative due to higher density and lower-leakage than SRAM. However, their limited retention and read bandwidth have prevented their use as general-purpose cache. No prior work has explored LLM inference mapping on 2.5D accelerators while replacing the SRAM cache hierarchy with such energy-efficient but short-retention, slower memories. We present Let2Gain, an end-to-end framework evaluating 2T GainCells as on-chip cache in 2.5D LLM accelerators. Using a GainCell-aware scheduler/mapper along with data-lifetime and thermal simulation-guided refresh energy evaluation, Let2Gain shows that SRAM can be fully replaced by GainCells if occasional throughput loss is acceptable. Across diverse LLMs and serving workloads, we find that for moderately sized caches, nearly all data tiles fit within retention limits, yielding 2x inference energy reduction.” Find the technical paper here . November 2026. Arkapravo Ghosh, XinXin Wang, Shuhan Liu, Varun Manjunath, H.-S. Philip Wong, and Priyadarshini Panda. “Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory.” arXiv:2611.40538, November 30, 2026. DOI: 10.48550/arXiv.2611.40538. The post Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-15",
+  "focus": "",
+  "id": "f4f89b997919f355",
+  "kind": "news",
+  "kw_score": 10,
+  "matched": [
+   "chiplet",
+   "semiconductor",
+   "thermal",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-14",
+  "relevance": 1,
+  "score": 4,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "GainCell-aware scheduler/mapper with data-lifetime and thermal simulation-guided refresh energy evaluation across diverse LLMs and serving workloads (arXiv:2611.40538).",
+   "impact": "Low relevance: architecture-level work; its use of thermal simulation for refresh energy is a small example of thermal-aware design in the semiconductor industry.",
+   "what": "Let2Gain (USC, Stanford, Yale): a framework evaluating 2T gain-cell memory as on-chip cache in 2.5D chiplet LLM accelerators. It reports a 2x inference energy reduction for moderately sized caches when SRAM is replaced.",
+   "why": "On-chip SRAM dominates energy and area in LLM inference; gain cells are denser and lower-leakage but have limited retention and read bandwidth."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)",
+  "url": "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "AI factories are being rebuilt around the rack. The rack brings together the GPUs, memory, and storage needed to support AI workloads — whether for inference, training, or other tasks. And it determines how efficiently those workloads deliver output. As the industry pushes for increasingly powerful racks, it’s fair to ask why these advances are needed and what they enable. Next-generation AI factories will be able to run much bigger models, deliver real-time multimodal inference, and support agentic workflows at a practical cost per token. In other words: more performance, more efficiency, more possibility. Hard problems, solved together To achieve these gains, a handful of hard problems must be solved. And they have to be solved together. Inside the silicon, compute is moving into 3D . The main die is consumed by compute cores, which pushes I/O and high-bandwidth memory (HBM) onto separate dies. Stacking those dies keeps them close, gives compute direct access to memory, and saves power. Across the rack, many accelerators are connected together and tied to storage and memory through fast interconnects, both die-to-die and rack-scale. Distance becomes a problem as data rates rise. With copper reaching its limits, the industry is shifting from pluggable optical modules to co-packaged optics , bringing optical connections closer to the silicon. And the interfaces themselves are being tailored to the work. For two decades, interface IP was built to a standard. As customers design the rack as an integrated system, nearly every interface IP has to be customized for the workload and delivered as a silicon-proven subsystem — one that already accounts for the conditions it will face. We used to call these harsh data center conditions. Now they are harsh rack conditions. None…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-15",
+  "focus": "",
+  "id": "da682fec01bf4018",
+  "kind": "news",
+  "kw_score": 11,
+  "matched": [
+   "HBM",
+   "cooling",
+   "interface",
+   "GPU",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-14",
+  "relevance": 1,
+  "score": 5,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Vendor-style overview of hard problems that must be solved together; the excerpt does not give thermal numbers.",
+   "impact": "Low relevance: marginal industry context on 3D stacking and rack power density that drives cooling demand.",
+   "what": "Article on rebuilding AI factories around the rack: 3D-stacked compute and HBM dies, rack-scale interconnects, co-packaged optics and workload-customized interface IP.",
+   "why": "Larger models, real-time multimodal inference and agentic workflows at practical cost per token need higher rack-level performance and efficiency."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Architecting AI Factories: What The Next AI Stack Makes Possible",
+  "url": "https://semiengineering.com/architecting-ai-factories-what-the-next-ai-stack-makes-possible/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Key Takeaways : Reusable, commercially available chiplets could lower development costs, accelerate time to market, and enable greater design flexibility through multi-vendor sourcing. Advances in die-to-die connectivity, packaging standardization, multiphysics simulation, and real-time monitoring are reducing the complexity of integrating independently developed chiplets. Widespread adoption will depend on resolving challenges surrounding interoperability, known-good-die verification, security, lifecycle management, and accountability for multi-vendor system failures. Using off-the-shelf chiplets to customize chip designs is becoming increasingly viable, setting the stage for multi-vendor sourcing, lower design and verification costs, and faster time to market. For the past couple of decades, chipmakers have wrestled with how to decompose chips into hard IP blocks that can be competitively sourced, connected using standardized interfaces, and sold either directly to systems integrators or through an online marketplace. Yet aside from high-bandwidth memory (HBM) and some standardized interconnects, chiplets have proven to be anything but interchangeable. They’re often not even portable from one design to a derivative of that design because they must be optimized for different workloads in the context of a larger system. As a result, the cost and complexity of using multiple customized chiplets is beyond the reach of most chipmakers today. Many advanced chips designed for data centers and high-end mobile devices use chiplets, which are connected through interposers, bridges, and on-chip or die-to-die fabrics. Most of these are highly customized for a single customer. This is a cash-intensive approach that requires chiplets to be finely tuned for heat, noise, and other…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-15",
+  "focus": "",
+  "id": "49084c146740fd74",
+  "kind": "news",
+  "kw_score": 19,
+  "matched": [
+   "chiplet",
+   "HBM",
+   "packaging",
+   "interface",
+   "multiphysics",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-14",
+  "relevance": 2,
+  "score": 16,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "News and analysis piece; the excerpt notes remaining challenges in interoperability, known-good-die verification, security, lifecycle management and accountability. Chiplets must be tuned for heat, noise and other factors.",
+   "impact": "Industry context for electronics thermal management: multi-vendor chiplet integration raises demand for multiphysics thermal simulation, which is relevant to industry job prospects. No direct project link.",
+   "what": "Semiconductor Engineering article on how reusable, commercially available chiplets could lower costs and enable multi-vendor sourcing, with advances in die-to-die connectivity, packaging standards, multiphysics simulation and monitoring.",
+   "why": "Chiplets are mostly customized for a single customer today, which is cash-intensive and beyond most chipmakers."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "New Approaches Open The Door To Mass-Market Chiplets",
+  "url": "https://semiengineering.com/new-approaches-open-the-door-to-mass-market-chiplets/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "kALDo 2.4.0 adds process parallelism for cumulant thermodynamics, public control of IFC interpolation and mixed-supercell LAMMPS imports. Users of adaptive TDEP broadening, quantum F2 or polar transport should review the changes below before reusing results. Changes that affect results The crystal BTE now clamps adaptive TDEP widths in rad/ps and returns THz. In the Si 3x3x3 test the median mode width falls from 6.18 to 1.00 THz. The mean Gaussian bandwidth of the three optical modes at Gamma changes from 0.467721 to 0.122073 in the quantum Si 5x5x5 test at 300 K. Recompute results obtained with adaptive broadening_kernel=\"tdep\" in 2.2.0 through 2.3.0 ( #341 ). Adaptive TDEP uses kern_tdep_sigma_thz for phonon caches, transport results and projection checkpoints, with a suffix for nondefault prefactors. Default ShengBTE paths are unchanged. Before running ShengBTE where older TDEP transport results or checkpoints may be present, choose fresh output and restart directories. The older runs shared those paths. Both kernels now use the same fixed-width phonon path for a given nonzero third_bandwidth , so older fixed-width TDEP entries may be recomputed ( #341 ). Quantum F2_vectorized and F2_from_fc now use the Brillouin-zone cell radius and group speed for adaptive smearing when sigma_THz=None . F2_vectorized can evaluate the full grid without atoms . Explicit symmetry reduction still requires atoms . The module helpers kaldo.cumulant.free_energy.smearingparameter and kaldo.controllers.anharmonic.calculate_smearingparameter_tdep were removed. Use adaptive_sigma or calculate_adaptive_sigma_tdep with a scalar radius in reciprocal length units ( #312 ). Conductivity now uses the separate cache path selected by Phonons(is_nac=False) . Gonze short-range IFCs, NAC…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-15",
+  "focus": "",
+  "id": "9207f2d2748268c1",
+  "kind": "tool",
+  "kw_score": 31,
+  "matched": [
+   "phonon",
+   "anharmonic",
+   "isotope",
+   "BTE",
+   "ShengBTE",
+   "kALDo",
+   "TDEP",
+   "LAMMPS",
+   "harmonic"
+  ],
+  "mytools": [
+   "LAMMPS",
+   "ASE / pymatgen",
+   "kALDo"
+  ],
+  "published": "2026-12-14",
+  "relevance": 4,
+  "score": 34,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Code release of the kALDo phonon BTE package; changes include a separate cache path for Phonons(is_nac=False), removed smearing helper functions, and fresh output/restart directories advised before running ShengBTE where old TDEP results exist.",
+   "impact": "A phonon BTE / lattice-dynamics code with LAMMPS import, closely related to the MLPhonon workflow and MLIP-to-BTE pipelines in the GaN/AlGaN, InGaAs and BAs projects. Check whether any adaptive-TDEP-broadening results were produced with 2.2.0-2.3.0.",
+   "what": "kALDo 2.4.0 release adds process parallelism for cumulant thermodynamics, public control of IFC interpolation and mixed-supercell LAMMPS imports. It also contains result-changing fixes: adaptive TDEP widths are now clamped in rad/ps and return THz (Si 3x3x3 median mode width falls from 6.18 to 1.00 THz).",
+   "why": "Earlier versions (2.2.0-2.3.0) gave different results for adaptive TDEP broadening, quantum F2 and polar transport, so users must recompute."
+  },
+  "themes": [
+   "atomistic",
+   "phonon",
+   "bte"
+  ],
+  "title": "kALDo 2.4.0",
+  "url": "https://github.com/nanotheorygroup/kaldo/releases/tag/2.4.0",
+  "venue": "kALDo",
+  "watched": []
+ },
+ {
   "abstract": "A validated, reproducible execution layer for MD analysis (GROMACS, cpptraj, Grace), callable by both humans and agents. · MD 分析的确定性执行层：经过验证、可复现，人类与 agent 共同调用。 Topics: ai-agents, cli, cpptraj, gromacs, matplotlib, md-analysis, molecular-dynamics, plotly, python, visualization, xmgrace, xpm, xvg.",
   "authors": [
    "CharlesHahn"

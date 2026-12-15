@@ -1,0 +1,159 @@
+{
+ "summaries": {
+  "58721d91ef4cc1ae": {
+   "what": "Neuroevolution potential plus NEMD used to compute interfacial thermal conductance (ITC) of Si/GaN interfaces with different bonding, polarity, orientation and interlayers. Si-N-bonded interfaces give 456-670 MW m-2 K-1 versus 272-387 for Si-Ga-bonded.",
+   "why": "Understanding interfacial heat transport in Si/GaN is critical for reliable Si-based GaN electronic devices.",
+   "how": "MLP (neuroevolution potential) with nonequilibrium MD across interface configurations; amorphous and AlN interlayers were tested. Neither interlayer improved effective ITC; the amorphous layer suppresses it with thickness and the AlN layer adds serial resistances.",
+   "impact": "Directly relevant to the GaN/AlGaN HEMT multiscale pipeline and the GaN/Al2O3 interface project: same MLIP-to-interface-conductance workflow, and the bonding-type and interlayer results are useful comparison data. Wu Li is a watched author.",
+   "relevance": 5
+  },
+  "31b7d1c07dc96c43": {
+   "what": "Tests whether pretrained MLIP embeddings support extrapolation to out-of-support property values, holding out the largest 5% of labels on seven crystal properties. MLIP embeddings led on OOS error on every task; probed, they identified a median 55% of held-out materials versus 8% from scratch and 23% for the better classical descriptor.",
+   "why": "Discovering extraordinary materials needs predictors that extrapolate beyond the training label range.",
+   "how": "Compared a pretrained MLIP (probed or finetuned) against training from scratch and two classical descriptors. Finetuning aligns the property along the first principal component of the embeddings, and the pretraining prior extends that axis only a finite distance beyond the training range.",
+   "impact": "Relevant to the interest in MLIP latent-space analysis, data efficiency and failure modes; informs how far MACE or other foundation-model embeddings can be trusted outside training coverage in the InGaAs, BAs and AlGaN MLIP work.",
+   "relevance": 5
+  },
+  "9207f2d2748268c1": {
+   "what": "kALDo 2.4.0 release adds process parallelism for cumulant thermodynamics, public control of IFC interpolation and mixed-supercell LAMMPS imports. It also contains result-changing fixes: adaptive TDEP widths are now clamped in rad/ps and return THz (Si 3x3x3 median mode width falls from 6.18 to 1.00 THz).",
+   "why": "Earlier versions (2.2.0-2.3.0) gave different results for adaptive TDEP broadening, quantum F2 and polar transport, so users must recompute.",
+   "how": "Code release of the kALDo phonon BTE package; changes include a separate cache path for Phonons(is_nac=False), removed smearing helper functions, and fresh output/restart directories advised before running ShengBTE where old TDEP results exist.",
+   "impact": "A phonon BTE / lattice-dynamics code with LAMMPS import, closely related to the MLPhonon workflow and MLIP-to-BTE pipelines in the GaN/AlGaN, InGaAs and BAs projects. Check whether any adaptive-TDEP-broadening results were produced with 2.2.0-2.3.0.",
+   "relevance": 4
+  },
+  "14f57202fd6289a6": {
+   "what": "Multistage search of 23,769 half-Heusler compounds for low lattice thermal conductivity: SISSO analytical prescreening, phonon BTE with the MatterSim MLIP, then TDEP-style temperature-dependent effective potentials for four finalists. Reported 300 K values: LaPdSb 2.3, NaCuTe 0.9, LaPdAs 0.2, LaPdP 0.6 W/m/K.",
+   "why": "Low lattice thermal conductivity is a key criterion for half-Heusler thermoelectrics.",
+   "how": "SISSO symbolic regression for fast estimation, a universal MLIP (MatterSim) plus BTE for the selected materials, and temperature dependent effective potentials for the lowest-LTC four.",
+   "impact": "A useful template for a funnel of cheap descriptor, MLIP-BTE and anharmonic refinement; relevant to the MLIP-to-lattice-dynamics workflow (MLPhonon) and to judging universal-MLIP reliability for kappa. Materials themselves are not among the current projects.",
+   "relevance": 4
+  },
+  "2d9fdd46f72bcaf1": {
+   "what": "Interpretable ML framework for Debye temperature using more than 11000 inorganic compounds: partial least squares reduces over 20 properties to four descriptors (shear modulus, Young's modulus, atomic volume, density), SISSO gives an analytical scaling relation, and screening of OQMD finds 23 dynamically stable compounds with Debye temperature above 1000 K.",
+   "why": "The Debye temperature sets an energy scale for lattice dynamics and links to thermodynamic and transport properties.",
+   "how": "PLS regression, SISSO symbolic regression, OQMD screening, then first-principles phonon calculations. These show that a high Debye temperature can coexist with high or strongly suppressed lattice thermal conductivity.",
+   "impact": "Moderate relevance: descriptor-based screening and the finding that Debye temperature alone does not predict kappa are useful context for phonon workflows, but there is no direct link to a current project.",
+   "relevance": 3
+  },
+  "03015e8912972f0f": {
+   "what": "First-principles study of electronic and lattice thermal conductivity in C15 CaAl2 and C36 CaAl1.25Mg0.75 Laves phases. Electrons carry about 90% of the total in both phases, and C15 total conductivity is about three times that of C36 at 300 K.",
+   "why": "To clarify the phase dependence of thermal transport in Mg-Al-Ca alloys.",
+   "how": "Cluster expansion for Al/Mg ordering; DFPT plus Wannier interpolation of electron-phonon matrix elements for electron relaxation time in the BTE; decomposition into heat capacity, group velocity squared and lifetime factors.",
+   "impact": "Low-to-moderate relevance: metallic alloys, but the electron-phonon BTE workflow and the factor decomposition of conductivity are transferable methods.",
+   "relevance": 2
+  },
+  "eac9857acc18ed0b": {
+   "what": "GPU-accelerated global (QEq) and split-charge (SQE) equilibration implemented for the neuroevolution potential in GPUMD, benchmarked for reactive MD at graphite-electrolyte interfaces. Cost is 6-37 times short-range NEP at 4380 atoms; tested up to 35,040 atoms.",
+   "why": "SEI formation modeling needs potentials that suppress unphysical charge leakage while capturing electron transfer and bond-breaking energetics.",
+   "how": "NEP-QEq and NEP-SQE fits tested against PBE-D3 and DDEC6; a 30 ns simulation underestimated 25 reaction energy maxima (MAE 1.51 eV on 28 common paths), and all fits predicted much smaller charge changes than DDEC6 during ring opening.",
+   "impact": "Low relevance to the thermal projects (battery chemistry), but a candid example of MLIP failure modes with charge transfer and of GPUMD NEP extensions that could matter for polar GaN/AlGaN interfaces.",
+   "relevance": 2
+  },
+  "c1565287bc5bd361": {
+   "what": "3D electro-thermal TCAD (Silvaco ATLAS) study of self-heating and Ge fraction in a trench-isolated SiGe HBT. Raising Ge from 0.10 to 0.30 raises peak lattice temperature from 315.60 K to 368.28 K and lowers thermal resistance from 4,393 to 2,491 K/W.",
+   "why": "Self-heating limits reliability and performance in SiGe HBTs because of oxide isolation and low alloy thermal conductivity.",
+   "how": "Four simulated configurations at VCE = 1.5 V (isothermal baseline and x = 0.10, 0.20, 0.30) with a 300 K substrate contact; thermal contours and cutline profiles show heat generation peaks near the base-collector junction.",
+   "impact": "Low-to-moderate relevance: continuum device-scale self-heating simulation, comparable in spirit to the device-scale step of the GaN HEMT pipeline but using bulk-style thermal conductivities, without phonon-level treatment.",
+   "relevance": 2
+  },
+  "e855207404faf7f3": {
+   "what": "First-principles plus Natori-Lundstrom quasi-ballistic solver study of n-type MSiTe3 (M = Al, Sc) and p-type SnTe monolayers for sub-10 nm FETs. At 10 nm gate length in HfO2, ballisticity factors are B = 0.50, 0.34 and 0.79.",
+   "why": "Transport collapse at sub-10 nm in 2D semiconductors stems from short-channel effects and reduced screening that intensify polar-optical (Frohlich) scattering.",
+   "how": "First-principles calculations feeding a compact quasi-ballistic model; DIBL at 7 and 5 nm projected (12-16 mV/V n-type, 59 mV/V SnTe). No circuit-level simulation is performed.",
+   "impact": "Low relevance: electron transport in 2D FET channels, not phonon heat transport.",
+   "relevance": 1
+  },
+  "453ba6c64396f567": {
+   "what": "Analytic nuclear gradients for machine-learned orbital-free DFT, plus a nuclear gradient loss for fine-tuning. The fine-tuned eSEN functional reaches 95% convergence on a 20-molecule QM7X subset, with subpicometer bond-length errors and 0.6 degree mean dihedral error.",
+   "why": "Geometry optimization with ML-OFDFT needs accurate and consistent nuclear gradients.",
+   "how": "Atom-centered density representations, analytic gradients and gradient-loss fine-tuning; code and trained models are public. Strong rearrangements and bonding changes remain challenging.",
+   "impact": "Low relevance: molecular organics, though the idea of gradient-consistent fine-tuning is loosely related to force-matching in MLIP training.",
+   "relevance": 2
+  },
+  "e52cfa6c31961fac": {
+   "what": "Four-dimensional ultrafast electron microscopy of a 16-layer step in freestanding 2H-MoS2. Thickness-breathing cavity quality factors drop by nearly 80% approaching the step, and in-plane Lamb wavepackets at 6.7 km/s are imaged.",
+   "why": "Whether a single surface step drains nanomechanical cavity coherence or converts GHz vibrational modes was unknown.",
+   "how": "Polarization-selective, multi-tilt 4D UEM with elastodynamic modeling; cross-plane Poisson stress at the step converts trapped vertical modes into guided waves. Step-edge softening points to a much softer boundary-layer interlayer shear compliance.",
+   "impact": "Low relevance: GHz acoustic mode conversion in a vdW crystal, an experiment with elastodynamic modeling rather than atomistic phonon transport. Only loosely related to phonon scattering at defects.",
+   "relevance": 1
+  },
+  "3e9123f92882afd3": {
+   "what": "MD with a MACE potential fine-tuned to revPBE-D3 over three active-learning rounds, used to study Grotthuss proton hopping in HCl/NaCl water-ethanol electrolytes. The mean water-to-water hopping rate falls from 1.64 to 0.59 per ps per proton, about 2.8-fold, from xEtOH = 0 to 0.7301.",
+   "why": "How local solvation changes and ion association affect Grotthuss transport in mixed solvents is incompletely resolved.",
+   "how": "45 trajectories validated with held-out structures and DFT single points (84 from trajectories, 34 water-starved hydronium, 99 transfer-coordinate points). The authors state the data do not establish whether chloride contact causes water loss, and give no free-energy barrier.",
+   "impact": "Low relevance to the thermal topics, but a worked example of a MACE fine-tuning plus active-learning and DFT-validation protocol that parallels the InGaAs/BAs MLIP workflows.",
+   "relevance": 2
+  },
+  "b40ecaa6a2fc150e": {
+   "what": "Room-temperature surface-activated bonding of Si to diamond with post-bond annealing gives a 0.98 nm interlayer and a reported record interfacial thermal conductance of 200.7 MW m-2 K-1 among non-epitaxial structures, a 2.9-fold increase.",
+   "why": "Diamond near-junction heat spreading is limited by the semiconductor/diamond interfacial thermal resistance.",
+   "how": "Spatially resolved plasmon, core-loss and vibrational EELS show the as-bonded 4.88 nm amorphous Si layer thins to 0.98 nm on annealing, becoming a-SiC-like with stronger Si-C bonds and new modes bridging phonons across the interface.",
+   "impact": "Experimental, but gives interlayer thickness, chemistry and vibrational-mode data that an interfacial-conductance calculation (GaN/Al2O3 or GaN/diamond-type interfaces) could use for validation; vibrational EELS is also related to the BaTiO3 BTE vs vEELS comparison.",
+   "relevance": 3
+  },
+  "b2f9a3466de5ee9a": {
+   "what": "Interpretable ML framework for perovskite band gaps, inspired by ALIGNN, using seven atomic and two geometric descriptors with the structure-aware interpretation method CRISP-X and SHAP analysis. Valence electrons, electron affinity and ionization energy are the leading descriptors.",
+   "why": "The physical meaning of ALIGNN's band-gap predictive contributions is hard to interpret.",
+   "how": "SHAP, XGBoost comparison, DFT checks of perturbation responses (finding limited directional agreement with ML predictions) and COHP bonding analysis.",
+   "impact": "Low relevance: electronic band gaps of perovskites, not thermal transport; only the idea of perturbation-based interpretation is loosely transferable to MLIP interpretability.",
+   "relevance": 2
+  },
+  "4af053e584e27840": {
+   "what": "Raman study (77-300 K, polarization-resolved) of phonon anharmonicity and alloy disorder in SnS2-ySey layered semiconductors (y = 0.5, 1.0, 1.5). The three-phonon Klemens model describes the data adequately and four-phonon terms add only marginal improvement.",
+   "why": "To separate the effects of intrinsic anharmonicity and substitutional disorder on lattice dynamics of semiconductor alloys.",
+   "how": "Temperature-dependent A1g frequency and linewidth fits; explicit anharmonicity drives frequency renormalization while mass and force-constant disorder increasingly control phonon damping and lifetime.",
+   "impact": "Experimental, so low priority, but the anharmonic versus disorder separation in linewidths is a data point relevant to alloy phonon lifetimes in the InGaAs work.",
+   "relevance": 2
+  },
+  "f344928e2e524cf5": {
+   "what": "Proposes a phonon-drag nonlinear anomalous Nernst effect in inversion-breaking nonmagnetic materials, formulated via a phonon-drag Berry curvature dipole, with model and first-principles calculations on bilayer WTe2 showing phonon drag can dominate at low temperature.",
+   "why": "Phonon drag was studied for the Seebeck effect but its role in spontaneous transverse thermoelectricity was unexplored.",
+   "how": "Theory of coupled electron-phonon Berry curvature response, a model study and first-principles calculation for bilayer WTe2.",
+   "impact": "Low relevance: topological thermoelectric transport theory; only the electron-phonon coupling machinery has loose overlap with the thermal projects.",
+   "relevance": 1
+  },
+  "49084c146740fd74": {
+   "what": "Semiconductor Engineering article on how reusable, commercially available chiplets could lower costs and enable multi-vendor sourcing, with advances in die-to-die connectivity, packaging standards, multiphysics simulation and monitoring.",
+   "why": "Chiplets are mostly customized for a single customer today, which is cash-intensive and beyond most chipmakers.",
+   "how": "News and analysis piece; the excerpt notes remaining challenges in interoperability, known-good-die verification, security, lifecycle management and accountability. Chiplets must be tuned for heat, noise and other factors.",
+   "impact": "Industry context for electronics thermal management: multi-vendor chiplet integration raises demand for multiphysics thermal simulation, which is relevant to industry job prospects. No direct project link.",
+   "relevance": 2
+  },
+  "da682fec01bf4018": {
+   "what": "Article on rebuilding AI factories around the rack: 3D-stacked compute and HBM dies, rack-scale interconnects, co-packaged optics and workload-customized interface IP.",
+   "why": "Larger models, real-time multimodal inference and agentic workflows at practical cost per token need higher rack-level performance and efficiency.",
+   "how": "Vendor-style overview of hard problems that must be solved together; the excerpt does not give thermal numbers.",
+   "impact": "Low relevance: marginal industry context on 3D stacking and rack power density that drives cooling demand.",
+   "relevance": 1
+  },
+  "f4f89b997919f355": {
+   "what": "Let2Gain (USC, Stanford, Yale): a framework evaluating 2T gain-cell memory as on-chip cache in 2.5D chiplet LLM accelerators. It reports a 2x inference energy reduction for moderately sized caches when SRAM is replaced.",
+   "why": "On-chip SRAM dominates energy and area in LLM inference; gain cells are denser and lower-leakage but have limited retention and read bandwidth.",
+   "how": "GainCell-aware scheduler/mapper with data-lifetime and thermal simulation-guided refresh energy evaluation across diverse LLMs and serving workloads (arXiv:2611.40538).",
+   "impact": "Low relevance: architecture-level work; its use of thermal simulation for refresh energy is a small example of thermal-aware design in the semiconductor industry.",
+   "relevance": 1
+  },
+  "0553a286f65fa19e": {
+   "what": "Renesas and its subsidiary Transphorm filed counterclaims against Navitas in response to Navitas lawsuits in the US District Court for the Eastern District of Texas, asserting six patents on GaN and power-module technologies and seeking an injunction on certain GaN products.",
+   "why": "Response to Navitas suits filed on 10 August and 12 November.",
+   "how": "Legal filings; the injunction sought covers Navitas GaNFast, GaNSense, GaNSafe, GaNSlim, Integrated GaN and Discrete GaN FET families and GeneSiC SiCPAK modules.",
+   "impact": "Low relevance to the research; industry context on the GaN power market that relates to the GaN HEMT project.",
+   "relevance": 1
+  },
+  "e86eba01b2553aab": {
+   "what": "kinisi, a Python package for estimating diffusion properties from molecular dynamics simulations.",
+   "why": "Not stated in the abstract.",
+   "how": "Python package; repository topics are diffusion, molecular-dynamics and python.",
+   "impact": "Low relevance: diffusion analysis, not thermal transport, though it could be a convenient post-processing tool for MLIP MD trajectories.",
+   "relevance": 2
+  },
+  "72177ae3de4540ab": {
+   "what": "Conference page for ASME IMECE 2027, to be held 31 October - 4 November 2027 at the Orange County Convention Center in Orlando, Florida, USA. The page lists abstract submission on March 2, 2027 and author notification on March 16, 2027.",
+   "why": "Large ASME congress spanning nearly 20 technical tracks, including nano/micro-scale heat transfer tracks, for sharing research and meeting employers.",
+   "how": "Abstract on March 2, 2027; notification March 16, 2027; draft submission April 27, 2027; draft reviews completed June 1; notification of draft acceptance June 15 (later dates truncated in the excerpt).",
+   "impact": "Worth considering for phonon transport or GaN thermal modeling work from the Luo group, with a US venue and an early-March 2027 abstract deadline; also useful for industry networking.",
+   "relevance": 3
+  }
+ },
+ "new_items": []
+}
