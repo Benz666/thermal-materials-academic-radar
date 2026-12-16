@@ -1,0 +1,180 @@
+{
+ "summaries": {
+  "fb01d8339fc91141": {
+   "what": "Harmonic atomistic Green's function calculations with Buttiker probes (1D cross-plane and 2D x-z models, interface coupling blocks from first principles) study phonon coherence in the AlN space layer of AlGaN/GaN HEMTs.",
+   "why": "Heat in the narrow 2D electron channel is limited by lateral spreading rather than 1D cross-plane conduction, so the role of interface phase memory needs to be understood.",
+   "how": "Phase memory is switched on and off at fixed geometry and force constants. In 2D, spreading resistance is 26% of the total; removing phase memory lowers it by 47.5% and the total by 10.0%. A self-consistent anharmonic calculation from bulk third-order force constants changes the spreading resistance by less than 2%.",
+   "impact": "Directly relevant to the GaN/AlGaN HEMT multiscale thermal modeling project: it shows wave-like coherence effects near the junction that a BTE-based device pipeline would miss, and it is a useful comparison for the AlGaN MLIP pipeline and GaN interface work. Worth reading.",
+   "relevance": 5
+  },
+  "a232e3daffbf5d7f": {
+   "what": "A from-scratch MLIP workflow for Hg adsorbed on graphene (a step toward superheavy elements), comparing seven architectures: GAP, DeePMD-kit, ALIGNN-FF, NequIP, Allegro, MACE and SevenNet, trained on an 81-frame dataset.",
+   "why": "Pretrained universal MLIPs cover heavy and superheavy elements poorly, and suitable pseudopotentials are scarce.",
+   "how": "Reference data come from Quantum ESPRESSO at the PBE+D4 level. All potentials reproduce adsorption geometries within 0.05 Å, while adsorption energies deviate by up to 55 meV. The spread is traced to sparse sampling of the dissociation limit rather than to the architectures. The workflow is openly available.",
+   "impact": "Low relevance to the thermal projects directly, but the finding that reference-data coverage matters more than architecture, from a DeePMD-kit vs MACE comparison, parallels the InGaAs Deep Potential vs MACE work and the data-efficiency theme.",
+   "relevance": 3
+  },
+  "7b3f9b87fde487a9": {
+   "what": "Systematic study of how much AIMD data is needed to turn universal MLIPs (MACE-MP-0, SevenNet-0, GRACE-1L-OAM, MatterSim, ORB-v2) into material-specific potentials, compared with training from scratch, across seven systems.",
+   "why": "Universal models often lack accuracy for material-specific observables without fine-tuning, and it is unclear how much data is needed or whether fine-tuning beats training from scratch.",
+   "how": "10 configurations are insufficient, 200 work in favorable cases, and 2000 are a robust default. Subsampling the trajectory reduces the required length 10-fold. From-scratch training is competitive with naive fine-tuning for MACE and SevenNet. A MoS2 sulfur-vacancy jump shows low errors do not guarantee a correct reaction energy profile. Model averaging helps in scarce-data regimes.",
+   "impact": "Relevant to the InGaAs (self-trained Deep Potential vs MACE), BN/BAs active-learning, and AlGaN MLIP pipeline projects: gives data-size guidance and supports validating on observables such as phonons and kappa rather than only force errors.",
+   "relevance": 5
+  },
+  "f16619864742be69": {
+   "what": "First molecular dynamics simulations of nanoscale hotspot heat transfer across ballistic-diffusive regimes, benchmarked against FEM, with a size-dependent effective conductivity kappa_best proposed for FEM.",
+   "why": "Hot spots tens of nanometers beneath the gate in FinFET and HEMT devices produce non-Fourier transport that Fourier-based FEM cannot capture.",
+   "how": "FEM with bulk kappa significantly underestimates hotspot temperature even when the channel is about 10 times the phonon mean free path. The MD thermal resistance is decomposed into diffusive spreading, cross-plane ballistic, heat-carrier selective heating, and residual 3D ballistic-spreading terms.",
+   "impact": "Highly relevant to the GaN/AlGaN HEMT multiscale modeling and the JAX-BTE project: it is a benchmark for non-Fourier hotspot behavior that a BTE solver should reproduce, and the kappa_best idea is a possible comparison point for device-scale self-heating models. Also relevant to industry thermal simulation trends.",
+   "relevance": 5
+  },
+  "31fdd9f3c3028ad8": {
+   "what": "A stretchable thermoelectric textile with an AlN-doped PDMS layer for personal cooling, dual-modal sensing and deep-learning touch recognition.",
+   "why": "Wearable thermoelectrics must combine wearability, temperature regulation and low skin-interface thermal resistance.",
+   "how": "Fabric substrate with serpentine copper electrodes; sustains 30% strain, 200 h cooling stability, skin temperature reduction of 8.4 K at 25 °C, and 99% touch-pattern accuracy.",
+   "impact": "Low relevance. It is a device-level experimental study with no computational or mechanism data for the listed projects.",
+   "relevance": 1
+  },
+  "c7084013739aae2a": {
+   "what": "Experimental and electro-thermal modeling study of graphene FETs with monolayer hBN or MoS2 interlayers, using a modified transfer length method and Raman thermometry.",
+   "why": "Substrate-induced degradation and self-heating in GFETs both originate at the graphene/substrate interface but are usually treated separately.",
+   "how": "hBN improves mobility but creates resistance bottlenecks near contacts, so channel-center temperature reaches up to about 4 times that on bare SiO2 at high field. MoS2 degrades electrical quality but reduces localized resistance surges.",
+   "impact": "Low to moderate relevance. It is mostly experimental, but the point that high in-plane conductivity hBN does not guarantee a thermal benefit is a useful electro-thermal design caution for the interface thermal transport and device self-heating work.",
+   "relevance": 2
+  },
+  "19b4309a61de88ba": {
+   "what": "First-principles electron-phonon and Boltzmann transport calculations of electronic thermal conductivity in hcp Mg and the Mg-Zn-Y W phase.",
+   "why": "Understanding transport in individual intermetallic phases clarifies heat conduction in multiphase Mg alloys.",
+   "how": "Electronic relaxation times come from DFPT with Wannier interpolation. The W phase shows higher electron-phonon scattering rates near the Fermi level, and electronic conduction dominates in both phases. Its lower electronic conductivity is mainly due to a smaller weighted mean-square group velocity.",
+   "impact": "Low relevance to the semiconductor projects, since it covers metals. The electron-phonon plus BTE workflow is a methods reference only.",
+   "relevance": 2
+  },
+  "ca92d395fd0a695f": {
+   "what": "TDTR measurements, first-principles electron-phonon BTE calculations and electron microscopy of scandium nitride thin films grown at different temperatures.",
+   "why": "Reported ScN thermal conductivities vary widely even at similar thicknesses, and the roles of finite size and microstructure are unclear.",
+   "how": "At 1000 °C growth, cross-plane kappa rises from 13.8 to 24.6 W/m/K for 200 to 500 nm. Calculations attribute less than one third of this to surface scattering. Growth at 200 °C gives 1.5 W/m/K, with 4-6 nm misoriented columns seen in microscopy.",
+   "impact": "Moderate-low relevance. Mostly experimental, but the calculated surface-scattering contribution is a data point for boundary scattering in nitride films, loosely related to the GaN-related projects.",
+   "relevance": 2
+  },
+  "eef0305a59324435": {
+   "what": "Mo and Cl co-doping of n-type PbSe crystals to improve thermoelectric performance, with a cooling device and a single-leg power generation device.",
+   "why": "PbSe is promising for near-room-temperature cooling and waste heat recovery, and its power factor and thermal conductivity need to be tuned together.",
+   "how": "Positron annihilation, XAFS and theoretical analyses show Mo fills Pb vacancies and creates resonant states. Peak ZT is 1.5 at 673 K, the cooling device gives a 48.2 K maximum temperature difference, and the single leg gives 11.7% efficiency.",
+   "impact": "Low relevance. It is an experimental doping study with no direct use for the listed computational projects.",
+   "relevance": 1
+  },
+  "069b7cae3ba723a3": {
+   "what": "DFT and semiclassical Boltzmann study of FeCrX (X = P, As, Sb) half-Heusler compounds: electronic, magnetic and thermoelectric properties.",
+   "why": "Explore half-metallic ferrimagnetic half-Heuslers for thermoelectric use.",
+   "how": "Constant relaxation time and rigid-band approximations give Seebeck coefficient, conductivity and power factor per relaxation time. FeCrSb has the largest power factor per relaxation time. Phonons, lattice thermal conductivity and zT are explicitly outside the scope.",
+   "impact": "Low relevance. It is electronic-only, with no phonon or lattice thermal conductivity calculations, so it has little use for the phonon transport projects.",
+   "relevance": 1
+  },
+  "f57f6209e25bdedd": {
+   "what": "Delta-learning, adding a lightweight moment tensor correction to a frozen pretrained MACE potential, compared with five fine-tuning strategies.",
+   "why": "Adapting universal MLIPs needs both accurate predictions and reliable behavior in simulations.",
+   "how": "Benchmarks cover liquid water thermodynamic and transport properties, defects and dislocations in tungsten, and silica equations of state and phase transitions. Delta-learning and replay-based fine-tuning complete all tested calculations, while other strategies show instabilities despite improved held-out errors.",
+   "impact": "Relevant to MLIP failure modes and adaptation for the InGaAs MACE work, the AlGaN MLIP pipeline, and the BaTiO3 and GaN dislocation projects, since the paper includes dislocation behavior in W. It supports evaluating adapted potentials on application-level properties.",
+   "relevance": 4
+  },
+  "8b5bb5bad33f010c": {
+   "what": "A framework that evolves matter in symmetry-preserving latent manifolds, decoding coordinates, densities and bands only on demand, as a microscopic world model.",
+   "why": "Conventional atomistic simulation repeatedly projects onto real-space coordinates, rebuilds graphs and recomputes electrons at every step.",
+   "how": "Variational self-consistent electro-atomic descriptors enforce Hellmann-Feynman forces and phonon-softening Hessians. Reported results include a 53-60 times crystal MD speedup, 13-50 times fewer force calls than climbing-image NEB, and tests on hydrides, laser-heated Al and superfluid 4He. Details beyond the abstract are not stated.",
+   "impact": "Speculative but conceptually related to latent-space analysis and faster MD for MLIP work. Verify claims before relying on them; no phonon transport results are stated for the reader's projects.",
+   "relevance": 3
+  },
+  "52d89d51c12a3980": {
+   "what": "Scaled opposite-spin and spin-component-scaled third-order Moller-Plesset (SOS-MP3, SCS4-MP3) models with Kohn-Sham orbitals, and a parallel O(N^6) implementation.",
+   "why": "Reach near coupled-cluster accuracy for thermochemistry, kinetics and noncovalent interactions at lower cost.",
+   "how": "Mean absolute errors of 0.87 and 0.82 kcal/mol on W4-11, and 0.4-0.6 kcal/mol on reaction energies, barriers and noncovalent interactions relative to CCSD(T).",
+   "impact": "Low relevance. It is a molecular quantum chemistry method with no connection to the phonon or solid-state projects.",
+   "relevance": 1
+  },
+  "a6559c3e43994be9": {
+   "what": "A review of specialized machine learning force fields for complex materials dynamics: electrified interfaces, open systems, multiphase evolution and fracture.",
+   "why": "Pretrained equivariant models do well near equilibrium but struggle with out-of-distribution reactive states, representation biases and scaling limits.",
+   "how": "Evaluates structural trade-offs in MLIP design (undersampling of strained configurations, high-order message-passing cost, nonlocal interactions) and proposes observable-specific validation, with a roadmap for hardware-aware force fields.",
+   "impact": "Useful background for MLIP failure modes and the argument for validating against target observables, relevant to the GaN/AlGaN, InGaAs and interface MLIP projects. The electrified-interface discussion may be of some interest.",
+   "relevance": 3
+  },
+  "29f57b95a22fdee0": {
+   "what": "Design methodology for PCB-embedded coreless inductors for GaN HEMT switching converters at MHz frequencies, validated in a 1 MHz buck converter.",
+   "why": "Air-core magnetics avoid saturation nonlinearities in high-frequency GaN converters.",
+   "how": "Analytical model with image currents predicts inductance within 5% of measurement, with electromagnetic simulation within about 13%. A 2.3 uH inductor was tested up to 3.6 A and 21 W, with a thermal analysis confirming operation at 3.6 A.",
+   "impact": "Low relevance. It is circuit-level power electronics; GaN is only the switch technology, with no device thermal transport content.",
+   "relevance": 1
+  },
+  "c4b48f7c15842889": {
+   "what": "Semiconductor Engineering roundup of recent technical papers, including low-k amorphous boron nitride deposition on silicon (UT Austin, Tokyo Electron), chiplet memory architectures and AI agents finding GPU side channels.",
+   "why": "Regular digest of new research for the chip industry.",
+   "how": "A list of titles and institutions only; no methods or results are given in the excerpt.",
+   "impact": "Low relevance overall. The room-temperature amorphous BN low-k deposition item may be of passing interest for interconnect and dielectric thermal properties.",
+   "relevance": 2
+  },
+  "a7dcc214b3099725": {
+   "what": "Navitas Semiconductor and X-FAB expanded their partnership to strengthen US domestic supply of GeneSiC silicon carbide products and increase manufacturing capacity by 2030.",
+   "why": "Growing demand from AI infrastructure and high-power markets.",
+   "how": "Long-term strategic foundry partnership; no technical details are stated in the excerpt.",
+   "impact": "Low relevance technically, but a signal of power GaN/SiC industry growth tied to AI infrastructure, which is the market for GaN thermal modeling expertise.",
+   "relevance": 2
+  },
+  "7361be653c415e53": {
+   "what": "Matbench Discovery, a benchmark of ML force fields across crystal discovery, geometry optimization, phonons, molecular dynamics and diatomics (repo by janosh).",
+   "why": "Provide a common framework to compare MLIPs on materials discovery tasks.",
+   "how": "Open-source Python repo; topics include phonons and thermal conductivity. Specific details of the current benchmark tasks are not stated in the excerpt.",
+   "impact": "Useful reference for comparing MLIPs (MACE, SevenNet and others) including on phonons and thermal conductivity, relevant to the Phonon Olympics comparison and the MLPhonon workflow.",
+   "relevance": 4
+  },
+  "f95b728ae667d3ad": {
+   "what": "Interview with Arteris on using networks on chip instead of AXI to UCIe bridges for multi-chiplet data movement.",
+   "why": "Bridges do not scale well to many chiplets or coherent connections.",
+   "how": "Discussion of NoC-based bidirectional data flow across chiplets with minimal area.",
+   "impact": "Low relevance. It concerns chip interconnect architecture, not thermal modeling.",
+   "relevance": 1
+  },
+  "43fdb7b3b3ffeb42": {
+   "what": "SchNetPack, an open-source Python toolbox of deep neural networks for atomistic systems.",
+   "why": "Provide a framework for machine learning in molecular dynamics and quantum chemistry.",
+   "how": "GitHub repository (Python); topics include machine learning, molecular dynamics and neural networks. Recent changes are not stated.",
+   "impact": "Low to moderate relevance. It is an established MLIP code that is not among the reader's tools (DeePMD-kit, MACE); no new phonon-specific features are stated.",
+   "relevance": 2
+  },
+  "942fb0d1bb1af6df": {
+   "what": "Electronics Cooling article on a custom thermal solution for EV battery fast charging.",
+   "why": "EV markets are growing and fast charging demands better battery thermal management.",
+   "how": "Not stated in the excerpt.",
+   "impact": "Low relevance. Battery pack thermal design is outside the reader's semiconductor and phonon projects.",
+   "relevance": 1
+  },
+  "1138e401b2c35e1d": {
+   "what": "K-Dense-AI collection of Agent Skills for drug discovery: cheminformatics, docking, dynamics, protein design and knowledge graphs.",
+   "why": "Give coding agents such as Claude Code domain skills for therapeutics work.",
+   "how": "GitHub repository of skill definitions in Python; details not stated in the excerpt.",
+   "impact": "Low relevance to the topic, but the skills format is a template for building agent skills for first-principles, lattice-dynamics or thermal-MD workflows.",
+   "relevance": 2
+  },
+  "06149d4fa1a7995e": {
+   "what": "Tinker, a Fortran software suite for molecular design, molecular mechanics and biomolecular simulation.",
+   "why": "Established molecular modeling and force-field package.",
+   "how": "GitHub repository; no new release information is stated in the excerpt.",
+   "impact": "Low relevance. It is mainly biomolecular force-field software, not used in the reader's workflows.",
+   "relevance": 1
+  },
+  "335e90997af0c8cc": {
+   "what": "SEMI-THERM 2027 website updated: 43rd annual symposium, March 15-18, 2027, San Jose, California, with a call for papers and presentation abstracts.",
+   "why": "Annual venue for electronics thermal management and semiconductor cooling.",
+   "how": "Submission of a technical paper or presentation abstract via the site. The deadline was not found on the page.",
+   "impact": "Industry-heavy venue that fits the GaN HEMT multiscale thermal modeling project and is good for job networking. Worth checking the call for papers deadline for a possible submission.",
+   "relevance": 4
+  },
+  "f76b4c229134d66d": {
+   "what": "CS MANTECH 2027 website updated: May 17-20, 2027 at Sandestin, Florida, on compound semiconductor manufacturing technology.",
+   "why": "Long-running conference for the compound semiconductor manufacturing industry.",
+   "how": "Registration and speaker information on the site. No submission deadline is stated in the excerpt.",
+   "impact": "GaN-industry venue that could suit the GaN/AlGaN HEMT project for networking, though it is manufacturing-focused and less aligned with computational thermal work. Submission is probably of limited value.",
+   "relevance": 2
+  }
+ },
+ "new_items": []
+}

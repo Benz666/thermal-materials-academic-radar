@@ -1,5 +1,80 @@
 [
  {
+  "abstract": "Industry-heavy thermal modeling and cooling symposium; good for job networking. No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "SEMI-THERM",
+  "doi": "",
+  "first_seen": "2026-12-16",
+  "fit": "submit",
+  "focus": "",
+  "id": "335e90997af0c8cc",
+  "kind": "conference",
+  "kw_score": 4,
+  "matched": [
+   "cooling",
+   "thermal"
+  ],
+  "mytools": [],
+  "page_excerpt": "SEMI-THERM | Thermal Engineering top of page 43rd Annual Symposium March 15 - 18, 2027 San Jose, California Attend, Exhibit or Sponsor - Join SEMI-THERM 2027 Global thermal community SEMI-THERM is a global community dedicated to advancing the science and practice of electronics thermal management. We connect engineers, researchers, students, and technology leaders through technical exchange, collaboration, and professional development. Learn More ANNUAL SYMPOSIUM The SEMI-THERM Symposium & Exhibition brings together the global thermal management community to explore the latest advances in semiconductor and electronics cooling. Through technical presentations, workshops, exhibits, and networking, industry professionals, researchers, and students connect to share knowledge, solve challenges, and drive innovation. ​ ​ View 2027 Exhibitors Event Registration Submit a technical paper or presentation abstract Learn More Call for Papers Explore thermal innovations and connect with industry leaders Learn More Attend Showcase your latest thermal solutions Learn More Exhibit Support innovation and connect with the global thermal management community. Learn More Sponsor 2027 Sponsors Industry partners enabling technical exchange, education, and innovation. Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futures Thermal Futures Thermal Futures Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futures Thermal Futures Thermal Futures Gold Gold Gold Gold Thermal Future",
+  "published": "2026-12-16",
+  "relevance": 4,
+  "score": 7,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "Submission of a technical paper or presentation abstract via the site. The deadline was not found on the page.",
+   "impact": "Industry-heavy venue that fits the GaN HEMT multiscale thermal modeling project and is good for job networking. Worth checking the call for papers deadline for a possible submission.",
+   "what": "SEMI-THERM 2027 website updated: 43rd annual symposium, March 15-18, 2027, San Jose, California, with a call for papers and presentation abstracts.",
+   "why": "Annual venue for electronics thermal management and semiconductor cooling."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "SEMI-THERM — website updated",
+  "url": "https://www.semi-therm.org/",
+  "venue": "Semiconductor thermal measurement, modeling & management",
+  "watched": []
+ },
+ {
+  "abstract": "GaN device industry and defense contractors. No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "CS MANTECH",
+  "doi": "",
+  "first_seen": "2026-12-16",
+  "fit": "network",
+  "focus": "",
+  "id": "f76b4c229134d66d",
+  "kind": "conference",
+  "kw_score": 4,
+  "matched": [
+   "GaN"
+  ],
+  "mytools": [],
+  "page_excerpt": "Homepage - CS MANTECH Conference CS MANTECH Conference Grab Your CSMANTECH Swag May 17 - 20, 2027 International Conference on Compound Semiconductor Manufacturing Technology Serving the compound semiconductor manufacturing industry since 1986. Planning to join us in Sandestin? Everything you need to know about the 2027 CS MANTECH Conference is just a click away! Visit our Conference Information Center for the latest details on registration, speakers and presentations, exhibit hall, sponsorship opportunities, hotel accommodations, travel information, and more. Start exploring and get ready for an outstanding conference, May 17–20, 2027! 2027 CS MANTECH will be held at the Sandestin resort in Northwest Florida. Sandestin is located in the Florida Panhandle, near Pensacola between Destin & Panama City. It’s part of the Miramar Beach area in Walton County.",
+  "published": "2026-12-16",
+  "relevance": 2,
+  "score": 1,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "Registration and speaker information on the site. No submission deadline is stated in the excerpt.",
+   "impact": "GaN-industry venue that could suit the GaN/AlGaN HEMT project for networking, though it is manufacturing-focused and less aligned with computational thermal work. Submission is probably of limited value.",
+   "what": "CS MANTECH 2027 website updated: May 17-20, 2027 at Sandestin, Florida, on compound semiconductor manufacturing technology.",
+   "why": "Long-running conference for the compound semiconductor manufacturing industry."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "CS MANTECH — website updated",
+  "url": "https://csmantech.org/",
+  "venue": "Compound semiconductor manufacturing (GaN)",
+  "watched": []
+ },
+ {
   "abstract": "Large ASME venue with nano/micro-scale heat transfer tracks; abstracts usually due Feb–Mar. No deadline sentences found on the page.",
   "always": true,
   "authors": [],

@@ -1,5 +1,305 @@
 [
  {
+  "abstract": "Tinker: Software Tools for Molecular Design Topics: biomolecular-simulation, force-fields, molecular-dynamics, molecular-mechanics, molecular-modeling.",
+  "authors": [
+   "TinkerTools"
+  ],
+  "cat": "industry",
+  "created": "2013-06-23",
+  "doi": "",
+  "first_seen": "2026-12-16",
+  "focus": "",
+  "id": "06149d4fa1a7995e",
+  "kind": "repo",
+  "kw_score": 1,
+  "matched": [
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-16",
+  "relevance": 1,
+  "score": -5,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 164,
+  "summary": {
+   "by": "claude",
+   "how": "GitHub repository; no new release information is stated in the excerpt.",
+   "impact": "Low relevance. It is mainly biomolecular force-field software, not used in the reader's workflows.",
+   "what": "Tinker, a Fortran software suite for molecular design, molecular mechanics and biomolecular simulation.",
+   "why": "Established molecular modeling and force-field package."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "TinkerTools/tinker",
+  "url": "https://github.com/TinkerTools/tinker",
+  "venue": "GitHub · Fortran",
+  "watched": []
+ },
+ {
+  "abstract": "Agent Skills for small-molecule and protein therapeutics: cheminformatics, molecular ML, docking and dynamics, protein design platforms, and target-discovery knowledge graphs. Topics: agent-plugins, agent-skills, ai-agents, bioinformatics, cheminformatics, claude-code, computational-chemistry, deep-learning, deepchem, drug-discovery, knowledge-graph, llm, machine-learning, molecular-docking, molecular-dynamics, protein-design, python, rdkit, skills, structural-biology.",
+  "authors": [
+   "K-Dense-AI"
+  ],
+  "cat": "industry",
+  "created": "2026-08-16",
+  "doi": "",
+  "first_seen": "2026-12-16",
+  "focus": "",
+  "id": "1138e401b2c35e1d",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "chemistry",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-14",
+  "relevance": 2,
+  "score": -1,
+  "source": "GitHub search",
+  "star_delta": 5,
+  "stars": 91,
+  "summary": {
+   "by": "claude",
+   "how": "GitHub repository of skill definitions in Python; details not stated in the excerpt.",
+   "impact": "Low relevance to the topic, but the skills format is a template for building agent skills for first-principles, lattice-dynamics or thermal-MD workflows.",
+   "what": "K-Dense-AI collection of Agent Skills for drug discovery: cheminformatics, docking, dynamics, protein design and knowledge graphs.",
+   "why": "Give coding agents such as Claude Code domain skills for therapeutics work."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "K-Dense-AI/drug-discovery-agent-skills",
+  "url": "https://github.com/K-Dense-AI/drug-discovery-agent-skills",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "Worldwide electric vehicle markets continue to expand rapidly. Decarbonization targets and improving battery technology push the industry forward, while consumers increasingly seek high-efficiency transportation. Europe remains a central hub for this growth, with strict emissions regulations and heavy investments in […] The post Advancing EV Battery Performance: A Custom Thermal Solution for Fast Charging appeared first on Electronics Cooling .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-16",
+  "focus": "",
+  "id": "942fb0d1bb1af6df",
+  "kind": "news",
+  "kw_score": 3,
+  "matched": [
+   "cooling",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-15",
+  "relevance": 1,
+  "score": -3,
+  "source": "Electronics Cooling",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the excerpt.",
+   "impact": "Low relevance. Battery pack thermal design is outside the reader's semiconductor and phonon projects.",
+   "what": "Electronics Cooling article on a custom thermal solution for EV battery fast charging.",
+   "why": "EV markets are growing and fast charging demands better battery thermal management."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Advancing EV Battery Performance: A Custom Thermal Solution for Fast Charging",
+  "url": "https://www.electronics-cooling.com/2026/12/advancing-ev-battery-performance-a-custom-thermal-solution-for-fast-charging/",
+  "venue": "Electronics Cooling",
+  "watched": []
+ },
+ {
+  "abstract": "SchNetPack - Deep Neural Networks for Atomistic Systems Topics: condensed-matter, machine-learning, molecular-dynamics, neural-network, quantum-chemistry.",
+  "authors": [
+   "atomistic-machine-learning"
+  ],
+  "cat": "industry",
+  "created": "2018-09-03",
+  "doi": "",
+  "first_seen": "2026-12-16",
+  "focus": "",
+  "id": "43fdb7b3b3ffeb42",
+  "kind": "repo",
+  "kw_score": 4,
+  "matched": [
+   "atomistic",
+   "chemistry"
+  ],
+  "mytools": [],
+  "published": "2026-12-14",
+  "relevance": 2,
+  "score": 1,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 945,
+  "summary": {
+   "by": "claude",
+   "how": "GitHub repository (Python); topics include machine learning, molecular dynamics and neural networks. Recent changes are not stated.",
+   "impact": "Low to moderate relevance. It is an established MLIP code that is not among the reader's tools (DeePMD-kit, MACE); no new phonon-specific features are stated.",
+   "what": "SchNetPack, an open-source Python toolbox of deep neural networks for atomistic systems.",
+   "why": "Provide a framework for machine learning in molecular dynamics and quantum chemistry."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "atomistic-machine-learning/schnetpack",
+  "url": "https://github.com/atomistic-machine-learning/schnetpack",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "The shift from monolithic chips to multi-chiplet designs makes data movement much more complicated. AXI to UCIe bridges can connect two chiplets together if they need a non-coherent connection, but that approach runs out of steam quickly when more chiplets are involved and when coherency is required. Rick Bye, director of product management and marketing at Arteris, talks about how networks on chip can be used to speed up data movement, to simplify that movement across multiple chiplets, and to enable bi-directional data flow with minimal real estate. The post What Comes After AXI Bridges appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-16",
+  "focus": "",
+  "id": "f95b728ae667d3ad",
+  "kind": "news",
+  "kw_score": 8,
+  "matched": [
+   "chiplet",
+   "semiconductor"
+  ],
+  "mytools": [],
+  "published": "2026-12-15",
+  "relevance": 1,
+  "score": 2,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Discussion of NoC-based bidirectional data flow across chiplets with minimal area.",
+   "impact": "Low relevance. It concerns chip interconnect architecture, not thermal modeling.",
+   "what": "Interview with Arteris on using networks on chip instead of AXI to UCIe bridges for multi-chiplet data movement.",
+   "why": "Bridges do not scale well to many chiplets or coherent connections."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "What Comes After AXI Bridges",
+  "url": "https://semiengineering.com/what-comes-after-axi-bridges/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Benchmarking ML force fields across crystal discovery, geometry optimization, phonons, molecular dynamics and diatomics Topics: bayesian-optimization, benchmark, convex-hull, diatomics, force-fields, geometry-optimization, high-throughput-search, interatomic-potential, machine-learning, materials-discovery, molecular-dynamics, phonons, thermal-conductivity.",
+  "authors": [
+   "janosh"
+  ],
+  "cat": "industry",
+  "created": "2022-06-20",
+  "doi": "",
+  "first_seen": "2026-12-16",
+  "focus": "",
+  "id": "7361be653c415e53",
+  "kind": "repo",
+  "kw_score": 9,
+  "matched": [
+   "phonon",
+   "benchmark",
+   "high-throughput",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-15",
+  "relevance": 4,
+  "score": 12,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 268,
+  "summary": {
+   "by": "claude",
+   "how": "Open-source Python repo; topics include phonons and thermal conductivity. Specific details of the current benchmark tasks are not stated in the excerpt.",
+   "impact": "Useful reference for comparing MLIPs (MACE, SevenNet and others) including on phonons and thermal conductivity, relevant to the Phonon Olympics comparison and the MLPhonon workflow.",
+   "what": "Matbench Discovery, a benchmark of ML force fields across crystal discovery, geometry optimization, phonons, molecular dynamics and diatomics (repo by janosh).",
+   "why": "Provide a common framework to compare MLIPs on materials discovery tasks."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "janosh/matbench-discovery",
+  "url": "https://github.com/janosh/matbench-discovery",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "Navitas Semiconductor Corp of Torrance, CA, USA — which provides GaNFast gallium nitride (GaN), GeneSiC silicon carbide (SiC) power semiconductors and integrated voltage regulator (IVR) technologies — and analog/mixed-signal and specialty foundry X-FAB Silicon Foundries SE of Tessenderlo-Ham, Belgium have expanded their long-term strategic partnership to strengthen the already established US domestic supply of GeneSiC products and significantly increase manufacturing capacity by 2030, supporting the rapidly growing demand across AI infrastructure and high-power markets...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-16",
+  "focus": "",
+  "id": "a7dcc214b3099725",
+  "kind": "news",
+  "kw_score": 10,
+  "matched": [
+   "GaN",
+   "SiC",
+   "semiconductor"
+  ],
+  "mytools": [],
+  "published": "2026-12-15",
+  "relevance": 2,
+  "score": 7,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "Long-term strategic foundry partnership; no technical details are stated in the excerpt.",
+   "impact": "Low relevance technically, but a signal of power GaN/SiC industry growth tied to AI infrastructure, which is the market for GaN thermal modeling expertise.",
+   "what": "Navitas Semiconductor and X-FAB expanded their partnership to strengthen US domestic supply of GeneSiC silicon carbide products and increase manufacturing capacity by 2030.",
+   "why": "Growing demand from AI infrastructure and high-power markets."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Navitas and X-FAB expand SiC partnership for next-gen AI infrastructure market",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/navitas-x-fab-151226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "New technical papers recently added to Semiconductor Engineering’s library : Technical Paper Research Organizations Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures USC, Stanford, Yale Room-Temperature Deposition Of Low-k Amorphous Boron Nitride On Silicon UT Austin, Tokyo Electron Accelerating Massively Parallel RTL Simulation Using Wafer-Scale Spatial Architectures U. of Toronto, Cerebras Systems Latency-Tolerant Integration Of High-Bandwidth Flash And HBM For Large-Model Inference On A Single GPU University of Oxford Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection ETH Zurich, NYU Integration Of MicroLED Chiplets Using Fluidic Self-Assembly TU Ilmenau, Friedrich Schiller University Jena Sandboxed AI Agents Autonomously Discover GPU Side Channels For Communication Pivotal Research, MATS, George Washington University, Intelligence Security Laboratories Find more semiconductor research papers here . The post Chip Industry Technical Paper Roundup: Dec. 15 appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-16",
+  "focus": "",
+  "id": "c4b48f7c15842889",
+  "kind": "news",
+  "kw_score": 18,
+  "matched": [
+   "amorphous",
+   "chiplet",
+   "HBM",
+   "semiconductor",
+   "simulation",
+   "GPU",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-15",
+  "relevance": 2,
+  "score": 15,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "A list of titles and institutions only; no methods or results are given in the excerpt.",
+   "impact": "Low relevance overall. The room-temperature amorphous BN low-k deposition item may be of passing interest for interconnect and dielectric thermal properties.",
+   "what": "Semiconductor Engineering roundup of recent technical papers, including low-k amorphous boron nitride deposition on silicon (UT Austin, Tokyo Electron), chiplet memory architectures and AI agents finding GPU side channels.",
+   "why": "Regular digest of new research for the chip industry."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Chip Industry Technical Paper Roundup: Dec. 15",
+  "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-15/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
   "abstract": "A Python package for estimating diffusion properties from molecular dynamics simulations. Topics: diffusion, molecular-dynamics, python.",
   "authors": [
    "kinisi-dev"
