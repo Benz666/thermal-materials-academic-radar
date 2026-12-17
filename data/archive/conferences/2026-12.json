@@ -1,40 +1,42 @@
 [
  {
-  "abstract": "Industry-heavy thermal modeling and cooling symposium; good for job networking. No deadline sentences found on the page.",
+  "abstract": "Thermal reliability of GaN/SiC devices. Deadline-related text on the page: 21–25, 2027, Town and Country Resort , San Diego, CA Call for Late News Papers Submission Deadline: January 18, 2027, Submission portal opens January 4, 2027.",
   "always": true,
   "authors": [],
   "cat": "conferences",
-  "conf_name": "SEMI-THERM",
+  "conf_name": "IEEE IRPS",
   "doi": "",
-  "first_seen": "2026-12-16",
-  "fit": "submit",
+  "first_seen": "2026-12-17",
+  "fit": "network",
   "focus": "",
-  "id": "335e90997af0c8cc",
+  "id": "d5a33cab339adb98",
   "kind": "conference",
-  "kw_score": 4,
+  "kw_score": 6,
   "matched": [
-   "cooling",
+   "GaN",
+   "SiC",
+   "reliability",
    "thermal"
   ],
   "mytools": [],
-  "page_excerpt": "SEMI-THERM | Thermal Engineering top of page 43rd Annual Symposium March 15 - 18, 2027 San Jose, California Attend, Exhibit or Sponsor - Join SEMI-THERM 2027 Global thermal community SEMI-THERM is a global community dedicated to advancing the science and practice of electronics thermal management. We connect engineers, researchers, students, and technology leaders through technical exchange, collaboration, and professional development. Learn More ANNUAL SYMPOSIUM The SEMI-THERM Symposium & Exhibition brings together the global thermal management community to explore the latest advances in semiconductor and electronics cooling. Through technical presentations, workshops, exhibits, and networking, industry professionals, researchers, and students connect to share knowledge, solve challenges, and drive innovation. ​ ​ View 2027 Exhibitors Event Registration Submit a technical paper or presentation abstract Learn More Call for Papers Explore thermal innovations and connect with industry leaders Learn More Attend Showcase your latest thermal solutions Learn More Exhibit Support innovation and connect with the global thermal management community. Learn More Sponsor 2027 Sponsors Industry partners enabling technical exchange, education, and innovation. Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futures Thermal Futures Thermal Futures Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futures Thermal Futures Thermal Futures Gold Gold Gold Gold Thermal Future",
-  "published": "2026-12-16",
-  "relevance": 4,
-  "score": 7,
+  "page_excerpt": "IEEE - IRPS - International Reliability Physics Symposium 0 Skip to Content Open Menu Close Menu Open Menu Close Menu IRPS 2027 Mar. 21–25, 2027, Town and Country Resort , San Diego, CA Call for Late News Papers Submission Deadline: January 18, 2027, Submission portal opens January 4, 2027. Don't miss the opportunity to share your latest research breakthroughs at IRPS 2027! CALL FOR PAPERS Attendee Registration Hotel Information Patrons/Exhibitors Registration 2027 Corporate Patrons Become a Patron IRPS gratefully acknowledges the generous support of our 2027 corporate patrons Platinum Patron Philanthropic Partner Gold Patrons Silver Patrons Bronze Patrons Co-Sponsored by About IRPS For 60 years, IRPS has been the premiere conference for engineers and scientists to present new and original work in the area of microelectronics reliability. Drawing participants from the United States, Europe, Asia, and all other parts of the world… Learn More",
+  "published": "2026-12-17",
+  "relevance": 3,
+  "score": 6,
   "source": "Conference watch",
   "summary": {
    "by": "claude",
-   "how": "Submission of a technical paper or presentation abstract via the site. The deadline was not found on the page.",
-   "impact": "Industry-heavy venue that fits the GaN HEMT multiscale thermal modeling project and is good for job networking. Worth checking the call for papers deadline for a possible submission.",
-   "what": "SEMI-THERM 2027 website updated: 43rd annual symposium, March 15-18, 2027, San Jose, California, with a call for papers and presentation abstracts.",
-   "why": "Annual venue for electronics thermal management and semiconductor cooling."
+   "how": "Late news submission deadline is January 18, 2027, with the portal opening January 4, 2027.",
+   "impact": "Could fit GaN/SiC device thermal reliability and GaN HEMT self-heating modeling, but the venue is reliability-physics and device-oriented. Worth submitting only if the HEMT thermal modeling has reliability-relevant results by mid-January.",
+   "what": "IRPS 2027 (International Reliability Physics Symposium) will be held Mar. 21-25, 2027 at the Town and Country Resort, San Diego, CA. The site lists a Call for Late News Papers.",
+   "why": "IRPS is a leading venue for microelectronics reliability work."
   },
   "themes": [
-   "industry"
+   "device"
   ],
-  "title": "SEMI-THERM — website updated",
-  "url": "https://www.semi-therm.org/",
-  "venue": "Semiconductor thermal measurement, modeling & management",
+  "title": "IEEE IRPS — website updated",
+  "url": "https://www.irps.org/",
+  "venue": "Reliability physics",
   "watched": []
  },
  {
@@ -72,6 +74,44 @@
   "title": "CS MANTECH — website updated",
   "url": "https://csmantech.org/",
   "venue": "Compound semiconductor manufacturing (GaN)",
+  "watched": []
+ },
+ {
+  "abstract": "Industry-heavy thermal modeling and cooling symposium; good for job networking. No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "SEMI-THERM",
+  "doi": "",
+  "first_seen": "2026-12-16",
+  "fit": "submit",
+  "focus": "",
+  "id": "335e90997af0c8cc",
+  "kind": "conference",
+  "kw_score": 4,
+  "matched": [
+   "cooling",
+   "thermal"
+  ],
+  "mytools": [],
+  "page_excerpt": "SEMI-THERM | Thermal Engineering top of page 43rd Annual Symposium March 15 - 18, 2027 San Jose, California Attend, Exhibit or Sponsor - Join SEMI-THERM 2027 Global thermal community SEMI-THERM is a global community dedicated to advancing the science and practice of electronics thermal management. We connect engineers, researchers, students, and technology leaders through technical exchange, collaboration, and professional development. Learn More ANNUAL SYMPOSIUM The SEMI-THERM Symposium & Exhibition brings together the global thermal management community to explore the latest advances in semiconductor and electronics cooling. Through technical presentations, workshops, exhibits, and networking, industry professionals, researchers, and students connect to share knowledge, solve challenges, and drive innovation. ​ ​ View 2027 Exhibitors Event Registration Submit a technical paper or presentation abstract Learn More Call for Papers Explore thermal innovations and connect with industry leaders Learn More Attend Showcase your latest thermal solutions Learn More Exhibit Support innovation and connect with the global thermal management community. Learn More Sponsor 2027 Sponsors Industry partners enabling technical exchange, education, and innovation. Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futures Thermal Futures Thermal Futures Gold Gold Gold Gold Thermal Futures Thermal Futures Thermal Futures Thermal Futures Thermal Futures Gold Gold Gold Gold Thermal Future",
+  "published": "2026-12-16",
+  "relevance": 4,
+  "score": 7,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "Submission of a technical paper or presentation abstract via the site. The deadline was not found on the page.",
+   "impact": "Industry-heavy venue that fits the GaN HEMT multiscale thermal modeling project and is good for job networking. Worth checking the call for papers deadline for a possible submission.",
+   "what": "SEMI-THERM 2027 website updated: 43rd annual symposium, March 15-18, 2027, San Jose, California, with a call for papers and presentation abstracts.",
+   "why": "Annual venue for electronics thermal management and semiconductor cooling."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "SEMI-THERM — website updated",
+  "url": "https://www.semi-therm.org/",
+  "venue": "Semiconductor thermal measurement, modeling & management",
   "watched": []
  },
  {

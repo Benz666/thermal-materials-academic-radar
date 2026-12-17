@@ -1,5 +1,267 @@
 [
  {
+  "abstract": "Agent Skills for computational biology — RNA-seq, single-cell, protein structure, molecular dynamics, peptide design, literature mining and publication figures. Turn any AI coding agent into a computational biology assistant. Topics: agent-skills, agent-skills-standard, bioinformatics, claude-code, claude-skills, computational-biology, literature-mining, molecular-dynamics, peptide-design, protein-structure, research-tools, rna-seq, scientific-visualization, single-cell.",
+  "authors": [
+   "ssinder"
+  ],
+  "cat": "industry",
+  "created": "2026-10-25",
+  "doi": "",
+  "first_seen": "2026-12-17",
+  "focus": "",
+  "id": "41ee0c35a639bc51",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "scientific",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-16",
+  "relevance": 1,
+  "score": -4,
+  "source": "GitHub search",
+  "star_delta": 25,
+  "stars": 130,
+  "summary": {
+   "by": "claude",
+   "how": "A collection of skills following the agent-skills standard, including Claude Code skills.",
+   "impact": "Low relevance (biology), though the skill-packaging pattern could inspire agent skills for phonon and lattice-dynamics workflows.",
+   "what": "GitHub repository of agent skills for computational biology (RNA-seq, single-cell, protein structure, MD, peptide design) for AI coding agents.",
+   "why": "To turn AI coding agents into computational biology assistants."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "ssinder/bioinformatics-agent-skills",
+  "url": "https://github.com/ssinder/bioinformatics-agent-skills",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "Agent Skills for small-molecule and protein therapeutics: cheminformatics, molecular ML, docking and dynamics, protein design platforms, and target-discovery knowledge graphs. Topics: agent-plugins, agent-skills, ai-agents, bioinformatics, cheminformatics, claude-code, computational-chemistry, deep-learning, deepchem, drug-discovery, knowledge-graph, llm, machine-learning, molecular-docking, molecular-dynamics, protein-design, python, rdkit, skills, structural-biology.",
+  "authors": [
+   "K-Dense-AI"
+  ],
+  "cat": "industry",
+  "created": "2026-08-16",
+  "doi": "",
+  "first_seen": "2026-12-17",
+  "focus": "",
+  "id": "5dfcec66b3629549",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "chemistry",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-14",
+  "relevance": 1,
+  "score": -4,
+  "source": "GitHub search",
+  "star_delta": 5,
+  "stars": 96,
+  "summary": {
+   "by": "claude",
+   "how": "Python skills for tools such as RDKit and DeepChem, per the repository topics.",
+   "impact": "Low relevance (drug discovery). The skills structure may be a template for agent skills around LAMMPS, phonopy and DeePMD-kit workflows.",
+   "what": "GitHub repository of agent skills for drug discovery: cheminformatics, molecular ML, docking and dynamics, protein design and knowledge graphs.",
+   "why": "To equip AI agents for small-molecule and protein therapeutics work."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "K-Dense-AI/drug-discovery-agent-skills",
+  "url": "https://github.com/K-Dense-AI/drug-discovery-agent-skills",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "Effective thermal design requires a broad and eclectic understanding of the physical principles and practical considerations that shape cooling performance across different applications. The Winter 2026 issue of Electronics Cooling reflects that breadth with practical analysis methods and technical research […] The post Winter 2026 Issue Available for Download appeared first on Electronics Cooling .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-17",
+  "focus": "",
+  "id": "77d2974302b105c7",
+  "kind": "news",
+  "kw_score": 3,
+  "matched": [
+   "cooling",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-16",
+  "relevance": 2,
+  "score": 0,
+  "source": "Electronics Cooling",
+  "summary": {
+   "by": "claude",
+   "how": "A magazine issue; the contents are not listed in the provided text.",
+   "impact": "Possibly useful for tracking electronics cooling trends relevant to industry; no specific project link stated.",
+   "what": "Electronics Cooling announces its Winter 2026 issue, available for download.",
+   "why": "To provide practical analysis methods and technical research on thermal design."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Winter 2026 Issue Available for Download",
+  "url": "https://www.electronics-cooling.com/2026/12/winter-2026-issue-available-for-download/",
+  "venue": "Electronics Cooling",
+  "watched": []
+ },
+ {
+  "abstract": "Plane wave density functional theory using Julia programming language Topics: density-functional-theory, electronic-structure, julialang, planewave-basis, pseudopotentials.",
+  "authors": [
+   "f-fathurrahman"
+  ],
+  "cat": "industry",
+  "created": "2018-02-22",
+  "doi": "",
+  "first_seen": "2026-12-17",
+  "focus": "",
+  "id": "0d94fc3a725a0ce1",
+  "kind": "repo",
+  "kw_score": 3,
+  "matched": [
+   "plane-wave"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "relevance": 1,
+  "score": -3,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 122,
+  "summary": {
+   "by": "claude",
+   "how": "Plane-wave basis and pseudopotentials, per the repository topics.",
+   "impact": "Low relevance: the reader uses VASP; this is a small educational-style DFT code with no stated phonon or MLIP features.",
+   "what": "GitHub repository PWDFT.jl, a plane-wave density functional theory code written in Julia.",
+   "why": "Not stated beyond being a DFT implementation in Julia."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "f-fathurrahman/PWDFT.jl",
+  "url": "https://github.com/f-fathurrahman/PWDFT.jl",
+  "venue": "GitHub · Julia",
+  "watched": []
+ },
+ {
+  "abstract": "MatOS: an agent operating system for materials research, with a layered scientific asset graph, stateful adaptive workflows and evidence-driven asset evolution. Topics: ai, ai-agents, ai4materials, materials-science.",
+  "authors": [
+   "DingyangLyu"
+  ],
+  "cat": "industry",
+  "created": "2026-10-25",
+  "doi": "",
+  "first_seen": "2026-12-17",
+  "focus": "",
+  "id": "cebeb6f6f808cbdf",
+  "kind": "repo",
+  "kw_score": 4,
+  "matched": [
+   "workflow",
+   "materials",
+   "scientific",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "relevance": 3,
+  "score": 4,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 49,
+  "summary": {
+   "by": "claude",
+   "how": "TypeScript project; not stated whether it supports first-principles, lattice dynamics or MD codes.",
+   "impact": "Possibly useful as a reference for agent workflows for materials simulation, which interests the reader, but it is unclear whether it covers phonon or thermal-MD calculations.",
+   "what": "GitHub repository MatOS, described as an agent operating system for materials research with a layered scientific asset graph, stateful adaptive workflows and evidence-driven asset evolution.",
+   "why": "Aims to organize AI-agent-driven materials research."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "DingyangLyu/MatOS",
+  "url": "https://github.com/DingyangLyu/MatOS",
+  "venue": "GitHub · TypeScript",
+  "watched": []
+ },
+ {
+  "abstract": "At the 72nd annual IEEE International Electron Devices Meeting (IEDM 2026) in San Francisco, CA, USA (12–16 December), nanoelectronics research center imec of Leuven, Belgium presented an advance in 200mm GaN-on-silicon (GaN-on-Si) technology for next-generation RF infrastructure (paper-19-1 by S. Yadav et al). imec’s 28V GaN-on-Si high-electron-mobility transistors (HEMTs) achieved a record continuous-wave (CW) output power of 5.9W/mm at 13GHz, with a power-added efficiency (PAE) of 46.5% — bringing GaN-on-Si closer to meeting the performance requirements of future 6G infrastructure while retaining the manufacturing and integration advantages of silicon...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-17",
+  "focus": "",
+  "id": "7ed7e19ecfd344c8",
+  "kind": "news",
+  "kw_score": 9,
+  "matched": [
+   "HEMTs",
+   "GaN",
+   "transistor"
+  ],
+  "mytools": [],
+  "published": "2026-12-16",
+  "relevance": 3,
+  "score": 9,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "IEDM paper 19-1 (S. Yadav et al.). Not stated in the provided text: thermal or self-heating details.",
+   "impact": "Relevant industry context for the GaN HEMT multiscale thermal modeling project: higher power density on silicon raises self-heating demands, which is the motivation for device-scale thermal models.",
+   "what": "imec presented 28 V, 200 mm GaN-on-Si RF HEMTs at IEDM 2026 with a record 5.9 W/mm continuous-wave output power at 13 GHz and a power-added efficiency of 46.5%.",
+   "why": "To bring GaN-on-Si closer to the requirements of future 6G infrastructure while keeping silicon manufacturing advantages."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Imec’s 28V 200mm RF GaN-on-Si HEMTs demonstrate record 5.9W/mm CW power density at 13GHz",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/imec-161226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "Cadence’s Michael Tran explains why automated driving systems can’t be proven safe by physical road testing alone and how regulators are shifting toward scenario-based validation , safety cases, and simulation credibility backed by traceable, reproducible evidence. Siemens’ Kartik Sahajpal and Karan Tiwari explain how CXL 4.0 cache-coherent traffic can cross chiplet boundaries over the UCIe 3.0 in-package link, and why recovering from link-down events and verifying ordering across both layers are bigger challenges than protocol compliance. Synopsys’ Anthony Matarazzo considers the case for orbital data centers , from small satellite edge processors to proposed gigawatt-scale facilities, and the thermal management, radiation effects, maintenance, and debris challenges that must be modeled before launch. Keysight’s Carrie Browen shows how closed-loop, full-vehicle testing that connects a real vehicle to a controlled virtual environment preserves the interaction between perception, decision-making, actuation, and vehicle response to move from finding a problem to understanding when and why it occurs. Arm’s Patrick Fox and Microsoft’s Mark Hildebrand speed up DiskANN vector search with Neon SIMD kernels that accelerate inner-product and squared-L2 calculations for packed unsigned integer vectors. In a blog for SEMI, Eyelit Technologies’ Celeste Lefebvre finds that most fab cycle time builds up in queues at a few bottleneck tools and explains how dispatching, Q-time management, and finite-capacity scheduling can address variability and re-entrant flow in high-mix wafer fabs. Plus, check out blogs featured in the latest Low Power-High Performance newsletter : Rambus’ Zachi Friedman examines cHBM, SPHBM, zHBM, and ZAM and the push toward memory that is co-designed with the…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-17",
+  "focus": "",
+  "id": "65e604b40dd78c6a",
+  "kind": "news",
+  "kw_score": 10,
+  "matched": [
+   "chiplet",
+   "semiconductor",
+   "thermal",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-16",
+  "relevance": 1,
+  "score": 4,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "A link digest of vendor and industry blogs.",
+   "impact": "Low relevance; only the orbital data center thermal-management item touches the reader's interests, and the digest gives no detail on it.",
+   "what": "Semiconductor Engineering blog roundup for Dec. 16 covering automated-driving validation, CXL over UCIe, orbital data centers (including their thermal management challenges), vehicle testing, DiskANN SIMD kernels, fab scheduling and memory architectures.",
+   "why": "Keeps readers up to date on EDA, chip and system design topics."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Blog Review: Dec. 16",
+  "url": "https://semiengineering.com/blog-review-dec-16-3/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
   "abstract": "Tinker: Software Tools for Molecular Design Topics: biomolecular-simulation, force-fields, molecular-dynamics, molecular-mechanics, molecular-modeling.",
   "authors": [
    "TinkerTools"
@@ -35,6 +297,40 @@
   "title": "TinkerTools/tinker",
   "url": "https://github.com/TinkerTools/tinker",
   "venue": "GitHub · Fortran",
+  "watched": []
+ },
+ {
+  "abstract": "Worldwide electric vehicle markets continue to expand rapidly. Decarbonization targets and improving battery technology push the industry forward, while consumers increasingly seek high-efficiency transportation. Europe remains a central hub for this growth, with strict emissions regulations and heavy investments in […] The post Advancing EV Battery Performance: A Custom Thermal Solution for Fast Charging appeared first on Electronics Cooling .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-16",
+  "focus": "",
+  "id": "942fb0d1bb1af6df",
+  "kind": "news",
+  "kw_score": 3,
+  "matched": [
+   "cooling",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-15",
+  "relevance": 1,
+  "score": -3,
+  "source": "Electronics Cooling",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the excerpt.",
+   "impact": "Low relevance. Battery pack thermal design is outside the reader's semiconductor and phonon projects.",
+   "what": "Electronics Cooling article on a custom thermal solution for EV battery fast charging.",
+   "why": "EV markets are growing and fast charging demands better battery thermal management."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Advancing EV Battery Performance: A Custom Thermal Solution for Fast Charging",
+  "url": "https://www.electronics-cooling.com/2026/12/advancing-ev-battery-performance-a-custom-thermal-solution-for-fast-charging/",
+  "venue": "Electronics Cooling",
   "watched": []
  },
  {
@@ -74,40 +370,6 @@
   "title": "K-Dense-AI/drug-discovery-agent-skills",
   "url": "https://github.com/K-Dense-AI/drug-discovery-agent-skills",
   "venue": "GitHub · Python",
-  "watched": []
- },
- {
-  "abstract": "Worldwide electric vehicle markets continue to expand rapidly. Decarbonization targets and improving battery technology push the industry forward, while consumers increasingly seek high-efficiency transportation. Europe remains a central hub for this growth, with strict emissions regulations and heavy investments in […] The post Advancing EV Battery Performance: A Custom Thermal Solution for Fast Charging appeared first on Electronics Cooling .",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-16",
-  "focus": "",
-  "id": "942fb0d1bb1af6df",
-  "kind": "news",
-  "kw_score": 3,
-  "matched": [
-   "cooling",
-   "thermal"
-  ],
-  "mytools": [],
-  "published": "2026-12-15",
-  "relevance": 1,
-  "score": -3,
-  "source": "Electronics Cooling",
-  "summary": {
-   "by": "claude",
-   "how": "Not stated in the excerpt.",
-   "impact": "Low relevance. Battery pack thermal design is outside the reader's semiconductor and phonon projects.",
-   "what": "Electronics Cooling article on a custom thermal solution for EV battery fast charging.",
-   "why": "EV markets are growing and fast charging demands better battery thermal management."
-  },
-  "themes": [
-   "industry"
-  ],
-  "title": "Advancing EV Battery Performance: A Custom Thermal Solution for Fast Charging",
-  "url": "https://www.electronics-cooling.com/2026/12/advancing-ev-battery-performance-a-custom-thermal-solution-for-fast-charging/",
-  "venue": "Electronics Cooling",
   "watched": []
  },
  {
@@ -184,6 +446,41 @@
   "watched": []
  },
  {
+  "abstract": "Navitas Semiconductor Corp of Torrance, CA, USA — which provides GaNFast gallium nitride (GaN), GeneSiC silicon carbide (SiC) power semiconductors and integrated voltage regulator (IVR) technologies — and analog/mixed-signal and specialty foundry X-FAB Silicon Foundries SE of Tessenderlo-Ham, Belgium have expanded their long-term strategic partnership to strengthen the already established US domestic supply of GeneSiC products and significantly increase manufacturing capacity by 2030, supporting the rapidly growing demand across AI infrastructure and high-power markets...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-16",
+  "focus": "",
+  "id": "a7dcc214b3099725",
+  "kind": "news",
+  "kw_score": 10,
+  "matched": [
+   "GaN",
+   "SiC",
+   "semiconductor"
+  ],
+  "mytools": [],
+  "published": "2026-12-15",
+  "relevance": 2,
+  "score": 7,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "Long-term strategic foundry partnership; no technical details are stated in the excerpt.",
+   "impact": "Low relevance technically, but a signal of power GaN/SiC industry growth tied to AI infrastructure, which is the market for GaN thermal modeling expertise.",
+   "what": "Navitas Semiconductor and X-FAB expanded their partnership to strengthen US domestic supply of GeneSiC silicon carbide products and increase manufacturing capacity by 2030.",
+   "why": "Growing demand from AI infrastructure and high-power markets."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Navitas and X-FAB expand SiC partnership for next-gen AI infrastructure market",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/navitas-x-fab-151226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
   "abstract": "Benchmarking ML force fields across crystal discovery, geometry optimization, phonons, molecular dynamics and diatomics Topics: bayesian-optimization, benchmark, convex-hull, diatomics, force-fields, geometry-optimization, high-throughput-search, interatomic-potential, machine-learning, materials-discovery, molecular-dynamics, phonons, thermal-conductivity.",
   "authors": [
    "janosh"
@@ -223,41 +520,6 @@
   "title": "janosh/matbench-discovery",
   "url": "https://github.com/janosh/matbench-discovery",
   "venue": "GitHub · Python",
-  "watched": []
- },
- {
-  "abstract": "Navitas Semiconductor Corp of Torrance, CA, USA — which provides GaNFast gallium nitride (GaN), GeneSiC silicon carbide (SiC) power semiconductors and integrated voltage regulator (IVR) technologies — and analog/mixed-signal and specialty foundry X-FAB Silicon Foundries SE of Tessenderlo-Ham, Belgium have expanded their long-term strategic partnership to strengthen the already established US domestic supply of GeneSiC products and significantly increase manufacturing capacity by 2030, supporting the rapidly growing demand across AI infrastructure and high-power markets...",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-16",
-  "focus": "",
-  "id": "a7dcc214b3099725",
-  "kind": "news",
-  "kw_score": 10,
-  "matched": [
-   "GaN",
-   "SiC",
-   "semiconductor"
-  ],
-  "mytools": [],
-  "published": "2026-12-15",
-  "relevance": 2,
-  "score": 7,
-  "source": "Semiconductor Today",
-  "summary": {
-   "by": "claude",
-   "how": "Long-term strategic foundry partnership; no technical details are stated in the excerpt.",
-   "impact": "Low relevance technically, but a signal of power GaN/SiC industry growth tied to AI infrastructure, which is the market for GaN thermal modeling expertise.",
-   "what": "Navitas Semiconductor and X-FAB expanded their partnership to strengthen US domestic supply of GeneSiC silicon carbide products and increase manufacturing capacity by 2030.",
-   "why": "Growing demand from AI infrastructure and high-power markets."
-  },
-  "themes": [
-   "device"
-  ],
-  "title": "Navitas and X-FAB expand SiC partnership for next-gen AI infrastructure market",
-  "url": "https://www.semiconductor-today.com/news_items/2026/dec/navitas-x-fab-151226.shtml",
-  "venue": "Semiconductor Today",
   "watched": []
  },
  {

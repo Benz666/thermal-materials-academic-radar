@@ -1,0 +1,167 @@
+{
+ "summaries": {
+  "5a566740933e6514": {
+   "what": "Presents phono3py-gpu, a drop-in GPU plugin for phono3py that accelerates Boltzmann and Wigner thermal transport using wave-vector-triplet batching, phonon-branch blocking and dynamic multi-GPU q-point scheduling.",
+   "why": "With MLIPs speeding up force-constant evaluation, solving the phonon transport equations has become the main computational bottleneck.",
+   "how": "Benchmarks on over 100 materials show order-of-magnitude speedups over multi-core CPUs. Wigner calculations on oligoacene crystals (up to 72 atoms) are over 12x faster than on a 64-core CPU. Disordered 160-atom Pb(Zr,Ti)O3 supercells finish in under 35 min each, and 320-atom supercells become cost-effective on a single GPU.",
+   "impact": "High relevance: a new open-source GPU code for phono3py, which is in the reader's toolchain. It could speed up the MLPhonon workflow and the InGaAs, GaN/AlGaN and BAs lattice-thermal-conductivity calculations, and it is a useful comparison point for the GPU-accelerated phonon BTE work in JAX-BTE.",
+   "relevance": 5
+  },
+  "ff70056d321fde13": {
+   "what": "Builds an ML framework for thermal transport in bulk and nanocrystalline silicon, combining GAP and multi-atomic cluster expansion MLIPs with lattice dynamics and molecular dynamics.",
+   "why": "Classical potentials have limited transferability and can give inaccurate vibrational properties and interfacial phonon scattering, especially at grain boundaries.",
+   "how": "MLIP-derived harmonic and anharmonic force constants feed a unified Phonopy/Phono3py workflow for dispersions, lifetimes and lattice thermal conductivity. Non-equilibrium MD gives the grain-boundary thermal boundary resistance and its sensitivity to roughness and potential choice. Results are compared with Stillinger-Weber and Tersoff.",
+   "impact": "Closely matches the MLPhonon MLIP-to-lattice-dynamics workflow and the MLIP vs. classical potential comparisons in the InGaAs project. The grain-boundary NEMD results are a useful reference for the SrTiO3 tilt grain-boundary and interfacial-conductance work.",
+   "relevance": 5
+  },
+  "214d57917c92c94c": {
+   "what": "First-principles study of Al(111)/AlN(0001) vs. 3C-SiC(111)/AlN(0001) interfaces showing that metallic electronic screening softens interfacial bonds. The vertical interfacial stiffness drops by 81% and the Landauer thermal conductance by 99.3 MW m-2 K-1 (34.5%). A new bond-coupling constant, alpha = K_zz/|iCOHP|, links bonding to transport.",
+   "why": "Interfacial thermal transport limits the reliability of high-power wide-bandgap electronics, and the role of the local electronic environment is not isolated from structural factors.",
+   "how": "Structurally analogous interfaces are compared with first-principles calculations. Orbital binding strength falls by 23%, and a spectral transmission gap opens at 45.5-86.9 meV. Phonon spectral overlap drops from 0.63 to 0.30.",
+   "impact": "Relevant to the GaN/AlGaN HEMT and GaN/Al2O3 interface projects: it gives a mechanism (electronic screening, bond stiffness) for interface conductance that is independent of mass mismatch, and the bond-coupling descriptor could be tested on the reader's interfaces.",
+   "relevance": 4
+  },
+  "818c1b10d0733a84": {
+   "what": "Atomistic Green's function study (with Buttiker probes that switch phase) of spatial wave coherence in the ultrathin AlN layer of AlGaN/GaN HEMTs. A single AlN cavity lowers the coherence indicator from near unity to about 0.3, but the net spreading resistance changes by only -5.9%.",
+   "why": "The AlN layer adjoins the narrow electron channel, whose thermal resistance is dominated by lateral heat spreading, so whether coherence affects spreading matters for HEMT thermal models.",
+   "how": "One- and two-dimensional AGF models with phase-randomizing probes. Anharmonic anchors change the resistance by less than 2%.",
+   "impact": "Directly relevant to the GaN/AlGaN HEMT multiscale modeling project: it suggests coherent effects in thin AlN need not be resolved in device-scale BTE, and the AlN layer stays a heat shunt.",
+   "relevance": 4
+  },
+  "c450e15a0e008779": {
+   "what": "Benchmarks base and fine-tuned NEP89 and MatterSim universal potentials on 9,989 OQMD crystals and five target systems, looking at relaxed structures, starting-point consistency and cost.",
+   "why": "Fine-tuned potentials are usually validated only by fixed-configuration errors, and the effect of fine-tuning on relaxed structures and localized chemical errors is rarely assessed jointly.",
+   "how": "Fine-tuning lowers static errors by 7.1-98.6% but increases post-relaxation RMSD and volume error in Li-battery materials and halide perovskites, while reducing them in Nb-Ta-Ti-Hf alloys. MatterSim has a lower OQMD force MAE (0.042 vs. 0.094 eV/A) and is faster up to 8,192 atoms. NEP89 is faster beyond that and scales to 54,000 atoms.",
+   "impact": "Relevant to MLIP failure modes and the choice between fine-tuned universal potentials and self-trained ones (Deep Potential vs. MACE for InGaAs, AlGaN MLIP). It shows that low static error does not guarantee good relaxed structures, which matters before computing phonons.",
+   "relevance": 4
+  },
+  "40f8feef535ca3ca": {
+   "what": "First-principles plus phonon BTE study of non-analytic corrections (LO-TO splitting) in the polar full-Heuslers K2CdTe and Na2CdTe. The corrections cut kL from 0.489/1.549 to 0.455/0.918 W m-1 K-1 at 300 K (6.9%/40.73%).",
+   "why": "Long-range electrostatic interactions reshape the phonon spectrum in polar Heuslers, so thermal conductivity values need the correction to be reliable.",
+   "how": "Born effective charges and dielectric tensors from DFT, anharmonic scattering via BTE, and HSE06 band gaps (2.11/0.54 eV). Peak ZT is about 2.94 and 1.53 at 800 K.",
+   "impact": "Low relevance to the reader's projects (materials differ). The general point that NAC must be included for polar materials is relevant to GaN/AlN-type polar semiconductors in the HEMT work.",
+   "relevance": 2
+  },
+  "5931c2f1a02f3cf3": {
+   "what": "Introduces IQARIS, a dataset of 268,639 closed-shell molecular structures (178,257 connectivities) in CHONSFPCl chemical space with QTAIM and IQA real-space quantum descriptors.",
+   "why": "Explainable chemical ML needs large reference data on local quantum quantities, which has not been available.",
+   "how": "Each structure has QTAIM analyses at M06-2X and PBE0 (def2-TZVP), an IQA decomposition at PBE0 and five semiempirical IQA decompositions, giving 182 descriptors.",
+   "impact": "Low relevance: a molecular dataset, not solids or phonons. Only loosely related to the reader's interest in interpretable ML models.",
+   "relevance": 2
+  },
+  "f4ed219de5997f97": {
+   "what": "A molecule-to-film framework for n-type charge-generation layer hosts in tandem OLEDs that combines ML-guided active exploration of a 1.7 million-molecule space with atomistic film modeling. It uses the SevenNet-Nano universal MLIP for lithium-doped amorphous films.",
+   "why": "Electron transport and Li doping depend on molecular packing and Li coordination in the amorphous film, which molecular screening alone misses.",
+   "how": "Uncertainty-guided active learning and an active augmentation algorithm expand the chemical space. Simulating pristine films of 40 candidates shows mobility tracks hopping-path connectivity rather than reorganization energy.",
+   "impact": "Low relevance to the thermal projects. The active-learning and uMLIP-for-amorphous-systems workflow is a modest methodological parallel to the reader's active-learning MLIPs.",
+   "relevance": 2
+  },
+  "8bbbc128c571739f": {
+   "what": "Zenodo preprint claiming computational discovery of several hydride and halogen-doped boron-carbon-nitrogen clathrate-schwarzite phases using USPEX with the MatterSim potential, with claims including room-temperature superconductivity (Tc = 395.2 K) and enhanced fusion cross-sections.",
+   "why": "Aims to explore extreme atomic contrasts in the periodic table beyond conventional chemical neighborhoods.",
+   "how": "Evolutionary structure prediction (USPEX 26.5) with MatterSim at ambient pressure. Not peer-reviewed; the abstract's extraordinary claims are not supported by stated validation in the provided text.",
+   "impact": "Low relevance to the reader's projects; treat the claims with strong caution.",
+   "relevance": 1
+  },
+  "fd6a8d53d26bde91": {
+   "what": "First-principles study of triaxial strain (-6% to +6%) effects on the electronic, optical, thermoelectric and thermodynamic properties of the double perovskite Rb2BiAuCl6, with ML phonon and MD analyses showing the cubic phase is dynamically unstable at 0 K.",
+   "why": "To assess strain tuning of a lead-free halide perovskite for energy conversion.",
+   "how": "DFT with Born stability criteria, ML phonons and MD. The band gap ranges from about 1.39 to 1.92 eV, and the electronic ZT (excluding lattice conductivity) is about 0.8 at 300 K.",
+   "impact": "Low relevance: lattice thermal conductivity is not computed, and the materials are unrelated to the reader's projects.",
+   "relevance": 1
+  },
+  "fb8dd2f3073c6329": {
+   "what": "First-principles study of monolayer Cs2Te: direct gap of 1.94 eV, dynamical stability from phonons, and a maximum ZT of about 1.4 at 300-500 K from Boltzmann transport in the constant relaxation time approximation.",
+   "why": "To evaluate 2D Cs2Te as a thermoelectric and optoelectronic candidate.",
+   "how": "DFT, phonon dispersion and DOS, thermodynamic properties up to 1000 K, and CRTA transport. Not stated in the abstract: how lattice thermal conductivity was obtained.",
+   "impact": "Low relevance: a CRTA thermoelectric screening study on an unrelated material.",
+   "relevance": 1
+  },
+  "1d6afe87a6721070": {
+   "what": "Review of materials strategies to raise thermal conductivity in battery separators, electrodes and solid electrolytes, including AlN and boehmite coatings, h-BN/aramid separators (117.76 W m-1 K-1 in-plane) and BN/CNT networks.",
+   "why": "Low thermal conductivity in battery components drives hotspots, aging and thermal runaway.",
+   "how": "Compares reported results and characterization methods (LFA, 3-omega, TDTR) and modeling approaches, and outlines trade-offs between thermal conductivity, ionic transport and manufacturability.",
+   "impact": "Low relevance: mostly experimental, battery-focused review. Some context for filler-composite thermal transport, but nothing a computational study of the reader's projects can use directly.",
+   "relevance": 1
+  },
+  "89dad827721ef41b": {
+   "what": "Reports vacancy-suppressed MXene gate electrodes (0.8% Ti vacancies) for GaN HEMTs. Devices retain a 96% yield and an average Ion/Ioff of 10^9 after thermal stress at 300 C.",
+   "why": "Vacancy defects in MXenes cause interface charge trapping, threshold-voltage drift and leakage under thermal stress.",
+   "how": "A reductant-assisted intercalation/delamination process, HAADF-STEM vacancy statistics and device measurements compared with conventional metal-gated HEMTs.",
+   "impact": "Low relevance: experimental gate-contact engineering for GaN HEMTs. It gives only context for HEMT reliability under thermal stress and no thermal-transport data.",
+   "relevance": 2
+  },
+  "9190f8e7888daa05": {
+   "what": "LTspice simulation-based design of a dual-polarity bus-transient protection circuit for bootstrap-supplied 200 V p-GaN HEMT half-bridges. It detects a transient about 25 ns after high-side gate energization and brings gate-source voltages below 0.6 V within 89 ns.",
+   "why": "GaN HEMTs have limited short-circuit withstand capability and need rapid fault protection.",
+   "how": "RC sensing, an absolute-value stage, a comparator and a latch, evaluated in TCM and LLC half-bridges with manufacturer models. A worst-case analysis suggests a threshold range of about 0.63-1.02 V.",
+   "impact": "Low relevance: circuit-level protection design with no thermal or phonon content.",
+   "relevance": 1
+  },
+  "54a96ebec325fe94": {
+   "what": "A graphene oxide/polyimide aerogel decorated with WS2/WSe2 nanosheets for microwave absorption, with a minimum reflection loss of -58.49 dB at 3.3 mm and an effective bandwidth of 8.12 GHz.",
+   "why": "Graphene aerogels suffer from poor impedance matching and a single loss mechanism.",
+   "how": "Liquid-phase exfoliated nanosheets are assembled into an oriented porous framework, supported by experiments and theoretical calculations.",
+   "impact": "Low relevance: a microwave-absorption materials paper, not about thermal transport.",
+   "relevance": 1
+  },
+  "65e604b40dd78c6a": {
+   "what": "Semiconductor Engineering blog roundup for Dec. 16 covering automated-driving validation, CXL over UCIe, orbital data centers (including their thermal management challenges), vehicle testing, DiskANN SIMD kernels, fab scheduling and memory architectures.",
+   "why": "Keeps readers up to date on EDA, chip and system design topics.",
+   "how": "A link digest of vendor and industry blogs.",
+   "impact": "Low relevance; only the orbital data center thermal-management item touches the reader's interests, and the digest gives no detail on it.",
+   "relevance": 1
+  },
+  "7ed7e19ecfd344c8": {
+   "what": "imec presented 28 V, 200 mm GaN-on-Si RF HEMTs at IEDM 2026 with a record 5.9 W/mm continuous-wave output power at 13 GHz and a power-added efficiency of 46.5%.",
+   "why": "To bring GaN-on-Si closer to the requirements of future 6G infrastructure while keeping silicon manufacturing advantages.",
+   "how": "IEDM paper 19-1 (S. Yadav et al.). Not stated in the provided text: thermal or self-heating details.",
+   "impact": "Relevant industry context for the GaN HEMT multiscale thermal modeling project: higher power density on silicon raises self-heating demands, which is the motivation for device-scale thermal models.",
+   "relevance": 3
+  },
+  "cebeb6f6f808cbdf": {
+   "what": "GitHub repository MatOS, described as an agent operating system for materials research with a layered scientific asset graph, stateful adaptive workflows and evidence-driven asset evolution.",
+   "why": "Aims to organize AI-agent-driven materials research.",
+   "how": "TypeScript project; not stated whether it supports first-principles, lattice dynamics or MD codes.",
+   "impact": "Possibly useful as a reference for agent workflows for materials simulation, which interests the reader, but it is unclear whether it covers phonon or thermal-MD calculations.",
+   "relevance": 3
+  },
+  "77d2974302b105c7": {
+   "what": "Electronics Cooling announces its Winter 2026 issue, available for download.",
+   "why": "To provide practical analysis methods and technical research on thermal design.",
+   "how": "A magazine issue; the contents are not listed in the provided text.",
+   "impact": "Possibly useful for tracking electronics cooling trends relevant to industry; no specific project link stated.",
+   "relevance": 2
+  },
+  "0d94fc3a725a0ce1": {
+   "what": "GitHub repository PWDFT.jl, a plane-wave density functional theory code written in Julia.",
+   "why": "Not stated beyond being a DFT implementation in Julia.",
+   "how": "Plane-wave basis and pseudopotentials, per the repository topics.",
+   "impact": "Low relevance: the reader uses VASP; this is a small educational-style DFT code with no stated phonon or MLIP features.",
+   "relevance": 1
+  },
+  "41ee0c35a639bc51": {
+   "what": "GitHub repository of agent skills for computational biology (RNA-seq, single-cell, protein structure, MD, peptide design) for AI coding agents.",
+   "why": "To turn AI coding agents into computational biology assistants.",
+   "how": "A collection of skills following the agent-skills standard, including Claude Code skills.",
+   "impact": "Low relevance (biology), though the skill-packaging pattern could inspire agent skills for phonon and lattice-dynamics workflows.",
+   "relevance": 1
+  },
+  "5dfcec66b3629549": {
+   "what": "GitHub repository of agent skills for drug discovery: cheminformatics, molecular ML, docking and dynamics, protein design and knowledge graphs.",
+   "why": "To equip AI agents for small-molecule and protein therapeutics work.",
+   "how": "Python skills for tools such as RDKit and DeepChem, per the repository topics.",
+   "impact": "Low relevance (drug discovery). The skills structure may be a template for agent skills around LAMMPS, phonopy and DeePMD-kit workflows.",
+   "relevance": 1
+  },
+  "d5a33cab339adb98": {
+   "what": "IRPS 2027 (International Reliability Physics Symposium) will be held Mar. 21-25, 2027 at the Town and Country Resort, San Diego, CA. The site lists a Call for Late News Papers.",
+   "why": "IRPS is a leading venue for microelectronics reliability work.",
+   "how": "Late news submission deadline is January 18, 2027, with the portal opening January 4, 2027.",
+   "impact": "Could fit GaN/SiC device thermal reliability and GaN HEMT self-heating modeling, but the venue is reliability-physics and device-oriented. Worth submitting only if the HEMT thermal modeling has reliability-relevant results by mid-January.",
+   "relevance": 3
+  }
+}
+,
+ "new_items": []
+}
