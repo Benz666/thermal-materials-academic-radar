@@ -1,5 +1,513 @@
 [
  {
+  "abstract": "LOOS: a lightweight object-oriented structure analysis library Topics: computational-chemistry, molecular-dynamics.",
+  "authors": [
+   "GrossfieldLab"
+  ],
+  "cat": "industry",
+  "created": "2016-01-18",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "",
+  "id": "a3fd90c4f8358183",
+  "kind": "repo",
+  "kw_score": 1,
+  "matched": [
+   "chemistry"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "score": 1,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 130,
+  "summary": {
+   "by": "rules",
+   "how": "",
+   "impact": "Background reading for Industry & tools.",
+   "what": "LOOS: a lightweight object-oriented structure analysis library Topics: computational-chemistry, molecular-dynamics.",
+   "why": ""
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "GrossfieldLab/loos",
+  "url": "https://github.com/GrossfieldLab/loos",
+  "venue": "GitHub · C++",
+  "watched": []
+ },
+ {
+  "abstract": "Key Takeaways: The scanner has largely proven itself, so high-NA’s payoff now depends on how far chipmakers redesign materials, floorplans, and layouts to use what it can print. Because a sharper image brings a shallower focus, the burden is shifting to resists, wafer flatness, stitching, and masks that are ready for development but not yet for production. Collapsing three EUV exposures into one can remove dozens of process steps, turning High-NA’s resolution into shorter cycle times and faster defect learning. Artificial intelligence and the chips that power it have moved semiconductor manufacturing into the center of international politics. From the controversy surrounding Nvidia’s advanced processors to the growing competition between the United States and China, the ability to manufacture the world’s most sophisticated chips has become an economic and strategic priority. Much of that manufacturing remains concentrated at TSMC, the Taiwanese foundry responsible for producing many of the world’s most advanced processors. But a new generation of lithography could introduce another variable into that competitive landscape and potentially shake up the leading-edge hegemony. High-numerical-aperture extreme ultraviolet lithography, or high-NA EUV, offers a surprisingly straightforward advantage over current technology. Patterns requiring three exposures using conventional EUV lithography may be produced in a single exposure, and with greater imaging precision using far fewer processing steps. In one example presented by Intel Foundry, a patterning sequence requiring three exposures and approximately 40 process steps with current EUV technology was reduced to one exposure and fewer than 10 steps. High-NA also enables smaller circuit features and greater transistor…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "",
+  "id": "72f8c3f565d8180a",
+  "kind": "news",
+  "kw_score": 5,
+  "matched": [
+   "transistor",
+   "semiconductor",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "score": 5,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "rules",
+   "how": "Patterns requiring three exposures using conventional EUV lithography may be produced in a single exposure, and with greater imaging precision using far fewer processing steps.",
+   "impact": "Background reading for Industry & tools.",
+   "what": "Key Takeaways: The scanner has largely proven itself, so high-NA’s payoff now depends on how far chipmakers redesign materials, floorplans, and layouts to use what it can print. Because a sharper image brings a shallower focus, the burden is shifting to resists, wafer flatness, stitching, and masks that are ready for development but not yet for production.",
+   "why": ""
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "High-NA EUV: The Next Generation Of AI Chipmaking Emerges",
+  "url": "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Choosing floating-point precision means balancing numerical accuracy and performance. But what if float isn’t precise enough, native double limits... Choosing floating-point precision means balancing numerical accuracy and performance. But what if isn’t precise enough, native limits performance, or your calculation needs more precision than either provides? CUDA Core Compute Libraries (CCCL) now provides float-float, double-double, and integer-based FP64 emulation, plus analysis tools to help you assess how much precision your code needs. Source",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "",
+  "id": "e91942dc991babf7",
+  "kind": "news",
+  "kw_score": 6,
+  "matched": [
+   "FP64"
+  ],
+  "mytools": [
+   "CUDA"
+  ],
+  "published": "2026-12-17",
+  "relevance": 2,
+  "score": 3,
+  "source": "NVIDIA Technical Blog",
+  "summary": {
+   "by": "claude",
+   "how": "Library features in CUDA Core Compute Libraries; no benchmarks stated in the excerpt.",
+   "impact": "Possibly useful for CUDA/JAX solvers (GPU phonon BTE) when choosing precision; check details before relying on it.",
+   "what": "NVIDIA CCCL adds float-float, double-double and integer-based FP64 emulation plus tools to analyze needed precision.",
+   "why": "Balancing numerical accuracy and performance when float is insufficient and native double is slow."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Flexible Floating Point Precision and Analysis in CCCL",
+  "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
+  "venue": "NVIDIA Technical Blog",
+  "watched": []
+ },
+ {
+  "abstract": "Infineon Technologies AG of Munich, Germany has introduced its next-generation medium-voltage gallium nitride GaN technology with the launch of the CoolGaN Transistor 100V G5 (IGC016K10S2, is available now). Production of the devices is planned to transition to 300mm wafers by the end of 2027, reinforcing Infineon’s roadmap to become a leading GaN integrated device manufacturer (IDM)...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "",
+  "id": "0ce0b13f862aaecd",
+  "kind": "news",
+  "kw_score": 6,
+  "matched": [
+   "GaN",
+   "transistor"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "score": 6,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "rules",
+   "how": "",
+   "impact": "Possibly relevant to GaN/AlGaN HEMT multiscale thermal modeling (MLIP → BTE → device) (matched: GaN).",
+   "what": "Infineon Technologies AG of Munich, Germany has introduced its next-generation medium-voltage gallium nitride GaN technology with the launch of the CoolGaN Transistor 100V G5 (IGC016K10S2, is available now). Production of the devices is planned to transition to 300mm wafers by the end of 2027, reinforcing Infineon’s roadmap to become a leading GaN…",
+   "why": ""
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Infineon launches next-gen medium-voltage GaN portfolio",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-171226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "Micro/nanotechnology R&D center CEA-Leti of Grenoble, France has demonstrated the first known CMOS-compatible hybrid bonding of active gallium nitride (GaN) radio frequency (RF) transistors onto a 300mm silicon wafer...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "",
+  "id": "7c582096ffeb2917",
+  "kind": "news",
+  "kw_score": 6,
+  "matched": [
+   "GaN",
+   "transistor"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "score": 6,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "rules",
+   "how": "",
+   "impact": "Possibly relevant to GaN/AlGaN HEMT multiscale thermal modeling (MLIP → BTE → device) (matched: GaN).",
+   "what": "Micro/nanotechnology R&D center CEA-Leti of Grenoble, France has demonstrated the first known CMOS-compatible hybrid bonding of active gallium nitride (GaN) radio frequency (RF) transistors onto a 300mm silicon wafer...",
+   "why": ""
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "CEA-Leti presents first CMOS-compatible hybrid bonding of active GaN RF transistors onto 300mm BiCMOS silicon wafer",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/leti-171226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "What’s Changed New Features / Enhancements UMA Nitro: per-GPU kernels for GB300, GB200, H200, H100 and A100; inference_settings required ( #2408 ) @misko , @cpuhrsch , @janosh Make positional spin embedding compile-safe ( #2413 ) @bkmi Bug Fixes Fix the regression suite after the packages/ move and keep it out of the wheel ( #2407 ) @misko Reorg follow-up: fix download_large_files/download_data doc paths and check_links README scan ( #2405 ) @bkmi FAIRChemCalculator: compare only charge and spin in check_state (fixes ASE 3.30 crash) ( #2409 ) @misko Dependencies Read per-system pbc in the TorchSim interface and require torch-sim 0.7 ( #2421 ) @janosh Reorg 6/7: Move fairchem-core under packages/fairchem-core ( #2373 ) @lbluque , lbluque user Reorg 7/7: Cross-package tests under fairchem-core + path sweep ( #2374 ) @lbluque , lbluque user",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "",
+  "id": "9c192ab2bf57d5da",
+  "kind": "tool",
+  "kw_score": 7,
+  "matched": [
+   "GPU"
+  ],
+  "mytools": [
+   "ASE / pymatgen"
+  ],
+  "published": "2026-12-17",
+  "relevance": 3,
+  "score": 7,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Release notes listing PRs; no benchmarks stated.",
+   "impact": "UMA/fairchem is a foundation-MLIP option alongside MACE for the InGaAs/AlGaN/BAs MLIP work; faster GPU kernels and TorchSim/ASE compatibility may matter if used for MD or phonons.",
+   "what": "fairchem-core 2.27.0 release: UMA Nitro per-GPU kernels (GB300, GB200, H200, H100, A100), compile-safe positional spin embedding, ASE 3.30 crash fix, TorchSim interface update requiring torch-sim 0.7, package reorganization.",
+   "why": "Maintenance and performance release of Meta FAIR's MLIP code."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "fairchem-core-2.27.0",
+  "url": "https://github.com/facebookresearch/fairchem/releases/tag/fairchem_core-2.27.0",
+  "venue": "fairchem (Meta FAIR)",
+  "watched": []
+ },
+ {
+  "abstract": "Patch release. It adds optimized Triangle Multiplicative Update inference kernels on GB200 and fixes uniform_1d on machines without a GPU. In the PyTorch frontend, a CUDA method that is requested explicitly now raises when it is unavailable instead of falling back, and the use_fallback argument is removed; see Breaking Changes. The frontend packages and the cuequivariance-ops-* wheels are both released as 0.14.1. Known issues PyTorch 2.16 is not supported yet. PyTorch 2.16.0 removed torch.jit.script , which cuequivariance_ops_torch uses when it is imported. With PyTorch 2.16.0, import cuequivariance_ops_torch fails with AttributeError: module 'torch.jit' has no attribute 'script' , and so does import cuequivariance_torch when a cuequivariance-ops-torch-* package is installed. The cuequivariance-ops-torch-* wheels do not cap the PyTorch version, so a new environment gets PyTorch 2.16. Until a fixed release is available, install PyTorch 2.15 or older, for example pip install \"torch<2.16\" cuequivariance-torch cuequivariance-ops-torch-cu13 . This also affects 0.14.0 and 0.13.0. Breaking Changes [Torch] A CUDA method that is passed explicitly ( method=\"uniform_1d\" , \"fused_tp\" or \"indexed_linear\" ) now raises ImportError when cuequivariance_ops_torch cannot be imported. It used to fall back to \"naive\" with a warning. When method is not passed, the layers still fall back to \"naive\" with a warning in that case. [Torch] method=\"fused_tp\" that is passed explicitly now raises NotImplementedError for inputs on the CPU. It used to fall back to \"naive\" with a warning. When the library chose fused_tp , because method was not passed, inputs on the CPU still fall back to \"naive\" with a warning. [Torch] If cuequivariance_ops_torch imports but the selected CUDA implementation then…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "",
+  "id": "1219a4d9232ecfb4",
+  "kind": "tool",
+  "kw_score": 7,
+  "matched": [
+   "GPU"
+  ],
+  "mytools": [
+   "CUDA"
+  ],
+  "published": "2026-12-17",
+  "relevance": 3,
+  "score": 7,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Release notes; workaround is pip install torch<2.16.",
+   "impact": "cuEquivariance accelerates MACE-type equivariant models; if you use it with MACE on GPUs, pin PyTorch below 2.16.",
+   "what": "NVIDIA cuEquivariance v0.14.1 patch release: GB200 Triangle Multiplicative Update kernels, uniform_1d fix without GPU, explicit CUDA methods now raise instead of falling back, and a known issue that PyTorch 2.16 is unsupported.",
+   "why": "Maintenance release of the equivariant-network GPU library."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "NVIDIA cuEquivariance v0.14.1",
+  "url": "https://github.com/NVIDIA/cuEquivariance/releases/tag/v0.14.1",
+  "venue": "NVIDIA cuEquivariance",
+  "watched": []
+ },
+ {
+  "abstract": "Wolfspeed Inc of Durham, NC, USA — which makes silicon carbide (SiC) materials and power semiconductor devices — and Micron Technology Inc of Boise, ID, USA have announced a 600m strategic collaboration – including a 200m equity investment – to advance next-generation semiconductor technologies, accelerate innovation for AI data centers, and strengthen US manufacturing capabilities...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "",
+  "id": "bfbcd627bce02ba2",
+  "kind": "news",
+  "kw_score": 7,
+  "matched": [
+   "SiC",
+   "semiconductor",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "relevance": 1,
+  "score": 1,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "Business announcement; further details not stated in the excerpt.",
+   "impact": "Industry news on SiC power devices; low direct relevance to the GaN thermal projects.",
+   "what": "Wolfspeed and Micron announced a 600m strategic collaboration, including a 200m equity investment, on next-generation semiconductor technologies and AI data centers.",
+   "why": "Advance semiconductor technology for AI data centers and strengthen US manufacturing."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Micron and Wolfspeed announce $600m strategic collaboration",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/wolfspeed-micron-171226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "Key Takeaways: While there is no agreed upon equivalent to Moore’s Law for photonics, it’s still expected to see years of scaling. Important scaling metrics involve bandwidth, bandwidth density, power, and cost. The industry has confidence that new ideas will fuel scaling for the foreseeable future. Just as Moore’s Law tracked the burgeoning semiconductor market for decades before people started asking whether it was expiring, the same type of predictions may be possible for photonics. There is no question that photonics is having its day. What remains unanswered is how it will evolve, and how to build a predictive model that is comparable to the one applied to lithographic scaling of transistors. The big limiting factor in electronics is how small a feature we can print, and we’ve gotten tremendously good at shrinking CDs. But that’s not the limiting factor for photonics. “Photonics doesn’t follow Moore’s Law in the traditional sense because many optical dimensions are constrained by physics,” said Chee Ping Lee, managing director for advanced packaging at Lam Research . Simply making features smaller won’t work because, in all likelihood, the features would no longer work. So any photonics law would have to involve something other than feature size. Dimensions set by wavelengths In an electronics circuit, there’s no theoretical limit — so far — as to how small we can make things, at least until we start having to count atoms and electronics (which may not be far away). But assuming we’re discussing materials as bulk substances, we’ve spent decades improving our ability to print patterns on silicon, culminating in one of the biggest, most expensive machines in the world — the extreme ultraviolet (EUV) scanner. Minimum dimensions have reached single-digit nanometers.…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "",
+  "id": "15610de9657bef54",
+  "kind": "news",
+  "kw_score": 8,
+  "matched": [
+   "transistor",
+   "semiconductor",
+   "packaging",
+   "materials",
+   "physics"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "relevance": 1,
+  "score": 2,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Industry interviews (e.g. Lam Research); no new data stated.",
+   "impact": "Low relevance.",
+   "what": "Article asking whether photonics has a Moore's Law, with scaling metrics such as bandwidth, bandwidth density, power and cost.",
+   "why": "No agreed predictive scaling model exists for photonics because optical dimensions are set by wavelength."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Does Photonics Have a Moore’s Law?",
+  "url": "https://semiengineering.com/does-photonics-have-a-moores-law/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "For decades, computing performance advanced by shrinking transistor dimensions, packing more computing power onto a single chip while improving speed and energy efficiency. Now, AI workloads are challenging this model. The performance gains are increasingly driven by the entire system, where memory access plays a critical role. Why AI data centers face a memory bandwidth bottleneck Traditional data centers were built for workloads like cloud computing and enterprise applications where memory capacity was prioritized, ensuring large datasets could be stored and accessed efficiently. AI workloads introduce unique challenges for computing systems, as training and operating large AI models require massive amounts of data to move quickly between processors and memory. If memory cannot deliver data to the parallel compute engines fast enough, the operation collapses. The widening gap between compute capability and memory bandwidth is the memory wall. What is the memory wall in AI computing? The memory wall is the growing performance gap between how quickly processors can compute and how quickly memory can supply the data they need. In AI data centers, this bottleneck can prevent powerful GPUs from operating at full capacity, making memory bandwidth increasingly critical to system performance. Training a large AI model such as ChatGPT-4 using GPUs and high‑bandwidth memory (HBM) takes months (typically 4 to 6 months), but replacing HBM with traditional DDR memory—even with the same GPUs—would stretch training times into decades (on the order of 10 to 20 years)! How HBM and 3D NAND support AI data centers In AI data centers, these challenges are addressed through a new generation of memory architectures. HBM, a 3D-stacked form of DRAM, functions like a whiteboard, storing the…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "",
+  "id": "1a247d37e2d17e5d",
+  "kind": "news",
+  "kw_score": 10,
+  "matched": [
+   "HBM",
+   "transistor",
+   "materials",
+   "GPU"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "relevance": 1,
+  "score": 4,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Educational article; no new data stated beyond illustrative claims.",
+   "impact": "Low relevance; HBM stacks are a thermal-management driver but the article is not about thermal.",
+   "what": "Explainer on the memory wall in AI data centers and how HBM and 3D NAND address it.",
+   "why": "Memory bandwidth limits GPU utilization in AI workloads."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Breaking The Memory Wall: How HBM Powers AI Data Centers",
+  "url": "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "In Parts 1 and 2, I introduced the idea of expanding traditional silicon characterization from PVT — Process, Voltage and Temperature — to PVTW: Process, Voltage, Temperature and Workload. The reason for adding Workload is straightforward. A quick review: What is PVTW? Modern AI, HPC and advanced compute devices are no longer simply pieces of silicon. They are complex systems incorporating large compute fabrics, high-speed interfaces, advanced packaging, sophisticated power delivery, memory and thermal solutions. Traditional ATE characterization remains essential for understanding silicon behavior under tightly controlled electrical conditions. But System Level Test (SLT) gives us another perspective: how the complete device behaves while booting software, communicating with memory and peripherals, exercising high-speed interfaces and running realistic workloads. The opportunity is therefore not to replace ATE characterization with SLT, but to combine them. ATE gives us precision. SLT gives us system context. PVTW connects the two. Instead of asking only whether a device passes at a particular voltage and temperature, we can begin asking: How much operating margin does the complete product have under a defined workload? But PVTW becomes significantly more powerful when we know exactly where every device came from. That brings us to unit-level traceability. Every packaged semiconductor has a history Before becoming a finished device, the silicon occupied a specific X,Y position on a wafer from a particular wafer lot. The substrate similarly occupied a specific X,Y position on a manufacturing panel . The finished package then passed through assembly processes involving specific materials, equipment, recipes and process conditions. By the time the device reaches Final…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "",
+  "id": "e70b31eabe7b07f2",
+  "kind": "news",
+  "kw_score": 11,
+  "matched": [
+   "semiconductor",
+   "packaging",
+   "substrate",
+   "reliability",
+   "interface",
+   "database",
+   "thermal",
+   "materials",
+   "HPC"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "relevance": 1,
+  "score": 5,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Conceptual discussion of traceability data across wafer, substrate and assembly; no new results stated.",
+   "impact": "Low relevance: test and manufacturing data management.",
+   "what": "Opinion article on PVTW (Process, Voltage, Temperature, Workload) characterization and unit-level traceability from wafer X,Y to substrate panel X,Y.",
+   "why": "Modern AI/HPC devices are complex systems; combining ATE characterization with system-level test gives operating margin under workloads."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y",
+  "url": "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "As AI’s demand for compute, memory, power, and bandwidth continues to grow, chip architectures are scaling vertically and horizontally. The packaging systems required to integrate chiplets into a system-on-chip, or to stack heterogeneous dies, are becoming larger, more complex, and more difficult to assemble at scale. The Advanced Packaging Conference (APC) during SEMICON Europa 2026 brought together experts in assembly, test, research and development, and manufacturing to examine the latest technical advances in packaging, the emerging innovations supporting next-generation packaged systems, and the opportunities for Europe to expand its share of this fast-growing market. Opening the conference with a market overview, Clark Tseng, Senior Director for Market Intelligence at SEMI, projected that test equipment sales will rise from 11.7 billion in 2025 to 23.5 billion in 2028, and assembly and packaging equipment from 6.1 billion to 10 billion USD. The most significant growth, however, is expected in packaging materials, forecasted to reach 35 billion in 2027 from 25 billion in 2024. “A double-digit growth rate for two consecutive years is very unusual in the materials market,” Tseng noted. Currently, Asia dominates assembly and test market, while only 8% of the world’s 557 facilities are located in Europe. Tseng argued, however, that Europe “can punch above its weight” through its strength in specialist segments such as compound semiconductors, MEMS and sensors, power devices, and advanced packaging – a position reinforced by EU Chips Act investment in packaging pilot lines. Anton Chichkov, Head of Programs at the Chips Joint Undertaking (Chips JU), highlighted that the APECS pilot line, coordinated by Fraunhofer and FMD in Germany, has attracted approximately 300…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "",
+  "id": "bd5a4d250da20aa7",
+  "kind": "news",
+  "kw_score": 11,
+  "matched": [
+   "chiplet",
+   "semiconductor",
+   "packaging",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "relevance": 2,
+  "score": 8,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "News report; SEMI projects packaging materials to reach 35 billion USD in 2027 from 25 billion in 2024; EU Chips Act pilot lines (APECS) mentioned.",
+   "impact": "Industry trend context for advanced packaging, where thermal management is a growing issue; no direct project relevance.",
+   "what": "Report from the Advanced Packaging Conference at SEMICON Europa 2026 on packaging market growth and European positioning.",
+   "why": "AI demand for compute, memory, power and bandwidth is making chiplet/stacked packaging larger and harder to assemble."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Advanced Packaging Conference: How Power And Interconnects Are Driving AI System Performance",
+  "url": "https://semiengineering.com/advanced-packaging-conference-how-power-and-interconnects-are-driving-ai-system-performance/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Process steps, architecture options, and coupled physical effects are growing faster than R&D capacity. Teams run out of time to learn, then ship below the performance their technology is capable of. This white paper shows how Sentaurus II, the industry’s first AI-driven, multi-scale, multi-physics TCAD platform, closes that gap. It enables 100x larger design-space exploration within your time-to-market window. What you’ll learn 10x faster simulation: how the MultiFront distributed solver, GPU acceleration and PrimeMesh remove runtime and memory limits on large 3D structures. 10x designer productivity: how physics-driven ML calibration, surrogate-based optimization and agentic AI cut the number of simulations and engineer-hours needed. Silicon-to-systems physics: how TCAD and Ansys Mechanical, HFSS, Icepak and Fluent work together to optimize package manufacturing and operation. Real use cases: hybrid-bonding CMP, wafer warpage and TSV stress, HBM stack cooling, package inductance, and an automotive IGBT optimization. Read more here . Fig. 1: Sentaurus II TCAD platform. Source: Synopsys The post Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to Systems appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "",
+  "id": "01072df8725b7c0c",
+  "kind": "news",
+  "kw_score": 15,
+  "matched": [
+   "HBM",
+   "semiconductor",
+   "Ansys",
+   "cooling",
+   "simulation",
+   "GPU",
+   "physics",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "relevance": 3,
+  "score": 15,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Claims 10x faster simulation and 10x designer productivity; couples TCAD with Ansys Mechanical, HFSS, Icepak and Fluent; use cases include HBM stack cooling and an automotive IGBT. Claims are vendor statements.",
+   "impact": "Shows industry direction for multi-scale thermal/electro-thermal simulation with AI, relevant to the GaN HEMT multiscale modeling and industry job context.",
+   "what": "Synopsys white paper announcing Sentaurus II, an AI-driven multi-scale multi-physics TCAD platform with GPU acceleration, ML calibration and agentic AI.",
+   "why": "Process steps, architectures and coupled physical effects are growing faster than R&D capacity."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to Systems",
+  "url": "https://semiengineering.com/sentaurus-ii-ai-driven-multi-scale-multi-physics-tcad-from-silicon-to-systems/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Key Takeaways: Process variation and physics are disrupting semiconductor design, manufacturing, and economics at 2nm and below. The future of semiconductor manufacturing no longer dependent just on shrinking features. Instead, chipmakers are rethinking how devices are built, stacked, and powered. As photonics shifts from pluggable optical transceivers toward near- and co-packaged optics, engineers are devising multiple ways to attach fibers to the photonics chips on a board, but no standards exist yet. The most popular Semiconductor Engineering articles of 2026 detailed the challenges of 2nm manufacturing, including chiplet-based packaging, co-packaged optics, ensuring the reliability of on-die and package-level interconnects, and more (see figure 1). Top 10 Manufacturing, Packaging and Materials Articles in 2026 Rank Article 1 The Sub-2nm Paradox 2 Why Move To 2nm? 3 Laser Arrays May Simplify Co-Packaged Optics 4 Every Atom Now Counts In Advanced Chip Manufacturing 5 Can Fine-Pitch Hybrid Bonding Go High Volume? 6 Making Hybrid Bonding Better 7 Backside Power Delivery Creates Fab Tool, Thermal Dissipation Barriers 8 Challenges In Scaling Chips to 2nm And Below 9 An Explosion In Interconnect Complexity 10 Detachable Fiber Connectors Pose New Challenges for Photonics The #1 article, The Sub-2nm Paradox , explores the architectural and materials changes below 2nm, including the introduction of CFETs at the 7A node and the adoption of panels for large-substrate assembly, replacing 300mm wafers. Process variation is an increasingly critical issue at 2nm and below, and the causes of that variation are increasing. Bumps don’t always connect fully due to warpage of increasingly thin metal and dielectric layers. The machines used to make chips have their own variation, as do…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "",
+  "id": "0b34bd70f89f642d",
+  "kind": "news",
+  "kw_score": 17,
+  "matched": [
+   "chiplet",
+   "transistor",
+   "semiconductor",
+   "packaging",
+   "substrate",
+   "reliability",
+   "thermal",
+   "materials",
+   "physics"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "relevance": 2,
+  "score": 14,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "News summary; ranks ten articles and discusses CFETs at the 7A node and panel-based substrates.",
+   "impact": "Industry context: backside power delivery and 3D stacking create thermal dissipation challenges relevant to electronics thermal management career interests. Low direct project relevance.",
+   "what": "Semiconductor Engineering roundup of its most popular 2026 manufacturing, packaging and materials articles (sub-2nm, hybrid bonding, co-packaged optics, backside power delivery with thermal dissipation barriers).",
+   "why": "Process variation and physics are disrupting design, manufacturing and economics at 2nm and below."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Leading-Edge Processes For The AI Era",
+  "url": "https://semiengineering.com/leading-edge-processes-for-the-ai-era/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
   "abstract": "Agent Skills for computational biology — RNA-seq, single-cell, protein structure, molecular dynamics, peptide design, literature mining and publication figures. Turn any AI coding agent into a computational biology assistant. Topics: agent-skills, agent-skills-standard, bioinformatics, claude-code, claude-skills, computational-biology, literature-mining, molecular-dynamics, peptide-design, protein-structure, research-tools, rna-seq, scientific-visualization, single-cell.",
   "authors": [
    "ssinder"
@@ -78,40 +586,6 @@
   "watched": []
  },
  {
-  "abstract": "Effective thermal design requires a broad and eclectic understanding of the physical principles and practical considerations that shape cooling performance across different applications. The Winter 2026 issue of Electronics Cooling reflects that breadth with practical analysis methods and technical research […] The post Winter 2026 Issue Available for Download appeared first on Electronics Cooling .",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-17",
-  "focus": "",
-  "id": "77d2974302b105c7",
-  "kind": "news",
-  "kw_score": 3,
-  "matched": [
-   "cooling",
-   "thermal"
-  ],
-  "mytools": [],
-  "published": "2026-12-16",
-  "relevance": 2,
-  "score": 0,
-  "source": "Electronics Cooling",
-  "summary": {
-   "by": "claude",
-   "how": "A magazine issue; the contents are not listed in the provided text.",
-   "impact": "Possibly useful for tracking electronics cooling trends relevant to industry; no specific project link stated.",
-   "what": "Electronics Cooling announces its Winter 2026 issue, available for download.",
-   "why": "To provide practical analysis methods and technical research on thermal design."
-  },
-  "themes": [
-   "industry"
-  ],
-  "title": "Winter 2026 Issue Available for Download",
-  "url": "https://www.electronics-cooling.com/2026/12/winter-2026-issue-available-for-download/",
-  "venue": "Electronics Cooling",
-  "watched": []
- },
- {
   "abstract": "Plane wave density functional theory using Julia programming language Topics: density-functional-theory, electronic-structure, julialang, planewave-basis, pseudopotentials.",
   "authors": [
    "f-fathurrahman"
@@ -147,6 +621,40 @@
   "title": "f-fathurrahman/PWDFT.jl",
   "url": "https://github.com/f-fathurrahman/PWDFT.jl",
   "venue": "GitHub · Julia",
+  "watched": []
+ },
+ {
+  "abstract": "Effective thermal design requires a broad and eclectic understanding of the physical principles and practical considerations that shape cooling performance across different applications. The Winter 2026 issue of Electronics Cooling reflects that breadth with practical analysis methods and technical research […] The post Winter 2026 Issue Available for Download appeared first on Electronics Cooling .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-17",
+  "focus": "",
+  "id": "77d2974302b105c7",
+  "kind": "news",
+  "kw_score": 3,
+  "matched": [
+   "cooling",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-16",
+  "relevance": 2,
+  "score": 0,
+  "source": "Electronics Cooling",
+  "summary": {
+   "by": "claude",
+   "how": "A magazine issue; the contents are not listed in the provided text.",
+   "impact": "Possibly useful for tracking electronics cooling trends relevant to industry; no specific project link stated.",
+   "what": "Electronics Cooling announces its Winter 2026 issue, available for download.",
+   "why": "To provide practical analysis methods and technical research on thermal design."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Winter 2026 Issue Available for Download",
+  "url": "https://www.electronics-cooling.com/2026/12/winter-2026-issue-available-for-download/",
+  "venue": "Electronics Cooling",
   "watched": []
  },
  {
@@ -191,41 +699,6 @@
   "watched": []
  },
  {
-  "abstract": "At the 72nd annual IEEE International Electron Devices Meeting (IEDM 2026) in San Francisco, CA, USA (12–16 December), nanoelectronics research center imec of Leuven, Belgium presented an advance in 200mm GaN-on-silicon (GaN-on-Si) technology for next-generation RF infrastructure (paper-19-1 by S. Yadav et al). imec’s 28V GaN-on-Si high-electron-mobility transistors (HEMTs) achieved a record continuous-wave (CW) output power of 5.9W/mm at 13GHz, with a power-added efficiency (PAE) of 46.5% — bringing GaN-on-Si closer to meeting the performance requirements of future 6G infrastructure while retaining the manufacturing and integration advantages of silicon...",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-17",
-  "focus": "",
-  "id": "7ed7e19ecfd344c8",
-  "kind": "news",
-  "kw_score": 9,
-  "matched": [
-   "HEMTs",
-   "GaN",
-   "transistor"
-  ],
-  "mytools": [],
-  "published": "2026-12-16",
-  "relevance": 3,
-  "score": 9,
-  "source": "Semiconductor Today",
-  "summary": {
-   "by": "claude",
-   "how": "IEDM paper 19-1 (S. Yadav et al.). Not stated in the provided text: thermal or self-heating details.",
-   "impact": "Relevant industry context for the GaN HEMT multiscale thermal modeling project: higher power density on silicon raises self-heating demands, which is the motivation for device-scale thermal models.",
-   "what": "imec presented 28 V, 200 mm GaN-on-Si RF HEMTs at IEDM 2026 with a record 5.9 W/mm continuous-wave output power at 13 GHz and a power-added efficiency of 46.5%.",
-   "why": "To bring GaN-on-Si closer to the requirements of future 6G infrastructure while keeping silicon manufacturing advantages."
-  },
-  "themes": [
-   "device"
-  ],
-  "title": "Imec’s 28V 200mm RF GaN-on-Si HEMTs demonstrate record 5.9W/mm CW power density at 13GHz",
-  "url": "https://www.semiconductor-today.com/news_items/2026/dec/imec-161226.shtml",
-  "venue": "Semiconductor Today",
-  "watched": []
- },
- {
   "abstract": "Cadence’s Michael Tran explains why automated driving systems can’t be proven safe by physical road testing alone and how regulators are shifting toward scenario-based validation , safety cases, and simulation credibility backed by traceable, reproducible evidence. Siemens’ Kartik Sahajpal and Karan Tiwari explain how CXL 4.0 cache-coherent traffic can cross chiplet boundaries over the UCIe 3.0 in-package link, and why recovering from link-down events and verifying ordering across both layers are bigger challenges than protocol compliance. Synopsys’ Anthony Matarazzo considers the case for orbital data centers , from small satellite edge processors to proposed gigawatt-scale facilities, and the thermal management, radiation effects, maintenance, and debris challenges that must be modeled before launch. Keysight’s Carrie Browen shows how closed-loop, full-vehicle testing that connects a real vehicle to a controlled virtual environment preserves the interaction between perception, decision-making, actuation, and vehicle response to move from finding a problem to understanding when and why it occurs. Arm’s Patrick Fox and Microsoft’s Mark Hildebrand speed up DiskANN vector search with Neon SIMD kernels that accelerate inner-product and squared-L2 calculations for packed unsigned integer vectors. In a blog for SEMI, Eyelit Technologies’ Celeste Lefebvre finds that most fab cycle time builds up in queues at a few bottleneck tools and explains how dispatching, Q-time management, and finite-capacity scheduling can address variability and re-entrant flow in high-mix wafer fabs. Plus, check out blogs featured in the latest Low Power-High Performance newsletter : Rambus’ Zachi Friedman examines cHBM, SPHBM, zHBM, and ZAM and the push toward memory that is co-designed with the…",
   "authors": [],
   "cat": "industry",
@@ -259,6 +732,41 @@
   "title": "Blog Review: Dec. 16",
   "url": "https://semiengineering.com/blog-review-dec-16-3/",
   "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "At the 72nd annual IEEE International Electron Devices Meeting (IEDM 2026) in San Francisco, CA, USA (12–16 December), nanoelectronics research center imec of Leuven, Belgium presented an advance in 200mm GaN-on-silicon (GaN-on-Si) technology for next-generation RF infrastructure (paper-19-1 by S. Yadav et al). imec’s 28V GaN-on-Si high-electron-mobility transistors (HEMTs) achieved a record continuous-wave (CW) output power of 5.9W/mm at 13GHz, with a power-added efficiency (PAE) of 46.5% — bringing GaN-on-Si closer to meeting the performance requirements of future 6G infrastructure while retaining the manufacturing and integration advantages of silicon...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-17",
+  "focus": "",
+  "id": "7ed7e19ecfd344c8",
+  "kind": "news",
+  "kw_score": 9,
+  "matched": [
+   "HEMTs",
+   "GaN",
+   "transistor"
+  ],
+  "mytools": [],
+  "published": "2026-12-16",
+  "relevance": 3,
+  "score": 9,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "IEDM paper 19-1 (S. Yadav et al.). Not stated in the provided text: thermal or self-heating details.",
+   "impact": "Relevant industry context for the GaN HEMT multiscale thermal modeling project: higher power density on silicon raises self-heating demands, which is the motivation for device-scale thermal models.",
+   "what": "imec presented 28 V, 200 mm GaN-on-Si RF HEMTs at IEDM 2026 with a record 5.9 W/mm continuous-wave output power at 13 GHz and a power-added efficiency of 46.5%.",
+   "why": "To bring GaN-on-Si closer to the requirements of future 6G infrastructure while keeping silicon manufacturing advantages."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Imec’s 28V 200mm RF GaN-on-Si HEMTs demonstrate record 5.9W/mm CW power density at 13GHz",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/imec-161226.shtml",
+  "venue": "Semiconductor Today",
   "watched": []
  },
  {

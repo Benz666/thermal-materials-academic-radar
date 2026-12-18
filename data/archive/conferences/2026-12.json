@@ -1,5 +1,77 @@
 [
  {
+  "abstract": "Fall (Boston, Dec) abstracts ~June; Spring abstracts ~Oct. Spring 2027 is Seattle, Apr 5–9 (abstracts closed). No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "MRS Spring / Fall Meeting",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "fit": "submit",
+  "focus": "",
+  "id": "b3d3bec0854c0396",
+  "kind": "conference",
+  "kw_score": 3,
+  "matched": [],
+  "mytools": [],
+  "page_excerpt": "Annual Meetings | Materials Research Society Search Close Search Welcome My Account Logout Login Annual Meetings Advancing collaboration at the cutting edge of scientific discovery MRS Meetings serve as an international stage for the examination and dissemination of current and emerging materials research. At the heart of the Meetings portfolio are the Spring and Fall Meetings. Researchers from all scientific fields, backgrounds and employment sectors—from students to Nobel Laureates—converge at these events to exchange technical information, engage in broader impact programming, network with friends and colleagues and contribute to the advancement of materials research. Large-scale exhibits add to the interactive Meeting experience, as companies from around the world present innovative products and services to the scientific community, and in turn, gather information to develop new products and partnership that drive innovation. While Spring and Fall Meetings are at the core of the Meetings portfolio, MRS continues to enhance its service to the global materials community by endorsing and co-sponsoring standalone technical workshops and conferences. Upcoming Annual Meetings The MRS Spring and Fall Meetings are essential for discovering and presenting the latest developments in materials research and technology. The Fall Meeting, held annually in Boston, Massachusetts, is a premier event in the field. These Meetings reflect the growing global, cross-disciplinary collaboration ",
+  "published": "2026-12-18",
+  "relevance": 2,
+  "score": 0,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "Fall abstracts due about June, Spring about October; no deadline sentences found on the page.",
+   "impact": "Spring 2027 abstracts are closed; plan Fall 2027 submission around June 2027 for MLIP/phonon work.",
+   "what": "MRS meetings page updated: Spring 2027 is in Seattle, Apr 5-9 (abstracts closed); Fall Meeting is in Boston in December.",
+   "why": "Major venue for materials research including thermal transport and MLIP / AI-for-materials symposia."
+  },
+  "themes": [],
+  "title": "MRS Spring / Fall Meeting — website updated",
+  "url": "https://www.mrs.org/meetings-events",
+  "venue": "Materials (thermal transport, MLIP / AI-for-materials symposia)",
+  "watched": []
+ },
+ {
+  "abstract": "You presented at SHTC 2025; core venue for phonon transport and device thermal modeling. Deadline-related text on the page: Submit Abstract Join your colleagues at the 2027 Summer Heat Transfer Conference The conference will bring together international researchers and engineers focusing on heat and mass transfer in a variety of applications.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "ASME Summer Heat Transfer Conference (SHTC)",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "fit": "submit",
+  "focus": "",
+  "id": "1e104426109eb60e",
+  "kind": "conference",
+  "kw_score": 6,
+  "matched": [
+   "phonon",
+   "heat",
+   "thermal"
+  ],
+  "mytools": [],
+  "page_excerpt": "SHTC 2027 | Summer Heat Transfer Conference Skip to content FEDSM ES Authors/Organizers LOGIN Menu Summer Heat Transfer Conference In-Person Event Hilton Orlando Orlando, FL, USA August 1–4, 2027 Need Help? Submit Abstract Join your colleagues at the 2027 Summer Heat Transfer Conference The conference will bring together international researchers and engineers focusing on heat and mass transfer in a variety of applications. The program of SHTC 2027 will include technical paper sessions, plenary lectures, committee meetings and social events. The objectives of the meeting are to provide a forum for presentation of state-of-the-art research and opportunities for technical interactions among participants. Tracks AI/ML & Data-Driven Thermal Sciences Data Center/Buildings Thermal Management Phase Change Phenomena Thermal Energy Storage & Waste Heat Recovery Heat Transfer in Energy Systems Thermophysical Properties Theory and Fundamental Research Nanoscale Thermal Transport Heat Transfer Equipment Aerospace Heat Transfer Gas Turbine Heat Transfer Transport Phenomena in Manufacturing and Materials Processing Heat Transfer in Electronic Equipment Heat and Mass Transfer in Biotechnology Computational Heat Transfer ASME Symposium Celebrating Professor Yildiz Bayazitoglu Posters Important Dates Dec 15 December 15, 2026 Abstract Submission DEADLINE EXTENDED Dec 22 December 22, 2026 Notification of Abstract Acceptance Feb 02 February 02, 2027 Submission of Full-Length Paper for Review & E",
+  "published": "2026-12-18",
+  "relevance": 3,
+  "score": 6,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "Abstract deadline was extended to Dec 15, 2026 (already passed as of today); notification of acceptance Dec 22, 2026; full-length paper due Feb 2, 2027.",
+   "impact": "Good fit for the GaN HEMT multiscale and phonon BTE work (you presented at SHTC 2025), but the abstract deadline appears to have passed; check whether a late submission is possible.",
+   "what": "ASME SHTC 2027 website updated: Hilton Orlando, Aug 1-4, 2027, with tracks including Nanoscale Thermal Transport, AI/ML and Data-Driven Thermal Sciences, and Computational Heat Transfer.",
+   "why": "Forum for state-of-the-art heat and mass transfer research."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "ASME Summer Heat Transfer Conference (SHTC) — website updated",
+  "url": "https://event.asme.org/SHTC",
+  "venue": "Heat transfer · nanoscale thermal transport",
+  "watched": []
+ },
+ {
   "abstract": "Thermal reliability of GaN/SiC devices. Deadline-related text on the page: 21–25, 2027, Town and Country Resort , San Diego, CA Call for Late News Papers Submission Deadline: January 18, 2027, Submission portal opens January 4, 2027.",
   "always": true,
   "authors": [],

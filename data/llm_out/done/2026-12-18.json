@@ -1,0 +1,187 @@
+{
+ "summaries": {
+  "79c1846d5c25eb05": {
+   "what": "A first-principles Boltzmann transport framework with three-phonon, isotope and boundary scattering predicts thermal conductivity, phonon Edelstein susceptibility and magnetic susceptibility for 1,060 chiral phonon materials, using anharmonic force constants from the Phonix database.",
+   "why": "How much angular momentum chiral phonons accumulate under a temperature gradient, and which materials show appreciable phonon magnetization, is poorly quantified.",
+   "how": "Anharmonic force constants from Phonix feed a BTE calculation with an assumed 1 mm effective boundary length; results are compiled in the Chiral Phonon Materials Database. 167 candidates exceed alpha-quartz in peak Edelstein susceptibility.",
+   "impact": "Same first-principles anharmonic force constants -> BTE pipeline as the MLPhonon / GaN and BAs work, applied to a high-throughput database; useful as a workflow reference. The chiral-phonon topic itself is not one of the current projects.",
+   "relevance": 4
+  },
+  "5f0e3801de89b392": {
+   "what": "Coupled numerical-experimental study of heat-sink fin geometry, heat-sink material and thermal interface material conductivity on junction temperature of an automotive busbar MOSFET power module.",
+   "why": "Supports heat sink design for automotive power-electronics assemblies.",
+   "how": "Thermal-flow numerical model with prescribed conduction loss, compared with measured package-surface temperatures over 2-18 A, then used for a parametric study. Going from 2 to 5 fins lowers junction temperature by 3.56 C; copper instead of aluminum lowers it by only 0.30 C. The abstract states the junction temperature itself was not directly validated.",
+   "impact": "Low relevance to the phonon/MLIP projects; package-level continuum modeling is only a loose industry-context reference for the GaN HEMT self-heating work.",
+   "relevance": 2
+  },
+  "879818a20731268e": {
+   "what": "Systematic comparison of fine-tuning strategies for MLIP foundation models within MACE across five chemical systems and eight foundation models, with new LoRA, pseudolabelled replay and atomic-reference re-estimation implementations added to the MACE codebase.",
+   "why": "Guidance on choosing adaptation strategies for fine-tuning MLIP foundation models is limited.",
+   "how": "Tests both prediction errors and behaviour in atomistic simulations. Full-parameter fine-tuning is a strong baseline for narrow applications; multihead replay better preserves pretrained accuracy and robustness during structural exploration. Similar energy and force errors can hide differences in simulation reliability.",
+   "impact": "Directly relevant to the InGaAs (MACE vs Deep Potential), AlGaN MLIP and BAs projects: fine-tuning strategy, replay to preserve robustness, and the warning that low force errors can conceal unreliable simulations bear on the MLIP failure-mode analysis.",
+   "relevance": 5
+  },
+  "5dfaf620f0968489": {
+   "what": "A theoretical framework mapping anharmonic lattice dynamics onto a time-dependent-DFT-like formalism, with phonon condensate and phonon spinors (pseudospin), giving expressions for lattice optical and thermal conductivity.",
+   "why": "To formulate the dynamical response of an anharmonic lattice in the same language as electronic TDDFT.",
+   "how": "Mean-field self-consistent approach; with a Gaussian density matrix it recovers time-dependent self-consistent harmonic approximation, with an anharmonic kernel including three- and four-phonon scattering. Thermal conductivity is shown to depend on the phonon pseudospin.",
+   "impact": "Theory of anharmonic lattice dynamics and thermal conductivity beyond standard BTE; background for the phonon BTE projects (GaN, InGaAs, BAs). No numerical results are stated in the abstract.",
+   "relevance": 4
+  },
+  "704f903c81217205": {
+   "what": "Benchmark of MACE-OFF24(M) on density, compressibility, expansion coefficient, enthalpy of vaporisation and surface tension for 146 neat organic solvents.",
+   "why": "MLIP development for condensed-phase use requires identifying systematic deficiencies in intermolecular interactions.",
+   "how": "Comparison to experiment and an empirical force field with molecular clustering; errors depend strongly on chemistry (large errors for halogenated compounds and flexible aliphatics). Findings motivate chemically targeted sampling and assessment of reference method and interaction range.",
+   "impact": "A MACE failure-mode study showing chemistry-dependent errors; the methodology (error clustering, training-set analysis) is transferable to the InGaAs/AlGaN MLIP evaluation, though the systems are organic liquids.",
+   "relevance": 3
+  },
+  "77ec16785009a364": {
+   "what": "DFT (PBE+U+D3, HSE06+D3) and MLIP-MD study of an Sb-substituted hexagonal BN monolayer: buckling, bandgap reduced from 5.45 to 1.20 eV, work function reduced from 5.02 to 3.61 eV, spin polarization, and heavy-metal adsorption.",
+   "why": "The chemical inertness and wide bandgap of 2D-BN limit surface-driven applications.",
+   "how": "Electronic structure, semiclassical Boltzmann electrical transport, phonon band structure for dynamic stability and MLIP-MD up to 500 K, adsorption energies of Ni, Pb and As.",
+   "impact": "Low relevance: focus is electronic and adsorption properties; thermal transport is not computed per the abstract.",
+   "relevance": 1
+  },
+  "6ad9816ed384e216": {
+   "what": "High-throughput DFT screening of 3600 magnetic compounds from the Alexandria database for transparent ferromagnets, identifying eleven candidates with Curie temperatures of 36-168 K.",
+   "why": "Transparent ferromagnets need both robust ferromagnetism and a large band gap, which compete.",
+   "how": "Heisenberg exchange parameters, magnon spectra, Monte Carlo Curie temperatures including spin-orbit coupling.",
+   "impact": "Low relevance; no thermal transport content. Only the high-throughput workflow design is loosely of interest.",
+   "relevance": 1
+  },
+  "ed7b6a25ec102710": {
+   "what": "A diffusion-based generative model that predicts atomic-scale crack evolution at polycrystalline SiC-SiC bonded interfaces under cyclic tensile loading from an image of the initial microstructure.",
+   "why": "MD prediction of fracture at bonded SiC interfaces under repeated loading is prohibitively expensive.",
+   "how": "Trained on 100 MD models (10 grain structures x 10 void placements, four cycles to 0.12 strain), generating 17 frames in one pass; mean SSIM about 0.77 and MSE about 0.023 versus MD.",
+   "impact": "Methodologically an ML surrogate for atomistic simulation, but mechanical rather than thermal, and image-based. Low-moderate relevance to the wide-bandgap interface work.",
+   "relevance": 2
+  },
+  "24a16e354c8034e3": {
+   "what": "Numerical simulation of a dual-side multi-layered microchannel cold plate for commercial CPU cooling.",
+   "why": "Not stated in the abstract (no abstract provided).",
+   "how": "Numerical simulation per the title; details not stated.",
+   "impact": "Low relevance: continuum cooling-hardware modeling, only an electronics cooling trend reference.",
+   "relevance": 2
+  },
+  "c77f3ca13f373462": {
+   "what": "Title indicates a method to accelerate four-phonon scattering matrix calculations via Fourier interpolation. No abstract provided.",
+   "why": "Not stated in the abstract.",
+   "how": "Fourier interpolation per the title; further details not stated.",
+   "impact": "Four-phonon scattering is a major cost in first-principles BTE for materials like BAs and GaN; a faster scattering-matrix method may be directly usable in the phonon BTE workflow. Check the full paper.",
+   "relevance": 5
+  },
+  "0ba4172bce2ed621": {
+   "what": "CASCADE, a self-evolving LLM agent framework that acquires and accumulates skills (via web search, code extraction, memory, self-reflection) for scientific tools.",
+   "why": "'LLM + tool use' agents rely on predefined tools and limit adaptability on complex scientific tasks.",
+   "how": "Evaluated on SciSkillBench (116 materials science and chemistry tasks): 94.5% success with GPT-5 versus 85.3% for Codex and 82.8% for OpenClaw; memory built by GPT-5 raises GPT-4.1-mini from 72.8% to 96.6%. Demonstrated on computational analysis, autonomous lab experiments and reproducing published results.",
+   "impact": "Relevant to agents and automated workflows for first-principles / lattice-dynamics calculations (e.g. automating the MLPhonon workflow); reusable skills idea is worth considering.",
+   "relevance": 4
+  },
+  "e978f6d139e19673": {
+   "what": "Helium spin-echo, vdW-DFT and Green-Kubo study of benzene diffusion on graphene/Ni(111) and h-BN/Ni(111), finding thermally activated jump diffusion with different microscopic dynamics on the two supports.",
+   "why": "Microscopic mechanisms of molecular surface diffusion are usually inferred indirectly from macroscopic observables.",
+   "how": "Combined experiment and DFT-based Green-Kubo calculations; substrate Ni strongly influences molecular friction.",
+   "impact": "Low relevance: molecular surface diffusion, not phonon transport; only Green-Kubo usage is loosely related.",
+   "relevance": 1
+  },
+  "36ef4d6318fe6965": {
+   "what": "Confinement-synthesized subnanometric Ir clusters that evolve into Ir-IrOx networks as low-iridium PEM water electrolysis anode catalysts, reaching 3.6 A/cm2 at 1.9 V with 0.3 mg/cm2 Ir.",
+   "why": "High iridium loading, sluggish OER kinetics and poor durability hinder PEMWE commercialization.",
+   "how": "Microchannel-confined synthesis, oxidation/reconstruction, single-cell tests (1500 h at 1 A/cm2), DFT and techno-economic analysis.",
+   "impact": "Low relevance: electrocatalysis experiment, unrelated to the thermal transport projects.",
+   "relevance": 1
+  },
+  "14e2de57a3d8f084": {
+   "what": "Paper on porous thermoelectric materials with ultra-low thermal conductivity; the abstract is truncated.",
+   "why": "Pores and solid-gas interfaces scatter phonons, shortening the mean free path and reducing effective group velocity.",
+   "how": "Not stated in the abstract.",
+   "impact": "Pore/interface phonon scattering touches the MFP-resolved BTE (JAX-BTE) and interface themes, but methods are unknown and it may be experimental or review-like. Low-moderate relevance.",
+   "relevance": 2
+  },
+  "0b34bd70f89f642d": {
+   "what": "Semiconductor Engineering roundup of its most popular 2026 manufacturing, packaging and materials articles (sub-2nm, hybrid bonding, co-packaged optics, backside power delivery with thermal dissipation barriers).",
+   "why": "Process variation and physics are disrupting design, manufacturing and economics at 2nm and below.",
+   "how": "News summary; ranks ten articles and discusses CFETs at the 7A node and panel-based substrates.",
+   "impact": "Industry context: backside power delivery and 3D stacking create thermal dissipation challenges relevant to electronics thermal management career interests. Low direct project relevance.",
+   "relevance": 2
+  },
+  "01072df8725b7c0c": {
+   "what": "Synopsys white paper announcing Sentaurus II, an AI-driven multi-scale multi-physics TCAD platform with GPU acceleration, ML calibration and agentic AI.",
+   "why": "Process steps, architectures and coupled physical effects are growing faster than R&D capacity.",
+   "how": "Claims 10x faster simulation and 10x designer productivity; couples TCAD with Ansys Mechanical, HFSS, Icepak and Fluent; use cases include HBM stack cooling and an automotive IGBT. Claims are vendor statements.",
+   "impact": "Shows industry direction for multi-scale thermal/electro-thermal simulation with AI, relevant to the GaN HEMT multiscale modeling and industry job context.",
+   "relevance": 3
+  },
+  "e70b31eabe7b07f2": {
+   "what": "Opinion article on PVTW (Process, Voltage, Temperature, Workload) characterization and unit-level traceability from wafer X,Y to substrate panel X,Y.",
+   "why": "Modern AI/HPC devices are complex systems; combining ATE characterization with system-level test gives operating margin under workloads.",
+   "how": "Conceptual discussion of traceability data across wafer, substrate and assembly; no new results stated.",
+   "impact": "Low relevance: test and manufacturing data management.",
+   "relevance": 1
+  },
+  "bd5a4d250da20aa7": {
+   "what": "Report from the Advanced Packaging Conference at SEMICON Europa 2026 on packaging market growth and European positioning.",
+   "why": "AI demand for compute, memory, power and bandwidth is making chiplet/stacked packaging larger and harder to assemble.",
+   "how": "News report; SEMI projects packaging materials to reach 35 billion USD in 2027 from 25 billion in 2024; EU Chips Act pilot lines (APECS) mentioned.",
+   "impact": "Industry trend context for advanced packaging, where thermal management is a growing issue; no direct project relevance.",
+   "relevance": 2
+  },
+  "1a247d37e2d17e5d": {
+   "what": "Explainer on the memory wall in AI data centers and how HBM and 3D NAND address it.",
+   "why": "Memory bandwidth limits GPU utilization in AI workloads.",
+   "how": "Educational article; no new data stated beyond illustrative claims.",
+   "impact": "Low relevance; HBM stacks are a thermal-management driver but the article is not about thermal.",
+   "relevance": 1
+  },
+  "15610de9657bef54": {
+   "what": "Article asking whether photonics has a Moore's Law, with scaling metrics such as bandwidth, bandwidth density, power and cost.",
+   "why": "No agreed predictive scaling model exists for photonics because optical dimensions are set by wavelength.",
+   "how": "Industry interviews (e.g. Lam Research); no new data stated.",
+   "impact": "Low relevance.",
+   "relevance": 1
+  },
+  "9c192ab2bf57d5da": {
+   "what": "fairchem-core 2.27.0 release: UMA Nitro per-GPU kernels (GB300, GB200, H200, H100, A100), compile-safe positional spin embedding, ASE 3.30 crash fix, TorchSim interface update requiring torch-sim 0.7, package reorganization.",
+   "why": "Maintenance and performance release of Meta FAIR's MLIP code.",
+   "how": "Release notes listing PRs; no benchmarks stated.",
+   "impact": "UMA/fairchem is a foundation-MLIP option alongside MACE for the InGaAs/AlGaN/BAs MLIP work; faster GPU kernels and TorchSim/ASE compatibility may matter if used for MD or phonons.",
+   "relevance": 3
+  },
+  "1219a4d9232ecfb4": {
+   "what": "NVIDIA cuEquivariance v0.14.1 patch release: GB200 Triangle Multiplicative Update kernels, uniform_1d fix without GPU, explicit CUDA methods now raise instead of falling back, and a known issue that PyTorch 2.16 is unsupported.",
+   "why": "Maintenance release of the equivariant-network GPU library.",
+   "how": "Release notes; workaround is pip install torch<2.16.",
+   "impact": "cuEquivariance accelerates MACE-type equivariant models; if you use it with MACE on GPUs, pin PyTorch below 2.16.",
+   "relevance": 3
+  },
+  "bfbcd627bce02ba2": {
+   "what": "Wolfspeed and Micron announced a 600m strategic collaboration, including a 200m equity investment, on next-generation semiconductor technologies and AI data centers.",
+   "why": "Advance semiconductor technology for AI data centers and strengthen US manufacturing.",
+   "how": "Business announcement; further details not stated in the excerpt.",
+   "impact": "Industry news on SiC power devices; low direct relevance to the GaN thermal projects.",
+   "relevance": 1
+  },
+  "e91942dc991babf7": {
+   "what": "NVIDIA CCCL adds float-float, double-double and integer-based FP64 emulation plus tools to analyze needed precision.",
+   "why": "Balancing numerical accuracy and performance when float is insufficient and native double is slow.",
+   "how": "Library features in CUDA Core Compute Libraries; no benchmarks stated in the excerpt.",
+   "impact": "Possibly useful for CUDA/JAX solvers (GPU phonon BTE) when choosing precision; check details before relying on it.",
+   "relevance": 2
+  },
+  "1e104426109eb60e": {
+   "what": "ASME SHTC 2027 website updated: Hilton Orlando, Aug 1-4, 2027, with tracks including Nanoscale Thermal Transport, AI/ML and Data-Driven Thermal Sciences, and Computational Heat Transfer.",
+   "why": "Forum for state-of-the-art heat and mass transfer research.",
+   "how": "Abstract deadline was extended to Dec 15, 2026 (already passed as of today); notification of acceptance Dec 22, 2026; full-length paper due Feb 2, 2027.",
+   "impact": "Good fit for the GaN HEMT multiscale and phonon BTE work (you presented at SHTC 2025), but the abstract deadline appears to have passed; check whether a late submission is possible.",
+   "relevance": 3
+  },
+  "b3d3bec0854c0396": {
+   "what": "MRS meetings page updated: Spring 2027 is in Seattle, Apr 5-9 (abstracts closed); Fall Meeting is in Boston in December.",
+   "why": "Major venue for materials research including thermal transport and MLIP / AI-for-materials symposia.",
+   "how": "Fall abstracts due about June, Spring about October; no deadline sentences found on the page.",
+   "impact": "Spring 2027 abstracts are closed; plan Fall 2027 submission around June 2027 for MLIP/phonon work.",
+   "relevance": 2
+  }
+ },
+ "new_items": []
+}
