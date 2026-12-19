@@ -1,5 +1,222 @@
 [
  {
+  "abstract": "A differentiable simulator for scientific machine learning (SciML) with N-body problems, including astrophysical and molecular dynamics Topics: algorithmic-differentiation, automatic-differentiation, differentiable-programming, geometric-algorithms, molecular-dynamics, molecular-dynamics-simulation, scientific-machine-learning, sciml, symbolic-integration.",
+  "authors": [
+   "SciML"
+  ],
+  "cat": "industry",
+  "created": "2018-07-24",
+  "doi": "",
+  "first_seen": "2026-12-19",
+  "focus": "",
+  "id": "225ad6581c4b4aa4",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "simulation",
+   "scientific"
+  ],
+  "mytools": [],
+  "published": "2026-12-19",
+  "relevance": 2,
+  "score": -1,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 138,
+  "summary": {
+   "by": "claude",
+   "how": "Julia package using automatic differentiation; further details not stated.",
+   "impact": "Low relevance. Julia ecosystem, whereas the reader uses JAX; conceptually related to differentiable MD but no stated MLIP or phonon features.",
+   "what": "NBodySimulator.jl: a differentiable simulator for scientific machine learning with N-body problems, including astrophysical and molecular dynamics.",
+   "why": "Enable gradient-based learning with N-body dynamics."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "SciML/NBodySimulator.jl",
+  "url": "https://github.com/SciML/NBodySimulator.jl",
+  "venue": "GitHub · Julia",
+  "watched": []
+ },
+ {
+  "abstract": "The District Court Munich, Germany (Landgericht München I) has issued another judgement in a patent infringement case concerning gallium nitride (GaN) technology between Infineon Technologies AG of Munich, Germany and China-based Innoscience (Suzhou) Technology Holding Co Ltd (which manufactures GaN-on-silicon power chips on 8” silicon wafers). This decision follows the ruling of the German Federal Patent Court of 10 December. In a nullity action brought by Innoscience, the Federal Patent Court eventually upheld the patent in amended form...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-19",
+  "focus": "",
+  "id": "b551353c188e6214",
+  "kind": "news",
+  "kw_score": 4,
+  "matched": [
+   "GaN"
+  ],
+  "mytools": [],
+  "published": "2026-12-18",
+  "relevance": 1,
+  "score": -2,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "Court judgements; no technical detail stated.",
+   "impact": "Low relevance. Legal news about the GaN power industry.",
+   "what": "Munich District Court confirmed an infringement judgement against Innoscience in the Infineon GaN patent case, following the 10 December Federal Patent Court ruling that upheld the patent in amended form.",
+   "why": "Ongoing GaN power-device patent dispute."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Munich District Court confirms infringement judgement against Innoscience in Infineon GaN patent case",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-innoscience-181226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "IVWorks Co Ltd of Daejeon, South Korea – which manufactures 100–200mm gallium nitride (GaN) epitaxial wafers for RF & power electronics applications – says that its reGaN selective regrowth technology has been applied to a GaN radio-frequency transistor that achieved a minimum noise figure (NFmin) of less than 0.2dB at Ka-band. The results were presented at the 72nd annual IEEE International Electron Devices Meeting (IEDM 2026) in San Francisco, CA, USA on 16 December by a research team led by professor Dae-Hyun Kim of the School of Electronics Engineering at Kyungpook National University...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-19",
+  "focus": "",
+  "id": "7e41321733971424",
+  "kind": "news",
+  "kw_score": 6,
+  "matched": [
+   "GaN",
+   "transistor"
+  ],
+  "mytools": [],
+  "published": "2026-12-18",
+  "relevance": 2,
+  "score": 3,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "Selective regrowth on GaN epitaxial wafers; work led by Kyungpook National University; presented 16 December at IEDM 2026 in San Francisco.",
+   "impact": "Industry news on GaN RF devices, the application class of the HEMT modeling project; no thermal data stated.",
+   "what": "IVWorks reports its reGaN selective regrowth technology applied to a GaN RF transistor with minimum noise figure below 0.2 dB at Ka-band, presented at IEDM 2026.",
+   "why": "Improve noise performance of GaN RF devices."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "IVWorks’ selective regrowth technology enables GaN RF transistor with minimum NF below 0.2dB in Ka-band",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/ivworks-181226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "Tokyo-based Mitsubishi Chemical Corp (MCC) and The Japan Steel Works Ltd (JSW) have developed low-dislocation-density 6-inch gallium nitride (GaN) single-crystal substrates for power semiconductors using low-pressure acidic ammonothermal technology...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-19",
+  "focus": "",
+  "id": "1f8db62d6465f753",
+  "kind": "news",
+  "kw_score": 7,
+  "matched": [
+   "GaN",
+   "semiconductor",
+   "substrate"
+  ],
+  "mytools": [],
+  "published": "2026-12-18",
+  "relevance": 2,
+  "score": 4,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "Low-pressure acidic ammonothermal crystal growth; further details not stated in the excerpt.",
+   "impact": "Industry context for the GaN HEMT and GaN dislocation projects: native low-dislocation substrates reduce defect-related phonon scattering and interface issues compared with foreign substrates.",
+   "what": "Mitsubishi Chemical and Japan Steel Works developed low-dislocation-density 6-inch GaN single-crystal substrates for power semiconductors using low-pressure acidic ammonothermal growth.",
+   "why": "Larger, lower-defect native GaN substrates for power devices."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Mitsubishi Chemical and Japan Steel Works develop 6-inch GaN substrates for power semiconductors",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/mitsubishichemical-japansteel-181226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bonding yield model with electrostatic discharge (ESD) risk, die edge defect, and mechanical stress models, and shows that bonding failures are pad-location-dependent. Using this yield model, we develop an I/O optimization framework that identifies high-risk regions and guides pin assignment to mitigate failures in multi-chiplet architectures while respecting reach-dependent I/O placement constraints. Our results demonstrate improvements in yield of up to 19.9%pt on an example system compared to random bump assignment.” Find the technical paper here . December 2026. Alexander Phillip Graening, Jialong Chen, Zhichao Chen, Marko Simicic, Jooyeon Jeong, and Puneet Gupta. “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” arXiv:2612.27558, December 16, 2026. DOI: 10.48550/arXiv.2612.27558. The post Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec) appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-19",
+  "focus": "",
+  "id": "d355e5279f19e7c3",
+  "kind": "news",
+  "kw_score": 8,
+  "matched": [
+   "chiplet",
+   "semiconductor"
+  ],
+  "mytools": [],
+  "published": "2026-12-18",
+  "relevance": 1,
+  "score": 2,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Extends a bonding yield model with ESD risk, die-edge defects and mechanical stress, then optimizes pin assignment; reports up to 19.9 percentage-point yield improvement versus random bump assignment on an example system.",
+   "impact": "Low relevance. Yield and I/O placement, not thermal; only context on 3D-integration trends in the industry.",
+   "what": "UCLA and imec paper on yield-aware I/O planning for hybrid-bonded chiplets.",
+   "why": "Bonding yield is a critical issue in 3D-stacked chiplets."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)",
+  "url": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Real time molecular dynamics in the browser using LAMMPS Topics: atomistic-simulations, lammps, molecular-dynamics, molecular-dynamics-simulation, molecular-simulation, visualization, webassembly, webgl.",
+  "authors": [
+   "andeplane"
+  ],
+  "cat": "industry",
+  "created": "2021-04-25",
+  "doi": "",
+  "first_seen": "2026-12-19",
+  "focus": "",
+  "id": "856ce13765f7d20b",
+  "kind": "repo",
+  "kw_score": 10,
+  "matched": [
+   "LAMMPS",
+   "atomistic",
+   "simulation"
+  ],
+  "mytools": [
+   "LAMMPS"
+  ],
+  "published": "2026-12-17",
+  "relevance": 2,
+  "score": 7,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 77,
+  "summary": {
+   "by": "claude",
+   "how": "LAMMPS compiled to WebAssembly with WebGL rendering; details beyond the topic list are not stated.",
+   "impact": "Minor use for teaching, quick LAMMPS input checks and demos for the LAMMPS-based workflows; not suited to production MLIP or phonon runs.",
+   "what": "Atomify: a TypeScript/WebAssembly tool running LAMMPS molecular dynamics in the browser with real-time WebGL visualization.",
+   "why": "Make atomistic simulation easy to run and visualize without local installation."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "andeplane/atomify",
+  "url": "https://github.com/andeplane/atomify",
+  "venue": "GitHub · TypeScript",
+  "watched": []
+ },
+ {
   "abstract": "LOOS: a lightweight object-oriented structure analysis library Topics: computational-chemistry, molecular-dynamics.",
   "authors": [
    "GrossfieldLab"
@@ -37,36 +254,74 @@
   "watched": []
  },
  {
-  "abstract": "Key Takeaways: The scanner has largely proven itself, so high-NA’s payoff now depends on how far chipmakers redesign materials, floorplans, and layouts to use what it can print. Because a sharper image brings a shallower focus, the burden is shifting to resists, wafer flatness, stitching, and masks that are ready for development but not yet for production. Collapsing three EUV exposures into one can remove dozens of process steps, turning High-NA’s resolution into shorter cycle times and faster defect learning. Artificial intelligence and the chips that power it have moved semiconductor manufacturing into the center of international politics. From the controversy surrounding Nvidia’s advanced processors to the growing competition between the United States and China, the ability to manufacture the world’s most sophisticated chips has become an economic and strategic priority. Much of that manufacturing remains concentrated at TSMC, the Taiwanese foundry responsible for producing many of the world’s most advanced processors. But a new generation of lithography could introduce another variable into that competitive landscape and potentially shake up the leading-edge hegemony. High-numerical-aperture extreme ultraviolet lithography, or high-NA EUV, offers a surprisingly straightforward advantage over current technology. Patterns requiring three exposures using conventional EUV lithography may be produced in a single exposure, and with greater imaging precision using far fewer processing steps. In one example presented by Intel Foundry, a patterning sequence requiring three exposures and approximately 40 process steps with current EUV technology was reduced to one exposure and fewer than 10 steps. High-NA also enables smaller circuit features and greater transistor…",
+  "abstract": "Wolfspeed Inc of Durham, NC, USA — which makes silicon carbide (SiC) materials and power semiconductor devices — and Micron Technology Inc of Boise, ID, USA have announced a 600m strategic collaboration – including a 200m equity investment – to advance next-generation semiconductor technologies, accelerate innovation for AI data centers, and strengthen US manufacturing capabilities...",
   "authors": [],
   "cat": "industry",
   "doi": "",
   "first_seen": "2026-12-18",
   "focus": "",
-  "id": "72f8c3f565d8180a",
+  "id": "bfbcd627bce02ba2",
   "kind": "news",
-  "kw_score": 5,
+  "kw_score": 7,
   "matched": [
-   "transistor",
+   "SiC",
    "semiconductor",
    "materials"
   ],
   "mytools": [],
   "published": "2026-12-17",
-  "score": 5,
-  "source": "Semiconductor Engineering",
+  "relevance": 1,
+  "score": 1,
+  "source": "Semiconductor Today",
   "summary": {
-   "by": "rules",
-   "how": "Patterns requiring three exposures using conventional EUV lithography may be produced in a single exposure, and with greater imaging precision using far fewer processing steps.",
-   "impact": "Background reading for Industry & tools.",
-   "what": "Key Takeaways: The scanner has largely proven itself, so high-NA’s payoff now depends on how far chipmakers redesign materials, floorplans, and layouts to use what it can print. Because a sharper image brings a shallower focus, the burden is shifting to resists, wafer flatness, stitching, and masks that are ready for development but not yet for production.",
-   "why": ""
+   "by": "claude",
+   "how": "Business announcement; further details not stated in the excerpt.",
+   "impact": "Industry news on SiC power devices; low direct relevance to the GaN thermal projects.",
+   "what": "Wolfspeed and Micron announced a 600m strategic collaboration, including a 200m equity investment, on next-generation semiconductor technologies and AI data centers.",
+   "why": "Advance semiconductor technology for AI data centers and strengthen US manufacturing."
   },
   "themes": [
    "industry"
   ],
-  "title": "High-NA EUV: The Next Generation Of AI Chipmaking Emerges",
-  "url": "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges/",
+  "title": "Micron and Wolfspeed announce $600m strategic collaboration",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/wolfspeed-micron-171226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "Key Takeaways: While there is no agreed upon equivalent to Moore’s Law for photonics, it’s still expected to see years of scaling. Important scaling metrics involve bandwidth, bandwidth density, power, and cost. The industry has confidence that new ideas will fuel scaling for the foreseeable future. Just as Moore’s Law tracked the burgeoning semiconductor market for decades before people started asking whether it was expiring, the same type of predictions may be possible for photonics. There is no question that photonics is having its day. What remains unanswered is how it will evolve, and how to build a predictive model that is comparable to the one applied to lithographic scaling of transistors. The big limiting factor in electronics is how small a feature we can print, and we’ve gotten tremendously good at shrinking CDs. But that’s not the limiting factor for photonics. “Photonics doesn’t follow Moore’s Law in the traditional sense because many optical dimensions are constrained by physics,” said Chee Ping Lee, managing director for advanced packaging at Lam Research . Simply making features smaller won’t work because, in all likelihood, the features would no longer work. So any photonics law would have to involve something other than feature size. Dimensions set by wavelengths In an electronics circuit, there’s no theoretical limit — so far — as to how small we can make things, at least until we start having to count atoms and electronics (which may not be far away). But assuming we’re discussing materials as bulk substances, we’ve spent decades improving our ability to print patterns on silicon, culminating in one of the biggest, most expensive machines in the world — the extreme ultraviolet (EUV) scanner. Minimum dimensions have reached single-digit nanometers.…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "",
+  "id": "15610de9657bef54",
+  "kind": "news",
+  "kw_score": 8,
+  "matched": [
+   "transistor",
+   "semiconductor",
+   "packaging",
+   "materials",
+   "physics"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "relevance": 1,
+  "score": 2,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Industry interviews (e.g. Lam Research); no new data stated.",
+   "impact": "Low relevance.",
+   "what": "Article asking whether photonics has a Moore's Law, with scaling metrics such as bandwidth, bandwidth density, power and cost.",
+   "why": "No agreed predictive scaling model exists for photonics because optical dimensions are set by wavelength."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Does Photonics Have a Moore’s Law?",
+  "url": "https://semiengineering.com/does-photonics-have-a-moores-law/",
   "venue": "Semiconductor Engineering",
   "watched": []
  },
@@ -103,6 +358,117 @@
   "title": "Flexible Floating Point Precision and Analysis in CCCL",
   "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
   "venue": "NVIDIA Technical Blog",
+  "watched": []
+ },
+ {
+  "abstract": "For decades, computing performance advanced by shrinking transistor dimensions, packing more computing power onto a single chip while improving speed and energy efficiency. Now, AI workloads are challenging this model. The performance gains are increasingly driven by the entire system, where memory access plays a critical role. Why AI data centers face a memory bandwidth bottleneck Traditional data centers were built for workloads like cloud computing and enterprise applications where memory capacity was prioritized, ensuring large datasets could be stored and accessed efficiently. AI workloads introduce unique challenges for computing systems, as training and operating large AI models require massive amounts of data to move quickly between processors and memory. If memory cannot deliver data to the parallel compute engines fast enough, the operation collapses. The widening gap between compute capability and memory bandwidth is the memory wall. What is the memory wall in AI computing? The memory wall is the growing performance gap between how quickly processors can compute and how quickly memory can supply the data they need. In AI data centers, this bottleneck can prevent powerful GPUs from operating at full capacity, making memory bandwidth increasingly critical to system performance. Training a large AI model such as ChatGPT-4 using GPUs and high‑bandwidth memory (HBM) takes months (typically 4 to 6 months), but replacing HBM with traditional DDR memory—even with the same GPUs—would stretch training times into decades (on the order of 10 to 20 years)! How HBM and 3D NAND support AI data centers In AI data centers, these challenges are addressed through a new generation of memory architectures. HBM, a 3D-stacked form of DRAM, functions like a whiteboard, storing the…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "",
+  "id": "1a247d37e2d17e5d",
+  "kind": "news",
+  "kw_score": 10,
+  "matched": [
+   "HBM",
+   "transistor",
+   "materials",
+   "GPU"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "relevance": 1,
+  "score": 4,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Educational article; no new data stated beyond illustrative claims.",
+   "impact": "Low relevance; HBM stacks are a thermal-management driver but the article is not about thermal.",
+   "what": "Explainer on the memory wall in AI data centers and how HBM and 3D NAND address it.",
+   "why": "Memory bandwidth limits GPU utilization in AI workloads."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Breaking The Memory Wall: How HBM Powers AI Data Centers",
+  "url": "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Key Takeaways: The scanner has largely proven itself, so high-NA’s payoff now depends on how far chipmakers redesign materials, floorplans, and layouts to use what it can print. Because a sharper image brings a shallower focus, the burden is shifting to resists, wafer flatness, stitching, and masks that are ready for development but not yet for production. Collapsing three EUV exposures into one can remove dozens of process steps, turning High-NA’s resolution into shorter cycle times and faster defect learning. Artificial intelligence and the chips that power it have moved semiconductor manufacturing into the center of international politics. From the controversy surrounding Nvidia’s advanced processors to the growing competition between the United States and China, the ability to manufacture the world’s most sophisticated chips has become an economic and strategic priority. Much of that manufacturing remains concentrated at TSMC, the Taiwanese foundry responsible for producing many of the world’s most advanced processors. But a new generation of lithography could introduce another variable into that competitive landscape and potentially shake up the leading-edge hegemony. High-numerical-aperture extreme ultraviolet lithography, or high-NA EUV, offers a surprisingly straightforward advantage over current technology. Patterns requiring three exposures using conventional EUV lithography may be produced in a single exposure, and with greater imaging precision using far fewer processing steps. In one example presented by Intel Foundry, a patterning sequence requiring three exposures and approximately 40 process steps with current EUV technology was reduced to one exposure and fewer than 10 steps. High-NA also enables smaller circuit features and greater transistor…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "",
+  "id": "72f8c3f565d8180a",
+  "kind": "news",
+  "kw_score": 5,
+  "matched": [
+   "transistor",
+   "semiconductor",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "score": 5,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "rules",
+   "how": "Patterns requiring three exposures using conventional EUV lithography may be produced in a single exposure, and with greater imaging precision using far fewer processing steps.",
+   "impact": "Background reading for Industry & tools.",
+   "what": "Key Takeaways: The scanner has largely proven itself, so high-NA’s payoff now depends on how far chipmakers redesign materials, floorplans, and layouts to use what it can print. Because a sharper image brings a shallower focus, the burden is shifting to resists, wafer flatness, stitching, and masks that are ready for development but not yet for production.",
+   "why": ""
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "High-NA EUV: The Next Generation Of AI Chipmaking Emerges",
+  "url": "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "In Parts 1 and 2, I introduced the idea of expanding traditional silicon characterization from PVT — Process, Voltage and Temperature — to PVTW: Process, Voltage, Temperature and Workload. The reason for adding Workload is straightforward. A quick review: What is PVTW? Modern AI, HPC and advanced compute devices are no longer simply pieces of silicon. They are complex systems incorporating large compute fabrics, high-speed interfaces, advanced packaging, sophisticated power delivery, memory and thermal solutions. Traditional ATE characterization remains essential for understanding silicon behavior under tightly controlled electrical conditions. But System Level Test (SLT) gives us another perspective: how the complete device behaves while booting software, communicating with memory and peripherals, exercising high-speed interfaces and running realistic workloads. The opportunity is therefore not to replace ATE characterization with SLT, but to combine them. ATE gives us precision. SLT gives us system context. PVTW connects the two. Instead of asking only whether a device passes at a particular voltage and temperature, we can begin asking: How much operating margin does the complete product have under a defined workload? But PVTW becomes significantly more powerful when we know exactly where every device came from. That brings us to unit-level traceability. Every packaged semiconductor has a history Before becoming a finished device, the silicon occupied a specific X,Y position on a wafer from a particular wafer lot. The substrate similarly occupied a specific X,Y position on a manufacturing panel . The finished package then passed through assembly processes involving specific materials, equipment, recipes and process conditions. By the time the device reaches Final…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "",
+  "id": "e70b31eabe7b07f2",
+  "kind": "news",
+  "kw_score": 11,
+  "matched": [
+   "semiconductor",
+   "packaging",
+   "substrate",
+   "reliability",
+   "interface",
+   "database",
+   "thermal",
+   "materials",
+   "HPC"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "relevance": 1,
+  "score": 5,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Conceptual discussion of traceability data across wafer, substrate and assembly; no new results stated.",
+   "impact": "Low relevance: test and manufacturing data management.",
+   "what": "Opinion article on PVTW (Process, Voltage, Temperature, Workload) characterization and unit-level traceability from wafer X,Y to substrate panel X,Y.",
+   "why": "Modern AI/HPC devices are complex systems; combining ATE characterization with system-level test gives operating margin under workloads."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y",
+  "url": "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy/",
+  "venue": "Semiconductor Engineering",
   "watched": []
  },
  {
@@ -242,155 +608,6 @@
   "watched": []
  },
  {
-  "abstract": "Wolfspeed Inc of Durham, NC, USA — which makes silicon carbide (SiC) materials and power semiconductor devices — and Micron Technology Inc of Boise, ID, USA have announced a 600m strategic collaboration – including a 200m equity investment – to advance next-generation semiconductor technologies, accelerate innovation for AI data centers, and strengthen US manufacturing capabilities...",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-18",
-  "focus": "",
-  "id": "bfbcd627bce02ba2",
-  "kind": "news",
-  "kw_score": 7,
-  "matched": [
-   "SiC",
-   "semiconductor",
-   "materials"
-  ],
-  "mytools": [],
-  "published": "2026-12-17",
-  "relevance": 1,
-  "score": 1,
-  "source": "Semiconductor Today",
-  "summary": {
-   "by": "claude",
-   "how": "Business announcement; further details not stated in the excerpt.",
-   "impact": "Industry news on SiC power devices; low direct relevance to the GaN thermal projects.",
-   "what": "Wolfspeed and Micron announced a 600m strategic collaboration, including a 200m equity investment, on next-generation semiconductor technologies and AI data centers.",
-   "why": "Advance semiconductor technology for AI data centers and strengthen US manufacturing."
-  },
-  "themes": [
-   "industry"
-  ],
-  "title": "Micron and Wolfspeed announce $600m strategic collaboration",
-  "url": "https://www.semiconductor-today.com/news_items/2026/dec/wolfspeed-micron-171226.shtml",
-  "venue": "Semiconductor Today",
-  "watched": []
- },
- {
-  "abstract": "Key Takeaways: While there is no agreed upon equivalent to Moore’s Law for photonics, it’s still expected to see years of scaling. Important scaling metrics involve bandwidth, bandwidth density, power, and cost. The industry has confidence that new ideas will fuel scaling for the foreseeable future. Just as Moore’s Law tracked the burgeoning semiconductor market for decades before people started asking whether it was expiring, the same type of predictions may be possible for photonics. There is no question that photonics is having its day. What remains unanswered is how it will evolve, and how to build a predictive model that is comparable to the one applied to lithographic scaling of transistors. The big limiting factor in electronics is how small a feature we can print, and we’ve gotten tremendously good at shrinking CDs. But that’s not the limiting factor for photonics. “Photonics doesn’t follow Moore’s Law in the traditional sense because many optical dimensions are constrained by physics,” said Chee Ping Lee, managing director for advanced packaging at Lam Research . Simply making features smaller won’t work because, in all likelihood, the features would no longer work. So any photonics law would have to involve something other than feature size. Dimensions set by wavelengths In an electronics circuit, there’s no theoretical limit — so far — as to how small we can make things, at least until we start having to count atoms and electronics (which may not be far away). But assuming we’re discussing materials as bulk substances, we’ve spent decades improving our ability to print patterns on silicon, culminating in one of the biggest, most expensive machines in the world — the extreme ultraviolet (EUV) scanner. Minimum dimensions have reached single-digit nanometers.…",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-18",
-  "focus": "",
-  "id": "15610de9657bef54",
-  "kind": "news",
-  "kw_score": 8,
-  "matched": [
-   "transistor",
-   "semiconductor",
-   "packaging",
-   "materials",
-   "physics"
-  ],
-  "mytools": [],
-  "published": "2026-12-17",
-  "relevance": 1,
-  "score": 2,
-  "source": "Semiconductor Engineering",
-  "summary": {
-   "by": "claude",
-   "how": "Industry interviews (e.g. Lam Research); no new data stated.",
-   "impact": "Low relevance.",
-   "what": "Article asking whether photonics has a Moore's Law, with scaling metrics such as bandwidth, bandwidth density, power and cost.",
-   "why": "No agreed predictive scaling model exists for photonics because optical dimensions are set by wavelength."
-  },
-  "themes": [
-   "device"
-  ],
-  "title": "Does Photonics Have a Moore’s Law?",
-  "url": "https://semiengineering.com/does-photonics-have-a-moores-law/",
-  "venue": "Semiconductor Engineering",
-  "watched": []
- },
- {
-  "abstract": "For decades, computing performance advanced by shrinking transistor dimensions, packing more computing power onto a single chip while improving speed and energy efficiency. Now, AI workloads are challenging this model. The performance gains are increasingly driven by the entire system, where memory access plays a critical role. Why AI data centers face a memory bandwidth bottleneck Traditional data centers were built for workloads like cloud computing and enterprise applications where memory capacity was prioritized, ensuring large datasets could be stored and accessed efficiently. AI workloads introduce unique challenges for computing systems, as training and operating large AI models require massive amounts of data to move quickly between processors and memory. If memory cannot deliver data to the parallel compute engines fast enough, the operation collapses. The widening gap between compute capability and memory bandwidth is the memory wall. What is the memory wall in AI computing? The memory wall is the growing performance gap between how quickly processors can compute and how quickly memory can supply the data they need. In AI data centers, this bottleneck can prevent powerful GPUs from operating at full capacity, making memory bandwidth increasingly critical to system performance. Training a large AI model such as ChatGPT-4 using GPUs and high‑bandwidth memory (HBM) takes months (typically 4 to 6 months), but replacing HBM with traditional DDR memory—even with the same GPUs—would stretch training times into decades (on the order of 10 to 20 years)! How HBM and 3D NAND support AI data centers In AI data centers, these challenges are addressed through a new generation of memory architectures. HBM, a 3D-stacked form of DRAM, functions like a whiteboard, storing the…",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-18",
-  "focus": "",
-  "id": "1a247d37e2d17e5d",
-  "kind": "news",
-  "kw_score": 10,
-  "matched": [
-   "HBM",
-   "transistor",
-   "materials",
-   "GPU"
-  ],
-  "mytools": [],
-  "published": "2026-12-17",
-  "relevance": 1,
-  "score": 4,
-  "source": "Semiconductor Engineering",
-  "summary": {
-   "by": "claude",
-   "how": "Educational article; no new data stated beyond illustrative claims.",
-   "impact": "Low relevance; HBM stacks are a thermal-management driver but the article is not about thermal.",
-   "what": "Explainer on the memory wall in AI data centers and how HBM and 3D NAND address it.",
-   "why": "Memory bandwidth limits GPU utilization in AI workloads."
-  },
-  "themes": [
-   "device"
-  ],
-  "title": "Breaking The Memory Wall: How HBM Powers AI Data Centers",
-  "url": "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers/",
-  "venue": "Semiconductor Engineering",
-  "watched": []
- },
- {
-  "abstract": "In Parts 1 and 2, I introduced the idea of expanding traditional silicon characterization from PVT — Process, Voltage and Temperature — to PVTW: Process, Voltage, Temperature and Workload. The reason for adding Workload is straightforward. A quick review: What is PVTW? Modern AI, HPC and advanced compute devices are no longer simply pieces of silicon. They are complex systems incorporating large compute fabrics, high-speed interfaces, advanced packaging, sophisticated power delivery, memory and thermal solutions. Traditional ATE characterization remains essential for understanding silicon behavior under tightly controlled electrical conditions. But System Level Test (SLT) gives us another perspective: how the complete device behaves while booting software, communicating with memory and peripherals, exercising high-speed interfaces and running realistic workloads. The opportunity is therefore not to replace ATE characterization with SLT, but to combine them. ATE gives us precision. SLT gives us system context. PVTW connects the two. Instead of asking only whether a device passes at a particular voltage and temperature, we can begin asking: How much operating margin does the complete product have under a defined workload? But PVTW becomes significantly more powerful when we know exactly where every device came from. That brings us to unit-level traceability. Every packaged semiconductor has a history Before becoming a finished device, the silicon occupied a specific X,Y position on a wafer from a particular wafer lot. The substrate similarly occupied a specific X,Y position on a manufacturing panel . The finished package then passed through assembly processes involving specific materials, equipment, recipes and process conditions. By the time the device reaches Final…",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-18",
-  "focus": "",
-  "id": "e70b31eabe7b07f2",
-  "kind": "news",
-  "kw_score": 11,
-  "matched": [
-   "semiconductor",
-   "packaging",
-   "substrate",
-   "reliability",
-   "interface",
-   "database",
-   "thermal",
-   "materials",
-   "HPC"
-  ],
-  "mytools": [],
-  "published": "2026-12-17",
-  "relevance": 1,
-  "score": 5,
-  "source": "Semiconductor Engineering",
-  "summary": {
-   "by": "claude",
-   "how": "Conceptual discussion of traceability data across wafer, substrate and assembly; no new results stated.",
-   "impact": "Low relevance: test and manufacturing data management.",
-   "what": "Opinion article on PVTW (Process, Voltage, Temperature, Workload) characterization and unit-level traceability from wafer X,Y to substrate panel X,Y.",
-   "why": "Modern AI/HPC devices are complex systems; combining ATE characterization with system-level test gives operating margin under workloads."
-  },
-  "themes": [
-   "device"
-  ],
-  "title": "The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y",
-  "url": "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy/",
-  "venue": "Semiconductor Engineering",
-  "watched": []
- },
- {
   "abstract": "As AI’s demand for compute, memory, power, and bandwidth continues to grow, chip architectures are scaling vertically and horizontally. The packaging systems required to integrate chiplets into a system-on-chip, or to stack heterogeneous dies, are becoming larger, more complex, and more difficult to assemble at scale. The Advanced Packaging Conference (APC) during SEMICON Europa 2026 brought together experts in assembly, test, research and development, and manufacturing to examine the latest technical advances in packaging, the emerging innovations supporting next-generation packaged systems, and the opportunities for Europe to expand its share of this fast-growing market. Opening the conference with a market overview, Clark Tseng, Senior Director for Market Intelligence at SEMI, projected that test equipment sales will rise from 11.7 billion in 2025 to 23.5 billion in 2028, and assembly and packaging equipment from 6.1 billion to 10 billion USD. The most significant growth, however, is expected in packaging materials, forecasted to reach 35 billion in 2027 from 25 billion in 2024. “A double-digit growth rate for two consecutive years is very unusual in the materials market,” Tseng noted. Currently, Asia dominates assembly and test market, while only 8% of the world’s 557 facilities are located in Europe. Tseng argued, however, that Europe “can punch above its weight” through its strength in specialist segments such as compound semiconductors, MEMS and sensors, power devices, and advanced packaging – a position reinforced by EU Chips Act investment in packaging pilot lines. Anton Chichkov, Head of Programs at the Chips Joint Undertaking (Chips JU), highlighted that the APECS pilot line, coordinated by Fraunhofer and FMD in Germany, has attracted approximately 300…",
   "authors": [],
   "cat": "industry",
@@ -423,46 +640,6 @@
   ],
   "title": "Advanced Packaging Conference: How Power And Interconnects Are Driving AI System Performance",
   "url": "https://semiengineering.com/advanced-packaging-conference-how-power-and-interconnects-are-driving-ai-system-performance/",
-  "venue": "Semiconductor Engineering",
-  "watched": []
- },
- {
-  "abstract": "Process steps, architecture options, and coupled physical effects are growing faster than R&D capacity. Teams run out of time to learn, then ship below the performance their technology is capable of. This white paper shows how Sentaurus II, the industry’s first AI-driven, multi-scale, multi-physics TCAD platform, closes that gap. It enables 100x larger design-space exploration within your time-to-market window. What you’ll learn 10x faster simulation: how the MultiFront distributed solver, GPU acceleration and PrimeMesh remove runtime and memory limits on large 3D structures. 10x designer productivity: how physics-driven ML calibration, surrogate-based optimization and agentic AI cut the number of simulations and engineer-hours needed. Silicon-to-systems physics: how TCAD and Ansys Mechanical, HFSS, Icepak and Fluent work together to optimize package manufacturing and operation. Real use cases: hybrid-bonding CMP, wafer warpage and TSV stress, HBM stack cooling, package inductance, and an automotive IGBT optimization. Read more here . Fig. 1: Sentaurus II TCAD platform. Source: Synopsys The post Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to Systems appeared first on Semiconductor Engineering .",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-18",
-  "focus": "",
-  "id": "01072df8725b7c0c",
-  "kind": "news",
-  "kw_score": 15,
-  "matched": [
-   "HBM",
-   "semiconductor",
-   "Ansys",
-   "cooling",
-   "simulation",
-   "GPU",
-   "physics",
-   "agent"
-  ],
-  "mytools": [],
-  "published": "2026-12-17",
-  "relevance": 3,
-  "score": 15,
-  "source": "Semiconductor Engineering",
-  "summary": {
-   "by": "claude",
-   "how": "Claims 10x faster simulation and 10x designer productivity; couples TCAD with Ansys Mechanical, HFSS, Icepak and Fluent; use cases include HBM stack cooling and an automotive IGBT. Claims are vendor statements.",
-   "impact": "Shows industry direction for multi-scale thermal/electro-thermal simulation with AI, relevant to the GaN HEMT multiscale modeling and industry job context.",
-   "what": "Synopsys white paper announcing Sentaurus II, an AI-driven multi-scale multi-physics TCAD platform with GPU acceleration, ML calibration and agentic AI.",
-   "why": "Process steps, architectures and coupled physical effects are growing faster than R&D capacity."
-  },
-  "themes": [
-   "device"
-  ],
-  "title": "Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to Systems",
-  "url": "https://semiengineering.com/sentaurus-ii-ai-driven-multi-scale-multi-physics-tcad-from-silicon-to-systems/",
   "venue": "Semiconductor Engineering",
   "watched": []
  },
@@ -504,6 +681,46 @@
   ],
   "title": "Leading-Edge Processes For The AI Era",
   "url": "https://semiengineering.com/leading-edge-processes-for-the-ai-era/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Process steps, architecture options, and coupled physical effects are growing faster than R&D capacity. Teams run out of time to learn, then ship below the performance their technology is capable of. This white paper shows how Sentaurus II, the industry’s first AI-driven, multi-scale, multi-physics TCAD platform, closes that gap. It enables 100x larger design-space exploration within your time-to-market window. What you’ll learn 10x faster simulation: how the MultiFront distributed solver, GPU acceleration and PrimeMesh remove runtime and memory limits on large 3D structures. 10x designer productivity: how physics-driven ML calibration, surrogate-based optimization and agentic AI cut the number of simulations and engineer-hours needed. Silicon-to-systems physics: how TCAD and Ansys Mechanical, HFSS, Icepak and Fluent work together to optimize package manufacturing and operation. Real use cases: hybrid-bonding CMP, wafer warpage and TSV stress, HBM stack cooling, package inductance, and an automotive IGBT optimization. Read more here . Fig. 1: Sentaurus II TCAD platform. Source: Synopsys The post Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to Systems appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "",
+  "id": "01072df8725b7c0c",
+  "kind": "news",
+  "kw_score": 15,
+  "matched": [
+   "HBM",
+   "semiconductor",
+   "Ansys",
+   "cooling",
+   "simulation",
+   "GPU",
+   "physics",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "relevance": 3,
+  "score": 15,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Claims 10x faster simulation and 10x designer productivity; couples TCAD with Ansys Mechanical, HFSS, Icepak and Fluent; use cases include HBM stack cooling and an automotive IGBT. Claims are vendor statements.",
+   "impact": "Shows industry direction for multi-scale thermal/electro-thermal simulation with AI, relevant to the GaN HEMT multiscale modeling and industry job context.",
+   "what": "Synopsys white paper announcing Sentaurus II, an AI-driven multi-scale multi-physics TCAD platform with GPU acceleration, ML calibration and agentic AI.",
+   "why": "Process steps, architectures and coupled physical effects are growing faster than R&D capacity."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to Systems",
+  "url": "https://semiengineering.com/sentaurus-ii-ai-driven-multi-scale-multi-physics-tcad-from-silicon-to-systems/",
   "venue": "Semiconductor Engineering",
   "watched": []
  },

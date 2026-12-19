@@ -1,5 +1,344 @@
 [
  {
+  "abstract": "Threshold-voltage instability in p-GaN gate high-electron-mobility transistors is usually modelled by fitting trapping kinetics to single-stress transients, and the fitted models are rarely tested outside the calibration set. We develop a kinetic model with three charge populations, namely barrier electrons, gate-stack holes and drain-induced charge, linked by barrier feedback and a weighted gate–drain coupling, with all parameters bounded by physical ranges, and test it on two published datasets. For a fully depleted device, the model calibrated on gate stress, drain stress and two alternating gate–drain conditions predicts a third alternating condition, which was never fitted, with a root-mean-square error of 9.6 mV, against 64 to 124 mV for superposition, uniform coupling and models lacking either coupling mechanism. Leave-one-condition-out validation shows that transfer outside the calibrated gate-bias range is weaker and, at the highest bias, not better than superposition. Single-stress transients do not determine the coupling: converged parameter sets that are statistically indistinguishable on these data predict the alternating stress with errors from 9.6 to 146 mV, and adding two alternating-stress curves to the calibration removes this ambiguity. For a Schottky-gate device, the stress kinetics transfer to a temperature that was not fitted (coefficient of determination 0.93), whereas first-order release cannot describe the recovery, which indicates transport-limited detrapping.",
+  "authors": [
+   "Ehsanur Rahman",
+   "Rubaiya Rahman"
+  ],
+  "cat": "papers",
+  "doi": "10.1088/1361-6463/aecf8e",
+  "first_seen": "2026-12-19",
+  "focus": "",
+  "id": "5c6a8d17f76fa865",
+  "kind": "paper",
+  "kw_score": 5,
+  "matched": [
+   "HEMTs",
+   "GaN",
+   "transistor"
+  ],
+  "mytools": [],
+  "published": "2026-12-16",
+  "relevance": 2,
+  "score": 2,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Bounded-parameter model calibrated on gate, drain and alternating stress; predicts an unfitted alternating condition with 9.6 mV RMSE versus 64-124 mV for alternatives. Single-stress data do not fix the coupling (errors 9.6-146 mV across equivalent fits). For a Schottky-gate device, kinetics transfer to an unfitted temperature (R2 0.93).",
+   "impact": "Relevant to GaN HEMT context but about electrical trapping, not thermal; no self-heating or phonon content stated. The identifiability lesson (fits that look equivalent but extrapolate very differently) is also applicable to MLIP fitting.",
+   "what": "Kinetic model of threshold-voltage instability in p-GaN gate HEMTs with three charge populations, tested on two published datasets.",
+   "why": "Trapping models fitted to single-stress transients are rarely tested outside the calibration set."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Identifiability and held-out prediction of coupled threshold-voltage kinetics in p-GaN gate HEMTs under gate and drain stress",
+  "url": "https://doi.org/10.1088/1361-6463/aecf8e",
+  "venue": "Journal of Physics D Applied Physics",
+  "watched": []
+ },
+ {
+  "abstract": "Adhesion is a ubiquitous mechanism used by animals for strong attachment and easy detachment. While thermally responsive shape-memory polymers (SMPs) offer an engineered route to reversible adhesion through phase transition, their practical deployment is often limited by slow thermal regulation. Here, we report a fibrillar adhesive device based on an SMP/boron nitride composite with integrated thermal regulation. Three-dimensional (3D) embedded heaters, combined with interfibrillar cooling via microchannels, enable rapid rubber-glass transition of the SMP fibrils, achieving a response rate approximately an order of magnitude faster than comparable thermally actuated SMP systems. This rapid control facilitates shape locking to achieve conformal contact for strong adhesion and shape memory to allow easy detachment. On a surface with 10° tilt, the SMP device retains 77% of its flat-surface adhesion strength, compared with 22% for rubbery fibrils. Versatile capabilities of the fibrillar adhesive are demonstrated through its handling of 3D objects of diverse size, shape, and surface textures, showcasing potential applications in robotics and logistics.",
+  "authors": [
+   "Haoyu Jiang",
+   "Shizhuo Weng",
+   "Yuheng Sun",
+   "Yingjie Fu",
+   "Zihao Du",
+   "Yan Li",
+   "Wentao Mao",
+   "I’zzul Amirullah Bin Rosli",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "10.1126/sciadv.aei6083",
+  "first_seen": "2026-12-19",
+  "focus": "",
+  "id": "92a0d43a3c85aee1",
+  "kind": "paper",
+  "kw_score": 6,
+  "matched": [
+   "glass",
+   "microchannel",
+   "cooling",
+   "polymer",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-18",
+  "relevance": 1,
+  "score": 0,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Embedded heaters plus microchannel cooling give a response about an order of magnitude faster than comparable SMP systems; at 10° tilt the device keeps 77% of flat adhesion versus 22% for rubbery fibrils.",
+   "impact": "Low relevance. Soft-robotics adhesion device; not related to the reader's projects.",
+   "what": "Fibrillar adhesive device based on a shape-memory polymer/boron nitride composite with embedded 3D heaters and interfibrillar microchannel cooling for fast thermal switching.",
+   "why": "Thermally responsive SMP adhesives are limited by slow thermal regulation."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Fast thermal-switching fibrillar adhesion enabled by embedded thermal regulation for 3D object manipulation",
+  "url": "https://doi.org/10.1126/sciadv.aei6083",
+  "venue": "Science Advances",
+  "watched": []
+ },
+ {
+  "abstract": "In this work, we present a complete study of the transient thermomechanical response of a semi-infinite elastic medium subjected to a thermal shock with temperature-dependent thermal conductivity, using the dual-phase-lag (DPL) thermoelastic model. The proposed formulation takes into account the phase delays due to heat flux and temperature gradient, and hence provides a generalized description of non-Fourier heat transport and its interaction with elastic deformation. The resulting coupled governing equations are nonlinear owing to the temperature dependence of thermal conductivity and are solved numerically using a time-domain finite element method (FEM). The distributions of temperature, displacement, and stress are presented graphically to illustrate how the governing parameters influence coupled thermal and mechanical wave propagation.",
+  "authors": [
+   "Ibrahim Atiatallah Abbas",
+   "Hamdy M. Youssef",
+   "M. Abdel-Aty"
+  ],
+  "cat": "papers",
+  "doi": "10.18576/amis/210118",
+  "first_seen": "2026-12-19",
+  "focus": "computational",
+  "id": "9a8653e7227d6bc0",
+  "kind": "paper",
+  "kw_score": 6,
+  "matched": [
+   "non-Fourier",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2027-01-01",
+  "relevance": 1,
+  "score": 0,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Nonlinear coupled equations solved with a time-domain finite element method; temperature, displacement and stress distributions are shown as functions of the governing parameters.",
+   "impact": "Low relevance. Continuum phenomenological non-Fourier model without first-principles phonon input; at most loosely related to the BTE-based device modeling.",
+   "what": "Analyzes the transient thermoelastic response of a semi-infinite medium under thermal shock with temperature-dependent conductivity, using the dual-phase-lag model.",
+   "why": "Generalizes Fourier heat conduction with phase lags for heat flux and temperature gradient, coupled to elastic deformation."
+  },
+  "themes": [
+   "bte"
+  ],
+  "title": "Dual-Phase-Lag Analysis of Thermal Shock-Induced Thermoelastic Waves in Materials with Temperature- Dependent Thermal Conductivity",
+  "url": "https://doi.org/10.18576/amis/210118",
+  "venue": "Applied Mathematics & Information Sciences",
+  "watched": []
+ },
+ {
+  "abstract": "Nanoscale structural and optical heterogeneities critically govern the performance of semiconductor and photonic devices. In silicon, wide-bandgap semiconductors, and emerging two-dimensional (2D) materials, pivotal features such as dopant fluctuations, crystalline dislocations, and localized excitonic complexes typically manifest on length scales of 10 to 100 nm. Although electron- and scanning probe-based microscopies achieve atomic or near-atomic spatial resolution, they generally require vacuum environments, destructive sample preparation, or invasive measurement conditions, severely restricting their utility for in operando investigations and large-area metrology. Super-resolution far-field optical microscopy provides a powerful, non-invasive alternative to achieve sub-100 nm spatial resolutions by overcoming the diffraction limit through nonlinear excitation, structured illumination, and single-molecule illumination strategies. Crucially, these modalities grant access not only to nanoscale structural morphology but also to dynamic functional properties, including Mie and plasmonic resonances, Raman modes, and defect-mediated recombination. In this review, we survey recent advances in super-resolution far-field optical microscopy tailored for bulk semiconductors and 2D materials. We place particular emphasis on label-free, spectrally resolved, and potentially high-throughput imaging schemes, highlighting their transformative role in semiconductor characterization and nanophotonic metrology.",
+  "authors": [
+   "Desman Perdamaian Gulo",
+   "Kentaro Nishida",
+   "Mor Pal Vikram",
+   "Te-Hsin Yen",
+   "Shi‐Wei Chu"
+  ],
+  "cat": "papers",
+  "doi": "10.1088/2515-7647/aecfc8",
+  "first_seen": "2026-12-19",
+  "focus": "mixed",
+  "id": "d70d1c32da8ebf25",
+  "kind": "paper",
+  "kw_score": 6,
+  "matched": [
+   "wide-bandgap",
+   "semiconductor",
+   "high-throughput",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-16",
+  "relevance": 1,
+  "score": 0,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Surveys nonlinear excitation, structured illumination and single-molecule strategies, with emphasis on label-free, spectrally resolved imaging.",
+   "impact": "Low relevance. Optical metrology review; only a loose link to imaging dislocations in GaN.",
+   "what": "Review of super-resolution far-field optical microscopy for characterizing semiconductors and 2D materials.",
+   "why": "Nanoscale heterogeneities (dopants, dislocations, excitons) matter for devices, but electron and probe microscopies need vacuum or invasive conditions."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Super-resolution far-field optical microscopy: Characterizing semiconductors and two-dimensional materials",
+  "url": "https://doi.org/10.1088/2515-7647/aecfc8",
+  "venue": "Journal of Physics: Photonics",
+  "watched": []
+ },
+ {
+  "abstract": "Vertical charge injection and out-of-plane heat transport are central to organic electronic materials, yet remain largely unexplored in solution-processed thin films of donor–acceptor charge-transfer systems. Here, we investigate Ph-BTBT-C10, F4TCNQ, and their 1:1 charge-transfer complex (CTC) by combining structural and morphological characterization with conductive atomic force microscopy and scanning thermal microscopy. The measurements show that while Ph-BTBT-C10 and F4TCNQ present highly nonsymmetric injection and low currents, the CTC exhibits increased out-of-plane conduction and a reproducible polarity-dependent metal–semiconductor–metal response, consistent with a distinct interfacial energetics landscape and enhanced effective screening/injection behavior induced by charge transfer. The out-of-plane thermal conductivity of the CTC is 1.47 ± 0.24 W m−1 K−1 and that of Ph-BTBT-C10 is 0.25 ± 0.16 W m−1 K−1. Remarkably, F4TCNQ displays an unusually high out-of-plane thermal conductivity of 2.51 ± 0.83 W m−1 K−1, which, if confirmed by independent techniques or theoretical approaches, would establish it as an important benchmark for vertical heat transport in organic molecular films. Thus, CTC films provide an increased out-of-plane conductivity, while limiting the increase in the thermal conductivity, thereby highlighting donor–acceptor complex engineering as a promising strategy for designing high-performance thermoelectric materials.",
+  "authors": [
+   "Maria Elisabetta Giglio",
+   "Alexandra Harbuzaru",
+   "L. Thomas",
+   "Dominique Vuillaume",
+   "Marta Mas‐Torrent"
+  ],
+  "cat": "papers",
+  "doi": "10.1021/acsaelm.6c01550",
+  "first_seen": "2026-12-19",
+  "focus": "computational",
+  "id": "c80f27cd422baa80",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "thermoelectric",
+   "semiconductor",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-16",
+  "relevance": 2,
+  "score": 4,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Structural/morphological characterization plus c-AFM and scanning thermal microscopy. Reported out-of-plane kappa: CTC 1.47 ± 0.24, Ph-BTBT-C10 0.25 ± 0.16, F4TCNQ 2.51 ± 0.83 W/m/K; the authors say the F4TCNQ value needs confirmation by independent techniques or theory.",
+   "impact": "Low relevance; experimental organic films. The unusually high F4TCNQ value is a possible target for a computational check, but it is outside current projects.",
+   "what": "Measures out-of-plane charge transport and thermal conductivity of Ph-BTBT-C10, F4TCNQ and their 1:1 charge-transfer complex thin films using conductive AFM and scanning thermal microscopy.",
+   "why": "Vertical charge injection and heat transport in solution-processed donor-acceptor films are largely unexplored."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Out-of-Plane Transport and Thermal Properties of an Organic Charge-Transfer Thin Film and Its Donor/Acceptor Constituents",
+  "url": "https://doi.org/10.1021/acsaelm.6c01550",
+  "venue": "ACS Applied Electronic Materials",
+  "watched": []
+ },
+ {
+  "abstract": "Abstract Accurate treatment of noncovalent interactions is often limited by the slow convergence of atom-centered basis sets or the high computational cost, particularly when diffuse functions are also needed. Here, we introduce the floating orbital grid (FOG) approach to accelerate the basis set convergence by placing non-atom-centered functions around subsystems or selectively in the intermolecular region. FOG automatically generates both the positions and basis parameters of the Gaussian floating orbitals from the molecular structure. In contrast to the conventional single-center midbond approaches, FOG can thus be applied without inherent restrictions on the system size, molecular shape, number of interacting fragments, or elemental composition. Comprehensive benchmarks for neutral and ionic hydrogen bonding, dispersion-dominated, mixed, and σ-hole interactions demonstrate that the cc-pVXZ+FOG scheme matches or surpasses the accuracy of diffuse aug-cc-pVXZ basis sets with significantly fewer basis functions. The FOG augmentation also yields systematically improved basis set convergence and thus makes double- and triple-ζ complete basis set (CBS) extrapolation practically accurate. By combining FOG with the efficient local natural orbital (LNO) CCSD(T) method, we demonstrate substantially faster basis set convergence in large-scale supramolecular and catalyst–substrate transition-state complexes as well as conformational energies of flexible drug molecules. The FOG method thus offers a computationally efficient route to approach the CBS limit well within chemical accuracy, especially when combined with local correlation methods, such as LNO-CCSD(T). It is suitable for both wave function and DFT methods, readily transferable to other codes using atom-centered basis,…",
+  "authors": [
+   "Balázs D. Lőrincz",
+   "Péter R. Nagy"
+  ],
+  "cat": "papers",
+  "doi": "10.1021/acs.jctc.6c01778",
+  "first_seen": "2026-12-19",
+  "focus": "computational",
+  "id": "3524641d614572a5",
+  "kind": "paper",
+  "kw_score": 9,
+  "matched": [
+   "extrapolation",
+   "transferab",
+   "benchmark",
+   "DFT"
+  ],
+  "mytools": [],
+  "published": "2026-12-19",
+  "relevance": 1,
+  "score": 3,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "FOG generates positions and basis parameters automatically from the structure; benchmarked on hydrogen-bonded, dispersion, mixed and sigma-hole systems and combined with LNO-CCSD(T) on large complexes. cc-pVXZ+FOG matches or beats aug-cc-pVXZ with fewer functions.",
+   "impact": "Low relevance. Molecular quantum chemistry with atom-centered Gaussian basis sets; no link to phonon or periodic-solid projects.",
+   "what": "Introduces the floating orbital grid (FOG) approach, which places non-atom-centered Gaussian functions around subsystems or in the intermolecular region to speed basis set convergence for noncovalent interactions.",
+   "why": "Accurate noncovalent energies are limited by slow basis set convergence and the cost of diffuse functions."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Accelerating the Basis Set Convergence via a General, Non-Atom-Centered Floating Orbital Grid Approach: Benchmarks and Large-Scale CCSD(T) Demonstrations",
+  "url": "https://doi.org/10.1021/acs.jctc.6c01778",
+  "venue": "Journal of Chemical Theory and Computation",
+  "watched": []
+ },
+ {
+  "abstract": "Multifunctional polymer nanocomposites offer opportunities to integrate mechanical reinforcement, electrical and thermal transport, barrier protection, sensing, self-healing, biological activity, and energy-related functions within a single material architecture. This critical review examines how nanofiller geometry, dispersion, orientation, interphase chemistry, and network connectivity govern the initial and long-term performance of polymer nanocomposites. Attention is given to the relationships between processing history, microstructural evolution, interfacial interactions, and competing functional requirements. The discussion distinguishes initial property enhancement from sustained multifunctional performance under relevant service conditions and examines stimuli-responsive materials, self-healing systems, bioactive interfaces, and energy storage and conversion applications. Major challenges associated with dispersion instability, interfacial degradation, manufacturing scale-up, model transferability, safety, and end-of-life management are critically assessed. Emerging strategies involving high-throughput experimentation, machine learning, multiscale modeling, additive manufacturing, digital twins, and standardized reliability assessment are discussed in relation to these challenges. Durable multifunctionality requires coordinated interphase and filler network engineering, explicit consideration of property trade-offs, and experimental validation under representative processing and service conditions.",
+  "authors": [
+   "Ali Alamry",
+   "A.S. El-Shafay"
+  ],
+  "cat": "papers",
+  "doi": "10.3390/polym18243197",
+  "first_seen": "2026-12-19",
+  "focus": "computational",
+  "id": "6d94ed1dcf93f991",
+  "kind": "paper",
+  "kw_score": 9,
+  "matched": [
+   "multiscale",
+   "interface",
+   "nanocomposite",
+   "filler",
+   "polymer",
+   "high-throughput",
+   "thermal",
+   "materials",
+   "chemistry"
+  ],
+  "mytools": [],
+  "published": "2026-12-16",
+  "relevance": 1,
+  "score": 3,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Literature review covering processing, microstructure, interfaces, stimuli-responsive and self-healing materials, and emerging approaches such as machine learning, multiscale modeling and digital twins.",
+   "impact": "Low relevance. A broad polymer-composite review; only marginal link to interfacial transport (no phonon-level detail stated in the abstract).",
+   "what": "Critical review of how nanofiller geometry, dispersion, orientation, interphase chemistry and network connectivity govern multifunctional polymer nanocomposite performance.",
+   "why": "Initial property gains often do not persist under service conditions because of dispersion instability, interfacial degradation and scale-up issues."
+  },
+  "themes": [
+   "interface"
+  ],
+  "title": "Interphase and Filler Network Engineering for Durable Multifunctional Polymer Nanocomposites: A Review",
+  "url": "https://doi.org/10.3390/polym18243197",
+  "venue": "Polymers",
+  "watched": []
+ },
+ {
+  "abstract": "Predicting how the stiffness of refractory carbides changes with temperature is essential for assessing their high-temperature performance, yet the computational cost of ab initio molecular dynamics (AIMD) limits systematic investigations across compositions and temperatures. Universal machine-learning interatomic potentials (uMLIPs) offer an efficient alternative, but their accuracy for this task remains insufficiently established. Here, we benchmark nine uMLIPs against consistent AIMD reference data for five binary and two high-entropy (HE) carbides between 300 and 1200 K. Elastic constants and the corresponding bulk, shear, and Young's moduli are obtained using stress-strain molecular dynamics, explicitly sampling thermal atomic motion and anharmonic effects beyond thermal expansion alone. We assess absolute elastic properties and thermal softening separately. Relative to AIMD, MACE-MH-1 achieves the lowest mean absolute percentage error (MAPE, 5.7%), and MACE-MH-1 and DPA4 mini reproduce the softening most accurately (mean deviations of 2.5 and 2.3 percentage points). Static density functional theory calculations show that the general underestimation of stiffness mainly reflects too small AIMD volumes caused by their low plane-wave cutoff, whereas all uMLIPs reproduce the converged lattice parameters within 0.7%. After correcting for this effect, MACE-MH-1 performs comparably to five other models (MAPE 7.0-7.9%), while SevenNet-Nano and ALIGNN-FF remain the least accurate. Between 300 and 1200 K, the moduli decrease by 11.1% on average, of which 9.8% results from the volume expansion and 1.3% from the atomic vibrations. C12 exhibits the largest model-dependent errors. The HE carbides are described with accuracy comparable to that of the binary carbides, indicating…",
+  "authors": [
+   "Miroslav Lebeda",
+   "Jan Drahokoupil",
+   "Šimon Svoboda",
+   "Petr Vlčák"
+  ],
+  "cat": "papers",
+  "doi": "10.1021/acs.jcim.6c03686",
+  "first_seen": "2026-12-19",
+  "focus": "computational",
+  "id": "d2f04385cd5b7a99",
+  "kind": "paper",
+  "kw_score": 16,
+  "matched": [
+   "anharmonic",
+   "MACE",
+   "SevenNet",
+   "softening",
+   "benchmark",
+   "strain",
+   "thermal",
+   "plane-wave"
+  ],
+  "mytools": [
+   "DeePMD-kit",
+   "MACE"
+  ],
+  "published": "2026-12-17",
+  "relevance": 4,
+  "score": 19,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Stress-strain MD with each uMLIP versus AIMD; absolute moduli and thermal softening assessed separately; static DFT used to trace the stiffness underestimation to too-small AIMD volumes (low plane-wave cutoff). MACE-MH-1 has the lowest MAPE (5.7%); after correction several models reach 7.0-7.9%, while SevenNet-Nano and ALIGNN-FF are least accurate. Of the 11.1% average modulus decrease, 9.8% comes from volume expansion and 1.3% from vibrations.",
+   "impact": "Directly useful for the InGaAs (MACE vs Deep Potential) and BAs MLIP work and the Phonon Olympics comparison: a template for benchmarking uMLIPs at finite temperature, and a reminder to check reference-data convergence (cutoff) before blaming the model.",
+   "what": "Benchmarks nine universal MLIPs against AIMD reference data for temperature-dependent elastic constants of five binary and two high-entropy refractory carbides between 300 and 1200 K, using stress-strain MD.",
+   "why": "AIMD is too costly for systematic studies across compositions and temperatures, and uMLIP accuracy for thermal softening was not well established."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Benchmarking Universal Machine-Learning Interatomic Potentials for Temperature-Dependent Elasticity of Binary and High-Entropy Refractory Carbides",
+  "url": "https://doi.org/10.1021/acs.jcim.6c03686",
+  "venue": "Journal of Chemical Information and Modeling",
+  "watched": []
+ },
+ {
   "abstract": "Molecular diffusion at surfaces underpins processes ranging from heterogeneous catalysis to molecular self-assembly, yet its microscopic mechanisms are often inferred indirectly from macroscopic observables, such as diffusion coefficients. Here, we use benzene as a prototypical molecular adsorbate to investigate diffusion on graphene/Ni(111) and h-BN/Ni(111) using helium spin-echo spectroscopy, van der Waals density functional theory and Green-Kubo calculations. Despite forming the same commensurate molecular overlayer as on graphite, both supported interfaces exhibit thermally activated jump diffusion, in contrast to the previously established continuous Brownian motion on graphite. Moreover, despite nearly identical activation barriers, the two supported 2D materials display contrasting microscopic dynamics, revealing differences in diffusion pathways and intermolecular correlations. On graphene, diffusion is dominated by short-range hopping and pronounced collective correlations associated with repulsive intermolecular interactions, whereas h-BN supports anisotropic motion, longer-range jumps and an additional confined-motion component. Calculations further reveal a substantial influence of the supporting Ni substrate on molecular friction. These findings demonstrate that macroscopic transport properties and activation barriers alone cannot fully describe microscopic diffusion, which instead emerges from the interplay of the adsorption-energy landscape, intermolecular correlations and dissipative coupling.",
   "authors": [
    "Noah J. Hourigan",
@@ -88,6 +427,47 @@
   "watched": []
  },
  {
+  "abstract": "The search for transparent ferromagnetic materials offers promising opportunities for multifunctional optical, magnetic, and spintronic technologies, but remains challenging due to the competing requirements of robust ferromagnetism and large electronic band gaps. Here, we develop a high-throughput Density Functional Theory workflow to identify candidate transparent ferromagnets by combining electronic-structure screening with first-principles calculations of magnetic exchange interactions. Starting from 3600 magnetic compounds on or close to the convex hull of thermodynamic stability extracted from the Alexandria Database, we calculate isotropic exchange parameters within a Heisenberg framework and assess magnetic stability through magnon spectra and Curie temperature estimates. Applying a band-gap and magnetic stability screening, we identify eleven potential transparent ferromagnetic candidates with Monte Carlo Curie temperatures (including spin-orbit coupling) between 36 and 168 K. We discuss their features, the role of the spin-orbit interaction in tuning the Curie temperature and the competition with alternative antiferromagnetic phases. These results highlight the potential and limitations of DFT high-throughput approaches for discovering intrinsically magnetic wide-gap materials.",
+  "authors": [
+   "Mauro Fava",
+   "Miguel A. L. Marques"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "computational",
+  "id": "6ad9816ed384e216",
+  "kind": "preprint",
+  "kw_score": 8,
+  "matched": [
+   "first-principles",
+   "DFT",
+   "high-throughput",
+   "workflow",
+   "database",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "relevance": 1,
+  "score": 2,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Heisenberg exchange parameters, magnon spectra, Monte Carlo Curie temperatures including spin-orbit coupling.",
+   "impact": "Low relevance; no thermal transport content. Only the high-throughput workflow design is loosely of interest.",
+   "what": "High-throughput DFT screening of 3600 magnetic compounds from the Alexandria database for transparent ferromagnets, identifying eleven candidates with Curie temperatures of 36-168 K.",
+   "why": "Transparent ferromagnets need both robust ferromagnetism and a large band gap, which compete."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "High-throughput Density Functional Theory screening of transparent ferromagnets",
+  "url": "https://arxiv.org/abs/2612.28458v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
   "abstract": "Porous structures, through the synergistic scattering of high-density pores and solid-gas interfaces, substantially shorten the phonon mean free path and reduce the effective group velocity, offering an efficient route toward...",
   "authors": [
    "Changle Liu",
@@ -128,6 +508,48 @@
   "title": "Porous thermoelectric materials with ultra-low thermal conductivity",
   "url": "https://doi.org/10.1039/d6nr04136a",
   "venue": "Nanoscale",
+  "watched": []
+ },
+ {
+  "abstract": "The intrinsic chemical inertness and wide bandgap of two-dimensional hexagonal boron nitride (2D-BN) currently limit its use in surface-driven applications. Herein, an antimony-substituted 2D-BN (Sb-BN) monolayer is designed and investigated using density functional theory (PBE+U+D3 and HSE06+D3 approaches) and machine-learning interatomic potential molecular dynamics (MLIP-MD) simulations. Calculations indicate that the large atomic radius of Sb induces out-of-plane buckling, exposing the substituted Sb sites for surface interactions. Electronic structure calculations using the HSE06+D3 approach show a reduction in the bandgap from 5.45 eV to 1.20 eV and the work function from 5.02 eV to 3.61 eV. Additionally, Sb-BN yields a complete spin polarization at the valence band maximum and defect-induced d0 magnetism (1.00 µ B per supercell). Semiclassical Boltzmann transport calculations reveal robust charge transport properties upon moderate carrier activation, exhibiting strong p-type and n-type peak electrical conductivities of 0.43 × 1019 Ω-1 m-1 s-1 and 0.41 × 1019 Ω-1 m-1 s-1, along with a peak n-type power factor of 0.78 × 1011 W m-1 K-2 s-1. Phonon band structure and MLIP-MD simulations suggest the dynamic stability and thermal persistence of the designed Sb-BN monolayer up to 500 K. Toxic heavy-metal species (Ni, Pb, and As) exhibit exothermic chemisorption on the Sb-BN surface through surface adsorption studies. These results suggest that the proposed structure is a promising multifunctional 2D material for defect-induced magnetism, electronic modulation, and environmental remediation, offering fundamental insights into its structural, electrical, and adsorption properties.",
+  "authors": [
+   "Ryan John Laverne",
+   "Sudheesh Kumar Shukla",
+   "Ashok Kumar Mishra"
+  ],
+  "cat": "papers",
+  "doi": "10.1039/d6na00754f",
+  "first_seen": "2026-12-18",
+  "focus": "computational",
+  "id": "77ec16785009a364",
+  "kind": "paper",
+  "kw_score": 9,
+  "matched": [
+   "phonon",
+   "wide-bandgap",
+   "first-principles",
+   "thermal",
+   "MLIP",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2027-01-01",
+  "relevance": 1,
+  "score": 3,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Electronic structure, semiclassical Boltzmann electrical transport, phonon band structure for dynamic stability and MLIP-MD up to 500 K, adsorption energies of Ni, Pb and As.",
+   "impact": "Low relevance: focus is electronic and adsorption properties; thermal transport is not computed per the abstract.",
+   "what": "DFT (PBE+U+D3, HSE06+D3) and MLIP-MD study of an Sb-substituted hexagonal BN monolayer: buckling, bandgap reduced from 5.45 to 1.20 eV, work function reduced from 5.02 to 3.61 eV, spin polarization, and heavy-metal adsorption.",
+   "why": "The chemical inertness and wide bandgap of 2D-BN limit surface-driven applications."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "First-principles investigation of Sb-substitution into a BN monolayer exhibiting bandgap narrowing, reduced work function, and selective heavy-metal capturing properties",
+  "url": "https://doi.org/10.1039/d6na00754f",
+  "venue": "Nanoscale Advances",
   "watched": []
  },
  {
@@ -174,129 +596,6 @@
   "watched": []
  },
  {
-  "abstract": "",
-  "authors": [
-   "Huan Wu"
-  ],
-  "cat": "papers",
-  "doi": "10.1016/j.ijheatmasstransfer.2026.130003",
-  "first_seen": "2026-12-18",
-  "focus": "computational",
-  "id": "c77f3ca13f373462",
-  "kind": "paper",
-  "kw_score": 7,
-  "matched": [
-   "phonon",
-   "four-phonon"
-  ],
-  "mytools": [],
-  "published": "2026-12-18",
-  "relevance": 5,
-  "score": 13,
-  "source": "Crossref",
-  "summary": {
-   "by": "claude",
-   "how": "Fourier interpolation per the title; further details not stated.",
-   "impact": "Four-phonon scattering is a major cost in first-principles BTE for materials like BAs and GaN; a faster scattering-matrix method may be directly usable in the phonon BTE workflow. Check the full paper.",
-   "what": "Title indicates a method to accelerate four-phonon scattering matrix calculations via Fourier interpolation. No abstract provided.",
-   "why": "Not stated in the abstract."
-  },
-  "themes": [
-   "atomistic"
-  ],
-  "title": "Accelerating four-phonon scattering matrix calculations via Fourier interpolation",
-  "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130003",
-  "venue": "International Journal of Heat and Mass Transfer",
-  "watched": []
- },
- {
-  "abstract": "Modern scientific research demands fluency across a rapidly expanding ecosystem of specialized tools, from databases, simulation software and machine learning models to autonomous experimental platforms. Large language model (LLM) agents offer a promising route to such fluency, yet under the prevailing ‘LLM + tool use’ paradigm they rely on predefined tools or early-stage tool generation, limiting their adaptability and scalability to complex scientific tasks. Here we introduce CASCADE, a self-evolving agentic framework representing an early instantiation of the transition from ‘LLM + tool use’ to ‘LLM + skill acquisition’. CASCADE enables agents to master complex external tools and codify knowledge through two meta-skills: continuous learning via web search, code extraction and memory utilization; self-reflection via introspection, knowledge graph exploration and others. On SciSkillBench, a benchmark of 116 materials science and chemistry research tasks, CASCADE, even without memory, achieves a 94.5% success rate with GPT-5, versus 85.3% for Codex and 82.8% for OpenClaw at the same LLM backbone. With memory enabled, skills accumulate across runs and can be reused across models for repeated or related tasks: the success rate of GPT-4.1-mini retrieving from the memory GPT-5 built increases from 72.8% to 96.6%. We demonstrate real-world applications in computational analysis, autonomous laboratory experiments and reproduction of published results. Along with human–agent collaboration, CASCADE accumulates executable skills that can be shared across agents and scientists, moving towards scalable AI-assisted scientific research.",
-  "authors": [
-   "Xu Huang",
-   "Junwu Chen",
-   "Yuxing Fei",
-   "Zhuohan Li",
-   "Philippe Schwaller",
-   "Ceder Gerbrand"
-  ],
-  "cat": "papers",
-  "doi": "10.1038/s42256-026-01350-5",
-  "first_seen": "2026-12-18",
-  "focus": "computational",
-  "id": "0ba4172bce2ed621",
-  "kind": "paper",
-  "kw_score": 7,
-  "matched": [
-   "agentic",
-   "database",
-   "simulation",
-   "materials",
-   "chemistry",
-   "scientific",
-   "agent"
-  ],
-  "mytools": [],
-  "published": "2026-12-16",
-  "relevance": 4,
-  "score": 10,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "Evaluated on SciSkillBench (116 materials science and chemistry tasks): 94.5% success with GPT-5 versus 85.3% for Codex and 82.8% for OpenClaw; memory built by GPT-5 raises GPT-4.1-mini from 72.8% to 96.6%. Demonstrated on computational analysis, autonomous lab experiments and reproducing published results.",
-   "impact": "Relevant to agents and automated workflows for first-principles / lattice-dynamics calculations (e.g. automating the MLPhonon workflow); reusable skills idea is worth considering.",
-   "what": "CASCADE, a self-evolving LLM agent framework that acquires and accumulates skills (via web search, code extraction, memory, self-reflection) for scientific tools.",
-   "why": "'LLM + tool use' agents rely on predefined tools and limit adaptability on complex scientific tasks."
-  },
-  "themes": [
-   "atomistic"
-  ],
-  "title": "Cumulative agentic skill creation through autonomous development and evolution",
-  "url": "https://doi.org/10.1038/s42256-026-01350-5",
-  "venue": "Nature Machine Intelligence",
-  "watched": []
- },
- {
-  "abstract": "The search for transparent ferromagnetic materials offers promising opportunities for multifunctional optical, magnetic, and spintronic technologies, but remains challenging due to the competing requirements of robust ferromagnetism and large electronic band gaps. Here, we develop a high-throughput Density Functional Theory workflow to identify candidate transparent ferromagnets by combining electronic-structure screening with first-principles calculations of magnetic exchange interactions. Starting from 3600 magnetic compounds on or close to the convex hull of thermodynamic stability extracted from the Alexandria Database, we calculate isotropic exchange parameters within a Heisenberg framework and assess magnetic stability through magnon spectra and Curie temperature estimates. Applying a band-gap and magnetic stability screening, we identify eleven potential transparent ferromagnetic candidates with Monte Carlo Curie temperatures (including spin-orbit coupling) between 36 and 168 K. We discuss their features, the role of the spin-orbit interaction in tuning the Curie temperature and the competition with alternative antiferromagnetic phases. These results highlight the potential and limitations of DFT high-throughput approaches for discovering intrinsically magnetic wide-gap materials.",
-  "authors": [
-   "Mauro Fava",
-   "Miguel A. L. Marques"
-  ],
-  "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-18",
-  "focus": "computational",
-  "id": "6ad9816ed384e216",
-  "kind": "preprint",
-  "kw_score": 8,
-  "matched": [
-   "first-principles",
-   "DFT",
-   "high-throughput",
-   "workflow",
-   "database",
-   "materials"
-  ],
-  "mytools": [],
-  "published": "2026-12-17",
-  "relevance": 1,
-  "score": 2,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "Heisenberg exchange parameters, magnon spectra, Monte Carlo Curie temperatures including spin-orbit coupling.",
-   "impact": "Low relevance; no thermal transport content. Only the high-throughput workflow design is loosely of interest.",
-   "what": "High-throughput DFT screening of 3600 magnetic compounds from the Alexandria database for transparent ferromagnets, identifying eleven candidates with Curie temperatures of 36-168 K.",
-   "why": "Transparent ferromagnets need both robust ferromagnetism and a large band gap, which compete."
-  },
-  "themes": [
-   "atomistic"
-  ],
-  "title": "High-throughput Density Functional Theory screening of transparent ferromagnets",
-  "url": "https://arxiv.org/abs/2612.28458v1",
-  "venue": "arXiv · cond-mat.mtrl-sci",
-  "watched": []
- },
- {
   "abstract": "Silicon carbide (SiC) bonding is critical to the fabrication of advanced power and high-temperature electronics, yet predicting fracture at bonded SiC-SiC interfaces under repeated loading remains prohibitively expensive with molecular dynamics (MD). We develop a diffusion-based generative machine learning framework that predicts atomic-scale crack evolution in polycrystalline SiC-SiC bonded structures under cyclic tensile loading, conditioned solely on an image of the initial microstructure. A dataset of 100 MD models, comprising 10 grain structures each with 10 void placements, was simulated over four loading cycles between 0 and 0.12 strain. An image-processing tool was developed to convert atomic configurations into images that distinguish grains, grain boundaries and cracks. Trained on these images, the diffusion model generates all 17 frames of the loading history in a single pass. On held-out test models, it reproduces the opening of interfacial cracks at peak strain, their closure upon unloading and the progressive broadening of grain boundary regions over successive cycles, with an overall mean structural similarity index (SSIM) of approximately 0.77 and a mean squared error (MSE) of approximately 0.023 relative to MD. Prediction error is largest at peak-strain frames, where crack opening is greatest. These results demonstrate that generative diffusion models can serve as a rapid surrogate for atomistic simulation when screening microstructures of bonded wide-bandgap semiconductor interfaces.",
   "authors": [
    "Bryant Yuhao Liu",
@@ -334,181 +633,6 @@
   "title": "Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces",
   "url": "https://arxiv.org/abs/2612.27316v1",
   "venue": "arXiv · cond-mat.mtrl-sci",
-  "watched": []
- },
- {
-  "abstract": "Machine-learned interatomic potentials (MLIPs) offer a route to simulations with ab initio accuracy at orders of magnitude lower computational cost, but their development for condensed-phase applications requires identifying systematic deficiencies in their description of intermolecular interactions. Here, we use MACE-OFF24(M), a short-range transferable force field for organic molecules, to evaluate density, isothermal compressibility, volumetric expansion coefficient, enthalpy of vaporisation and surface tension, starting from a benchmark of 146 neat organic solvents from the Virtual Chemistry database. Comparison with experimental data and an empirical force field through molecular clustering reveals a pronounced dependence of prediction errors on molecular chemistry, with particularly large overestimations of thermodynamic response functions and underestimations of surface tension for halogenated compounds and flexible aliphatics, contrasting with the considerably better description of response functions in polyfunctional hydrogen-bonding liquids. These findings, together with an analysis of the training dataset, motivate chemically targeted sampling of bulk and interfacial configurations, alongside an assessment of the choice of reference electronic structure method and interaction range.",
-  "authors": [
-   "Imogen Daisy Smith",
-   "Marcello Sega"
-  ],
-  "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-18",
-  "focus": "computational",
-  "id": "704f903c81217205",
-  "kind": "preprint",
-  "kw_score": 9,
-  "matched": [
-   "MACE",
-   "transferab",
-   "benchmark",
-   "database",
-   "MLIP",
-   "simulation",
-   "chemistry"
-  ],
-  "mytools": [
-   "MACE"
-  ],
-  "published": "2026-12-17",
-  "relevance": 3,
-  "score": 9,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "Comparison to experiment and an empirical force field with molecular clustering; errors depend strongly on chemistry (large errors for halogenated compounds and flexible aliphatics). Findings motivate chemically targeted sampling and assessment of reference method and interaction range.",
-   "impact": "A MACE failure-mode study showing chemistry-dependent errors; the methodology (error clustering, training-set analysis) is transferable to the InGaAs/AlGaN MLIP evaluation, though the systems are organic liquids.",
-   "what": "Benchmark of MACE-OFF24(M) on density, compressibility, expansion coefficient, enthalpy of vaporisation and surface tension for 146 neat organic solvents.",
-   "why": "MLIP development for condensed-phase use requires identifying systematic deficiencies in intermolecular interactions."
-  },
-  "themes": [
-   "mlip"
-  ],
-  "title": "Towards more accurate transferable machine-learned interatomic potentials: chemistry-dependent errors in organic liquid thermodynamics",
-  "url": "https://arxiv.org/abs/2612.28723v1",
-  "venue": "arXiv · physics.chem-ph",
-  "watched": []
- },
- {
-  "abstract": "The intrinsic chemical inertness and wide bandgap of two-dimensional hexagonal boron nitride (2D-BN) currently limit its use in surface-driven applications. Herein, an antimony-substituted 2D-BN (Sb-BN) monolayer is designed and investigated using density functional theory (PBE+U+D3 and HSE06+D3 approaches) and machine-learning interatomic potential molecular dynamics (MLIP-MD) simulations. Calculations indicate that the large atomic radius of Sb induces out-of-plane buckling, exposing the substituted Sb sites for surface interactions. Electronic structure calculations using the HSE06+D3 approach show a reduction in the bandgap from 5.45 eV to 1.20 eV and the work function from 5.02 eV to 3.61 eV. Additionally, Sb-BN yields a complete spin polarization at the valence band maximum and defect-induced d0 magnetism (1.00 µ B per supercell). Semiclassical Boltzmann transport calculations reveal robust charge transport properties upon moderate carrier activation, exhibiting strong p-type and n-type peak electrical conductivities of 0.43 × 1019 Ω-1 m-1 s-1 and 0.41 × 1019 Ω-1 m-1 s-1, along with a peak n-type power factor of 0.78 × 1011 W m-1 K-2 s-1. Phonon band structure and MLIP-MD simulations suggest the dynamic stability and thermal persistence of the designed Sb-BN monolayer up to 500 K. Toxic heavy-metal species (Ni, Pb, and As) exhibit exothermic chemisorption on the Sb-BN surface through surface adsorption studies. These results suggest that the proposed structure is a promising multifunctional 2D material for defect-induced magnetism, electronic modulation, and environmental remediation, offering fundamental insights into its structural, electrical, and adsorption properties.",
-  "authors": [
-   "Ryan John Laverne",
-   "Sudheesh Kumar Shukla",
-   "Ashok Kumar Mishra"
-  ],
-  "cat": "papers",
-  "doi": "10.1039/d6na00754f",
-  "first_seen": "2026-12-18",
-  "focus": "computational",
-  "id": "77ec16785009a364",
-  "kind": "paper",
-  "kw_score": 9,
-  "matched": [
-   "phonon",
-   "wide-bandgap",
-   "first-principles",
-   "thermal",
-   "MLIP",
-   "simulation"
-  ],
-  "mytools": [],
-  "published": "2027-01-01",
-  "relevance": 1,
-  "score": 3,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "Electronic structure, semiclassical Boltzmann electrical transport, phonon band structure for dynamic stability and MLIP-MD up to 500 K, adsorption energies of Ni, Pb and As.",
-   "impact": "Low relevance: focus is electronic and adsorption properties; thermal transport is not computed per the abstract.",
-   "what": "DFT (PBE+U+D3, HSE06+D3) and MLIP-MD study of an Sb-substituted hexagonal BN monolayer: buckling, bandgap reduced from 5.45 to 1.20 eV, work function reduced from 5.02 to 3.61 eV, spin polarization, and heavy-metal adsorption.",
-   "why": "The chemical inertness and wide bandgap of 2D-BN limit surface-driven applications."
-  },
-  "themes": [
-   "device"
-  ],
-  "title": "First-principles investigation of Sb-substitution into a BN monolayer exhibiting bandgap narrowing, reduced work function, and selective heavy-metal capturing properties",
-  "url": "https://doi.org/10.1039/d6na00754f",
-  "venue": "Nanoscale Advances",
-  "watched": []
- },
- {
-  "abstract": "Abstract Adapting machine-learned interatomic potential (MLIP) foundation models to specialised tasks through fine-tuning is increasingly common, yet guidance on choosing adaptation strategies remains limited. Here, we systematically compare fine-tuning strategies within MACE across five chemical systems and eight foundation models, testing both prediction errors and behaviour in atomistic simulations. To support this study, we extend the MACE codebase with implementations of low-rank adaptation (LoRA), pseudolabelled replay and model-aware atomic reference-energy reestimation. We find that foundation model choice, atomic references and training settings can matter as much as strategy choice. Full-parameter fine-tuning is a strong baseline for narrow applications, whereas multihead replay better preserves pretrained accuracy and robustness during structural exploration. Reestimated atomic references and foundation-model replay labels provide practical alternatives when the reference data are unavailable. Our findings show why similar energy and force errors can conceal differences in simulation reliability, providing guidance for choosing and validating fine-tuned models.",
-  "authors": [
-   "Tamás Lajos Tompa",
-   "Eszter Varga-Umbrich",
-   "Ilyes Batatia",
-   "Alin M. Elena",
-   "Noam Bernstein",
-   "Gábor Csányi"
-  ],
-  "cat": "papers",
-  "doi": "10.1038/s41524-026-02418-x",
-  "first_seen": "2026-12-18",
-  "focus": "computational",
-  "id": "879818a20731268e",
-  "kind": "paper",
-  "kw_score": 10,
-  "matched": [
-   "MACE",
-   "fine-tun",
-   "robustness",
-   "MLIP",
-   "atomistic",
-   "simulation"
-  ],
-  "mytools": [
-   "MACE"
-  ],
-  "published": "2026-12-17",
-  "relevance": 5,
-  "score": 16,
-  "source": "Crossref",
-  "summary": {
-   "by": "claude",
-   "how": "Tests both prediction errors and behaviour in atomistic simulations. Full-parameter fine-tuning is a strong baseline for narrow applications; multihead replay better preserves pretrained accuracy and robustness during structural exploration. Similar energy and force errors can hide differences in simulation reliability.",
-   "impact": "Directly relevant to the InGaAs (MACE vs Deep Potential), AlGaN MLIP and BAs projects: fine-tuning strategy, replay to preserve robustness, and the warning that low force errors can conceal unreliable simulations bear on the MLIP failure-mode analysis.",
-   "what": "Systematic comparison of fine-tuning strategies for MLIP foundation models within MACE across five chemical systems and eight foundation models, with new LoRA, pseudolabelled replay and atomic-reference re-estimation implementations added to the MACE codebase.",
-   "why": "Guidance on choosing adaptation strategies for fine-tuning MLIP foundation models is limited."
-  },
-  "themes": [
-   "mlip"
-  ],
-  "title": "Fine-tuning MLIP foundation models: a systematic study using MACE",
-  "url": "https://doi.org/10.1038/s41524-026-02418-x",
-  "venue": "npj Computational Materials",
-  "watched": [
-   "Gábor Csányi"
-  ]
- },
- {
-  "abstract": "We establish a theoretical framework for the dynamics of a lattice of ions in a mean-field approach, where anharmonicity is included via self-consistency. In this picture, the many-body dynamics of a system of N atoms in three dimensions is mapped onto two kinds of 6N-dimensional vectors: the phonon condensate, describing the evolution of the average atomic positions, and the phonon spinors, describing the evolution of the atomic elastic constants. The phonon spinors are classified by a quantum number that behaves as a spin: the phonon pseudospin. The many-body Liouville equation is replaced by two wave equations equivalent to the time-dependent Schrodinger equation for the electronic wave function in density functional theory. Exploiting this parallelism, we formulate the response of the anharmonic lattice in one-to-one correspondence with time-dependent density functional theory for electrons. In complete analogy with the electronic case, we express the ionic response in terms of matrix elements of operators representing external fields and forces. We show how anharmonicity screens external perturbations through a phonon analogue of the Hartree-exchange-correlation kernel. We provide expressions for the lattice optical and thermal conductivity, showing how thermal conductivity depends on the phonon pseudospin. By approximating the density matrix as a Gaussian, we recover the equations of the time-dependent self-consistent harmonic approximation. In this case, the linear-response equations are formulated in terms of an anharmonic kernel including three- and four-phonon scattering. By translating anharmonic lattice dynamics into the language of density functional theory, this work shows how theoretical and computational advances in modeling the dynamical response of…",
-  "authors": [
-   "Giovanni Caldarelli",
-   "Francesco Mauri"
-  ],
-  "cat": "papers",
-  "doi": "10.1103/559j-xb17",
-  "first_seen": "2026-12-18",
-  "focus": "computational",
-  "id": "5dfaf620f0968489",
-  "kind": "paper",
-  "kw_score": 10,
-  "matched": [
-   "phonon",
-   "anharmonic",
-   "four-phonon",
-   "harmonic",
-   "thermal"
-  ],
-  "mytools": [],
-  "published": "2026-12-16",
-  "relevance": 4,
-  "score": 13,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "Mean-field self-consistent approach; with a Gaussian density matrix it recovers time-dependent self-consistent harmonic approximation, with an anharmonic kernel including three- and four-phonon scattering. Thermal conductivity is shown to depend on the phonon pseudospin.",
-   "impact": "Theory of anharmonic lattice dynamics and thermal conductivity beyond standard BTE; background for the phonon BTE projects (GaN, InGaAs, BAs). No numerical results are stated in the abstract.",
-   "what": "A theoretical framework mapping anharmonic lattice dynamics onto a time-dependent-DFT-like formalism, with phonon condensate and phonon spinors (pseudospin), giving expressions for lattice optical and thermal conductivity.",
-   "why": "To formulate the dynamical response of an anharmonic lattice in the same language as electronic TDDFT."
-  },
-  "themes": [
-   "atomistic"
-  ],
-  "title": "Effective single-particle picture for anharmonic lattice dynamics: Formulating ionic response in the language of electronic response",
-  "url": "https://doi.org/10.1103/559j-xb17",
-  "venue": "Physical review. B./Physical review. B",
   "watched": []
  },
  {
@@ -562,6 +686,172 @@
   "watched": []
  },
  {
+  "abstract": "Machine-learned interatomic potentials (MLIPs) offer a route to simulations with ab initio accuracy at orders of magnitude lower computational cost, but their development for condensed-phase applications requires identifying systematic deficiencies in their description of intermolecular interactions. Here, we use MACE-OFF24(M), a short-range transferable force field for organic molecules, to evaluate density, isothermal compressibility, volumetric expansion coefficient, enthalpy of vaporisation and surface tension, starting from a benchmark of 146 neat organic solvents from the Virtual Chemistry database. Comparison with experimental data and an empirical force field through molecular clustering reveals a pronounced dependence of prediction errors on molecular chemistry, with particularly large overestimations of thermodynamic response functions and underestimations of surface tension for halogenated compounds and flexible aliphatics, contrasting with the considerably better description of response functions in polyfunctional hydrogen-bonding liquids. These findings, together with an analysis of the training dataset, motivate chemically targeted sampling of bulk and interfacial configurations, alongside an assessment of the choice of reference electronic structure method and interaction range.",
+  "authors": [
+   "Imogen Daisy Smith",
+   "Marcello Sega"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-18",
+  "focus": "computational",
+  "id": "704f903c81217205",
+  "kind": "preprint",
+  "kw_score": 9,
+  "matched": [
+   "MACE",
+   "transferab",
+   "benchmark",
+   "database",
+   "MLIP",
+   "simulation",
+   "chemistry"
+  ],
+  "mytools": [
+   "MACE"
+  ],
+  "published": "2026-12-17",
+  "relevance": 3,
+  "score": 9,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Comparison to experiment and an empirical force field with molecular clustering; errors depend strongly on chemistry (large errors for halogenated compounds and flexible aliphatics). Findings motivate chemically targeted sampling and assessment of reference method and interaction range.",
+   "impact": "A MACE failure-mode study showing chemistry-dependent errors; the methodology (error clustering, training-set analysis) is transferable to the InGaAs/AlGaN MLIP evaluation, though the systems are organic liquids.",
+   "what": "Benchmark of MACE-OFF24(M) on density, compressibility, expansion coefficient, enthalpy of vaporisation and surface tension for 146 neat organic solvents.",
+   "why": "MLIP development for condensed-phase use requires identifying systematic deficiencies in intermolecular interactions."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Towards more accurate transferable machine-learned interatomic potentials: chemistry-dependent errors in organic liquid thermodynamics",
+  "url": "https://arxiv.org/abs/2612.28723v1",
+  "venue": "arXiv · physics.chem-ph",
+  "watched": []
+ },
+ {
+  "abstract": "Modern scientific research demands fluency across a rapidly expanding ecosystem of specialized tools, from databases, simulation software and machine learning models to autonomous experimental platforms. Large language model (LLM) agents offer a promising route to such fluency, yet under the prevailing ‘LLM + tool use’ paradigm they rely on predefined tools or early-stage tool generation, limiting their adaptability and scalability to complex scientific tasks. Here we introduce CASCADE, a self-evolving agentic framework representing an early instantiation of the transition from ‘LLM + tool use’ to ‘LLM + skill acquisition’. CASCADE enables agents to master complex external tools and codify knowledge through two meta-skills: continuous learning via web search, code extraction and memory utilization; self-reflection via introspection, knowledge graph exploration and others. On SciSkillBench, a benchmark of 116 materials science and chemistry research tasks, CASCADE, even without memory, achieves a 94.5% success rate with GPT-5, versus 85.3% for Codex and 82.8% for OpenClaw at the same LLM backbone. With memory enabled, skills accumulate across runs and can be reused across models for repeated or related tasks: the success rate of GPT-4.1-mini retrieving from the memory GPT-5 built increases from 72.8% to 96.6%. We demonstrate real-world applications in computational analysis, autonomous laboratory experiments and reproduction of published results. Along with human–agent collaboration, CASCADE accumulates executable skills that can be shared across agents and scientists, moving towards scalable AI-assisted scientific research.",
+  "authors": [
+   "Xu Huang",
+   "Junwu Chen",
+   "Yuxing Fei",
+   "Zhuohan Li",
+   "Philippe Schwaller",
+   "Ceder Gerbrand"
+  ],
+  "cat": "papers",
+  "doi": "10.1038/s42256-026-01350-5",
+  "first_seen": "2026-12-18",
+  "focus": "computational",
+  "id": "0ba4172bce2ed621",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "agentic",
+   "database",
+   "simulation",
+   "materials",
+   "chemistry",
+   "scientific",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-16",
+  "relevance": 4,
+  "score": 10,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Evaluated on SciSkillBench (116 materials science and chemistry tasks): 94.5% success with GPT-5 versus 85.3% for Codex and 82.8% for OpenClaw; memory built by GPT-5 raises GPT-4.1-mini from 72.8% to 96.6%. Demonstrated on computational analysis, autonomous lab experiments and reproducing published results.",
+   "impact": "Relevant to agents and automated workflows for first-principles / lattice-dynamics calculations (e.g. automating the MLPhonon workflow); reusable skills idea is worth considering.",
+   "what": "CASCADE, a self-evolving LLM agent framework that acquires and accumulates skills (via web search, code extraction, memory, self-reflection) for scientific tools.",
+   "why": "'LLM + tool use' agents rely on predefined tools and limit adaptability on complex scientific tasks."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Cumulative agentic skill creation through autonomous development and evolution",
+  "url": "https://doi.org/10.1038/s42256-026-01350-5",
+  "venue": "Nature Machine Intelligence",
+  "watched": []
+ },
+ {
+  "abstract": "",
+  "authors": [
+   "Huan Wu"
+  ],
+  "cat": "papers",
+  "doi": "10.1016/j.ijheatmasstransfer.2026.130003",
+  "first_seen": "2026-12-18",
+  "focus": "computational",
+  "id": "c77f3ca13f373462",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "phonon",
+   "four-phonon"
+  ],
+  "mytools": [],
+  "published": "2026-12-18",
+  "relevance": 5,
+  "score": 13,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Fourier interpolation per the title; further details not stated.",
+   "impact": "Four-phonon scattering is a major cost in first-principles BTE for materials like BAs and GaN; a faster scattering-matrix method may be directly usable in the phonon BTE workflow. Check the full paper.",
+   "what": "Title indicates a method to accelerate four-phonon scattering matrix calculations via Fourier interpolation. No abstract provided.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Accelerating four-phonon scattering matrix calculations via Fourier interpolation",
+  "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130003",
+  "venue": "International Journal of Heat and Mass Transfer",
+  "watched": []
+ },
+ {
+  "abstract": "We establish a theoretical framework for the dynamics of a lattice of ions in a mean-field approach, where anharmonicity is included via self-consistency. In this picture, the many-body dynamics of a system of N atoms in three dimensions is mapped onto two kinds of 6N-dimensional vectors: the phonon condensate, describing the evolution of the average atomic positions, and the phonon spinors, describing the evolution of the atomic elastic constants. The phonon spinors are classified by a quantum number that behaves as a spin: the phonon pseudospin. The many-body Liouville equation is replaced by two wave equations equivalent to the time-dependent Schrodinger equation for the electronic wave function in density functional theory. Exploiting this parallelism, we formulate the response of the anharmonic lattice in one-to-one correspondence with time-dependent density functional theory for electrons. In complete analogy with the electronic case, we express the ionic response in terms of matrix elements of operators representing external fields and forces. We show how anharmonicity screens external perturbations through a phonon analogue of the Hartree-exchange-correlation kernel. We provide expressions for the lattice optical and thermal conductivity, showing how thermal conductivity depends on the phonon pseudospin. By approximating the density matrix as a Gaussian, we recover the equations of the time-dependent self-consistent harmonic approximation. In this case, the linear-response equations are formulated in terms of an anharmonic kernel including three- and four-phonon scattering. By translating anharmonic lattice dynamics into the language of density functional theory, this work shows how theoretical and computational advances in modeling the dynamical response of…",
+  "authors": [
+   "Giovanni Caldarelli",
+   "Francesco Mauri"
+  ],
+  "cat": "papers",
+  "doi": "10.1103/559j-xb17",
+  "first_seen": "2026-12-18",
+  "focus": "computational",
+  "id": "5dfaf620f0968489",
+  "kind": "paper",
+  "kw_score": 10,
+  "matched": [
+   "phonon",
+   "anharmonic",
+   "four-phonon",
+   "harmonic",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-16",
+  "relevance": 4,
+  "score": 13,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Mean-field self-consistent approach; with a Gaussian density matrix it recovers time-dependent self-consistent harmonic approximation, with an anharmonic kernel including three- and four-phonon scattering. Thermal conductivity is shown to depend on the phonon pseudospin.",
+   "impact": "Theory of anharmonic lattice dynamics and thermal conductivity beyond standard BTE; background for the phonon BTE projects (GaN, InGaAs, BAs). No numerical results are stated in the abstract.",
+   "what": "A theoretical framework mapping anharmonic lattice dynamics onto a time-dependent-DFT-like formalism, with phonon condensate and phonon spinors (pseudospin), giving expressions for lattice optical and thermal conductivity.",
+   "why": "To formulate the dynamical response of an anharmonic lattice in the same language as electronic TDDFT."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Effective single-particle picture for anharmonic lattice dynamics: Formulating ionic response in the language of electronic response",
+  "url": "https://doi.org/10.1103/559j-xb17",
+  "venue": "Physical review. B./Physical review. B",
+  "watched": []
+ },
+ {
   "abstract": "Chiral phonons can transfer angular momentum between the lattice and other degrees of freedom, providing microscopic routes to phenomena such as the Einstein-de Haas effect and the spin and orbital Seebeck effects. How much angular momentum they accumulate under a temperature gradient, and which materials develop an appreciable phonon magnetization, remain poorly quantified. Here we develop a first-principles Boltzmann transport framework that incorporates three-phonon, isotope, and boundary scattering to predict both responses. Using anharmonic force constants from the Phonix database, we calculate phonon transport properties, including thermal conductivity, Edelstein susceptibility, and magnetic susceptibility, for 1,060 chiral phonon materials. All data are compiled in the thermal transport section of the Chiral Phonon Materials Database. Assuming an effective boundary length of 1 mm, we identify 167 candidates whose peak Edelstein susceptibilities all exceed that of α-quartz, making them promising targets for future experimental studies. Our statistical analysis reveals that strong phonon Edelstein responses also occur in crystallographically achiral materials, and that these responses vary widely even among crystals with comparable thermal conductivities. This work provides theoretical tools and candidate material platforms to advance chiral-phonon research from spectroscopic characterization toward functional applications.",
   "authors": [
    "Yu Mao",
@@ -607,6 +897,55 @@
   "url": "https://arxiv.org/abs/2612.27422v1",
   "venue": "arXiv · cond-mat.mtrl-sci",
   "watched": []
+ },
+ {
+  "abstract": "Abstract Adapting machine-learned interatomic potential (MLIP) foundation models to specialised tasks through fine-tuning is increasingly common, yet guidance on choosing adaptation strategies remains limited. Here, we systematically compare fine-tuning strategies within MACE across five chemical systems and eight foundation models, testing both prediction errors and behaviour in atomistic simulations. To support this study, we extend the MACE codebase with implementations of low-rank adaptation (LoRA), pseudolabelled replay and model-aware atomic reference-energy reestimation. We find that foundation model choice, atomic references and training settings can matter as much as strategy choice. Full-parameter fine-tuning is a strong baseline for narrow applications, whereas multihead replay better preserves pretrained accuracy and robustness during structural exploration. Reestimated atomic references and foundation-model replay labels provide practical alternatives when the reference data are unavailable. Our findings show why similar energy and force errors can conceal differences in simulation reliability, providing guidance for choosing and validating fine-tuned models.",
+  "authors": [
+   "Tamás Lajos Tompa",
+   "Eszter Varga-Umbrich",
+   "Ilyes Batatia",
+   "Alin M. Elena",
+   "Noam Bernstein",
+   "Gábor Csányi"
+  ],
+  "cat": "papers",
+  "doi": "10.1038/s41524-026-02418-x",
+  "first_seen": "2026-12-18",
+  "focus": "computational",
+  "id": "879818a20731268e",
+  "kind": "paper",
+  "kw_score": 10,
+  "matched": [
+   "MACE",
+   "fine-tun",
+   "robustness",
+   "MLIP",
+   "atomistic",
+   "simulation"
+  ],
+  "mytools": [
+   "MACE"
+  ],
+  "published": "2026-12-17",
+  "relevance": 5,
+  "score": 16,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Tests both prediction errors and behaviour in atomistic simulations. Full-parameter fine-tuning is a strong baseline for narrow applications; multihead replay better preserves pretrained accuracy and robustness during structural exploration. Similar energy and force errors can hide differences in simulation reliability.",
+   "impact": "Directly relevant to the InGaAs (MACE vs Deep Potential), AlGaN MLIP and BAs projects: fine-tuning strategy, replay to preserve robustness, and the warning that low force errors can conceal unreliable simulations bear on the MLIP failure-mode analysis.",
+   "what": "Systematic comparison of fine-tuning strategies for MLIP foundation models within MACE across five chemical systems and eight foundation models, with new LoRA, pseudolabelled replay and atomic-reference re-estimation implementations added to the MACE codebase.",
+   "why": "Guidance on choosing adaptation strategies for fine-tuning MLIP foundation models is limited."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Fine-tuning MLIP foundation models: a systematic study using MACE",
+  "url": "https://doi.org/10.1038/s41524-026-02418-x",
+  "venue": "npj Computational Materials",
+  "watched": [
+   "Gábor Csányi"
+  ]
  },
  {
   "abstract": "Abstract To address the bottleneck of graphene aerogels in microwave absorption—poor impedance matching and single loss mechanism—this work proposes a van der Waals heterojunction interface engineering strategy. We construct an oriented reduced graphene oxide/polyimide (rGO/PI) composite aerogel decorated with WS2/WSe2 nanosheets (WSSEG), achieving synergistic optimization of impedance matching and electromagnetic attenuation at the carbon framework level. Few-layer tungsten disulfide and tungsten diselenide nanosheets were prepared via liquid-phase exfoliation and surface functionalization and uniformly assembled within a three-dimensional, oriented, porous reduced graphene oxide/polyimide (rGO/PI) framework; by exploiting the bandgap difference between tungsten disulfide and tungsten diselenide to induce interfacial charge rearrangement, the polarization relaxation time at the heterojunction interface was enhanced. Concurrently, by combining the conductive loss from the reduced graphene oxide network with the impedance modulation of the oriented porous structure, the overall microwave absorption performance was improved. Experimental and theoretical calculation results indicate that the tungsten disulfide/tungsten diselenide van der Waals heterojunction can form multiscale polarization centers, which synergize with defect polarization and conductive loss to create a multi-loss mechanism. Under optimal composition conditions, this WSSEG aerogel achieves a minimum reflection loss of −58.49 dB at a matched thickness of 3.3 mm, with an effective absorption bandwidth of up to 8.12 GHz, covering the high-frequency range of the X-band and the almost entire Ku-band. Furthermore, this aerogel combines multiple functions, including ultra-low density, high specific strength,…",

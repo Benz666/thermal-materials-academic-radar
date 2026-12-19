@@ -1,0 +1,117 @@
+{
+ "summaries": {
+  "d2f04385cd5b7a99": {
+   "what": "Benchmarks nine universal MLIPs against AIMD reference data for temperature-dependent elastic constants of five binary and two high-entropy refractory carbides between 300 and 1200 K, using stress-strain MD.",
+   "why": "AIMD is too costly for systematic studies across compositions and temperatures, and uMLIP accuracy for thermal softening was not well established.",
+   "how": "Stress-strain MD with each uMLIP versus AIMD; absolute moduli and thermal softening assessed separately; static DFT used to trace the stiffness underestimation to too-small AIMD volumes (low plane-wave cutoff). MACE-MH-1 has the lowest MAPE (5.7%); after correction several models reach 7.0-7.9%, while SevenNet-Nano and ALIGNN-FF are least accurate. Of the 11.1% average modulus decrease, 9.8% comes from volume expansion and 1.3% from vibrations.",
+   "impact": "Directly useful for the InGaAs (MACE vs Deep Potential) and BAs MLIP work and the Phonon Olympics comparison: a template for benchmarking uMLIPs at finite temperature, and a reminder to check reference-data convergence (cutoff) before blaming the model.",
+   "relevance": 4
+  },
+  "3524641d614572a5": {
+   "what": "Introduces the floating orbital grid (FOG) approach, which places non-atom-centered Gaussian functions around subsystems or in the intermolecular region to speed basis set convergence for noncovalent interactions.",
+   "why": "Accurate noncovalent energies are limited by slow basis set convergence and the cost of diffuse functions.",
+   "how": "FOG generates positions and basis parameters automatically from the structure; benchmarked on hydrogen-bonded, dispersion, mixed and sigma-hole systems and combined with LNO-CCSD(T) on large complexes. cc-pVXZ+FOG matches or beats aug-cc-pVXZ with fewer functions.",
+   "impact": "Low relevance. Molecular quantum chemistry with atom-centered Gaussian basis sets; no link to phonon or periodic-solid projects.",
+   "relevance": 1
+  },
+  "6d94ed1dcf93f991": {
+   "what": "Critical review of how nanofiller geometry, dispersion, orientation, interphase chemistry and network connectivity govern multifunctional polymer nanocomposite performance.",
+   "why": "Initial property gains often do not persist under service conditions because of dispersion instability, interfacial degradation and scale-up issues.",
+   "how": "Literature review covering processing, microstructure, interfaces, stimuli-responsive and self-healing materials, and emerging approaches such as machine learning, multiscale modeling and digital twins.",
+   "impact": "Low relevance. A broad polymer-composite review; only marginal link to interfacial transport (no phonon-level detail stated in the abstract).",
+   "relevance": 1
+  },
+  "c80f27cd422baa80": {
+   "what": "Measures out-of-plane charge transport and thermal conductivity of Ph-BTBT-C10, F4TCNQ and their 1:1 charge-transfer complex thin films using conductive AFM and scanning thermal microscopy.",
+   "why": "Vertical charge injection and heat transport in solution-processed donor-acceptor films are largely unexplored.",
+   "how": "Structural/morphological characterization plus c-AFM and scanning thermal microscopy. Reported out-of-plane kappa: CTC 1.47 ± 0.24, Ph-BTBT-C10 0.25 ± 0.16, F4TCNQ 2.51 ± 0.83 W/m/K; the authors say the F4TCNQ value needs confirmation by independent techniques or theory.",
+   "impact": "Low relevance; experimental organic films. The unusually high F4TCNQ value is a possible target for a computational check, but it is outside current projects.",
+   "relevance": 2
+  },
+  "92a0d43a3c85aee1": {
+   "what": "Fibrillar adhesive device based on a shape-memory polymer/boron nitride composite with embedded 3D heaters and interfibrillar microchannel cooling for fast thermal switching.",
+   "why": "Thermally responsive SMP adhesives are limited by slow thermal regulation.",
+   "how": "Embedded heaters plus microchannel cooling give a response about an order of magnitude faster than comparable SMP systems; at 10° tilt the device keeps 77% of flat adhesion versus 22% for rubbery fibrils.",
+   "impact": "Low relevance. Soft-robotics adhesion device; not related to the reader's projects.",
+   "relevance": 1
+  },
+  "9a8653e7227d6bc0": {
+   "what": "Analyzes the transient thermoelastic response of a semi-infinite medium under thermal shock with temperature-dependent conductivity, using the dual-phase-lag model.",
+   "why": "Generalizes Fourier heat conduction with phase lags for heat flux and temperature gradient, coupled to elastic deformation.",
+   "how": "Nonlinear coupled equations solved with a time-domain finite element method; temperature, displacement and stress distributions are shown as functions of the governing parameters.",
+   "impact": "Low relevance. Continuum phenomenological non-Fourier model without first-principles phonon input; at most loosely related to the BTE-based device modeling.",
+   "relevance": 1
+  },
+  "d70d1c32da8ebf25": {
+   "what": "Review of super-resolution far-field optical microscopy for characterizing semiconductors and 2D materials.",
+   "why": "Nanoscale heterogeneities (dopants, dislocations, excitons) matter for devices, but electron and probe microscopies need vacuum or invasive conditions.",
+   "how": "Surveys nonlinear excitation, structured illumination and single-molecule strategies, with emphasis on label-free, spectrally resolved imaging.",
+   "impact": "Low relevance. Optical metrology review; only a loose link to imaging dislocations in GaN.",
+   "relevance": 1
+  },
+  "5c6a8d17f76fa865": {
+   "what": "Kinetic model of threshold-voltage instability in p-GaN gate HEMTs with three charge populations, tested on two published datasets.",
+   "why": "Trapping models fitted to single-stress transients are rarely tested outside the calibration set.",
+   "how": "Bounded-parameter model calibrated on gate, drain and alternating stress; predicts an unfitted alternating condition with 9.6 mV RMSE versus 64-124 mV for alternatives. Single-stress data do not fix the coupling (errors 9.6-146 mV across equivalent fits). For a Schottky-gate device, kinetics transfer to an unfitted temperature (R2 0.93).",
+   "impact": "Relevant to GaN HEMT context but about electrical trapping, not thermal; no self-heating or phonon content stated. The identifiability lesson (fits that look equivalent but extrapolate very differently) is also applicable to MLIP fitting.",
+   "relevance": 2
+  },
+  "856ce13765f7d20b": {
+   "what": "Atomify: a TypeScript/WebAssembly tool running LAMMPS molecular dynamics in the browser with real-time WebGL visualization.",
+   "why": "Make atomistic simulation easy to run and visualize without local installation.",
+   "how": "LAMMPS compiled to WebAssembly with WebGL rendering; details beyond the topic list are not stated.",
+   "impact": "Minor use for teaching, quick LAMMPS input checks and demos for the LAMMPS-based workflows; not suited to production MLIP or phonon runs.",
+   "relevance": 2
+  },
+  "d355e5279f19e7c3": {
+   "what": "UCLA and imec paper on yield-aware I/O planning for hybrid-bonded chiplets.",
+   "why": "Bonding yield is a critical issue in 3D-stacked chiplets.",
+   "how": "Extends a bonding yield model with ESD risk, die-edge defects and mechanical stress, then optimizes pin assignment; reports up to 19.9 percentage-point yield improvement versus random bump assignment on an example system.",
+   "impact": "Low relevance. Yield and I/O placement, not thermal; only context on 3D-integration trends in the industry.",
+   "relevance": 1
+  },
+  "1f8db62d6465f753": {
+   "what": "Mitsubishi Chemical and Japan Steel Works developed low-dislocation-density 6-inch GaN single-crystal substrates for power semiconductors using low-pressure acidic ammonothermal growth.",
+   "why": "Larger, lower-defect native GaN substrates for power devices.",
+   "how": "Low-pressure acidic ammonothermal crystal growth; further details not stated in the excerpt.",
+   "impact": "Industry context for the GaN HEMT and GaN dislocation projects: native low-dislocation substrates reduce defect-related phonon scattering and interface issues compared with foreign substrates.",
+   "relevance": 2
+  },
+  "7e41321733971424": {
+   "what": "IVWorks reports its reGaN selective regrowth technology applied to a GaN RF transistor with minimum noise figure below 0.2 dB at Ka-band, presented at IEDM 2026.",
+   "why": "Improve noise performance of GaN RF devices.",
+   "how": "Selective regrowth on GaN epitaxial wafers; work led by Kyungpook National University; presented 16 December at IEDM 2026 in San Francisco.",
+   "impact": "Industry news on GaN RF devices, the application class of the HEMT modeling project; no thermal data stated.",
+   "relevance": 2
+  },
+  "b551353c188e6214": {
+   "what": "Munich District Court confirmed an infringement judgement against Innoscience in the Infineon GaN patent case, following the 10 December Federal Patent Court ruling that upheld the patent in amended form.",
+   "why": "Ongoing GaN power-device patent dispute.",
+   "how": "Court judgements; no technical detail stated.",
+   "impact": "Low relevance. Legal news about the GaN power industry.",
+   "relevance": 1
+  },
+  "225ad6581c4b4aa4": {
+   "what": "NBodySimulator.jl: a differentiable simulator for scientific machine learning with N-body problems, including astrophysical and molecular dynamics.",
+   "why": "Enable gradient-based learning with N-body dynamics.",
+   "how": "Julia package using automatic differentiation; further details not stated.",
+   "impact": "Low relevance. Julia ecosystem, whereas the reader uses JAX; conceptually related to differentiable MD but no stated MLIP or phonon features.",
+   "relevance": 2
+  },
+  "57c618644a087d69": {
+   "what": "ASME IMECE 2027 will be held October 31 - November 4, 2027 at the Orange County Convention Center in Orlando, Florida.",
+   "why": "Large ASME congress with nano/micro-scale heat transfer tracks.",
+   "how": "Abstract submission deadline March 2, 2027; abstract decision March 16; draft submission April 27; draft acceptance notification June 15, 2027.",
+   "impact": "Worth considering for phonon transport or HEMT thermal modeling results from the Luo group; it is a US meeting with a deadline in March 2027.",
+   "relevance": 3
+  },
+  "4cdf7c41f252c601": {
+   "what": "ASTFE homepage updated; lists MNHMT2027 (January 9-11, 2027, Naples, Italy) and another conference starting March 14-17, 2027 whose name is cut off in the excerpt.",
+   "why": "ASTFE organizes thermal and fluids engineering meetings.",
+   "how": "No submission deadlines stated in the excerpt.",
+   "impact": "MNHMT2027 is outside the US and too soon to submit. The March 2027 meeting (likely the TFEC, not confirmed in the excerpt) is worth checking for a US thermal-transport venue.",
+   "relevance": 2
+  }
+ },
+ "new_items": []
+}

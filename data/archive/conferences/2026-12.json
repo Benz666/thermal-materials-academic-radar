@@ -1,5 +1,75 @@
 [
  {
+  "abstract": "Large ASME venue with nano/micro-scale heat transfer tracks; abstracts usually due Feb–Mar. No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "ASME IMECE",
+  "doi": "",
+  "first_seen": "2026-12-19",
+  "fit": "submit",
+  "focus": "",
+  "id": "57c618644a087d69",
+  "kind": "conference",
+  "kw_score": 3,
+  "matched": [],
+  "mytools": [],
+  "page_excerpt": "2027 IMECE® International Mechanical Engineering Congress & Exposition® Skip to content ASME International® Authors/Organizers LOGIN Menu International Mechanical Engineering Congress & Exposition® In-Person Event Orange County Convention Center Orlando, Florida, USA October 31 – November 4, 2027 Conference: October 31 - November 4, 2027 Exhibition: November 1 - 3, 2027 Need Help? Submit Abstract IMECE 2027 ASME's International Mechanical Engineering Congress & Exposition (IMECE) is the only event where research leaders from academia, government, and industry converge to make connections and share insights for innovation across engineering disciplines. Present Your Research or Attend to: Meet your next R&D partner or employer in academia, industry, or government Unlock new research ideas and deepen your expertise across nearly 20 technical tracks Build your résumé and your organization's brand Share your insights with ASME’s largest and most diverse conference community Don't miss your chance to connect with 2,000+ research leaders, advance your career, and innovate at the intersection of engineering disciplines. Important Dates Mar 02 March 02, 2027 Abstract Submission Mar 16 March 16, 2027 Author Notification of Abstract Decision Apr 27 April 27, 2027 Copyright Opens Apr 27 April 27, 2027 Submission of Draft Jun 01 June 01, 2027 Draft Reviews Completed Jun 15 June 15, 2027 Notification of Draft Acceptance Jun 29 June 29, 2027 Abstract Submission (Presentation Only & Posters",
+  "published": "2026-12-19",
+  "relevance": 3,
+  "score": 3,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "Abstract submission deadline March 2, 2027; abstract decision March 16; draft submission April 27; draft acceptance notification June 15, 2027.",
+   "impact": "Worth considering for phonon transport or HEMT thermal modeling results from the Luo group; it is a US meeting with a deadline in March 2027.",
+   "what": "ASME IMECE 2027 will be held October 31 - November 4, 2027 at the Orange County Convention Center in Orlando, Florida.",
+   "why": "Large ASME congress with nano/micro-scale heat transfer tracks."
+  },
+  "themes": [],
+  "title": "ASME IMECE — website updated",
+  "url": "https://event.asme.org/IMECE",
+  "venue": "Mechanical engineering congress (heat transfer tracks)",
+  "watched": []
+ },
+ {
+  "abstract": "Mid-size thermal sciences meeting; usually held in the US in spring. No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "ASTFE Thermal and Fluids Engineering Conference (TFEC)",
+  "doi": "",
+  "first_seen": "2026-12-19",
+  "fit": "submit",
+  "focus": "",
+  "id": "4cdf7c41f252c601",
+  "kind": "conference",
+  "kw_score": 3,
+  "matched": [
+   "thermal"
+  ],
+  "mytools": [],
+  "page_excerpt": "American Society of Thermal and Fluids Engineers (ASTFE) ASTFE American Society of Thermal and Fluids Engineers Home Honors & Awards Conferences Membership Career Publications Donate Contact us About ASTFE Login Register Contact us About ASTFE Login Register ASTFE American Society of Thermal and Fluids Engineers Honors & Awards Conferences Membership Career Publications Donate Advancing Thermal and Fluids Engineering for a Sustainable Future Join Astfe Mission statement Raise Fund to Support Our Young Research Leaders Donate Go Fund Me ASTFE received NSF Grant supporting student leadership training --> --> ASTFE Digital Library THERMOPEDIA TEC TALK Mission statement Raise Fund to Support Our Young Research Leaders Donate ASTFE received NSF Grant supporting student leadership training Becoming an ASTFE Member Being an ASTFE member is an association with a dynamic global community of researchers and engineers contributing positive societal and environmental impacts through open forum of regular meetings and discussions on challenges and technological advances and solutions. Membership Events 8th Micro/Nanoscale Heat & Mass Transfer International Conference (MNHMT2027) January 9 – 11, 2027 Learn More ASTFE Newsletter 2020 FALL ISSUE Workshop Virtual Workshop on COVID-19: Challenges in Research and Education Learn More Events Conferences January 9 – 11, 2027 8th Micro/Nanoscale Heat & Mass Transfer International Conference (MNHMT2027) Napoli, Italy Conferences March 14 – 17, 2027",
+  "published": "2026-12-19",
+  "relevance": 2,
+  "score": 0,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "No submission deadlines stated in the excerpt.",
+   "impact": "MNHMT2027 is outside the US and too soon to submit. The March 2027 meeting (likely the TFEC, not confirmed in the excerpt) is worth checking for a US thermal-transport venue.",
+   "what": "ASTFE homepage updated; lists MNHMT2027 (January 9-11, 2027, Naples, Italy) and another conference starting March 14-17, 2027 whose name is cut off in the excerpt.",
+   "why": "ASTFE organizes thermal and fluids engineering meetings."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "ASTFE Thermal and Fluids Engineering Conference (TFEC) — website updated",
+  "url": "https://www.astfe.org/",
+  "venue": "Thermal-fluid sciences",
+  "watched": []
+ },
+ {
   "abstract": "Fall (Boston, Dec) abstracts ~June; Spring abstracts ~Oct. Spring 2027 is Seattle, Apr 5–9 (abstracts closed). No deadline sentences found on the page.",
   "always": true,
   "authors": [],
