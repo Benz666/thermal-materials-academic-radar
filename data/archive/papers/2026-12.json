@@ -1,40 +1,389 @@
 [
  {
-  "abstract": "Threshold-voltage instability in p-GaN gate high-electron-mobility transistors is usually modelled by fitting trapping kinetics to single-stress transients, and the fitted models are rarely tested outside the calibration set. We develop a kinetic model with three charge populations, namely barrier electrons, gate-stack holes and drain-induced charge, linked by barrier feedback and a weighted gate–drain coupling, with all parameters bounded by physical ranges, and test it on two published datasets. For a fully depleted device, the model calibrated on gate stress, drain stress and two alternating gate–drain conditions predicts a third alternating condition, which was never fitted, with a root-mean-square error of 9.6 mV, against 64 to 124 mV for superposition, uniform coupling and models lacking either coupling mechanism. Leave-one-condition-out validation shows that transfer outside the calibrated gate-bias range is weaker and, at the highest bias, not better than superposition. Single-stress transients do not determine the coupling: converged parameter sets that are statistically indistinguishable on these data predict the alternating stress with errors from 9.6 to 146 mV, and adding two alternating-stress curves to the calibration removes this ambiguity. For a Schottky-gate device, the stress kinetics transfer to a temperature that was not fitted (coefficient of determination 0.93), whereas first-order release cannot describe the recovery, which indicates transport-limited detrapping.",
+  "abstract": "The thermoelectric (TE) properties of binary GaN and ternary III-nitrides such as AlGaN and InGaN have been widely investigated. However, the quaternary alloy InAlGaN remains largely unexplored for thermoelectric applications. In this work, we investigate InAlGaN/GaN thin films with low indium and aluminum content grown via metal–organic vapor phase epitaxy (MOVPE) on sapphire substrates. The work demonstrates the influence of the growth temperature between 800 and 1000 °C on carrier transport and phonon scattering. Despite the lower electrical conductivity, the 800 °C grown sample achieves the highest absolute Seebeck coefficient of 700 μVK–1 and power factor of 2.32 × 10–3 W m1–K–2. This is attributed to the high density of V-pits observed in this sample, which may contribute to enhanced phonon scattering. In contrast, the 1000 °C sample exhibits the highest electrical conductivity but a reduced Seebeck coefficient of 485 μVK–1. This is due to uniform Al/Ga incorporation and suppressed nanoscale compositional fluctuations. Furthermore, the thermal conductivity is minimized to 19.3 W m–1K–1 at 800 °C due to enhanced boundary phonon scattering from compositional disorder. Consequently, the figure of merit (zT) maximizes to 0.037 for the sample grown at 800 °C, highlighting the trade-off between electronic and thermal transport. These results elucidate the role of growth temperature in InAlGaN-based TE materials.",
   "authors": [
-   "Ehsanur Rahman",
-   "Rubaiya Rahman"
+   "Priyanka Goel",
+   "Raju Ramesh",
+   "Eino Tyrvänen",
+   "Tharindu Diviyakaduwage Don",
+   "Balaji Devakumar",
+   "Ilkka Juhani Tittonen"
   ],
   "cat": "papers",
-  "doi": "10.1088/1361-6463/aecf8e",
-  "first_seen": "2026-12-19",
-  "focus": "",
-  "id": "5c6a8d17f76fa865",
+  "doi": "10.1021/acsomega.6c08804",
+  "first_seen": "2026-12-20",
+  "focus": "experimental",
+  "id": "da7f7ebed0e1869a",
   "kind": "paper",
   "kw_score": 5,
   "matched": [
-   "HEMTs",
+   "thermoelectric",
+   "phonon",
    "GaN",
-   "transistor"
+   "AlGaN",
+   "substrate",
+   "thermal",
+   "materials"
   ],
   "mytools": [],
-  "published": "2026-12-16",
+  "published": "2026-12-18",
   "relevance": 2,
   "score": 2,
   "source": "OpenAlex",
   "summary": {
    "by": "claude",
-   "how": "Bounded-parameter model calibrated on gate, drain and alternating stress; predicts an unfitted alternating condition with 9.6 mV RMSE versus 64-124 mV for alternatives. Single-stress data do not fix the coupling (errors 9.6-146 mV across equivalent fits). For a Schottky-gate device, kinetics transfer to an unfitted temperature (R2 0.93).",
-   "impact": "Relevant to GaN HEMT context but about electrical trapping, not thermal; no self-heating or phonon content stated. The identifiability lesson (fits that look equivalent but extrapolate very differently) is also applicable to MLIP fitting.",
-   "what": "Kinetic model of threshold-voltage instability in p-GaN gate HEMTs with three charge populations, tested on two published datasets.",
-   "why": "Trapping models fitted to single-stress transients are rarely tested outside the calibration set."
+   "how": "Films with low In and Al content were grown at different temperatures. The abstract attributes the low thermal conductivity to boundary phonon scattering from compositional disorder and V-pits, with the lowest value at 800 °C.",
+   "impact": "Experimental, so mostly low relevance. It gives measured thermal conductivity for III-nitride alloy films, which could serve as a rough comparison point for the AlGaN MLIP pipeline in the GaN/AlGaN HEMT project, though the films are defective.",
+   "what": "An experimental study of thermoelectric transport in quaternary InAlGaN/GaN thin films grown by MOVPE on sapphire at 800–1000 °C. The 800 °C sample has the highest Seebeck coefficient (700 μV/K), the lowest thermal conductivity (19.3 W/m·K) and zT of 0.037.",
+   "why": "Quaternary InAlGaN is largely unexplored for thermoelectrics."
+  },
+  "themes": [
+   "phonon",
+   "device"
+  ],
+  "title": "Growth Temperature-Dependent Thermoelectric Transport in Quaternary InAlGaN Thin Films",
+  "url": "https://doi.org/10.1021/acsomega.6c08804",
+  "venue": "ACS Omega",
+  "watched": []
+ },
+ {
+  "abstract": "Achieving the simultaneous optimization of electrical and thermal transport remains challenging in Cu2SnSe3 thermoelectrics because carrier activation is intrinsically coupled with changes in carrier scattering and heat transport. Here, we demonstrate a bottom-up aliovalent cation substitution strategy for regulating this transport trade-off in Cu2SnSe3 nanocrystals. A facile one-pot colloidal synthesis was developed to introduce Ag+ and Sb3+ into the Cu2SnSe3 cation sublattice, followed by thermal treatment and pressure-assisted consolidation into dense bulk materials. The resulting Cu2Sn1–2x(AgSb)xSe3 series exhibits a systematic composition-dependent evolution of thermoelectric transport. Increasing the substitution level activates hole carriers and substantially enhances electrical conductivity, whereas the accompanying increase in carrier scattering leads to a progressive mobility penalty. Meanwhile, the increasing substitutional disorder enhances phonon scattering, while the nanocrystal-derived fine-grained microstructure provides an additional source of phonon scattering, jointly suppressing the lattice thermal conductivity. These competing effects generate an optimum thermoelectric transport window at an intermediate substitution level. As a result, Cu2Sn0.98(AgSb)0.01Se3 achieves a maximum power factor of 0.84 mW m–1 K–2 and a peak ZT of 0.99 at 768 K, together with an average ZT of 0.42 over the temperature range of 320–768 K. This work demonstrates that bottom-up aliovalent cation substitution provides an effective route for navigating the coupled carrier activation-mobility-phonon transport trade-offs in Cu2SnSe3 and other diamond-like thermoelectric semiconductors.",
+  "authors": [
+   "Bingfei Nan",
+   "Xin Liu",
+   "Yu Zhang",
+   "Xiang Wang",
+   "Jing Yu",
+   "Xuan Song",
+   "Jordi Arbiol",
+   "Andreu Cabot"
+  ],
+  "cat": "papers",
+  "doi": "10.1021/acs.jpcc.6c06358",
+  "first_seen": "2026-12-20",
+  "focus": "experimental",
+  "id": "2791182316586e88",
+  "kind": "paper",
+  "kw_score": 5,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "diamond",
+   "semiconductor",
+   "heat",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-18",
+  "relevance": 1,
+  "score": -1,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Colloidal synthesis, thermal treatment and pressure-assisted consolidation. Substitutional disorder and fine grains suppress lattice thermal conductivity.",
+   "impact": "Low relevance. It is a synthesis and measurement study of a thermoelectric chalcogenide, with no connection to the GaN, InGaAs, BAs or oxide projects.",
+   "what": "Bottom-up aliovalent Ag+/Sb3+ substitution in Cu2SnSe3 nanocrystals made by one-pot colloidal synthesis. Cu2Sn0.98(AgSb)0.01Se3 reaches a peak ZT of 0.99 at 768 K and a power factor of 0.84 mW m⁻¹ K⁻².",
+   "why": "Electrical and thermal transport are hard to optimise together in Cu2SnSe3 because carrier activation is coupled with scattering and heat transport."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Programming Electrical and Thermal Transport in Cu2SnSe3 through Bottom-Up Aliovalent Cation Substitution",
+  "url": "https://doi.org/10.1021/acs.jpcc.6c06358",
+  "venue": "The Journal of Physical Chemistry C",
+  "watched": []
+ },
+ {
+  "abstract": "Abstract The long-standing viewpoint that equates high-entropy alloys (HEAs) with structural disorder calls for reexamination, as the competition between ordering and disordering is governed by the delicate thermodynamic balance between enthalpy and entropy. To address this issue, we extend the two-metal-atom kth-nearest neighbor (2M-kNN) model previously developed for binary alloys to multicomponent alloys. The coefficients of the two-body interactions in the 2M-kNN model reflect the fundamental mixing capability of one metal in the matrix of another. For multicomponent alloys, the coefficients of the two-body interactions of a metal are averaged over the matrices of all other compositing metals. Thus, the 2M-kNN model can be used to predict the configuration energy for multicomponent systems. This model not only preserves the clear physical meanings of the parameters, but also retains high accuracy, especially for alloys of similar atom ratios (i.e., HEAs), as they feature an averaged environment of all components. Moreover, it requires only a very limited number of density functional theory (DFT) calculations (5 × N × (N – 1), N is the number of components) to noniteratively extract the interaction parameters, much smaller and more convenient than those required by conventional methods like cluster expansion (CE) or machine-learning potentials (MLPs). This model in combination with Monte Carlo (MC) simulations is applied to various face-centered cubic (fcc) systems, from binary up to quinary. It is demonstrated that for the well-mixed quinary alloy PdPtCuAgAu, its entropy reduction (SNN) due to short-range order (SRO) is only about 6.5% of the ideal configurational entropy at close-to-0 K temperature, but its SRO evidently remains even at 1500 K, at which…",
+  "authors": [
+   "Jiapeng Huang",
+   "Chao Wu"
+  ],
+  "cat": "papers",
+  "doi": "10.1021/acs.jctc.6c01839",
+  "first_seen": "2026-12-20",
+  "focus": "computational",
+  "id": "29601dc5ae2af206",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "interpretab",
+   "DFT",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-19",
+  "relevance": 2,
+  "score": 4,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Interaction parameters are extracted non-iteratively from only 5 × N × (N − 1) DFT calculations, far fewer than cluster expansion or machine-learning potentials need. The abstract reports that short-range order in the quinary alloy reduces entropy by only about 6.5% of the ideal configurational entropy near 0 K, and that this order persists at 1500 K.",
+   "impact": "Low relevance to the current projects, which are semiconductors and oxides. Its data-efficient, interpretable alternative to cluster expansion or MLIPs is of conceptual interest for MLIP data efficiency.",
+   "what": "Extends the two-metal-atom kth-nearest-neighbor (2M-kNN) model from binary to multicomponent alloys to predict configuration energies. Combined with Monte Carlo, it is applied to fcc systems from binary to quinary, including PdPtCuAgAu.",
+   "why": "The view that equates high-entropy alloys with structural disorder needs re-examination, because ordering versus disordering depends on the enthalpy-entropy balance."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "2M- k NN Model Extended to Multicomponent Systems and the Order–Disorder Competition in High-Entropy FCC Alloys",
+  "url": "https://doi.org/10.1021/acs.jctc.6c01839",
+  "venue": "Journal of Chemical Theory and Computation",
+  "watched": []
+ },
+ {
+  "abstract": "Abstract Molecular electronic response properties, including dipole moments and polarizabilities, govern vibrational spectroscopy and interactions with electric fields, thereby providing important insight into structure, intermolecular interactions, and function. While first-principles evaluation of these properties carries substantial computational overhead, predicting them with machine learning remains challenging because large-scale training data spanning molecular and condensed-phase environments are scarce. In this work, we introduce SPICE- α , a dataset comprising over 1.8 million electric-field response calculations across molecular and condensed-phase environments, and MACE-MDP, a model trained to jointly predict molecular dipole moments and fully anisotropic polarizability tensors. MACE-MDP achieves first-principles accuracy at substantially reduced computational cost and exhibits transferability from small molecules and dimers to oligomers and molecular crystals, including accurate prediction of infrared and Raman spectra as well as reliable polymorph identification. This opens the door to high-throughput spectroscopic screening, accelerated molecular discovery, and rapid identification of crystal polymorphs in complex chemical environments.",
+  "authors": [
+   "Nils Gönnheimer",
+   "Karsten Reuter",
+   "Venkat Kapil",
+   "Johannes T. Margraf"
+  ],
+  "cat": "papers",
+  "doi": "10.1038/s41467-026-80460-5",
+  "first_seen": "2026-12-20",
+  "focus": "computational",
+  "id": "6f7eeba376f31e52",
+  "kind": "paper",
+  "kw_score": 9,
+  "matched": [
+   "MACE",
+   "transferab",
+   "first-principles",
+   "high-throughput",
+   "materials"
+  ],
+  "mytools": [
+   "MACE"
+  ],
+  "published": "2026-12-20",
+  "relevance": 3,
+  "score": 9,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "MACE-MDP is trained on SPICE-α. It reports first-principles accuracy at much lower cost and transfers from small molecules and dimers to oligomers and molecular crystals. It predicts IR and Raman spectra and identifies polymorphs.",
+   "impact": "MACE is in the reader's toolset (InGaAs, GaN MLIP pipelines). The paper shows MACE extended to tensorial response properties and its transferability across environments, which is relevant to MLIP generalisation and failure-mode questions. The system is organic molecules, not semiconductors.",
+   "what": "Introduces SPICE-α, a dataset of over 1.8 million electric-field response calculations, and MACE-MDP, a MACE-based model that jointly predicts molecular dipole moments and anisotropic polarizability tensors.",
+   "why": "First-principles response properties are expensive, and large training data spanning molecular and condensed-phase environments are scarce."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "MACE-MDP: a general dipole and polarizability model for organic molecules and materials",
+  "url": "https://doi.org/10.1038/s41467-026-80460-5",
+  "venue": "Nature Communications",
+  "watched": []
+ },
+ {
+  "abstract": "We introduce version 1.0 of the SmoQyElPhQMC.jl package, an open-source Julia code for performing scalable quantum Monte Carlo simulations of electron-phonon coupled model Hamiltonians. SmoQyElPhQMC.jl is built upon the SmoQyDQMC.jl codebase and implements improved versions of the algorithms presented in [B. Cohen-Stead et al., Phys. Rev. E 105, 065302 (2022)] to enable (near-linear) scalable simulations of a broad class of uncorrelated e-ph models both in system size and inverse temperature. By extending the functionality of the flexible scripting interface introduced in SmoQyDQMC.jl, the SmoQyElPhQMC.jl package continues to allow users to adapt it to different workflows and interface with other software packages in the Julia ecosystem. The code for this package can be downloaded from our GitHub repository at https://github.com/ SmoQySuite/SmoQyElPhQMC.jl or installed using the Julia package manager. The online documentation, including examples, can be obtained from our documentation page at https://smoqysuite.github.io/SmoQyElPhQMC.jl/stable/.",
+  "authors": [
+   "Benjamin Cohen-Stead",
+   "James Neuhaus",
+   "Kipton Barros",
+   "Thomas A. Maier",
+   "Steven Johnston"
+  ],
+  "cat": "papers",
+  "doi": "10.21468/scipostphyscodeb.93",
+  "first_seen": "2026-12-20",
+  "focus": "computational",
+  "id": "310160db84e26777",
+  "kind": "paper",
+  "kw_score": 9,
+  "matched": [
+   "phonon",
+   "interface",
+   "electron-phonon",
+   "workflow",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-18",
+  "relevance": 1,
+  "score": 3,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "It builds on SmoQyDQMC.jl and implements improved algorithms for near-linear scaling for uncorrelated electron-phonon models. It has a flexible scripting interface and integrates with the Julia ecosystem.",
+   "impact": "Low relevance. It treats model Hamiltonians, not first-principles lattice dynamics or phonon BTE, so it does not map onto any current project.",
+   "what": "Release of version 1.0 of SmoQyElPhQMC.jl, an open-source Julia package for scalable quantum Monte Carlo simulation of electron-phonon coupled model Hamiltonians.",
+   "why": "Simulating electron-phonon models needs algorithms that scale well in system size and inverse temperature."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Codebase release 1.0 for SmoQyElPhQMC.jl",
+  "url": "https://doi.org/10.21468/scipostphyscodeb.93",
+  "venue": "SciPost Physics Codebases",
+  "watched": []
+ },
+ {
+  "abstract": "Accurate transport properties calculations in transition metals require treating inter-orbital hybridization, which is often poorly captured by simplified single-band models. We propose an ab initio approach combining maximally localized Wannier functions and the Allen’s method to account for this mixing while retaining the hybridized character of the electronic states relevant to transport. Our method enables efficient orbital-resolved analysis of transport spectral functions. Applied to face-centered cubic Pd and body-centered cubic Mo, we identify common features of the orbital-resolved scattering channels in these two metals despite their distinct electronic structures. The parallel addition of the two scattering channels yields results close to those of the full Allen calculation. We show that the absence of a d-peak at Fermi level in Mo enhances s-s scattering, while the same contribution to resistivity and electron thermal conductivity of Pd is close to the experimental data for Ag. Ultimately, the proposed method provides a practical and efficient framework for the microscopic analysis of electron-phonon scattering mechanisms in systems with strong hybridization between localized and delocalized electron states.",
+  "authors": [
+   "I. S. Galtsov",
+   "Dmitry V. Minakov",
+   "Pavel R. Levashov"
+  ],
+  "cat": "papers",
+  "doi": "10.1103/msdm-h4h3",
+  "first_seen": "2026-12-20",
+  "focus": "computational",
+  "id": "64819d57c8023701",
+  "kind": "paper",
+  "kw_score": 9,
+  "matched": [
+   "phonon",
+   "electron-phonon",
+   "first-principles",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-18",
+  "relevance": 2,
+  "score": 6,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Orbital-resolved transport spectral functions. Adding the two scattering channels in parallel gives results close to the full Allen calculation. The absence of a d-peak at the Fermi level in Mo enhances s-s scattering.",
+   "impact": "Mostly low relevance: it covers metals and electronic transport, not semiconductor phonon transport. The electron-phonon and Wannier machinery has some conceptual overlap with interface and metal-contact thermal conductance questions.",
+   "what": "An ab initio method combining maximally localized Wannier functions with Allen's method to extract orbital-resolved electron-phonon scattering contributions to transport in transition metals, applied to fcc Pd and bcc Mo.",
+   "why": "Transport in transition metals needs inter-orbital hybridization, which simplified single-band models capture poorly."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Extraction of different electronic contributions to transport properties of transition metals from first principles",
+  "url": "https://doi.org/10.1103/msdm-h4h3",
+  "venue": "Physical review. B./Physical review. B",
+  "watched": []
+ },
+ {
+  "abstract": "Vacancy superlattices provide an effective platform for tailoring charge and heat transport in graphene nanoribbons, offering a promising strategy for enhancing thermoelectric performance through defect engineering. In this work, we investigate the effects of symmetric vacancy superlattices on the thermoelectric properties of armchair graphene nanoribbons. The introduction of symmetrically arranged vacancies generates pronounced electronic confinement and energy state-suppressed regions (ESSRs), while simultaneously introducing frequency-selective phonon filtering that markedly reduces lattice thermal conductance. These structural modifications produce coherent resonant transmission states and strong energy-selective carrier filtering (a frequency-dependent suppression of the harmonic, elastic phonon transmission), leading to a substantial enhancement of the thermoelectric figure of merit. The maximum room temperature thermoelectric figure of merit reaches ZT = 0.45, corresponding to an approximately 19-fold enhancement over the pristine nanoribbon. This remarkable improvement arises from the synergistic interplay between vacancy induced electronic structure modulation, resonant quantum transport, and selective suppression of heat carrying phonons, enabling simultaneous optimization of electrical and thermal transport. We give size-independent rules for the 3p + 2 family (energy window, site selection, number of resonances). These findings provide fundamental insights into defect-controlled quantum transport and establish vacancy superlattice engineering as a general microscopic design strategy for designing high-performance graphene-based thermoelectric nanodevices.",
+  "authors": [
+   "Vahid Salehi",
+   "Farhad Khoeini"
+  ],
+  "cat": "papers",
+  "doi": "10.1016/j.rinp.2026.108807",
+  "first_seen": "2026-12-20",
+  "focus": "",
+  "id": "6d3218df9b914879",
+  "kind": "paper",
+  "kw_score": 9,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "superlattice",
+   "vacanc",
+   "harmonic",
+   "heat",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "relevance": 2,
+  "score": 6,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "The abstract points to harmonic, elastic phonon transmission and coherent resonant electronic transmission. It gives size-independent rules for the 3p+2 family. The specific numerical method is not stated in the abstract.",
+   "impact": "Low relevance. It is a harmonic-transmission nanoribbon study with no anharmonicity or MLIP component and does not concern the reader's materials. Its frequency-selective phonon filtering is loosely related to phonon-spectrum-resolved ideas such as the band discretization in JAX-BTE.",
+   "what": "A study of armchair graphene nanoribbons with symmetric periodic vacancy superlattices. It reports frequency-selective phonon filtering and a maximum room-temperature ZT of 0.45, about 19 times the pristine nanoribbon.",
+   "why": "Defect engineering could enhance thermoelectric performance by tailoring charge and heat transport in nanoribbons."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Frequency-selective phonon filtering and enhanced thermoelectric performance in armchair graphene nanoribbons with symmetric periodic vacancy superlattices",
+  "url": "https://doi.org/10.1016/j.rinp.2026.108807",
+  "venue": "Results in Physics",
+  "watched": []
+ },
+ {
+  "abstract": "Gallium nitride (GaN) high-electron-mobility transistors switch power converters in the megahertz range, but degrade by mechanisms unlike those of silicon carbide (SiC) MOSFETs. This review organises the evidence in a causal chain (stressor, mechanism, state change, failure mode). For charge trapping, the chain separates reversible filling from irreversible defect generation, which alone accumulates, as package fatigue does. Graded link by link across 288 references, no complete pathway from stressor to failure is demonstrated, and most rest on a single study at their weakest link. First, dynamic on-state resistance was non-monotonic under off-state bias in the 650 V class and, in single p-GaN studies, under hard switching, surge, short circuit and power cycling, so monitoring should not rely on it alone. Second, chip-scale packages, which the lateral geometry allows, move the failure site to the solder. In tests that differ in method and temperature swing, wire-bonded devices survived millions of power cycles and chip-scale joints, mostly from one manufacturer, hundreds to thousands of thermal cycles. Third, published lifetime projections, from tens to about 1010 years, extrapolate far beyond the tests and lack independent validation. Fourth, standards define how to measure dynamic on-state resistance but set no acceptance criterion. An experimental agenda proposes an experiment for each open question.",
+  "authors": [
+   "José Vicente",
+   "Ahmar Farooque Dahri",
+   "Agostinho Rocha",
+   "Carlos Ramos"
+  ],
+  "cat": "papers",
+  "doi": "10.3390/electronics15245969",
+  "first_seen": "2026-12-20",
+  "focus": "computational",
+  "id": "6a8170383820091c",
+  "kind": "paper",
+  "kw_score": 10,
+  "matched": [
+   "HEMT",
+   "GaN",
+   "SiC",
+   "transistor",
+   "reliability",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-18",
+  "relevance": 2,
+  "score": 7,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Link-by-link grading of published evidence. Findings include non-monotonic dynamic on-state resistance, failure moving to the solder in chip-scale packages, and lifetime projections that extrapolate far beyond the tests. Standards set no acceptance criterion.",
+   "impact": "Context for the GaN/AlGaN HEMT multiscale thermal modeling project: it is a reliability and packaging review, not a computational study, and the abstract does not mention thermal modeling. Mostly low relevance, but it shows where self-heating and package-level thermal stress matter for device lifetime.",
+   "what": "A review of GaN power HEMT reliability that organises evidence from 288 references into a causal chain (stressor, mechanism, state change, failure mode) and proposes an experimental agenda.",
+   "why": "GaN HEMTs in megahertz power converters degrade by mechanisms unlike those of SiC MOSFETs, and no complete pathway from stressor to failure has been demonstrated."
   },
   "themes": [
    "device"
   ],
-  "title": "Identifiability and held-out prediction of coupled threshold-voltage kinetics in p-GaN gate HEMTs under gate and drain stress",
-  "url": "https://doi.org/10.1088/1361-6463/aecf8e",
-  "venue": "Journal of Physics D Applied Physics",
+  "title": "A Causal Framework for GaN Power HEMT Reliability: Degradation Mechanisms, Indicators, Mitigation and Lifetime Modelling",
+  "url": "https://doi.org/10.3390/electronics15245969",
+  "venue": "Electronics",
+  "watched": []
+ },
+ {
+  "abstract": "Hole transport in many two-dimensional semiconductors is severely limited by the heavy valence bands. Here we show, using first-principles calculations of hole transport by electron-phonon coupling and linear Boltzmann transport equation, that biaxial strain can induce a step-like enhancement of hole mobility in monolayer III–VI semiconductors through an inversion of orbital order at valence band maximum. Above the critical strain, the valence-band edge switches from heavy, pz-dominated states to more dispersive, px,y-dominated states. Unlike conventional III–V and IV–VI semiconductors, this orbital inversion results from the competition between in-plane px,y bonding and out-of-plane s–pz antibonding interactions. We further show that the mobility enhancement cannot be explained by the effective mass at band edge alone, but arises from the redistribution of carrier in momentum space toward regions with reduced scattering rate. These results identify strain-controlled orbital inversion as a mechanism to activate efficient hole transport in layered semiconductors.",
+  "authors": [
+   "Jia-Ao Qiu",
+   "Qiao-Lin Yang",
+   "Wen Xiong",
+   "Zhi Wang"
+  ],
+  "cat": "papers",
+  "doi": "10.1103/5jcv-8x7n",
+  "first_seen": "2026-12-20",
+  "focus": "computational",
+  "id": "2f3bcb92b109c170",
+  "kind": "paper",
+  "kw_score": 10,
+  "matched": [
+   "phonon",
+   "semiconductor",
+   "strain",
+   "electron-phonon",
+   "first-principles"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "relevance": 3,
+  "score": 10,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Hole transport from electron-phonon coupling combined with the linear Boltzmann transport equation. Above a critical strain the band edge switches from heavy pz-dominated to dispersive px,y-dominated states. The enhancement is attributed to carrier redistribution in momentum space toward lower scattering rates, not only to effective mass.",
+   "impact": "The workflow (ab initio electron-phonon scattering plus linearised BTE) is related to the BTE side of the GaN/AlGaN HEMT and JAX-BTE projects. It concerns 2D hole mobility, not phonon thermal transport, so the direct overlap is limited.",
+   "what": "First-principles study showing that biaxial strain produces a step-like increase in hole mobility in monolayer III–VI semiconductors through an inversion of orbital order at the valence band maximum.",
+   "why": "Hole transport in many 2D semiconductors is limited by heavy valence bands."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Hole mobility in two-dimensional III-VI semiconductors enhanced by strain-driven orbital inversion",
+  "url": "https://doi.org/10.1103/5jcv-8x7n",
+  "venue": "Physical review. B./Physical review. B",
   "watched": []
  },
  {
@@ -166,45 +515,41 @@
   "watched": []
  },
  {
-  "abstract": "Vertical charge injection and out-of-plane heat transport are central to organic electronic materials, yet remain largely unexplored in solution-processed thin films of donor–acceptor charge-transfer systems. Here, we investigate Ph-BTBT-C10, F4TCNQ, and their 1:1 charge-transfer complex (CTC) by combining structural and morphological characterization with conductive atomic force microscopy and scanning thermal microscopy. The measurements show that while Ph-BTBT-C10 and F4TCNQ present highly nonsymmetric injection and low currents, the CTC exhibits increased out-of-plane conduction and a reproducible polarity-dependent metal–semiconductor–metal response, consistent with a distinct interfacial energetics landscape and enhanced effective screening/injection behavior induced by charge transfer. The out-of-plane thermal conductivity of the CTC is 1.47 ± 0.24 W m−1 K−1 and that of Ph-BTBT-C10 is 0.25 ± 0.16 W m−1 K−1. Remarkably, F4TCNQ displays an unusually high out-of-plane thermal conductivity of 2.51 ± 0.83 W m−1 K−1, which, if confirmed by independent techniques or theoretical approaches, would establish it as an important benchmark for vertical heat transport in organic molecular films. Thus, CTC films provide an increased out-of-plane conductivity, while limiting the increase in the thermal conductivity, thereby highlighting donor–acceptor complex engineering as a promising strategy for designing high-performance thermoelectric materials.",
+  "abstract": "Threshold-voltage instability in p-GaN gate high-electron-mobility transistors is usually modelled by fitting trapping kinetics to single-stress transients, and the fitted models are rarely tested outside the calibration set. We develop a kinetic model with three charge populations, namely barrier electrons, gate-stack holes and drain-induced charge, linked by barrier feedback and a weighted gate–drain coupling, with all parameters bounded by physical ranges, and test it on two published datasets. For a fully depleted device, the model calibrated on gate stress, drain stress and two alternating gate–drain conditions predicts a third alternating condition, which was never fitted, with a root-mean-square error of 9.6 mV, against 64 to 124 mV for superposition, uniform coupling and models lacking either coupling mechanism. Leave-one-condition-out validation shows that transfer outside the calibrated gate-bias range is weaker and, at the highest bias, not better than superposition. Single-stress transients do not determine the coupling: converged parameter sets that are statistically indistinguishable on these data predict the alternating stress with errors from 9.6 to 146 mV, and adding two alternating-stress curves to the calibration removes this ambiguity. For a Schottky-gate device, the stress kinetics transfer to a temperature that was not fitted (coefficient of determination 0.93), whereas first-order release cannot describe the recovery, which indicates transport-limited detrapping.",
   "authors": [
-   "Maria Elisabetta Giglio",
-   "Alexandra Harbuzaru",
-   "L. Thomas",
-   "Dominique Vuillaume",
-   "Marta Mas‐Torrent"
+   "Ehsanur Rahman",
+   "Rubaiya Rahman"
   ],
   "cat": "papers",
-  "doi": "10.1021/acsaelm.6c01550",
+  "doi": "10.1088/1361-6463/aecf8e",
   "first_seen": "2026-12-19",
-  "focus": "computational",
-  "id": "c80f27cd422baa80",
+  "focus": "",
+  "id": "5c6a8d17f76fa865",
   "kind": "paper",
-  "kw_score": 7,
+  "kw_score": 5,
   "matched": [
-   "thermoelectric",
-   "semiconductor",
-   "thermal",
-   "materials"
+   "HEMTs",
+   "GaN",
+   "transistor"
   ],
   "mytools": [],
   "published": "2026-12-16",
   "relevance": 2,
-  "score": 4,
+  "score": 2,
   "source": "OpenAlex",
   "summary": {
    "by": "claude",
-   "how": "Structural/morphological characterization plus c-AFM and scanning thermal microscopy. Reported out-of-plane kappa: CTC 1.47 ± 0.24, Ph-BTBT-C10 0.25 ± 0.16, F4TCNQ 2.51 ± 0.83 W/m/K; the authors say the F4TCNQ value needs confirmation by independent techniques or theory.",
-   "impact": "Low relevance; experimental organic films. The unusually high F4TCNQ value is a possible target for a computational check, but it is outside current projects.",
-   "what": "Measures out-of-plane charge transport and thermal conductivity of Ph-BTBT-C10, F4TCNQ and their 1:1 charge-transfer complex thin films using conductive AFM and scanning thermal microscopy.",
-   "why": "Vertical charge injection and heat transport in solution-processed donor-acceptor films are largely unexplored."
+   "how": "Bounded-parameter model calibrated on gate, drain and alternating stress; predicts an unfitted alternating condition with 9.6 mV RMSE versus 64-124 mV for alternatives. Single-stress data do not fix the coupling (errors 9.6-146 mV across equivalent fits). For a Schottky-gate device, kinetics transfer to an unfitted temperature (R2 0.93).",
+   "impact": "Relevant to GaN HEMT context but about electrical trapping, not thermal; no self-heating or phonon content stated. The identifiability lesson (fits that look equivalent but extrapolate very differently) is also applicable to MLIP fitting.",
+   "what": "Kinetic model of threshold-voltage instability in p-GaN gate HEMTs with three charge populations, tested on two published datasets.",
+   "why": "Trapping models fitted to single-stress transients are rarely tested outside the calibration set."
   },
   "themes": [
-   "phonon"
+   "device"
   ],
-  "title": "Out-of-Plane Transport and Thermal Properties of an Organic Charge-Transfer Thin Film and Its Donor/Acceptor Constituents",
-  "url": "https://doi.org/10.1021/acsaelm.6c01550",
-  "venue": "ACS Applied Electronic Materials",
+  "title": "Identifiability and held-out prediction of coupled threshold-voltage kinetics in p-GaN gate HEMTs under gate and drain stress",
+  "url": "https://doi.org/10.1088/1361-6463/aecf8e",
+  "venue": "Journal of Physics D Applied Physics",
   "watched": []
  },
  {
@@ -288,6 +633,48 @@
   "title": "Interphase and Filler Network Engineering for Durable Multifunctional Polymer Nanocomposites: A Review",
   "url": "https://doi.org/10.3390/polym18243197",
   "venue": "Polymers",
+  "watched": []
+ },
+ {
+  "abstract": "Vertical charge injection and out-of-plane heat transport are central to organic electronic materials, yet remain largely unexplored in solution-processed thin films of donor–acceptor charge-transfer systems. Here, we investigate Ph-BTBT-C10, F4TCNQ, and their 1:1 charge-transfer complex (CTC) by combining structural and morphological characterization with conductive atomic force microscopy and scanning thermal microscopy. The measurements show that while Ph-BTBT-C10 and F4TCNQ present highly nonsymmetric injection and low currents, the CTC exhibits increased out-of-plane conduction and a reproducible polarity-dependent metal–semiconductor–metal response, consistent with a distinct interfacial energetics landscape and enhanced effective screening/injection behavior induced by charge transfer. The out-of-plane thermal conductivity of the CTC is 1.47 ± 0.24 W m−1 K−1 and that of Ph-BTBT-C10 is 0.25 ± 0.16 W m−1 K−1. Remarkably, F4TCNQ displays an unusually high out-of-plane thermal conductivity of 2.51 ± 0.83 W m−1 K−1, which, if confirmed by independent techniques or theoretical approaches, would establish it as an important benchmark for vertical heat transport in organic molecular films. Thus, CTC films provide an increased out-of-plane conductivity, while limiting the increase in the thermal conductivity, thereby highlighting donor–acceptor complex engineering as a promising strategy for designing high-performance thermoelectric materials.",
+  "authors": [
+   "Maria Elisabetta Giglio",
+   "Alexandra Harbuzaru",
+   "L. Thomas",
+   "Dominique Vuillaume",
+   "Marta Mas‐Torrent"
+  ],
+  "cat": "papers",
+  "doi": "10.1021/acsaelm.6c01550",
+  "first_seen": "2026-12-19",
+  "focus": "computational",
+  "id": "c80f27cd422baa80",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "thermoelectric",
+   "semiconductor",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-16",
+  "relevance": 2,
+  "score": 4,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Structural/morphological characterization plus c-AFM and scanning thermal microscopy. Reported out-of-plane kappa: CTC 1.47 ± 0.24, Ph-BTBT-C10 0.25 ± 0.16, F4TCNQ 2.51 ± 0.83 W/m/K; the authors say the F4TCNQ value needs confirmation by independent techniques or theory.",
+   "impact": "Low relevance; experimental organic films. The unusually high F4TCNQ value is a possible target for a computational check, but it is outside current projects.",
+   "what": "Measures out-of-plane charge transport and thermal conductivity of Ph-BTBT-C10, F4TCNQ and their 1:1 charge-transfer complex thin films using conductive AFM and scanning thermal microscopy.",
+   "why": "Vertical charge injection and heat transport in solution-processed donor-acceptor films are largely unexplored."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Out-of-Plane Transport and Thermal Properties of an Organic Charge-Transfer Thin Film and Its Donor/Acceptor Constituents",
+  "url": "https://doi.org/10.1021/acsaelm.6c01550",
+  "venue": "ACS Applied Electronic Materials",
   "watched": []
  },
  {

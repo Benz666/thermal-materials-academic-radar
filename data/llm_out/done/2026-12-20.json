@@ -1,0 +1,68 @@
+{
+ "summaries": {
+  "6a8170383820091c": {
+   "what": "A review of GaN power HEMT reliability that organises evidence from 288 references into a causal chain (stressor, mechanism, state change, failure mode) and proposes an experimental agenda.",
+   "why": "GaN HEMTs in megahertz power converters degrade by mechanisms unlike those of SiC MOSFETs, and no complete pathway from stressor to failure has been demonstrated.",
+   "how": "Link-by-link grading of published evidence. Findings include non-monotonic dynamic on-state resistance, failure moving to the solder in chip-scale packages, and lifetime projections that extrapolate far beyond the tests. Standards set no acceptance criterion.",
+   "impact": "Context for the GaN/AlGaN HEMT multiscale thermal modeling project: it is a reliability and packaging review, not a computational study, and the abstract does not mention thermal modeling. Mostly low relevance, but it shows where self-heating and package-level thermal stress matter for device lifetime.",
+   "relevance": 2
+  },
+  "2f3bcb92b109c170": {
+   "what": "First-principles study showing that biaxial strain produces a step-like increase in hole mobility in monolayer III–VI semiconductors through an inversion of orbital order at the valence band maximum.",
+   "why": "Hole transport in many 2D semiconductors is limited by heavy valence bands.",
+   "how": "Hole transport from electron-phonon coupling combined with the linear Boltzmann transport equation. Above a critical strain the band edge switches from heavy pz-dominated to dispersive px,y-dominated states. The enhancement is attributed to carrier redistribution in momentum space toward lower scattering rates, not only to effective mass.",
+   "impact": "The workflow (ab initio electron-phonon scattering plus linearised BTE) is related to the BTE side of the GaN/AlGaN HEMT and JAX-BTE projects. It concerns 2D hole mobility, not phonon thermal transport, so the direct overlap is limited.",
+   "relevance": 3
+  },
+  "6f7eeba376f31e52": {
+   "what": "Introduces SPICE-α, a dataset of over 1.8 million electric-field response calculations, and MACE-MDP, a MACE-based model that jointly predicts molecular dipole moments and anisotropic polarizability tensors.",
+   "why": "First-principles response properties are expensive, and large training data spanning molecular and condensed-phase environments are scarce.",
+   "how": "MACE-MDP is trained on SPICE-α. It reports first-principles accuracy at much lower cost and transfers from small molecules and dimers to oligomers and molecular crystals. It predicts IR and Raman spectra and identifies polymorphs.",
+   "impact": "MACE is in the reader's toolset (InGaAs, GaN MLIP pipelines). The paper shows MACE extended to tensorial response properties and its transferability across environments, which is relevant to MLIP generalisation and failure-mode questions. The system is organic molecules, not semiconductors.",
+   "relevance": 3
+  },
+  "310160db84e26777": {
+   "what": "Release of version 1.0 of SmoQyElPhQMC.jl, an open-source Julia package for scalable quantum Monte Carlo simulation of electron-phonon coupled model Hamiltonians.",
+   "why": "Simulating electron-phonon models needs algorithms that scale well in system size and inverse temperature.",
+   "how": "It builds on SmoQyDQMC.jl and implements improved algorithms for near-linear scaling for uncorrelated electron-phonon models. It has a flexible scripting interface and integrates with the Julia ecosystem.",
+   "impact": "Low relevance. It treats model Hamiltonians, not first-principles lattice dynamics or phonon BTE, so it does not map onto any current project.",
+   "relevance": 1
+  },
+  "64819d57c8023701": {
+   "what": "An ab initio method combining maximally localized Wannier functions with Allen's method to extract orbital-resolved electron-phonon scattering contributions to transport in transition metals, applied to fcc Pd and bcc Mo.",
+   "why": "Transport in transition metals needs inter-orbital hybridization, which simplified single-band models capture poorly.",
+   "how": "Orbital-resolved transport spectral functions. Adding the two scattering channels in parallel gives results close to the full Allen calculation. The absence of a d-peak at the Fermi level in Mo enhances s-s scattering.",
+   "impact": "Mostly low relevance: it covers metals and electronic transport, not semiconductor phonon transport. The electron-phonon and Wannier machinery has some conceptual overlap with interface and metal-contact thermal conductance questions.",
+   "relevance": 2
+  },
+  "6d3218df9b914879": {
+   "what": "A study of armchair graphene nanoribbons with symmetric periodic vacancy superlattices. It reports frequency-selective phonon filtering and a maximum room-temperature ZT of 0.45, about 19 times the pristine nanoribbon.",
+   "why": "Defect engineering could enhance thermoelectric performance by tailoring charge and heat transport in nanoribbons.",
+   "how": "The abstract points to harmonic, elastic phonon transmission and coherent resonant electronic transmission. It gives size-independent rules for the 3p+2 family. The specific numerical method is not stated in the abstract.",
+   "impact": "Low relevance. It is a harmonic-transmission nanoribbon study with no anharmonicity or MLIP component and does not concern the reader's materials. Its frequency-selective phonon filtering is loosely related to phonon-spectrum-resolved ideas such as the band discretization in JAX-BTE.",
+   "relevance": 2
+  },
+  "29601dc5ae2af206": {
+   "what": "Extends the two-metal-atom kth-nearest-neighbor (2M-kNN) model from binary to multicomponent alloys to predict configuration energies. Combined with Monte Carlo, it is applied to fcc systems from binary to quinary, including PdPtCuAgAu.",
+   "why": "The view that equates high-entropy alloys with structural disorder needs re-examination, because ordering versus disordering depends on the enthalpy-entropy balance.",
+   "how": "Interaction parameters are extracted non-iteratively from only 5 × N × (N − 1) DFT calculations, far fewer than cluster expansion or machine-learning potentials need. The abstract reports that short-range order in the quinary alloy reduces entropy by only about 6.5% of the ideal configurational entropy near 0 K, and that this order persists at 1500 K.",
+   "impact": "Low relevance to the current projects, which are semiconductors and oxides. Its data-efficient, interpretable alternative to cluster expansion or MLIPs is of conceptual interest for MLIP data efficiency.",
+   "relevance": 2
+  },
+  "da7f7ebed0e1869a": {
+   "what": "An experimental study of thermoelectric transport in quaternary InAlGaN/GaN thin films grown by MOVPE on sapphire at 800–1000 °C. The 800 °C sample has the highest Seebeck coefficient (700 μV/K), the lowest thermal conductivity (19.3 W/m·K) and zT of 0.037.",
+   "why": "Quaternary InAlGaN is largely unexplored for thermoelectrics.",
+   "how": "Films with low In and Al content were grown at different temperatures. The abstract attributes the low thermal conductivity to boundary phonon scattering from compositional disorder and V-pits, with the lowest value at 800 °C.",
+   "impact": "Experimental, so mostly low relevance. It gives measured thermal conductivity for III-nitride alloy films, which could serve as a rough comparison point for the AlGaN MLIP pipeline in the GaN/AlGaN HEMT project, though the films are defective.",
+   "relevance": 2
+  },
+  "2791182316586e88": {
+   "what": "Bottom-up aliovalent Ag+/Sb3+ substitution in Cu2SnSe3 nanocrystals made by one-pot colloidal synthesis. Cu2Sn0.98(AgSb)0.01Se3 reaches a peak ZT of 0.99 at 768 K and a power factor of 0.84 mW m⁻¹ K⁻².",
+   "why": "Electrical and thermal transport are hard to optimise together in Cu2SnSe3 because carrier activation is coupled with scattering and heat transport.",
+   "how": "Colloidal synthesis, thermal treatment and pressure-assisted consolidation. Substitutional disorder and fine grains suppress lattice thermal conductivity.",
+   "impact": "Low relevance. It is a synthesis and measurement study of a thermoelectric chalcogenide, with no connection to the GaN, InGaAs, BAs or oxide projects.",
+   "relevance": 1
+  }
+ },
+ "new_items": []
+}
