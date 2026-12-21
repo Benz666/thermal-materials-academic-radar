@@ -1,35 +1,40 @@
 [
  {
-  "abstract": "Large ASME venue with nano/micro-scale heat transfer tracks; abstracts usually due Feb–Mar. No deadline sentences found on the page.",
+  "abstract": "Device/package thermal modeling, cooling; strong industry attendance (Intel, AMD, Meta, NVIDIA). No deadline sentences found on the page.",
   "always": true,
   "authors": [],
   "cat": "conferences",
-  "conf_name": "ASME IMECE",
+  "conf_name": "ASME InterPACK",
   "doi": "",
-  "first_seen": "2026-12-19",
+  "first_seen": "2026-12-21",
   "fit": "submit",
   "focus": "",
-  "id": "57c618644a087d69",
+  "id": "4d338d9b4e9b7ecb",
   "kind": "conference",
-  "kw_score": 3,
-  "matched": [],
+  "kw_score": 4,
+  "matched": [
+   "cooling",
+   "thermal"
+  ],
   "mytools": [],
-  "page_excerpt": "2027 IMECE® International Mechanical Engineering Congress & Exposition® Skip to content ASME International® Authors/Organizers LOGIN Menu International Mechanical Engineering Congress & Exposition® In-Person Event Orange County Convention Center Orlando, Florida, USA October 31 – November 4, 2027 Conference: October 31 - November 4, 2027 Exhibition: November 1 - 3, 2027 Need Help? Submit Abstract IMECE 2027 ASME's International Mechanical Engineering Congress & Exposition (IMECE) is the only event where research leaders from academia, government, and industry converge to make connections and share insights for innovation across engineering disciplines. Present Your Research or Attend to: Meet your next R&D partner or employer in academia, industry, or government Unlock new research ideas and deepen your expertise across nearly 20 technical tracks Build your résumé and your organization's brand Share your insights with ASME’s largest and most diverse conference community Don't miss your chance to connect with 2,000+ research leaders, advance your career, and innovate at the intersection of engineering disciplines. Important Dates Mar 02 March 02, 2027 Abstract Submission Mar 16 March 16, 2027 Author Notification of Abstract Decision Apr 27 April 27, 2027 Copyright Opens Apr 27 April 27, 2027 Submission of Draft Jun 01 June 01, 2027 Draft Reviews Completed Jun 15 June 15, 2027 Notification of Draft Acceptance Jun 29 June 29, 2027 Abstract Submission (Presentation Only & Posters",
-  "published": "2026-12-19",
+  "page_excerpt": "2026 InterPACK® Conference & Exhibition | October 2026 Skip to content ASME International® Authors/Organizers LOGIN Menu The International Technical Conference on Packaging and Integration of Electronic and Photonic Microsystems In-Person Event San Diego Marriott Mission Valley San Diego, California October 26–29, 2026 Register Now Technical Session Schedule Announced Get a detailed overview of the sessions and presentations taking place at InterPACK 2026 in San Diego, CA. View Technical Sessions InterPACK 2026 InterPACK is the leading global forum for cutting‑edge research, development, manufacturing, and applications in electronics packaging and heterogeneous integration. As the flagship conference of the ASME Electronic and Photonic Packaging Division (EPPD), InterPACK brings together the full systems ecosystem — from advanced materials and thermal management to next‑generation computing architectures and intelligent, connected devices. The program spans Heterogeneous Integration, Servers of the Future, Edge and Cloud Computing, Internet of Things, Additive and Printed Electronics, Flexible and Wearable Electronics, Photonics and Optics, Power Electronics, Energy Conversion and Storage, and Autonomous, Hybrid, and Electric Vehicles. InterPACK's international community is one of its greatest strengths. The conference fosters meaningful collaboration among industry leaders, academic researchers, national laboratories, funding agencies, start‑ups, and entrepreneurs. Alongside",
+  "published": "2026-12-21",
   "relevance": 3,
-  "score": 3,
+  "score": 4,
   "source": "Conference watch",
   "summary": {
    "by": "claude",
-   "how": "Abstract submission deadline March 2, 2027; abstract decision March 16; draft submission April 27; draft acceptance notification June 15, 2027.",
-   "impact": "Worth considering for phonon transport or HEMT thermal modeling results from the Luo group; it is a US meeting with a deadline in March 2027.",
-   "what": "ASME IMECE 2027 will be held October 31 - November 4, 2027 at the Orange County Convention Center in Orlando, Florida.",
-   "why": "Large ASME congress with nano/micro-scale heat transfer tracks."
+   "how": "In-person event; no deadline sentences found on the page.",
+   "impact": "Good venue for electronics-cooling and GaN thermal-modeling work and industry networking, but the 2026 edition is already past its submission stage; watch for the 2027 call.",
+   "what": "ASME InterPACK 2026 website updated; the conference is October 26-29, 2026 in San Diego, with the technical session schedule announced.",
+   "why": "Flagship forum for electronics packaging, heterogeneous integration and thermal management."
   },
-  "themes": [],
-  "title": "ASME IMECE — website updated",
-  "url": "https://event.asme.org/IMECE",
-  "venue": "Mechanical engineering congress (heat transfer tracks)",
+  "themes": [
+   "industry"
+  ],
+  "title": "ASME InterPACK — website updated",
+  "url": "https://event.asme.org/InterPACK",
+  "venue": "Electronic packaging & thermal management",
   "watched": []
  },
  {
@@ -67,6 +72,39 @@
   "title": "ASTFE Thermal and Fluids Engineering Conference (TFEC) — website updated",
   "url": "https://www.astfe.org/",
   "venue": "Thermal-fluid sciences",
+  "watched": []
+ },
+ {
+  "abstract": "Large ASME venue with nano/micro-scale heat transfer tracks; abstracts usually due Feb–Mar. No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "ASME IMECE",
+  "doi": "",
+  "first_seen": "2026-12-19",
+  "fit": "submit",
+  "focus": "",
+  "id": "57c618644a087d69",
+  "kind": "conference",
+  "kw_score": 3,
+  "matched": [],
+  "mytools": [],
+  "page_excerpt": "2027 IMECE® International Mechanical Engineering Congress & Exposition® Skip to content ASME International® Authors/Organizers LOGIN Menu International Mechanical Engineering Congress & Exposition® In-Person Event Orange County Convention Center Orlando, Florida, USA October 31 – November 4, 2027 Conference: October 31 - November 4, 2027 Exhibition: November 1 - 3, 2027 Need Help? Submit Abstract IMECE 2027 ASME's International Mechanical Engineering Congress & Exposition (IMECE) is the only event where research leaders from academia, government, and industry converge to make connections and share insights for innovation across engineering disciplines. Present Your Research or Attend to: Meet your next R&D partner or employer in academia, industry, or government Unlock new research ideas and deepen your expertise across nearly 20 technical tracks Build your résumé and your organization's brand Share your insights with ASME’s largest and most diverse conference community Don't miss your chance to connect with 2,000+ research leaders, advance your career, and innovate at the intersection of engineering disciplines. Important Dates Mar 02 March 02, 2027 Abstract Submission Mar 16 March 16, 2027 Author Notification of Abstract Decision Apr 27 April 27, 2027 Copyright Opens Apr 27 April 27, 2027 Submission of Draft Jun 01 June 01, 2027 Draft Reviews Completed Jun 15 June 15, 2027 Notification of Draft Acceptance Jun 29 June 29, 2027 Abstract Submission (Presentation Only & Posters",
+  "published": "2026-12-19",
+  "relevance": 3,
+  "score": 3,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "Abstract submission deadline March 2, 2027; abstract decision March 16; draft submission April 27; draft acceptance notification June 15, 2027.",
+   "impact": "Worth considering for phonon transport or HEMT thermal modeling results from the Luo group; it is a US meeting with a deadline in March 2027.",
+   "what": "ASME IMECE 2027 will be held October 31 - November 4, 2027 at the Orange County Convention Center in Orlando, Florida.",
+   "why": "Large ASME congress with nano/micro-scale heat transfer tracks."
+  },
+  "themes": [],
+  "title": "ASME IMECE — website updated",
+  "url": "https://event.asme.org/IMECE",
+  "venue": "Mechanical engineering congress (heat transfer tracks)",
   "watched": []
  },
  {

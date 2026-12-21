@@ -1,5 +1,114 @@
 [
  {
+  "abstract": "OpenComplex2 (OC2) is a generative foundation model that bridges static structure prediction and dynamic ensemble modeling of biomolecular systems. Topics: computational-biology, computational-geometry, computational-physics, folding, foundation-model, molecular, molecular-dynamics, molecule.",
+  "authors": [
+   "ocx-lab"
+  ],
+  "cat": "industry",
+  "created": "2024-11-28",
+  "doi": "",
+  "first_seen": "2026-12-21",
+  "focus": "",
+  "id": "97dd7682df6b4fb1",
+  "kind": "repo",
+  "kw_score": 1,
+  "matched": [
+   "physics"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "relevance": 1,
+  "score": -5,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 43,
+  "summary": {
+   "by": "claude",
+   "how": "Open-source Python repository on GitHub.",
+   "impact": "Low relevance: biomolecular, not materials thermal transport.",
+   "what": "OpenComplex2 is a generative foundation model bridging static structure prediction and dynamic ensemble modeling of biomolecular systems.",
+   "why": "Not stated in the description beyond bridging static and dynamic modeling."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "ocx-lab/OpenComplex2",
+  "url": "https://github.com/ocx-lab/OpenComplex2",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "A Python toolkit for the analyis of lipid membrane simulations Topics: lipids, molecular-dynamics, python3.",
+  "authors": [
+   "p-j-smith"
+  ],
+  "cat": "industry",
+  "created": "2021-02-08",
+  "doi": "",
+  "first_seen": "2026-12-21",
+  "focus": "",
+  "id": "49441d7b8ba752d0",
+  "kind": "repo",
+  "kw_score": 1,
+  "matched": [
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-17",
+  "relevance": 1,
+  "score": -5,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 37,
+  "summary": {
+   "by": "claude",
+   "how": "Python package for MD trajectory analysis.",
+   "impact": "Low relevance: lipid membranes, not phonon or semiconductor work.",
+   "what": "lipyphilic is a Python toolkit for analyzing lipid membrane molecular dynamics simulations.",
+   "why": "Not stated."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "p-j-smith/lipyphilic",
+  "url": "https://github.com/p-j-smith/lipyphilic",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "The District Court Munich, Germany (Landgericht München I) has issued another judgement in a patent infringement case concerning gallium nitride (GaN) technology between Infineon Technologies AG of Munich, Germany and China-based Innoscience (Suzhou) Technology Holding Co Ltd (which manufactures GaN-on-silicon power chips on 8” silicon wafers). This decision follows the ruling of the German Federal Patent Court of 10 December. In a nullity action brought by Innoscience, the Federal Patent Court eventually upheld the patent in amended form...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-19",
+  "focus": "",
+  "id": "b551353c188e6214",
+  "kind": "news",
+  "kw_score": 4,
+  "matched": [
+   "GaN"
+  ],
+  "mytools": [],
+  "published": "2026-12-18",
+  "relevance": 1,
+  "score": -2,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "Court judgements; no technical detail stated.",
+   "impact": "Low relevance. Legal news about the GaN power industry.",
+   "what": "Munich District Court confirmed an infringement judgement against Innoscience in the Infineon GaN patent case, following the 10 December Federal Patent Court ruling that upheld the patent in amended form.",
+   "why": "Ongoing GaN power-device patent dispute."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Munich District Court confirms infringement judgement against Innoscience in Infineon GaN patent case",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-innoscience-181226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
   "abstract": "A differentiable simulator for scientific machine learning (SciML) with N-body problems, including astrophysical and molecular dynamics Topics: algorithmic-differentiation, automatic-differentiation, differentiable-programming, geometric-algorithms, molecular-dynamics, molecular-dynamics-simulation, scientific-machine-learning, sciml, symbolic-integration.",
   "authors": [
    "SciML"
@@ -39,36 +148,37 @@
   "watched": []
  },
  {
-  "abstract": "The District Court Munich, Germany (Landgericht München I) has issued another judgement in a patent infringement case concerning gallium nitride (GaN) technology between Infineon Technologies AG of Munich, Germany and China-based Innoscience (Suzhou) Technology Holding Co Ltd (which manufactures GaN-on-silicon power chips on 8” silicon wafers). This decision follows the ruling of the German Federal Patent Court of 10 December. In a nullity action brought by Innoscience, the Federal Patent Court eventually upheld the patent in amended form...",
+  "abstract": "Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bonding yield model with electrostatic discharge (ESD) risk, die edge defect, and mechanical stress models, and shows that bonding failures are pad-location-dependent. Using this yield model, we develop an I/O optimization framework that identifies high-risk regions and guides pin assignment to mitigate failures in multi-chiplet architectures while respecting reach-dependent I/O placement constraints. Our results demonstrate improvements in yield of up to 19.9%pt on an example system compared to random bump assignment.” Find the technical paper here . December 2026. Alexander Phillip Graening, Jialong Chen, Zhichao Chen, Marko Simicic, Jooyeon Jeong, and Puneet Gupta. “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” arXiv:2612.27558, December 16, 2026. DOI: 10.48550/arXiv.2612.27558. The post Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec) appeared first on Semiconductor Engineering .",
   "authors": [],
   "cat": "industry",
   "doi": "",
   "first_seen": "2026-12-19",
   "focus": "",
-  "id": "b551353c188e6214",
+  "id": "d355e5279f19e7c3",
   "kind": "news",
-  "kw_score": 4,
+  "kw_score": 8,
   "matched": [
-   "GaN"
+   "chiplet",
+   "semiconductor"
   ],
   "mytools": [],
   "published": "2026-12-18",
   "relevance": 1,
-  "score": -2,
-  "source": "Semiconductor Today",
+  "score": 2,
+  "source": "Semiconductor Engineering",
   "summary": {
    "by": "claude",
-   "how": "Court judgements; no technical detail stated.",
-   "impact": "Low relevance. Legal news about the GaN power industry.",
-   "what": "Munich District Court confirmed an infringement judgement against Innoscience in the Infineon GaN patent case, following the 10 December Federal Patent Court ruling that upheld the patent in amended form.",
-   "why": "Ongoing GaN power-device patent dispute."
+   "how": "Extends a bonding yield model with ESD risk, die-edge defects and mechanical stress, then optimizes pin assignment; reports up to 19.9 percentage-point yield improvement versus random bump assignment on an example system.",
+   "impact": "Low relevance. Yield and I/O placement, not thermal; only context on 3D-integration trends in the industry.",
+   "what": "UCLA and imec paper on yield-aware I/O planning for hybrid-bonded chiplets.",
+   "why": "Bonding yield is a critical issue in 3D-stacked chiplets."
   },
   "themes": [
-   "industry"
+   "device"
   ],
-  "title": "Munich District Court confirms infringement judgement against Innoscience in Infineon GaN patent case",
-  "url": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-innoscience-181226.shtml",
-  "venue": "Semiconductor Today",
+  "title": "Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)",
+  "url": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec/",
+  "venue": "Semiconductor Engineering",
   "watched": []
  },
  {
@@ -138,40 +248,6 @@
   "title": "Mitsubishi Chemical and Japan Steel Works develop 6-inch GaN substrates for power semiconductors",
   "url": "https://www.semiconductor-today.com/news_items/2026/dec/mitsubishichemical-japansteel-181226.shtml",
   "venue": "Semiconductor Today",
-  "watched": []
- },
- {
-  "abstract": "Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bonding yield model with electrostatic discharge (ESD) risk, die edge defect, and mechanical stress models, and shows that bonding failures are pad-location-dependent. Using this yield model, we develop an I/O optimization framework that identifies high-risk regions and guides pin assignment to mitigate failures in multi-chiplet architectures while respecting reach-dependent I/O placement constraints. Our results demonstrate improvements in yield of up to 19.9%pt on an example system compared to random bump assignment.” Find the technical paper here . December 2026. Alexander Phillip Graening, Jialong Chen, Zhichao Chen, Marko Simicic, Jooyeon Jeong, and Puneet Gupta. “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” arXiv:2612.27558, December 16, 2026. DOI: 10.48550/arXiv.2612.27558. The post Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec) appeared first on Semiconductor Engineering .",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-19",
-  "focus": "",
-  "id": "d355e5279f19e7c3",
-  "kind": "news",
-  "kw_score": 8,
-  "matched": [
-   "chiplet",
-   "semiconductor"
-  ],
-  "mytools": [],
-  "published": "2026-12-18",
-  "relevance": 1,
-  "score": 2,
-  "source": "Semiconductor Engineering",
-  "summary": {
-   "by": "claude",
-   "how": "Extends a bonding yield model with ESD risk, die-edge defects and mechanical stress, then optimizes pin assignment; reports up to 19.9 percentage-point yield improvement versus random bump assignment on an example system.",
-   "impact": "Low relevance. Yield and I/O placement, not thermal; only context on 3D-integration trends in the industry.",
-   "what": "UCLA and imec paper on yield-aware I/O planning for hybrid-bonded chiplets.",
-   "why": "Bonding yield is a critical issue in 3D-stacked chiplets."
-  },
-  "themes": [
-   "device"
-  ],
-  "title": "Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)",
-  "url": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec/",
-  "venue": "Semiconductor Engineering",
   "watched": []
  },
  {

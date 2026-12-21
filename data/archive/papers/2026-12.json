@@ -1,29 +1,75 @@
 [
  {
-  "abstract": "The thermoelectric (TE) properties of binary GaN and ternary III-nitrides such as AlGaN and InGaN have been widely investigated. However, the quaternary alloy InAlGaN remains largely unexplored for thermoelectric applications. In this work, we investigate InAlGaN/GaN thin films with low indium and aluminum content grown via metal–organic vapor phase epitaxy (MOVPE) on sapphire substrates. The work demonstrates the influence of the growth temperature between 800 and 1000 °C on carrier transport and phonon scattering. Despite the lower electrical conductivity, the 800 °C grown sample achieves the highest absolute Seebeck coefficient of 700 μVK–1 and power factor of 2.32 × 10–3 W m1–K–2. This is attributed to the high density of V-pits observed in this sample, which may contribute to enhanced phonon scattering. In contrast, the 1000 °C sample exhibits the highest electrical conductivity but a reduced Seebeck coefficient of 485 μVK–1. This is due to uniform Al/Ga incorporation and suppressed nanoscale compositional fluctuations. Furthermore, the thermal conductivity is minimized to 19.3 W m–1K–1 at 800 °C due to enhanced boundary phonon scattering from compositional disorder. Consequently, the figure of merit (zT) maximizes to 0.037 for the sample grown at 800 °C, highlighting the trade-off between electronic and thermal transport. These results elucidate the role of growth temperature in InAlGaN-based TE materials.",
+  "abstract": "Direct GaN/Si integration by surface-activated bonding avoids the high-temperature growth and thick buffer layers required for heteroepitaxy, but the bonding-induced amorphous interlayer can impede heat dissipation. Here, we combine interfacial characterization, finite-element analysis, and nonequilibrium molecular dynamics to clarify how this interlayer affects mechanical integrity and spectral phonon transport. Transmission electron microscopy reveals a continuous amorphous layer at the bonded interface. The bonding strength reaches 10.5 MPa after annealing at 500 °C, whereas higher-temperature annealing produces edge-localized stress and interfacial delamination. As the disordered interfacial region thickens, the spectral interfacial thermal conductance decreases by more than 50%. This reduction is dominated by the suppression of elastic phonon transmission below the approximate Si cutoff frequency of 16 THz, while the inelastic contribution above this cutoff changes only weakly. These results identify bonding-induced interfacial disorder, rather than the intrinsic phonon-spectrum mismatch, as the dominant source of thermal resistance in bonded GaN/Si heterostructures.",
   "authors": [
-   "Priyanka Goel",
-   "Raju Ramesh",
-   "Eino Tyrvänen",
-   "Tharindu Diviyakaduwage Don",
-   "Balaji Devakumar",
-   "Ilkka Juhani Tittonen"
+   "Chen Luo",
+   "Rui Huang",
+   "Chenglong Jiang",
+   "Shiqian Hu",
+   "Junhao Chu",
+   "Xing Wu"
   ],
   "cat": "papers",
-  "doi": "10.1021/acsomega.6c08804",
-  "first_seen": "2026-12-20",
+  "doi": "10.1063/5.0352098",
+  "first_seen": "2026-12-21",
   "focus": "experimental",
-  "id": "da7f7ebed0e1869a",
+  "id": "3860159cf2722e5d",
   "kind": "paper",
   "kw_score": 5,
   "matched": [
-   "thermoelectric",
    "phonon",
+   "amorphous",
    "GaN",
-   "AlGaN",
-   "substrate",
-   "thermal",
-   "materials"
+   "interface",
+   "heterostructure",
+   "interlayer",
+   "heat",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-21",
+  "relevance": 3,
+  "score": 5,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Bond strength reaches 10.5 MPa after 500 C annealing; thicker disorder cuts spectral interfacial conductance by over 50%, mainly by suppressing elastic phonon transmission below the ~16 THz Si cutoff.",
+   "impact": "Relevant to GaN/Al2O3 interface and GaN HEMT thermal modeling: spectral elastic versus inelastic decomposition at a disordered GaN interface. Mostly experimental, with an MD component.",
+   "what": "Combines TEM, finite-element analysis and NEMD on surface-activated-bonded GaN/Si with an amorphous interlayer.",
+   "why": "The bonding-induced amorphous layer can impede heat dissipation in direct GaN/Si integration."
+  },
+  "themes": [
+   "interface"
+  ],
+  "title": "Bonding-induced interfacial disorder selectively suppresses elastic phonon transport across GaN/Si interfaces",
+  "url": "https://doi.org/10.1063/5.0352098",
+  "venue": "Applied Physics Letters",
+  "watched": []
+ },
+ {
+  "abstract": "",
+  "authors": [
+   "Xixin Rao",
+   "Wenlong Wang",
+   "Songcheng Li",
+   "Yipeng Wu",
+   "Haitao Zhang",
+   "Chengdi Xiao"
+  ],
+  "cat": "papers",
+  "doi": "10.1016/j.micrna.2026.209080",
+  "first_seen": "2026-12-21",
+  "focus": "",
+  "id": "809f4d8f7b579210",
+  "kind": "paper",
+  "kw_score": 5,
+  "matched": [
+   "GaN",
+   "AlN",
+   "SiC",
+   "heterostructure",
+   "strain",
+   "thermal"
   ],
   "mytools": [],
   "published": "2026-12-18",
@@ -32,18 +78,202 @@
   "source": "OpenAlex",
   "summary": {
    "by": "claude",
-   "how": "Films with low In and Al content were grown at different temperatures. The abstract attributes the low thermal conductivity to boundary phonon scattering from compositional disorder and V-pits, with the lowest value at 800 °C.",
-   "impact": "Experimental, so mostly low relevance. It gives measured thermal conductivity for III-nitride alloy films, which could serve as a rough comparison point for the AlGaN MLIP pipeline in the GaN/AlGaN HEMT project, though the films are defective.",
-   "what": "An experimental study of thermoelectric transport in quaternary InAlGaN/GaN thin films grown by MOVPE on sapphire at 800–1000 °C. The 800 °C sample has the highest Seebeck coefficient (700 μV/K), the lowest thermal conductivity (19.3 W/m·K) and zT of 0.037.",
-   "why": "Quaternary InAlGaN is largely unexplored for thermoelectrics."
+   "how": "Not stated in the abstract.",
+   "impact": "Title suggests relevance to GaN HEMT thermal modeling (bottleneck migration among layers), but method and rigor cannot be judged without an abstract.",
+   "what": "Studies biaxial strain effects on series thermal resistance in GaN/AlN/4H-SiC heterostructures; no abstract was provided.",
+   "why": "Not stated in the abstract."
   },
   "themes": [
-   "phonon",
    "device"
   ],
-  "title": "Growth Temperature-Dependent Thermoelectric Transport in Quaternary InAlGaN Thin Films",
-  "url": "https://doi.org/10.1021/acsomega.6c08804",
-  "venue": "ACS Omega",
+  "title": "Biaxial strain drives series thermal-resistance redistribution and bottleneck migration in GaN/AlN/4H-SiC heterostructures",
+  "url": "https://doi.org/10.1016/j.micrna.2026.209080",
+  "venue": "Micro and Nanostructures",
+  "watched": []
+ },
+ {
+  "abstract": "Fractional differential equations (FDEs) have emerged as a powerful mathematical model for describing various complex physical phenomena involving memory and hereditary effects. Among them, the fractional Bagley-Torvik equation(BTE) plays an important role in representing the movement of rigid bodies submerged in viscous fluids and many other engineering applications. However, various conventional numerical methods were introduced for solving fractional differential equations, the non-local behavior of the fractional derivatives leads to considerable challenges, particularly in terms of accuracy, discretization, and computational cost. These challenges have encouraged the adoption of neural network-based approaches, such as Physics-Informed Neural Networks (PINNs) which incorporate the underlying differential equation within the learning framework and facilitate a mesh-free framework for approximating solutions. In this study, a wavelet-activated fractional Physics-Informed Neural Network (fPINN) framework is proposed for approximating solutions of the fractional order Bagley-Torvik equation. The proposed framework combines the flexibility of fPINNs with hard Physics-Informed Neural Networks (hard-PINNs) for exact incorporation of boundary conditions with Residual-Based Attention (RBA) for adaptive weighting of residuals during training. The network architecture is investigated using Morlet, Mexican Hat, and Gaussian wavelet as activation functions, with their performance assessed in comparison with the conventional hyperbolic tangent activation function. A comparative analysis is carried out to examine the influence of the activation functions on the convergence behavior, approximation accuracy, and training efficiency. Furthermore, an ablation study is performed to…",
+  "authors": [
+   "P. S. Anupriya",
+   "Sripathy Budhi"
+  ],
+  "cat": "papers",
+  "doi": "10.3389/fams.2026.1978056",
+  "first_seen": "2026-12-21",
+  "focus": "computational",
+  "id": "3a06a9a8de7e6309",
+  "kind": "paper",
+  "kw_score": 6,
+  "matched": [
+   "BTE",
+   "physics"
+  ],
+  "mytools": [],
+  "published": "2026-12-18",
+  "relevance": 1,
+  "score": 0,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Compares Morlet, Mexican Hat, Gaussian wavelet and tanh activations on convergence, accuracy and training efficiency, with an ablation study.",
+   "impact": "Low relevance: BTE here is the Bagley-Torvik equation, not the Boltzmann transport equation.",
+   "what": "Proposes a wavelet-activated fractional PINN with hard boundary conditions and residual-based attention for the fractional Bagley-Torvik equation.",
+   "why": "Non-local fractional derivatives make conventional numerical methods costly and inaccurate."
+  },
+  "themes": [
+   "bte"
+  ],
+  "title": "Wavelet activated hard residual-based attention fractional physics-informed neural networks for solving Bagley–Torvik equations",
+  "url": "https://doi.org/10.3389/fams.2026.1978056",
+  "venue": "Frontiers in Applied Mathematics and Statistics",
+  "watched": []
+ },
+ {
+  "abstract": "Abstract Metal ion–ligand interactions govern reactivity, bioavailability, and catalytic function across chemistry and biology, yet the many-body effects underlying water exchange around multivalent metal ions remain difficult to capture with classical force fields. Ab initio molecular dynamics (AIMD), by contrast, provides accurate results but is limited to picosecond-time scale sampling by its high computational cost. Machine learning force fields (MLFFs) offer a promising route to quantum-mechanics-level accuracy at force-field-level cost, but we show that existing MACE foundation models that were trained on materials predict an incorrect coordination number for Zn2+ in aqueous phase. To address this gap, we developed a CREST-based enhanced-sampling workflow to generate diverse quantum mechanical reference data and trained specialized E(3)-equivariant MACE models for Zn2+, Ca2+, and La3+ in aqueous solution. Systematic benchmarking of DFT functionals, model hyperparameters, data precision, and water geometry shows that model performance is sensitive to several of these choices, underscoring the need for careful validation. Encouragingly, the resulting specialized MACE models accurately reproduce hydration structures, coordination number distributions, and water-exchange kinetics in excellent agreement with experiment and AIMD, outperforming classical force fields (12–6, 12–6–4, and AMOEBA) in simultaneously capturing energetics and mechanism. We further extend this approach to ML/MM simulations of the metalloenzyme thermolysin, reproducing the monodentate/bidentate switching of Glu166 and capturing Zn2+ coordination number flexibility over a 2 ns trajectory─a time scale inaccessible to conventional QM/MM. These results demonstrate that specialized MLFFs provide a…",
+  "authors": [
+   "Madelyn Smith",
+   "Pengfei Li"
+  ],
+  "cat": "papers",
+  "doi": "10.1021/acs.jctc.6c01475",
+  "first_seen": "2026-12-21",
+  "focus": "computational",
+  "id": "cfe167754eddfc3e",
+  "kind": "paper",
+  "kw_score": 10,
+  "matched": [
+   "MACE",
+   "transferab",
+   "benchmark",
+   "DFT",
+   "workflow",
+   "simulation",
+   "materials",
+   "chemistry"
+  ],
+  "mytools": [
+   "MACE"
+  ],
+  "published": "2026-12-21",
+  "relevance": 3,
+  "score": 10,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Benchmarks DFT functionals, hyperparameters, data precision and water geometry; the models reproduce hydration structure and water-exchange kinetics versus experiment and AIMD, and are extended to ML/MM of thermolysin over 2 ns.",
+   "impact": "Low relevance to the phonon projects as a system, but a concrete example of a MACE foundation-model failure and the fix by targeted data generation, relevant to the InGaAs MACE vs Deep Potential comparison.",
+   "what": "Develops specialized E(3)-equivariant MACE models for Zn2+, Ca2+ and La3+ in water using a CREST-based enhanced-sampling workflow for reference data.",
+   "why": "Existing MACE foundation models trained on materials predict an incorrect Zn2+ coordination number in aqueous phase; classical force fields miss many-body effects."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Capturing Many-Body Effects for Metal Ions in Aqueous Phase through Developing Specialized Machine Learning Force Fields",
+  "url": "https://doi.org/10.1021/acs.jctc.6c01475",
+  "venue": "Journal of Chemical Theory and Computation",
+  "watched": []
+ },
+ {
+  "abstract": "Diamond/Si heterogeneous integration combines the high thermal conductivity of diamond with the device compatibility of the Si platform. However, the pronounced atomistic and mass mismatch impedes thermal transport across the interface and leads to a high thermal boundary resistance (TBR). Here, the crystalline 3C-SiC and amorphous SiC (a-SiC) are introduced as interlayers in diamond/Si heterostructures to investigate the structural order effects on SiC-mediated interfacial thermal transport. Neuroevolution potential was trained for revealing the phonon bridge effect on diamond/Si TBR via non-equilibrium molecular dynamics simulations. At 300 K, the crystalline 3C-SiC interlayer enhances interfacial thermal transport, and a layer of approximately 4 nm is sufficient to establish an effective phonon-bridging pathway reducing the TBR from 4.02 to 3.30 m2 K GW−1 relative to direct diamond/Si contact. In contrast, for a-SiC heterostructures, the TBR increases from 5.62 to 11.59 m2 K GW−1 as interlayer thickness increases from 2 to 8 nm. The vibrational spectra and diffuse mismatch model estimates suggest that 3C-SiC provides complementary transmission windows at the interfaces. The contrasting thickness trends at fixed composition underscore the role of structural order in interfacial heat transport. From 200 to 600 K, the TBR decreases with increasing temperature at the direct diamond/Si interface and in all heterostructures containing 3C-SiC interlayers. For the crystalline junction examined, increased vibrational density of states overlap and the greater spatial extent of selected vibrations indicated by the phonon participation ratio are consistent with this decrease. These results highlight the importance of interlayer thickness and structural order in phonon-bridge…",
+  "authors": [
+   "Yuhan Guo",
+   "Dewei Zhang",
+   "Rui Li",
+   "Shenghong Ju",
+   "Bingyang Cao"
+  ],
+  "cat": "papers",
+  "doi": "10.1063/5.0366475",
+  "first_seen": "2026-12-21",
+  "focus": "computational",
+  "id": "f74cb69c059d735a",
+  "kind": "paper",
+  "kw_score": 12,
+  "matched": [
+   "phonon",
+   "amorphous",
+   "SiC",
+   "diamond",
+   "interface",
+   "heterostructure",
+   "interlayer",
+   "heat",
+   "thermal",
+   "atomistic",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-21",
+  "relevance": 5,
+  "score": 18,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "At 300 K a ~4 nm 3C-SiC layer lowers TBR from 4.02 to 3.30 m2 K/GW, while a-SiC raises it from 5.62 to 11.59 m2 K/GW as thickness goes 2 to 8 nm; VDOS overlap, diffuse mismatch model and phonon participation ratio support the interpretation.",
+   "impact": "Directly analogous to the GaN/Al2O3 interface and GaN/AlGaN HEMT work: an MLIP-NEMD interlayer and spectral-transmission analysis that could be reused as a method template.",
+   "what": "Trains a neuroevolution potential and runs NEMD to study crystalline 3C-SiC and amorphous SiC interlayers in diamond/Si heterostructures.",
+   "why": "Large mass and atomistic mismatch gives diamond/Si a high thermal boundary resistance."
+  },
+  "themes": [
+   "interface"
+  ],
+  "title": "SiC phonon bridge for enhanced thermal transport across diamond/Si interfaces",
+  "url": "https://doi.org/10.1063/5.0366475",
+  "venue": "Applied Physics Letters",
+  "watched": []
+ },
+ {
+  "abstract": "Phonons dominate thermal transport in solids and fundamentally restrict thermoelectric performance, while the evolution of phonon scattering upon structural phase-transitions remains poorly understood. Tin selenide (SnSe), a prototypical thermoelectric featuring intrinsically ultralow lattice thermal conductivity, undergoes a structural transition from low-symmetry Pnma phase to high-symmetry Cmcm phase at elevated temperatures. While the ultralow thermal conductivity of SnSe has long been attributed to the lattice anharmonicity induced by lone-pair activity, this mechanistic description primarily holds for the Pnma phase and fails to fully rationalize the Cmcm phase, with quenched lone-pair activity. Here we report that the phase transition in SnSe is accompanied by changes in lone-pair activity and a reorganization of the heat-carrying phonon spectrum and dominant scattering channels. The two phases nevertheless maintain similarly low lattice thermal conductivity through distinct microscopic transport regimes. By combining temperature-dependent synchrotron X-ray diffraction, machine learning-assisted first-principles calculations using experimentally refined temperature dependent structures, and in situ Raman spectroscopy, we reveal that Sn-Se bond depolarization and quenching of lone-pair activity are accompanied by phonon spectrum reconstruction and merging of mid-frequency optical phonon modes. These trigger a crossover from dominant three-phonon scattering in the Pnma phase to intensified four-phonon scattering and diffuson-mediated phonon transport in the Cmcm phase, yielding glass-like ultralow lattice thermal conductivity. Our results are generalizable to a broad class of anisotropic phase-transition systems and offer design principles for thermoelectrics and…",
+  "authors": [
+   "Shulin Bai",
+   "Tian Gao",
+   "Da Wan",
+   "Yixuan Hu",
+   "Dongrui Liu",
+   "Shibo Liu",
+   "Dezheng Gao",
+   "Yongxin Qin",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "10.1103/yblr-hczp",
+  "first_seen": "2026-12-21",
+  "focus": "mixed",
+  "id": "4ad0803b11ff793b",
+  "kind": "paper",
+  "kw_score": 17,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "anharmonic",
+   "glass",
+   "generaliz",
+   "four-phonon",
+   "three-phonon",
+   "first-principles",
+   "heat",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-18",
+  "relevance": 4,
+  "score": 20,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Lone-pair quenching and Sn-Se bond depolarization come with phonon spectrum reconstruction; transport shifts from three-phonon scattering in Pnma to stronger four-phonon scattering and diffuson-mediated transport in Cmcm, giving similarly low glass-like conductivity.",
+   "impact": "Useful as a case for beyond-three-phonon and diffuson treatment with ML-assisted lattice dynamics (relevant to the MLPhonon workflow and BAs four-phonon work); the material itself is not one of the projects.",
+   "what": "Combines temperature-dependent synchrotron XRD, machine-learning-assisted first-principles calculations on experimentally refined structures, and in situ Raman to study SnSe across its Pnma to Cmcm phase transition.",
+   "why": "The ultralow lattice thermal conductivity of SnSe is attributed to lone-pair-induced anharmonicity, which does not fully explain the Cmcm phase where lone-pair activity is quenched."
+  },
+  "themes": [
+   "atomistic",
+   "phonon"
+  ],
+  "title": "Lone-pair expression quenching and phonon transport reorganization across the phase transition in SnSe",
+  "url": "https://doi.org/10.1103/yblr-hczp",
+  "venue": "Physical Review X",
   "watched": []
  },
  {
@@ -95,85 +325,50 @@
   "watched": []
  },
  {
-  "abstract": "Abstract The long-standing viewpoint that equates high-entropy alloys (HEAs) with structural disorder calls for reexamination, as the competition between ordering and disordering is governed by the delicate thermodynamic balance between enthalpy and entropy. To address this issue, we extend the two-metal-atom kth-nearest neighbor (2M-kNN) model previously developed for binary alloys to multicomponent alloys. The coefficients of the two-body interactions in the 2M-kNN model reflect the fundamental mixing capability of one metal in the matrix of another. For multicomponent alloys, the coefficients of the two-body interactions of a metal are averaged over the matrices of all other compositing metals. Thus, the 2M-kNN model can be used to predict the configuration energy for multicomponent systems. This model not only preserves the clear physical meanings of the parameters, but also retains high accuracy, especially for alloys of similar atom ratios (i.e., HEAs), as they feature an averaged environment of all components. Moreover, it requires only a very limited number of density functional theory (DFT) calculations (5 × N × (N – 1), N is the number of components) to noniteratively extract the interaction parameters, much smaller and more convenient than those required by conventional methods like cluster expansion (CE) or machine-learning potentials (MLPs). This model in combination with Monte Carlo (MC) simulations is applied to various face-centered cubic (fcc) systems, from binary up to quinary. It is demonstrated that for the well-mixed quinary alloy PdPtCuAgAu, its entropy reduction (SNN) due to short-range order (SRO) is only about 6.5% of the ideal configurational entropy at close-to-0 K temperature, but its SRO evidently remains even at 1500 K, at which…",
+  "abstract": "The thermoelectric (TE) properties of binary GaN and ternary III-nitrides such as AlGaN and InGaN have been widely investigated. However, the quaternary alloy InAlGaN remains largely unexplored for thermoelectric applications. In this work, we investigate InAlGaN/GaN thin films with low indium and aluminum content grown via metal–organic vapor phase epitaxy (MOVPE) on sapphire substrates. The work demonstrates the influence of the growth temperature between 800 and 1000 °C on carrier transport and phonon scattering. Despite the lower electrical conductivity, the 800 °C grown sample achieves the highest absolute Seebeck coefficient of 700 μVK–1 and power factor of 2.32 × 10–3 W m1–K–2. This is attributed to the high density of V-pits observed in this sample, which may contribute to enhanced phonon scattering. In contrast, the 1000 °C sample exhibits the highest electrical conductivity but a reduced Seebeck coefficient of 485 μVK–1. This is due to uniform Al/Ga incorporation and suppressed nanoscale compositional fluctuations. Furthermore, the thermal conductivity is minimized to 19.3 W m–1K–1 at 800 °C due to enhanced boundary phonon scattering from compositional disorder. Consequently, the figure of merit (zT) maximizes to 0.037 for the sample grown at 800 °C, highlighting the trade-off between electronic and thermal transport. These results elucidate the role of growth temperature in InAlGaN-based TE materials.",
   "authors": [
-   "Jiapeng Huang",
-   "Chao Wu"
+   "Priyanka Goel",
+   "Raju Ramesh",
+   "Eino Tyrvänen",
+   "Tharindu Diviyakaduwage Don",
+   "Balaji Devakumar",
+   "Ilkka Juhani Tittonen"
   ],
   "cat": "papers",
-  "doi": "10.1021/acs.jctc.6c01839",
+  "doi": "10.1021/acsomega.6c08804",
   "first_seen": "2026-12-20",
-  "focus": "computational",
-  "id": "29601dc5ae2af206",
+  "focus": "experimental",
+  "id": "da7f7ebed0e1869a",
   "kind": "paper",
-  "kw_score": 7,
+  "kw_score": 5,
   "matched": [
-   "interpretab",
-   "DFT",
-   "simulation"
-  ],
-  "mytools": [],
-  "published": "2026-12-19",
-  "relevance": 2,
-  "score": 4,
-  "source": "Crossref",
-  "summary": {
-   "by": "claude",
-   "how": "Interaction parameters are extracted non-iteratively from only 5 × N × (N − 1) DFT calculations, far fewer than cluster expansion or machine-learning potentials need. The abstract reports that short-range order in the quinary alloy reduces entropy by only about 6.5% of the ideal configurational entropy near 0 K, and that this order persists at 1500 K.",
-   "impact": "Low relevance to the current projects, which are semiconductors and oxides. Its data-efficient, interpretable alternative to cluster expansion or MLIPs is of conceptual interest for MLIP data efficiency.",
-   "what": "Extends the two-metal-atom kth-nearest-neighbor (2M-kNN) model from binary to multicomponent alloys to predict configuration energies. Combined with Monte Carlo, it is applied to fcc systems from binary to quinary, including PdPtCuAgAu.",
-   "why": "The view that equates high-entropy alloys with structural disorder needs re-examination, because ordering versus disordering depends on the enthalpy-entropy balance."
-  },
-  "themes": [
-   "mlip"
-  ],
-  "title": "2M- k NN Model Extended to Multicomponent Systems and the Order–Disorder Competition in High-Entropy FCC Alloys",
-  "url": "https://doi.org/10.1021/acs.jctc.6c01839",
-  "venue": "Journal of Chemical Theory and Computation",
-  "watched": []
- },
- {
-  "abstract": "Abstract Molecular electronic response properties, including dipole moments and polarizabilities, govern vibrational spectroscopy and interactions with electric fields, thereby providing important insight into structure, intermolecular interactions, and function. While first-principles evaluation of these properties carries substantial computational overhead, predicting them with machine learning remains challenging because large-scale training data spanning molecular and condensed-phase environments are scarce. In this work, we introduce SPICE- α , a dataset comprising over 1.8 million electric-field response calculations across molecular and condensed-phase environments, and MACE-MDP, a model trained to jointly predict molecular dipole moments and fully anisotropic polarizability tensors. MACE-MDP achieves first-principles accuracy at substantially reduced computational cost and exhibits transferability from small molecules and dimers to oligomers and molecular crystals, including accurate prediction of infrared and Raman spectra as well as reliable polymorph identification. This opens the door to high-throughput spectroscopic screening, accelerated molecular discovery, and rapid identification of crystal polymorphs in complex chemical environments.",
-  "authors": [
-   "Nils Gönnheimer",
-   "Karsten Reuter",
-   "Venkat Kapil",
-   "Johannes T. Margraf"
-  ],
-  "cat": "papers",
-  "doi": "10.1038/s41467-026-80460-5",
-  "first_seen": "2026-12-20",
-  "focus": "computational",
-  "id": "6f7eeba376f31e52",
-  "kind": "paper",
-  "kw_score": 9,
-  "matched": [
-   "MACE",
-   "transferab",
-   "first-principles",
-   "high-throughput",
+   "thermoelectric",
+   "phonon",
+   "GaN",
+   "AlGaN",
+   "substrate",
+   "thermal",
    "materials"
   ],
-  "mytools": [
-   "MACE"
-  ],
-  "published": "2026-12-20",
-  "relevance": 3,
-  "score": 9,
-  "source": "Crossref",
+  "mytools": [],
+  "published": "2026-12-18",
+  "relevance": 2,
+  "score": 2,
+  "source": "OpenAlex",
   "summary": {
    "by": "claude",
-   "how": "MACE-MDP is trained on SPICE-α. It reports first-principles accuracy at much lower cost and transfers from small molecules and dimers to oligomers and molecular crystals. It predicts IR and Raman spectra and identifies polymorphs.",
-   "impact": "MACE is in the reader's toolset (InGaAs, GaN MLIP pipelines). The paper shows MACE extended to tensorial response properties and its transferability across environments, which is relevant to MLIP generalisation and failure-mode questions. The system is organic molecules, not semiconductors.",
-   "what": "Introduces SPICE-α, a dataset of over 1.8 million electric-field response calculations, and MACE-MDP, a MACE-based model that jointly predicts molecular dipole moments and anisotropic polarizability tensors.",
-   "why": "First-principles response properties are expensive, and large training data spanning molecular and condensed-phase environments are scarce."
+   "how": "Films with low In and Al content were grown at different temperatures. The abstract attributes the low thermal conductivity to boundary phonon scattering from compositional disorder and V-pits, with the lowest value at 800 °C.",
+   "impact": "Experimental, so mostly low relevance. It gives measured thermal conductivity for III-nitride alloy films, which could serve as a rough comparison point for the AlGaN MLIP pipeline in the GaN/AlGaN HEMT project, though the films are defective.",
+   "what": "An experimental study of thermoelectric transport in quaternary InAlGaN/GaN thin films grown by MOVPE on sapphire at 800–1000 °C. The 800 °C sample has the highest Seebeck coefficient (700 μV/K), the lowest thermal conductivity (19.3 W/m·K) and zT of 0.037.",
+   "why": "Quaternary InAlGaN is largely unexplored for thermoelectrics."
   },
   "themes": [
-   "mlip"
+   "phonon",
+   "device"
   ],
-  "title": "MACE-MDP: a general dipole and polarizability model for organic molecules and materials",
-  "url": "https://doi.org/10.1038/s41467-026-80460-5",
-  "venue": "Nature Communications",
+  "title": "Growth Temperature-Dependent Thermoelectric Transport in Quaternary InAlGaN Thin Films",
+  "url": "https://doi.org/10.1021/acsomega.6c08804",
+  "venue": "ACS Omega",
   "watched": []
  },
  {
@@ -217,6 +412,44 @@
   "title": "Codebase release 1.0 for SmoQyElPhQMC.jl",
   "url": "https://doi.org/10.21468/scipostphyscodeb.93",
   "venue": "SciPost Physics Codebases",
+  "watched": []
+ },
+ {
+  "abstract": "Abstract The long-standing viewpoint that equates high-entropy alloys (HEAs) with structural disorder calls for reexamination, as the competition between ordering and disordering is governed by the delicate thermodynamic balance between enthalpy and entropy. To address this issue, we extend the two-metal-atom kth-nearest neighbor (2M-kNN) model previously developed for binary alloys to multicomponent alloys. The coefficients of the two-body interactions in the 2M-kNN model reflect the fundamental mixing capability of one metal in the matrix of another. For multicomponent alloys, the coefficients of the two-body interactions of a metal are averaged over the matrices of all other compositing metals. Thus, the 2M-kNN model can be used to predict the configuration energy for multicomponent systems. This model not only preserves the clear physical meanings of the parameters, but also retains high accuracy, especially for alloys of similar atom ratios (i.e., HEAs), as they feature an averaged environment of all components. Moreover, it requires only a very limited number of density functional theory (DFT) calculations (5 × N × (N – 1), N is the number of components) to noniteratively extract the interaction parameters, much smaller and more convenient than those required by conventional methods like cluster expansion (CE) or machine-learning potentials (MLPs). This model in combination with Monte Carlo (MC) simulations is applied to various face-centered cubic (fcc) systems, from binary up to quinary. It is demonstrated that for the well-mixed quinary alloy PdPtCuAgAu, its entropy reduction (SNN) due to short-range order (SRO) is only about 6.5% of the ideal configurational entropy at close-to-0 K temperature, but its SRO evidently remains even at 1500 K, at which…",
+  "authors": [
+   "Jiapeng Huang",
+   "Chao Wu"
+  ],
+  "cat": "papers",
+  "doi": "10.1021/acs.jctc.6c01839",
+  "first_seen": "2026-12-20",
+  "focus": "computational",
+  "id": "29601dc5ae2af206",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "interpretab",
+   "DFT",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-19",
+  "relevance": 2,
+  "score": 4,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Interaction parameters are extracted non-iteratively from only 5 × N × (N − 1) DFT calculations, far fewer than cluster expansion or machine-learning potentials need. The abstract reports that short-range order in the quinary alloy reduces entropy by only about 6.5% of the ideal configurational entropy near 0 K, and that this order persists at 1500 K.",
+   "impact": "Low relevance to the current projects, which are semiconductors and oxides. Its data-efficient, interpretable alternative to cluster expansion or MLIPs is of conceptual interest for MLIP data efficiency.",
+   "what": "Extends the two-metal-atom kth-nearest-neighbor (2M-kNN) model from binary to multicomponent alloys to predict configuration energies. Combined with Monte Carlo, it is applied to fcc systems from binary to quinary, including PdPtCuAgAu.",
+   "why": "The view that equates high-entropy alloys with structural disorder needs re-examination, because ordering versus disordering depends on the enthalpy-entropy balance."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "2M- k NN Model Extended to Multicomponent Systems and the Order–Disorder Competition in High-Entropy FCC Alloys",
+  "url": "https://doi.org/10.1021/acs.jctc.6c01839",
+  "venue": "Journal of Chemical Theory and Computation",
   "watched": []
  },
  {
@@ -342,6 +575,50 @@
   "title": "A Causal Framework for GaN Power HEMT Reliability: Degradation Mechanisms, Indicators, Mitigation and Lifetime Modelling",
   "url": "https://doi.org/10.3390/electronics15245969",
   "venue": "Electronics",
+  "watched": []
+ },
+ {
+  "abstract": "Abstract Molecular electronic response properties, including dipole moments and polarizabilities, govern vibrational spectroscopy and interactions with electric fields, thereby providing important insight into structure, intermolecular interactions, and function. While first-principles evaluation of these properties carries substantial computational overhead, predicting them with machine learning remains challenging because large-scale training data spanning molecular and condensed-phase environments are scarce. In this work, we introduce SPICE- α , a dataset comprising over 1.8 million electric-field response calculations across molecular and condensed-phase environments, and MACE-MDP, a model trained to jointly predict molecular dipole moments and fully anisotropic polarizability tensors. MACE-MDP achieves first-principles accuracy at substantially reduced computational cost and exhibits transferability from small molecules and dimers to oligomers and molecular crystals, including accurate prediction of infrared and Raman spectra as well as reliable polymorph identification. This opens the door to high-throughput spectroscopic screening, accelerated molecular discovery, and rapid identification of crystal polymorphs in complex chemical environments.",
+  "authors": [
+   "Nils Gönnheimer",
+   "Karsten Reuter",
+   "Venkat Kapil",
+   "Johannes T. Margraf"
+  ],
+  "cat": "papers",
+  "doi": "10.1038/s41467-026-80460-5",
+  "first_seen": "2026-12-20",
+  "focus": "computational",
+  "id": "6f7eeba376f31e52",
+  "kind": "paper",
+  "kw_score": 9,
+  "matched": [
+   "MACE",
+   "transferab",
+   "first-principles",
+   "high-throughput",
+   "materials"
+  ],
+  "mytools": [
+   "MACE"
+  ],
+  "published": "2026-12-20",
+  "relevance": 3,
+  "score": 9,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "MACE-MDP is trained on SPICE-α. It reports first-principles accuracy at much lower cost and transfers from small molecules and dimers to oligomers and molecular crystals. It predicts IR and Raman spectra and identifies polymorphs.",
+   "impact": "MACE is in the reader's toolset (InGaAs, GaN MLIP pipelines). The paper shows MACE extended to tensorial response properties and its transferability across environments, which is relevant to MLIP generalisation and failure-mode questions. The system is organic molecules, not semiconductors.",
+   "what": "Introduces SPICE-α, a dataset of over 1.8 million electric-field response calculations, and MACE-MDP, a MACE-based model that jointly predicts molecular dipole moments and anisotropic polarizability tensors.",
+   "why": "First-principles response properties are expensive, and large training data spanning molecular and condensed-phase environments are scarce."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "MACE-MDP: a general dipole and polarizability model for organic molecules and materials",
+  "url": "https://doi.org/10.1038/s41467-026-80460-5",
+  "venue": "Nature Communications",
   "watched": []
  },
  {
