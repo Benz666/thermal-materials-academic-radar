@@ -1,5 +1,290 @@
 [
  {
+  "abstract": "The Hotspot Problem in Electronics Modern power modules, RF amplifiers, and AI processors face growing thermal loads as they handle increasingly higher currents, deliver more power, and perform more computations per second, respectively. High-power devices can dissipate hundreds of watts, […] The post Wick-Free Ceramic Vapor Chambers: Enabling Thin Packages for High-Density AI Compute appeared first on Electronics Cooling .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-22",
+  "focus": "",
+  "id": "ee763c5268c09fa4",
+  "kind": "news",
+  "kw_score": 4,
+  "matched": [
+   "hotspot",
+   "cooling",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-21",
+  "relevance": 3,
+  "score": 4,
+  "source": "Electronics Cooling",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract beyond the vapor-chamber concept (only the introduction is given).",
+   "impact": "Relevant as an industry thermal-management trend for electronics cooling and hotspot spreading in packages, connecting to HEMT/power-device self-heating motivation; no computational methods content.",
+   "what": "Electronics Cooling article on wick-free ceramic vapor chambers for thin packages for high-density AI compute.",
+   "why": "Power modules, RF amplifiers and AI processors dissipate hundreds of watts and create hotspots."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Wick-Free Ceramic Vapor Chambers: Enabling Thin Packages for High-Density AI Compute",
+  "url": "https://www.electronics-cooling.com/2026/12/wick-free-ceramic-vapor-chambers-enabling-thin-packages-for-high-density-ai-compute-2/",
+  "venue": "Electronics Cooling",
+  "watched": []
+ },
+ {
+  "abstract": "Infineon Technologies AG of Munich, Germany and wafer manufacturer Resonac Corp of Tokyo, Japan have signed a new multi-year supply agreement for 200mm silicon carbide (SiC) epitaxial materials, further strengthening their long-term partnership. The agreement directly supports Infineon's transition to 200mm SiC manufacturing and reinforces the supply chain resilience that underpins its SiC growth strategy...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-22",
+  "focus": "",
+  "id": "083a5c73eee3303a",
+  "kind": "news",
+  "kw_score": 5,
+  "matched": [
+   "SiC",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-21",
+  "relevance": 1,
+  "score": -1,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract.",
+   "impact": "Low relevance: wide-bandgap power-device industry news; only background for the GaN/SiC power-electronics landscape.",
+   "what": "Infineon and Resonac signed a multi-year supply agreement for 200mm SiC epitaxial materials.",
+   "why": "Supports Infineon's transition to 200mm SiC manufacturing and supply-chain resilience."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Infineon and Resonac strengthen partnership for transition to 200mm silicon carbide",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-resonac-211226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "Adding to adds to its SEK16m first-round funding (led by Turbine Capital and closed in July), TekSiC AB of Linköping, Sweden — which develops and manufactures systems and processes for silicon carbide (SiC) crystal growth, as well as semi-insulating SiC wafers — has completed a follow-on investment of SEK11m. New investors Stockholm-based venture capital firm Industrifonden and Danish early-stage venture fund PSV Hafnium join an ownership consortium that combines well-established venture capital with successful Swedish entrepreneurs and experienced SiC semiconductor experts...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-22",
+  "focus": "",
+  "id": "0322f0b7a953e938",
+  "kind": "news",
+  "kw_score": 6,
+  "matched": [
+   "SiC",
+   "semiconductor"
+  ],
+  "mytools": [],
+  "published": "2026-12-21",
+  "relevance": 1,
+  "score": 0,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "New investors Industrifonden and PSV Hafnium join the consortium.",
+   "impact": "Low relevance: SiC supply-chain funding news, no thermal-transport content.",
+   "what": "TekSiC AB (Sweden), a SiC crystal-growth systems and semi-insulating wafer developer, closed a SEK11m follow-on investment after a SEK16m first round.",
+   "why": "Funding to support its SiC crystal growth and wafer business."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "TekSiC closes SEK11m follow-on investment, after SEK16m first round",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/teksic-211226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "New features Promoted jax.experimental.thunky to jax.executor (available via explicit import jax.executor ) for authoring, inspecting, splicing, and executing XLA GPU ThunkExecutor programs, with integration support added for the oneAPI PJRT plugin. Added jax.lax.dot_general_ext along with jax.lax.BlockScaling and jax.lax.StructuredSparsity , extending jax.lax.dot_general with per-block scale factors (and optional zero points and block_sizes ) and 1:m structured sparsity. Added jax.execution_options to pass runtime-defined custom options to each execution of jitted and AOT-compiled functions without retracing or recompiling. Nested contexts merge their options, with inner values taking precedence. Setting configuration option jax_embedded_constants_max_bytes=-1 now embeds all closed-over constants in the lowered HLO code (disabling hoisting constants as executable arguments). Use this instead of the removed jax_use_simplified_jaxpr_constants=False ; see the constants note . Added configuration option jax_allowed_constants_max_bytes to enforce an upper limit on closed-over constant size in lowered code, raising an error identifying the first use site when exceeded; see the constants note . Added the jax_cpu_flush_subnormals boolean configuration option (default True ); set False to disable flushing subnormal floats to zero on CPU. Added grad and reread keyword options to jax.ref.new_ref to disable differentiation ( grad=False ) or allow jax.remat (under jax_remat3=True ) to re-read an unmutated Ref in the backward pass ( reread=True ). jax.scipy.linalg.polar with method=\"qdwh\" now supports all matrix shapes and both side=\"right\" and side=\"left\" . Added jax.scipy.special.cosm1 to accurately compute cos(x) - 1 for small x (and near multiples of 2 * pi ), with forward-,…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-22",
+  "focus": "",
+  "id": "6d3575858f580666",
+  "kind": "tool",
+  "kw_score": 7,
+  "matched": [
+   "GPU"
+  ],
+  "mytools": [
+   "JAX"
+  ],
+  "published": "2026-12-21",
+  "relevance": 3,
+  "score": 7,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "New APIs and configuration options, e.g. jax_embedded_constants_max_bytes, jax_allowed_constants_max_bytes, jax_cpu_flush_subnormals, and jax.scipy.special.cosm1.",
+   "impact": "JAX-BTE project depends on JAX; check the constants-handling changes (closed-over constants in lowered code) and GPU executor changes for compatibility when upgrading. Otherwise minor.",
+   "what": "JAX v0.12.2 release notes: jax.executor promoted from experimental, dot_general_ext with block scaling and structured sparsity, jax.execution_options, new constants-embedding options, and other additions.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "JAX v0.12.2",
+  "url": "https://github.com/jax-ml/jax/releases/tag/jax-v0.12.2",
+  "venue": "JAX",
+  "watched": []
+ },
+ {
+  "abstract": "The Keysight next-generation RF circuit simulation and optimization open ADS software platform supports the design of mmWave circuits, MMICs, RFICs, and 3DHI modules while working seamlessly with the Cadence Virtuoso and Synopsys Custom Compiler platforms. Keysight’s ADS, Nexus, and RFPro software goes deep into the multi-domain application-specific workflows where multi-physics interactions decide complex system performance. In addition, the software unifies design, simulation, validation, and optimization through an end-to-end workflow with traceability and AI augmentation to ensure productivity and trustworthiness. Because AI-driven workflows can evaluate a design in milliseconds, engineers can explore thousands of candidates, with reinforcement learning agents searching the design space to unlock new approaches to multi-objective co-optimization. Read more here . The post Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-22",
+  "focus": "",
+  "id": "8a1a2e6bce85531e",
+  "kind": "news",
+  "kw_score": 7,
+  "matched": [
+   "semiconductor",
+   "packaging",
+   "simulation",
+   "physics",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-21",
+  "relevance": 1,
+  "score": 1,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Integrates with Cadence Virtuoso and Synopsys Custom Compiler; reinforcement learning agents search the design space for multi-objective co-optimization.",
+   "impact": "Low relevance: RF circuit design software; only a tangential view of multi-physics simulation trends in advanced packaging.",
+   "what": "Keysight post on its ADS/Nexus/RFPro platform for RF circuit simulation and optimization of mmWave, MMIC, RFIC and 3DHI modules.",
+   "why": "To unify design, simulation, validation and optimization with traceability and AI augmentation."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
+  "url": "https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone , which uses an advanced memory from Chinese memory maker CXMT. It’s the first consumer electronics device anywhere with such a memory, called LPDDR6 DRAM, and a milestone in the Chinese memory industry’s decades-long journey. Prior to 2016, Chinese companies weren’t at all relevant in the global memory market. By the second quarter of 2026, however, CXMT had grown to take 10 percent of global DRAM revenue, according to Counterpoint Research . And it’s not just DRAM. Wuhan-based Yangtze Memory Technologies Co. (YMTC) now ships 14 percent of the world’s default storage semiconductor— NAND flash memory—as measured in bits. “Both CXMT and YMTC have been building their technology and manufacturing capabilities for more than a decade,” says Jeongdong Choe , senior technical fellow at the Canadian semiconductor analysis firm TechInsights. “The recent AI memory boom simply made the results of those long-term investments much more visible.” In 2027, China’s memory industry will use AI-driven demand as an opportunity to become global competitors. In addition to expanding its production of DRAM products for smartphones and PCs, CXMT could ramp up its currently limited production of high-bandwidth memory (HBM) , the highly profitable memory used by most AI chips in data centers. Meanwhile, by the end of 2027, YMTC reportedly plans to become the world’s largest supplier of NAND, which is used by a wide variety of consumer electronics as well as in data centers. The growth of China’s memory industry was no accident Memory is a brutal, boom-and-bust business that, over the decades, has shrunk from well over a dozen competitors to just a handful. Intel quit DRAM in 1985 .…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-22",
+  "focus": "",
+  "id": "1326fa1f313ca32f",
+  "kind": "news",
+  "kw_score": 8,
+  "matched": [
+   "HBM",
+   "semiconductor"
+  ],
+  "mytools": [],
+  "published": "2026-12-21",
+  "relevance": 1,
+  "score": 2,
+  "source": "IEEE Spectrum – Semiconductors",
+  "summary": {
+   "by": "claude",
+   "how": "Cites CXMT at 10% of global DRAM revenue by Q2 2026 and YMTC at 14% of NAND bits; CXMT may ramp HBM in 2027.",
+   "impact": "Low relevance: memory-market news with no direct link to the projects; HBM only touches thermal packaging indirectly.",
+   "what": "IEEE Spectrum article on China's memory makers CXMT and YMTC growing in DRAM and NAND, including the first LPDDR6 phone from CXMT memory.",
+   "why": "The AI memory boom has made decades of investment in Chinese memory capability visible."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+  "url": "https://spectrum.ieee.org/chinese-memory-industry",
+  "venue": "IEEE Spectrum – Semiconductors",
+  "watched": []
+ },
+ {
+  "abstract": "By Ming-Xu Liu and Gudoor Reddy Smartphones, tablets, and wearables are evolving into intelligent platforms. This transformation is powered by on‑device generative AI (GenAI), 5G Advanced, and emerging satellite non‑terrestrial networks (NTNs) for global coverage. Today’s consumer platforms already rely on companion chips, including power management integrated circuits (PMICs), radio‑frequency (RF) subsystems, mmWave modules, and audio processors. These are often built on process technologies optimized for specific functions. However, the central application processor and modem remain largely integrated. As AI workloads, graphics requirements, and memory bandwidth demands grow, future premium devices may adopt increasingly heterogeneous architectures. These combine highly integrated systems‑on‑chips (SoCs) with specialized companion silicon or dedicated accelerators. This evolution demands silicon that delivers greater compute density, energy efficiency, and advanced RF capabilities while operating within tight power, thermal, and form‑factor constraints. At the same time, consumer platforms must support richer AI experiences, more advanced imaging, and seamless connectivity without compromising battery life or responsiveness. Several technology trends are shaping silicon requirements for consumer devices: AI acceleration at scale : Premium smartphones use heterogeneous clusters that combine CPUs, GPUs, and increasingly powerful neural processing units (NPUs) to support multimodal AI workloads. Memory bandwidth growth : LPDDR5X and the upcoming LPDDR6 push beyond 60‑80 GB/s, driving a need for more complex and power‑intensive memory controllers and physical layer interfaces (PHYs). The increase in bandwidth requires processors to incorporate advanced interconnect,…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-22",
+  "focus": "",
+  "id": "e6a414ab23d7439d",
+  "kind": "news",
+  "kw_score": 10,
+  "matched": [
+   "transistor",
+   "packaging",
+   "interface",
+   "PowerVia",
+   "thermal",
+   "GPU"
+  ],
+  "mytools": [],
+  "published": "2026-12-21",
+  "relevance": 2,
+  "score": 7,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Trends listed include AI acceleration at scale with NPUs and memory bandwidth growth with LPDDR5X/LPDDR6.",
+   "impact": "Industry context on thermal and power constraints in mobile silicon; indirect relevance to electronics thermal-management trends only.",
+   "what": "Semiconductor Engineering piece on foundry technology needs for AI-driven mobile devices, covering heterogeneous SoC plus companion silicon architectures.",
+   "why": "On-device GenAI, 5G Advanced and satellite NTNs demand more compute density and efficiency within tight power, thermal and form-factor limits."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Foundry Technologies For AI-Driven Mobile Devices",
+  "url": "https://semiengineering.com/foundry-technologies-for-ai-driven-mobile-devices/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "NVIDIA ALCHEMI Toolkit 0.4.0 adds in-flight batching and distributed execution for NEB paths, fixes CUDA graph replay for molecular dynamics, and improves reliability in distributed simulations. Highlights Batched reaction paths. Nudged elastic band (NEB) runs can replace completed paths while the remaining paths continue optimizing. Use NEB.run(sampler=..., sinks=...) with SizeAwareSampler(by_group=True) for single-device batching. DistributedPipeline transfers whole paths between stages and preserves optimizer state. CUDA graph replay. NVE velocity Verlet and NVTLangevin now replay both integration half-steps. Langevin draws fresh noise on each replay and saves its random number stream position in checkpoints so resumed runs continue the sequence. Molecular dynamics precision. Systems initialized with torch.float64 keep positions, velocities, cells, and masses in double precision. Forces and stress follow the position dtype, including with DomainParallel . Distributed simulations. DomainParallel fixes missed neighbors near periodic boundaries and stalls during atom migration when ranks have different neighbor-list widths. Distributed pipelines retry transfers when send buffers fill and keep completed results separate from incoming work. UMA compatibility. UMAWrapper.from_checkpoint() supports the default and turbo presets with newer FairChem releases. Upgrading from v0.3.0 Custom DataSink.drain() overrides must accept max_samples: int | None = None . When a limit is passed, return up to that many oldest samples and leave the rest in order. Each complete group counts as one sample. None drains everything. Update dependency pins to allow nvalchemi-toolkit-ops>=0.6.0,<0.7.0 . SizeAwareSampler modifies samples in place when loading them, including grouped samples.…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-22",
+  "focus": "",
+  "id": "d77e13e3d2721660",
+  "kind": "tool",
+  "kw_score": 14,
+  "matched": [
+   "reliability",
+   "ALCHEMI",
+   "simulation"
+  ],
+  "mytools": [
+   "CUDA",
+   "NVIDIA ALCHEMI"
+  ],
+  "published": "2026-12-22",
+  "relevance": 4,
+  "score": 17,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "NEB.run with SizeAwareSampler for batching, DistributedPipeline, NVE/NVTLangevin replay with checkpointed RNG state, float64 support, DomainParallel neighbor fixes, and UMAWrapper compatibility with newer FairChem.",
+   "impact": "A GPU MLIP-MD toolkit that could speed up MLIP-driven MD or NEB for the thermal and defect projects (e.g. dislocations, grain boundaries); worth a look for HPC workflows alongside LAMMPS/CUDA/JAX codes.",
+   "what": "NVIDIA ALCHEMI Toolkit 0.4.0 release: in-flight batching and distributed execution for NEB paths, CUDA graph replay fixes for MD, and distributed-simulation reliability fixes.",
+   "why": "Improve throughput and reliability of GPU-accelerated atomistic simulations with ML potentials."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "NVIDIA ALCHEMI Toolkit v0.4.0",
+  "url": "https://github.com/NVIDIA/nvalchemi-toolkit/releases/tag/v0.4.0",
+  "venue": "NVIDIA ALCHEMI Toolkit",
+  "watched": []
+ },
+ {
   "abstract": "OpenComplex2 (OC2) is a generative foundation model that bridges static structure prediction and dynamic ensemble modeling of biomolecular systems. Topics: computational-biology, computational-geometry, computational-physics, folding, foundation-model, molecular, molecular-dynamics, molecule.",
   "authors": [
    "ocx-lab"

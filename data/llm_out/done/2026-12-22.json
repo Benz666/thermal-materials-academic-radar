@@ -1,0 +1,173 @@
+{
+ "summaries": {
+  "78cec145adf1e1b9": {
+   "what": "PhononAgent combines few-shot fine-tuning of machine-learned force fields with an LLM-based agent that orchestrates and adapts phonon calculation workflows. It is benchmarked on bulk AgI, a Si supercell with vacancies and reconstructions, and a MoSe2/WS2 heterobilayer.",
+   "why": "Phonon calculations with anharmonicity are costly even for simple crystals, and complex systems need expertise to obtain physically relevant configurations and reference labels.",
+   "how": "Few-shot fine-tuned MLFFs evaluate force constants; the agent runs the workflow, diagnoses larger errors (e.g. under compression) and revises its sampling. Reported: phonon-frequency errors of order 10^-2 THz, thermal-conductivity errors around 1%, and roughly 10^2-fold speedup over DFT workflows.",
+   "impact": "Directly relevant to the MLPhonon workflow and the InGaAs/BAs MLIP-to-lattice-dynamics pipelines; the agentic automation of phonon calculations and the error-diagnosis/adaptive-sampling idea could be borrowed. Compare the few-shot fine-tuning against self-trained Deep Potential/MACE models.",
+   "relevance": 5
+  },
+  "ac7904fd9dfe96f0": {
+   "what": "Studies periodically heated semiconductor film-substrate structures and superlattices with one- and two-population phonon BTEs, with analytical solutions for Fourier and 1D two-stream gray BTE.",
+   "why": "Periodic heating probes phonon transport on timescales comparable to carrier relaxation and flight across nanoscale layers, where interfaces modify transmitted and reflected energy.",
+   "how": "At higher heating frequency the BTE predicts spatially alternating amplitude maxima and minima, unlike Fourier's monotonic attenuation. The mechanism is phase-dependent superposition of counter-propagating phonon populations, governed by frequency, thickness, mean free path and interface reflection. Coupled acoustic-optical BTE shows mode-dependent attenuation.",
+   "impact": "Relevant to the JAX-BTE band-discretization work and to GaN/AlGaN HEMT and GaN/Al2O3 interface modeling: it gives analytical gray-BTE benchmarks with interface reflection for validating deterministic BTE solvers in transient/frequency-domain regimes.",
+   "relevance": 4
+  },
+  "621a277b671e6af5": {
+   "what": "Qusager is an agentic workflow for coupled heat and charge transport in which AI agents coordinate first-principles calculations, literature mining, measurements and analysis, while deterministic code fits data and classifies mechanisms by a fixed rule. It is applied to CeCd3P3.",
+   "why": "LLM conclusions about transport experiments vary between runs and are hard to reconstruct, and electrical measurements alone cannot distinguish mechanisms with similar resistivity.",
+   "how": "In a blinded benchmark of 17 synthetic transport cases, standalone LLMs made false claims of support in every type of case, while Qusager did so only when the physics lay outside its candidate models. It reproduced 93% of classifications across repeated analyses versus 54-66% for two standalone LLMs.",
+   "impact": "Mostly experiment-oriented transport, but the design pattern (agents orchestrating first-principles steps with deterministic, rule-based decisions for reproducibility) is transferable to agentic phonon/lattice-dynamics workflows. Co-author Bolin Liao is a watched author.",
+   "relevance": 3
+  },
+  "8376b7704c56f645": {
+   "what": "Tests a MACE potential trained on PBE DFT data for HfO2 polymorph energetics and phase selection.",
+   "why": "Polymorph competition depends on few-meV/atom differences, and it is rarely tested whether DFT-level MLIP accuracy yields correct phase prediction.",
+   "how": "Out-of-training structures give MAE 0.8 meV/atom for polymorph energies, 2.3 GPa for elastic constants, and good phonon dispersions and transformation-path barriers; a foundation model and two GAPs miss by 1-2 orders of magnitude. Yet MD with thermodynamic integration gives monoclinic to orthorhombic Pbcn at 2200 K rather than the observed tetragonal phase, attributed to the PBE reference landscape.",
+   "impact": "A clear MLIP failure-mode case: fidelity to the DFT reference is necessary but not sufficient. Relevant to MACE vs Deep Potential comparisons for InGaAs and to judging how functional choice (PBE volume error) propagates into MLIP-derived phonon/thermal properties.",
+   "relevance": 4
+  },
+  "652804272d2e8331": {
+   "what": "Zr K-edge EXAFS measurements of local structure and bond dynamics across the alpha-omega-beta transitions of zirconium, with comparison to an embedded-atom potential and the universal MLIP MACE-MPA-0.",
+   "why": "XRD probes only the average lattice; the local bond-stretching dynamics across the pressure-induced sequence were not resolved.",
+   "how": "EXAFS from 10-295 K at ambient pressure and 2-50 GPa in a diamond-anvil cell; the MSRD sigma^2 probes bond stiffness. EAM fails to stabilize omega and beta; MACE-MPA-0 (after correction of its phonon softening) stabilizes all three phases and gives the right sigma^2 magnitude but not the size of alpha softening, and misses the omega anomaly.",
+   "impact": "Primarily experimental, but the MACE-MPA-0 comparison is a useful universal-MLIP failure-mode example (phonon softening, missed anomalies) relevant to the foundation-model vs. self-trained MLIP assessment in the InGaAs/BAs projects.",
+   "relevance": 2
+  },
+  "1a626ac67916d81d": {
+   "what": "Molecular dynamics study (AIREBO in LAMMPS) of vibrational and phonon properties of dodecanophene, a 2D carbon allotrope, as a nanomechanical resonator.",
+   "why": "The vibrational properties of dodecanophene had not been systematically characterized.",
+   "how": "Natural frequencies are evaluated against size, temperature, strain, vacancies, layers, boundary condition and aspect ratio; phonon dispersion and DOS confirm stability. Reported 24.5-52.8 GHz under clamped-free conditions at 300 K versus 7-15 GHz for graphene, with anisotropy ratio about 1.16; benchmarked against six reference 2D materials.",
+   "impact": "Low relevance: it uses an empirical potential (AIREBO) on a 2D carbon NEMS problem, not a thermal-transport or MLIP project. LAMMPS usage only.",
+   "relevance": 1
+  },
+  "05a79b63c06a4d97": {
+   "what": "A closed-loop molecular discovery framework in which an agentic AI with MCP-exposed tools orchestrates property-guided generation, surrogate selection, DFT labeling and retraining via active learning.",
+   "why": "ML property models extrapolate poorly out of distribution, limiting discovery in unexplored property regions.",
+   "how": "Users specify the target region in natural language. Demonstrated by targeting HOMO-LUMO gaps near 10 eV from a training set containing only molecules below 8 eV; iterations shift the generated distribution toward the target.",
+   "impact": "Molecular (not solid-state/thermal) application, but the MCP-based agent plus active-learning loop is a template for automated MLIP training and DFT-labeling pipelines (e.g. BAs active-learning, AlGaN MLIP).",
+   "relevance": 3
+  },
+  "f357aa9703c52f8b": {
+   "what": "Benchmarks foundation and fine-tuned MACE models (MACE-MH-1, MACE-POLAR, MACE-Field) for MgO Schottky defect energies against shell-model, periodic DFT and QM/MM references.",
+   "why": "Defects in ionic solids are hard for MLIPs because of long-range electrostatics, polarisation and finite-size effects.",
+   "how": "Foundation models transfer poorly; fine-tuned models reproduce the neutral-pair PBE0 energy scale. Beyond 5x5x5 supercells only MACE-POLAR recovers the Coulomb trend while the other two plateau. MACE-MH-1 gives an Mg-vacancy migration barrier of about 2.04 eV.",
+   "impact": "Useful failure-mode evidence on long-range electrostatics in MACE, relevant to polar systems such as GaN/AlGaN, dislocation cores in BaTiO3 and SrTiO3 grain boundaries, where charged defects and finite-size effects matter.",
+   "relevance": 4
+  },
+  "04a3caf7562f2c61": {
+   "what": "MACE-MPC, a transferable short-range MACE potential for monolayer-protected Au, Ag and Cu nanoclusters with diverse ligands.",
+   "why": "Chemical complexity and limited reference data hinder transferable MLIPs for such clusters.",
+   "how": "Trained on data generated by an active-learning workflow combining ML-MD and locality-sensitive-hashing selection. Test MAE on 98 MPCs is 1.08-2.00 meV/atom (energy) and 16.47-26.80 meV/A (force); geometry optimization of 676 experimental MPCs shows transferability; it improves over MACE foundation models.",
+   "impact": "Low relevance to the reader's semiconductor/interface projects; the LSH-based configuration selection in active learning might be of passing interest for BAs active-learning MLIPs.",
+   "relevance": 2
+  },
+  "225a1f8f71b359ae": {
+   "what": "An LLM agent with physical constraints and five milestone prompts designs GQC-Rxn-3c, a Kohn-Sham composite functional with 16 fitted rational parameters and no neural layers.",
+   "why": "ML potentials and neural functionals sacrifice transparency and suffer barrier outliers, open-shell convergence failures and transition-state ordering inversions.",
+   "how": "Trained on reaction energies and coupled-cluster path forces via implicit adjoint differentiation. Reports 1.82 kcal/mol MAE on held-out BH9 barriers, and 3.47 kcal/mol on 160 post-freeze prospective barriers, with compared methods including MACE-OMOL-0.",
+   "impact": "Quantum-chemistry focus (reaction barriers), so low direct relevance; the agent-driven model design with failure diagnosis is loosely related to agentic workflows for atomistic methods.",
+   "relevance": 2
+  },
+  "36e15b63693cd372": {
+   "what": "Temperature-dependent photoluminescence of bulk boron arsenide from 25 to 500 C showing intensity increasing with temperature, supported by first-principles electron-phonon calculations.",
+   "why": "The optical properties of BAs are far less understood than its high thermal conductivity.",
+   "how": "Calculations identify LA and TO modes (about 30 and 75 meV) coupled to the band edge; four PL features are assigned to Stokes/anti-Stokes phonon sidebands, giving a gap of 1.80 eV. The behavior varies spatially and with passivation, reflecting competition between phonon-assisted radiative and defect nonradiative pathways.",
+   "impact": "BAs project: mostly an optical experiment, but the first-principles electron-phonon results and defect-level variability add context for BAs lattice dynamics and sample quality. Not directly about thermal transport.",
+   "relevance": 2
+  },
+  "2c0c65788878d613": {
+   "what": "Theory of broadband non-galvanic photonic heat switches based on superconducting circuits, with a bound on ON/OFF contrast and a series-shunt topology that exceeds it.",
+   "why": "How tightly such a switch can be closed while preserving ON transmission was not established.",
+   "how": "Lumped lossless reciprocal analysis; for Al/AlOx junctions predicted contrast exceeds 3x10^3 with efficiency 91-95% at 50-100 mK; InAs-on-insulator reservoirs give much larger relaxation-rate contrast and about 130 ns ON transitions.",
+   "impact": "Low relevance: cryogenic quantum heat management, not phonon BTE or semiconductor electronics cooling.",
+   "relevance": 1
+  },
+  "b0ce495bee403162": {
+   "what": "A quantum-kinetic framework for ultrafast dynamics of phonon-mediated superconductors, derived with non-equilibrium Green's functions (Fan-Migdal and Born-Markov).",
+   "why": "To generalize the time-dependent Boltzmann equation to superconductors including Cooper-pair dynamics and order-parameter renormalization.",
+   "how": "Coupled equations of motion for electronic populations, Cooper-pair amplitudes and the order parameter; recovers time-dependent BCS and Ginzburg-Landau as limits and enables first-principles studies.",
+   "impact": "Low relevance: superconductivity theory, not tied to any of the thermal-transport projects.",
+   "relevance": 1
+  },
+  "06cb49fdea305cfb": {
+   "what": "First-principles DFT study of chlorine- and bromine-vacancy complexes in diamond as color centers.",
+   "why": "Optical properties of many impurity-vacancy complexes in diamond are unexplored.",
+   "how": "DFT calculations find optically active transitions in several configurations, though strong electron-phonon coupling limits coherent emission; the negatively charged Br-vacancy is the most promising candidate.",
+   "impact": "Low relevance: quantum defect physics, no thermal transport content.",
+   "relevance": 1
+  },
+  "000b249fef000419": {
+   "what": "A charge- and delay-consistent small-signal equivalent circuit for GaN HEMTs, verified on a simulated N-polar deep-recess device.",
+   "why": "A good S-parameter fit does not ensure physically meaningful circuit elements; the negative drain-source capacitance in the triode region is a channel delay interpreted as a capacitance.",
+   "how": "Adds three current sources representing velocity-saturated channel transit charge, with transit time as the only new parameter; median S-parameter residual of 0.004% from 1-50 GHz over 775 bias points.",
+   "impact": "GaN HEMT context only; it is electrical compact modeling with no thermal or self-heating content, so limited use for the multiscale thermal HEMT project beyond device background.",
+   "relevance": 2
+  },
+  "d77e13e3d2721660": {
+   "what": "NVIDIA ALCHEMI Toolkit 0.4.0 release: in-flight batching and distributed execution for NEB paths, CUDA graph replay fixes for MD, and distributed-simulation reliability fixes.",
+   "why": "Improve throughput and reliability of GPU-accelerated atomistic simulations with ML potentials.",
+   "how": "NEB.run with SizeAwareSampler for batching, DistributedPipeline, NVE/NVTLangevin replay with checkpointed RNG state, float64 support, DomainParallel neighbor fixes, and UMAWrapper compatibility with newer FairChem.",
+   "impact": "A GPU MLIP-MD toolkit that could speed up MLIP-driven MD or NEB for the thermal and defect projects (e.g. dislocations, grain boundaries); worth a look for HPC workflows alongside LAMMPS/CUDA/JAX codes.",
+   "relevance": 4
+  },
+  "e6a414ab23d7439d": {
+   "what": "Semiconductor Engineering piece on foundry technology needs for AI-driven mobile devices, covering heterogeneous SoC plus companion silicon architectures.",
+   "why": "On-device GenAI, 5G Advanced and satellite NTNs demand more compute density and efficiency within tight power, thermal and form-factor limits.",
+   "how": "Trends listed include AI acceleration at scale with NPUs and memory bandwidth growth with LPDDR5X/LPDDR6.",
+   "impact": "Industry context on thermal and power constraints in mobile silicon; indirect relevance to electronics thermal-management trends only.",
+   "relevance": 2
+  },
+  "1326fa1f313ca32f": {
+   "what": "IEEE Spectrum article on China's memory makers CXMT and YMTC growing in DRAM and NAND, including the first LPDDR6 phone from CXMT memory.",
+   "why": "The AI memory boom has made decades of investment in Chinese memory capability visible.",
+   "how": "Cites CXMT at 10% of global DRAM revenue by Q2 2026 and YMTC at 14% of NAND bits; CXMT may ramp HBM in 2027.",
+   "impact": "Low relevance: memory-market news with no direct link to the projects; HBM only touches thermal packaging indirectly.",
+   "relevance": 1
+  },
+  "6d3575858f580666": {
+   "what": "JAX v0.12.2 release notes: jax.executor promoted from experimental, dot_general_ext with block scaling and structured sparsity, jax.execution_options, new constants-embedding options, and other additions.",
+   "why": "Not stated in the abstract.",
+   "how": "New APIs and configuration options, e.g. jax_embedded_constants_max_bytes, jax_allowed_constants_max_bytes, jax_cpu_flush_subnormals, and jax.scipy.special.cosm1.",
+   "impact": "JAX-BTE project depends on JAX; check the constants-handling changes (closed-over constants in lowered code) and GPU executor changes for compatibility when upgrading. Otherwise minor.",
+   "relevance": 3
+  },
+  "8a1a2e6bce85531e": {
+   "what": "Keysight post on its ADS/Nexus/RFPro platform for RF circuit simulation and optimization of mmWave, MMIC, RFIC and 3DHI modules.",
+   "why": "To unify design, simulation, validation and optimization with traceability and AI augmentation.",
+   "how": "Integrates with Cadence Virtuoso and Synopsys Custom Compiler; reinforcement learning agents search the design space for multi-objective co-optimization.",
+   "impact": "Low relevance: RF circuit design software; only a tangential view of multi-physics simulation trends in advanced packaging.",
+   "relevance": 1
+  },
+  "0322f0b7a953e938": {
+   "what": "TekSiC AB (Sweden), a SiC crystal-growth systems and semi-insulating wafer developer, closed a SEK11m follow-on investment after a SEK16m first round.",
+   "why": "Funding to support its SiC crystal growth and wafer business.",
+   "how": "New investors Industrifonden and PSV Hafnium join the consortium.",
+   "impact": "Low relevance: SiC supply-chain funding news, no thermal-transport content.",
+   "relevance": 1
+  },
+  "083a5c73eee3303a": {
+   "what": "Infineon and Resonac signed a multi-year supply agreement for 200mm SiC epitaxial materials.",
+   "why": "Supports Infineon's transition to 200mm SiC manufacturing and supply-chain resilience.",
+   "how": "Not stated in the abstract.",
+   "impact": "Low relevance: wide-bandgap power-device industry news; only background for the GaN/SiC power-electronics landscape.",
+   "relevance": 1
+  },
+  "ee763c5268c09fa4": {
+   "what": "Electronics Cooling article on wick-free ceramic vapor chambers for thin packages for high-density AI compute.",
+   "why": "Power modules, RF amplifiers and AI processors dissipate hundreds of watts and create hotspots.",
+   "how": "Not stated in the abstract beyond the vapor-chamber concept (only the introduction is given).",
+   "impact": "Relevant as an industry thermal-management trend for electronics cooling and hotspot spreading in packages, connecting to HEMT/power-device self-heating motivation; no computational methods content.",
+   "relevance": 3
+  },
+  "39a73e1111ecaa01": {
+   "what": "ASME InterPACK 2026 conference page updated: October 26-29, 2026, San Diego Marriott Mission Valley, with the technical session schedule announced.",
+   "why": "InterPACK is the flagship ASME EPPD forum for electronics packaging, heterogeneous integration and thermal management.",
+   "how": "In-person event; no deadline sentences were found on the page, so submission format and deadlines are not stated.",
+   "impact": "Fits the GaN HEMT multiscale thermal modeling and electronics thermal-management work; US-held and has industry attendance (Intel, AMD, Meta, NVIDIA), useful for industry networking. The 2026 call appears to have passed, so watch for the next edition.",
+   "relevance": 3
+  }
+ },
+ "new_items": []
+}
