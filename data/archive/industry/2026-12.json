@@ -1,37 +1,254 @@
 [
  {
-  "abstract": "The Hotspot Problem in Electronics Modern power modules, RF amplifiers, and AI processors face growing thermal loads as they handle increasingly higher currents, deliver more power, and perform more computations per second, respectively. High-power devices can dissipate hundreds of watts, […] The post Wick-Free Ceramic Vapor Chambers: Enabling Thin Packages for High-Density AI Compute appeared first on Electronics Cooling .",
+  "abstract": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public filing of a registration statement on Form F-1 with the US Securities and Exchange Commission (SEC) for a proposed initial public offering (US IPO) of American Depositary Shares (ADSs) in the USA...",
   "authors": [],
   "cat": "industry",
   "doi": "",
-  "first_seen": "2026-12-22",
+  "first_seen": "2026-12-23",
   "focus": "",
-  "id": "ee763c5268c09fa4",
+  "id": "27e2d3ec0e095c51",
   "kind": "news",
   "kw_score": 4,
   "matched": [
-   "hotspot",
-   "cooling",
-   "thermal"
+   "GaN"
   ],
   "mytools": [],
-  "published": "2026-12-21",
-  "relevance": 3,
-  "score": 4,
-  "source": "Electronics Cooling",
+  "published": "2026-12-22",
+  "relevance": 1,
+  "score": -2,
+  "source": "Semiconductor Today",
   "summary": {
    "by": "claude",
-   "how": "Not stated in the abstract beyond the vapor-chamber concept (only the introduction is given).",
-   "impact": "Relevant as an industry thermal-management trend for electronics cooling and hotspot spreading in packages, connecting to HEMT/power-device self-heating motivation; no computational methods content.",
-   "what": "Electronics Cooling article on wick-free ceramic vapor chambers for thin packages for high-density AI compute.",
-   "why": "Power modules, RF amplifiers and AI processors dissipate hundreds of watts and create hotspots."
+   "how": "Registration statement on Form F-1 for American Depositary Shares, with a proposed Nasdaq listing.",
+   "impact": "Low relevance. Corporate news about GaN lasers, not about HEMTs or thermal transport.",
+   "what": "BluGlass (Australia, visible GaN lasers) announced the public filing of a Form F-1 with the US SEC for a proposed US IPO of ADSs.",
+   "why": "Not stated in the abstract."
   },
   "themes": [
    "industry"
   ],
-  "title": "Wick-Free Ceramic Vapor Chambers: Enabling Thin Packages for High-Density AI Compute",
-  "url": "https://www.electronics-cooling.com/2026/12/wick-free-ceramic-vapor-chambers-enabling-thin-packages-for-high-density-ai-compute-2/",
-  "venue": "Electronics Cooling",
+  "title": "BluGlass files with SEC for proposed US IPO and Nasdaq listing",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/bluglass-221226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "China-based Innoscience (Suzhou) Technology Holding Co Ltd (which manufactures GaN-on-silicon power chips on 8” silicon wafers) is collaborating with Uniontec Intelligent on the Dexa Cyclo cycloidal joint module series, which integrates power electronics, mechanical components and control into a single high-performance actuator for next-generation robots...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-23",
+  "focus": "",
+  "id": "267bd7d6ff73c294",
+  "kind": "news",
+  "kw_score": 4,
+  "matched": [
+   "GaN"
+  ],
+  "mytools": [],
+  "published": "2026-12-22",
+  "relevance": 1,
+  "score": -2,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "Industry partnership announcement. Not stated in the abstract: technical details.",
+   "impact": "Low relevance. Shows GaN power devices entering robotics, a market-trend note for GaN thermal management, but no technical content for the GaN HEMT project.",
+   "what": "Innoscience (GaN-on-silicon power chips on 8-inch wafers) is collaborating with Uniontec Intelligent on the Dexa Cyclo cycloidal joint module series for robots.",
+   "why": "The module integrates power electronics, mechanical components and control into one actuator for next-generation robots."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Innoscience and Uniontec Intelligent target $138bn humanoid robotics market with GaN technology",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/innoscience-221226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "AI infrastructure is becoming a data-movement challenge. As models grow larger, context windows expand, and inference workloads become more distributed, the ability to move data efficiently between accelerators, memory, chiplets, and systems is becoming as important as raw compute performance. This makes interconnect architecture a critical consideration in building AI factories. Not all AI traffic is alike. Some workloads require extremely high bandwidth and low latency between closely connected accelerators. Others need to move data across racks, clusters, storage systems, and services. These requirements call for two complementary approaches: scale-up and scale-out networking . For agentic AI, understanding the distinction is particularly important. The communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements. The underlying model architectures, long-context inference, distributed memory, and expert routing create a different set of demands. Understanding where these data movements occur helps architects choose the right interconnect technologies, from UALink and Ultra Ethernet to UCIe and PCIe. Understanding scale-up and scale-out An AI factory is not built around a single network. It uses a hierarchy of interconnects, each designed for a different physical distance, communication pattern, and performance requirement. Scale-up networking connects accelerators within a tightly coupled compute domain, typically a node, rack, or pod. Its objective is to allow multiple accelerators to operate together on a model with minimal communication overhead. This requires high bandwidth, low latency, and efficient accelerator-to-accelerator communication. Scale-out networking connects these compute domains across…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-23",
+  "focus": "",
+  "id": "62ded767e5322f39",
+  "kind": "news",
+  "kw_score": 8,
+  "matched": [
+   "chiplet",
+   "reliability",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-22",
+  "relevance": 1,
+  "score": 2,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Conceptual comparison of tightly coupled accelerator domains with cross-rack networking. Not stated in the abstract: thermal aspects.",
+   "impact": "Low relevance. Networking architecture with no connection to phonon or thermal modeling projects.",
+   "what": "Explains the scale-up versus scale-out interconnect hierarchy for AI factories (UALink, Ultra Ethernet, UCIe, PCIe).",
+   "why": "AI infrastructure is becoming a data-movement challenge, and interconnect choice depends on traffic type."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "AI Interconnect: Scale-Up Vs. Scale-Out Explained",
+  "url": "https://semiengineering.com/ai-interconnect-scale-up-vs-scale-out-explained/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Key Takeaways: Physics-based EDA engines increasingly provide the quantitative feedback needed to guide agentic design and optimization, potentially shifting the design bottleneck from creating alternatives to evaluating their physical viability. AI can accelerate physics computation and expand design exploration, but results must satisfy governing physical relationships and be validated to the accuracy required for their intended use. The suitability of AI-based physics models varies with the physical phenomenon, the scope of the problem, the technology’s maturity, and the coverage and fidelity of the training data. AI is accelerating many aspects of chip design, but navigating through a growing number of alternative design options is becoming a daunting challenge. Historically, much of the effort in semiconductor design has focused on translating engineering intent into a physical implementation. Designers made decisions based on their knowledge of semiconductor technology, proven methodologies, previous designs, and simulation results. AI is beginning to change the economics of that process, making it possible to generate and explore far more design alternatives with less human intervention. However, the ability to generate designs faster does not necessarily translate into the ability to design better chips. Each alternative introduces physical consequences that must be understood, and each additional degree of design freedom expands the number of potential interactions that may need evaluation. This is especially significant as the industry moves toward heterogeneous integration, advanced packaging, and stacked dies, where electrical, thermal, and mechanical effects are tightly coupled. A big challenge is scaling the industry’s capacity to evaluate the physical…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-23",
+  "focus": "",
+  "id": "012422104307d6bc",
+  "kind": "news",
+  "kw_score": 8,
+  "matched": [
+   "semiconductor",
+   "packaging",
+   "thermal",
+   "simulation",
+   "physics",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-22",
+  "relevance": 3,
+  "score": 8,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Opinion piece. AI-based physics models must satisfy governing physical relationships and be validated, and their suitability varies with phenomenon, scope, maturity and training-data coverage.",
+   "impact": "Relevant to the reader's industry interests: it supports demand for fast, validated thermal and multiphysics simulation (including ML surrogates) and for agentic simulation workflows, in line with the MLIP-to-device multiscale pipeline.",
+   "what": "Argues that physics-based EDA engines supply the quantitative feedback needed to guide agentic design and optimization as AI generates many more design alternatives.",
+   "why": "The bottleneck is shifting from creating design alternatives to evaluating their physical viability, especially with heterogeneous integration, advanced packaging and stacked dies where electrical, thermal and mechanical effects are coupled."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Physics Matters More In AI-Driven EDA",
+  "url": "https://semiengineering.com/physics-matters-more-in-ai-driven-eda/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "The system-on-chip (SoC) transformed semiconductor design by bringing the major functions of an electronic system onto one die, an integration that shaped chip architecture for years. Multi-die design is now changing the model again, distributing system functionality across multiple dies within a single package. While this approach gives engineers greater flexibility to align semiconductor design with system requirements, bringing these designs to life takes more than a die-to-die link to transport transactions across the package. It requires a system architecture that manages how data moves between dies. Data movement gets more complicated In AI and high-performance computing (HPC) systems, multi-die architectures enable teams to scale compute and select an appropriate process technology for each part of the design. These partitioning choices determine which transactions remain within a die and which must cross die boundaries. Treating each boundary independently increases integration and verification effort, complicates performance management, and reduces the practical value of chiplet reuse. Still, managing communication across these die boundaries requires a clear separation between the physical interface that transports transactions and the system architecture that manages them. Extending the system’s data-movement architecture across die boundaries allows engineers to repartition or scale designs without rebuilding the entire communication architecture. The die-to-die controller and PHY provide transport between dies: the controller handles protocol functions, while the PHY provides the electrical interface. The link does not automatically preserve the traffic management, quality of service (QoS), routing, address handling, and observability established by the…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-23",
+  "focus": "",
+  "id": "2ca96f9096047623",
+  "kind": "news",
+  "kw_score": 9,
+  "matched": [
+   "chiplet",
+   "semiconductor",
+   "HPC"
+  ],
+  "mytools": [],
+  "published": "2026-12-22",
+  "relevance": 1,
+  "score": 3,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Discusses separating the physical transport interface from the architecture that handles QoS, routing, address handling and observability across dies.",
+   "impact": "Low relevance. Chiplet interconnect architecture with no thermal content, only general packaging context.",
+   "what": "Article arguing that multi-die systems need a system-level data-movement architecture beyond a die-to-die link (controller and PHY).",
+   "why": "Treating each die boundary independently raises integration and verification effort and reduces chiplet reuse."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "A Link Is Not Architecture",
+  "url": "https://semiengineering.com/a-link-is-not-architecture/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Key Takeaways: AI shifted from a helpful tool to an active participant in the engineering workflow. Trust, security, and verification became top priorities as designs grew more complex. Physical limits increasingly shaped how AI hardware and systems are built, from the data center to the edge and physical AI. AI dominated the conversation in 2026, but for engineers the bigger story was how it changed the work itself. Agents moved beyond prompt engineering and began stitching simulators, DRC engines, and other tools into multi-step flows. Coding agents learned specialized instruction sets fast enough to shrink model porting from weeks to hours, and physics models let agents check their own designs. At the same time, physical limits became harder to ignore. Power and cooling capped data center growth, memory shortages spread well beyond HBM, and 3D-IC designs turned thermal, power delivery, and signal integrity into a single coupled problem. Meanwhile, edge AI pushed long-stable camera, display, and wireless interfaces into new roles. Trust and first-silicon success As AI became more capable, trust became a bigger concern. “Two things happened at once in 2026 to drive changes,” said Ashish Darbari, founder and CEO of Axiomise . “AI moved from writing code and RTL to writing proofs, and first-silicon success fell to 5% from 14% two years earlier. We are producing more designs, faster, and with more automation, but fewer chips work the first time. My worry for 2027 is that we will have plenty of proofs and not enough reason to trust them.” These first-silicon figures were backed up by the functional verification study from Siemens EDA and Wilson Research Group. In formal verification, the biggest challenges to overcome in 2026 were AI-chip fabrics, mixed-precision…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-23",
+  "focus": "",
+  "id": "1584d9f7aa13e655",
+  "kind": "news",
+  "kw_score": 13,
+  "matched": [
+   "HBM",
+   "cooling",
+   "interface",
+   "thermal",
+   "simulation",
+   "physics",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-22",
+  "relevance": 3,
+  "score": 13,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Industry-expert commentary. It reports that first-silicon success fell to 5% from 14% two years earlier (Siemens EDA / Wilson Research Group study), that power and cooling cap data center growth, and that 3D-IC designs couple thermal, power delivery and signal integrity.",
+   "impact": "Moderate relevance as industry-trend context: it supports the market need for electro-thermal simulation in 3D-IC and AI hardware, and for agents that chain simulators, which is related to the reader's agent-workflow interests.",
+   "what": "Year-end review of 2026 engineering trends: AI agents in design flows, trust and verification, and physical limits including power and cooling.",
+   "why": "Describes how AI changed engineering work and how physical constraints increasingly shape AI hardware."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "2026 In Review: Faster Design, Harder To Trust",
+  "url": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Siemens’ Ethan Maguire and Moatsm Elde show how a GPU-native approach to curvilinear mask rule checking eliminates recursion and measures thousands of Bezier curve pairs simultaneously, removing a bottleneck in optical proximity correction workflows. Cadence’s Jean-Francois Lepere explains how a contact layer between two face-to-face dies pairs physical bumps, catches pin-contact, net-mapping, and pin-count mismatches, and controls how changes propagate during ECO iterations. Synopsys’ Thomas Andersen argues that decisions about how much autonomy to give AI agents in chip design should account for what an error would cost and when it would be discovered, and urges organizations to document expert judgment while the people who developed it are still available. Arm’s Andy Powers considers how open chiplet architectures can meet the varied computing needs of vehicles, robots, and industrial equipment, and why reusing proven silicon across products depends on common ways for chiplets from different suppliers to communicate and be managed as part of a system. Keysight’s Daniel Munteanu warns that post-quantum cryptography migration creates network infrastructure challenges in interoperability, performance and scale, security inspection blind spots, and crypto agility. SEMI’s Sara Scheuer shares highlights from the Global Standards Summit at SEMICON Europa, where speakers discussed regulatory compliance, the move to mercury-free metrology, PFAS transparency, when emerging technologies are ready for standardization, and making fab data usable by AI. Plus, check out the blogs featured in the latest Manufacturing, Packaging & Materials and Systems & Design newsletters: Synopsys’ Al Blais highlights how new mask sizes, design rules, and ILT aim to address high-NA EUV’s…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-23",
+  "focus": "",
+  "id": "04ce95fae835cf3a",
+  "kind": "news",
+  "kw_score": 18,
+  "matched": [
+   "chiplet",
+   "HBM",
+   "packaging",
+   "workflow",
+   "materials",
+   "GPU",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-23",
+  "relevance": 1,
+  "score": 12,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Short blog summaries from Siemens, Cadence, Synopsys, Arm, Keysight and SEMI. Not stated in the abstract: any thermal-specific content.",
+   "impact": "Low relevance. Only context on chiplets and AI agents in chip design as industry-trend background for semiconductor thermal modeling.",
+   "what": "Semiconductor Engineering blog roundup covering GPU-native mask rule checking, multi-die design, AI agent autonomy in chip design, open chiplets, post-quantum cryptography and SEMI standards.",
+   "why": "Summarizes current EDA and semiconductor-industry topics for the week."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Blog Review: Dec. 23",
+  "url": "https://semiengineering.com/blog-review-dec-23-2/",
+  "venue": "Semiconductor Engineering",
   "watched": []
  },
  {
@@ -103,41 +320,6 @@
   "watched": []
  },
  {
-  "abstract": "New features Promoted jax.experimental.thunky to jax.executor (available via explicit import jax.executor ) for authoring, inspecting, splicing, and executing XLA GPU ThunkExecutor programs, with integration support added for the oneAPI PJRT plugin. Added jax.lax.dot_general_ext along with jax.lax.BlockScaling and jax.lax.StructuredSparsity , extending jax.lax.dot_general with per-block scale factors (and optional zero points and block_sizes ) and 1:m structured sparsity. Added jax.execution_options to pass runtime-defined custom options to each execution of jitted and AOT-compiled functions without retracing or recompiling. Nested contexts merge their options, with inner values taking precedence. Setting configuration option jax_embedded_constants_max_bytes=-1 now embeds all closed-over constants in the lowered HLO code (disabling hoisting constants as executable arguments). Use this instead of the removed jax_use_simplified_jaxpr_constants=False ; see the constants note . Added configuration option jax_allowed_constants_max_bytes to enforce an upper limit on closed-over constant size in lowered code, raising an error identifying the first use site when exceeded; see the constants note . Added the jax_cpu_flush_subnormals boolean configuration option (default True ); set False to disable flushing subnormal floats to zero on CPU. Added grad and reread keyword options to jax.ref.new_ref to disable differentiation ( grad=False ) or allow jax.remat (under jax_remat3=True ) to re-read an unmutated Ref in the backward pass ( reread=True ). jax.scipy.linalg.polar with method=\"qdwh\" now supports all matrix shapes and both side=\"right\" and side=\"left\" . Added jax.scipy.special.cosm1 to accurately compute cos(x) - 1 for small x (and near multiples of 2 * pi ), with forward-,…",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-22",
-  "focus": "",
-  "id": "6d3575858f580666",
-  "kind": "tool",
-  "kw_score": 7,
-  "matched": [
-   "GPU"
-  ],
-  "mytools": [
-   "JAX"
-  ],
-  "published": "2026-12-21",
-  "relevance": 3,
-  "score": 7,
-  "source": "GitHub releases",
-  "summary": {
-   "by": "claude",
-   "how": "New APIs and configuration options, e.g. jax_embedded_constants_max_bytes, jax_allowed_constants_max_bytes, jax_cpu_flush_subnormals, and jax.scipy.special.cosm1.",
-   "impact": "JAX-BTE project depends on JAX; check the constants-handling changes (closed-over constants in lowered code) and GPU executor changes for compatibility when upgrading. Otherwise minor.",
-   "what": "JAX v0.12.2 release notes: jax.executor promoted from experimental, dot_general_ext with block scaling and structured sparsity, jax.execution_options, new constants-embedding options, and other additions.",
-   "why": "Not stated in the abstract."
-  },
-  "themes": [
-   "industry"
-  ],
-  "title": "JAX v0.12.2",
-  "url": "https://github.com/jax-ml/jax/releases/tag/jax-v0.12.2",
-  "venue": "JAX",
-  "watched": []
- },
- {
   "abstract": "The Keysight next-generation RF circuit simulation and optimization open ADS software platform supports the design of mmWave circuits, MMICs, RFICs, and 3DHI modules while working seamlessly with the Cadence Virtuoso and Synopsys Custom Compiler platforms. Keysight’s ADS, Nexus, and RFPro software goes deep into the multi-domain application-specific workflows where multi-physics interactions decide complex system performance. In addition, the software unifies design, simulation, validation, and optimization through an end-to-end workflow with traceability and AI augmentation to ensure productivity and trustworthiness. Because AI-driven workflows can evaluate a design in milliseconds, engineers can explore thousands of candidates, with reinforcement learning agents searching the design space to unlock new approaches to multi-objective co-optimization. Read more here . The post Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging appeared first on Semiconductor Engineering .",
   "authors": [],
   "cat": "industry",
@@ -206,6 +388,76 @@
   "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
   "url": "https://spectrum.ieee.org/chinese-memory-industry",
   "venue": "IEEE Spectrum – Semiconductors",
+  "watched": []
+ },
+ {
+  "abstract": "The Hotspot Problem in Electronics Modern power modules, RF amplifiers, and AI processors face growing thermal loads as they handle increasingly higher currents, deliver more power, and perform more computations per second, respectively. High-power devices can dissipate hundreds of watts, […] The post Wick-Free Ceramic Vapor Chambers: Enabling Thin Packages for High-Density AI Compute appeared first on Electronics Cooling .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-22",
+  "focus": "",
+  "id": "ee763c5268c09fa4",
+  "kind": "news",
+  "kw_score": 4,
+  "matched": [
+   "hotspot",
+   "cooling",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-21",
+  "relevance": 3,
+  "score": 4,
+  "source": "Electronics Cooling",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract beyond the vapor-chamber concept (only the introduction is given).",
+   "impact": "Relevant as an industry thermal-management trend for electronics cooling and hotspot spreading in packages, connecting to HEMT/power-device self-heating motivation; no computational methods content.",
+   "what": "Electronics Cooling article on wick-free ceramic vapor chambers for thin packages for high-density AI compute.",
+   "why": "Power modules, RF amplifiers and AI processors dissipate hundreds of watts and create hotspots."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Wick-Free Ceramic Vapor Chambers: Enabling Thin Packages for High-Density AI Compute",
+  "url": "https://www.electronics-cooling.com/2026/12/wick-free-ceramic-vapor-chambers-enabling-thin-packages-for-high-density-ai-compute-2/",
+  "venue": "Electronics Cooling",
+  "watched": []
+ },
+ {
+  "abstract": "New features Promoted jax.experimental.thunky to jax.executor (available via explicit import jax.executor ) for authoring, inspecting, splicing, and executing XLA GPU ThunkExecutor programs, with integration support added for the oneAPI PJRT plugin. Added jax.lax.dot_general_ext along with jax.lax.BlockScaling and jax.lax.StructuredSparsity , extending jax.lax.dot_general with per-block scale factors (and optional zero points and block_sizes ) and 1:m structured sparsity. Added jax.execution_options to pass runtime-defined custom options to each execution of jitted and AOT-compiled functions without retracing or recompiling. Nested contexts merge their options, with inner values taking precedence. Setting configuration option jax_embedded_constants_max_bytes=-1 now embeds all closed-over constants in the lowered HLO code (disabling hoisting constants as executable arguments). Use this instead of the removed jax_use_simplified_jaxpr_constants=False ; see the constants note . Added configuration option jax_allowed_constants_max_bytes to enforce an upper limit on closed-over constant size in lowered code, raising an error identifying the first use site when exceeded; see the constants note . Added the jax_cpu_flush_subnormals boolean configuration option (default True ); set False to disable flushing subnormal floats to zero on CPU. Added grad and reread keyword options to jax.ref.new_ref to disable differentiation ( grad=False ) or allow jax.remat (under jax_remat3=True ) to re-read an unmutated Ref in the backward pass ( reread=True ). jax.scipy.linalg.polar with method=\"qdwh\" now supports all matrix shapes and both side=\"right\" and side=\"left\" . Added jax.scipy.special.cosm1 to accurately compute cos(x) - 1 for small x (and near multiples of 2 * pi ), with forward-,…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-22",
+  "focus": "",
+  "id": "6d3575858f580666",
+  "kind": "tool",
+  "kw_score": 7,
+  "matched": [
+   "GPU"
+  ],
+  "mytools": [
+   "JAX"
+  ],
+  "published": "2026-12-21",
+  "relevance": 3,
+  "score": 7,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "New APIs and configuration options, e.g. jax_embedded_constants_max_bytes, jax_allowed_constants_max_bytes, jax_cpu_flush_subnormals, and jax.scipy.special.cosm1.",
+   "impact": "JAX-BTE project depends on JAX; check the constants-handling changes (closed-over constants in lowered code) and GPU executor changes for compatibility when upgrading. Otherwise minor.",
+   "what": "JAX v0.12.2 release notes: jax.executor promoted from experimental, dot_general_ext with block scaling and structured sparsity, jax.execution_options, new constants-embedding options, and other additions.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "JAX v0.12.2",
+  "url": "https://github.com/jax-ml/jax/releases/tag/jax-v0.12.2",
+  "venue": "JAX",
   "watched": []
  },
  {

@@ -1,5 +1,42 @@
 [
  {
+  "abstract": "GaN device industry and defense contractors. Deadline-related text on the page: Click here to view the complete Call for Papers (PDF) 2027 CS MANTECH will be held at the Sandestin resort in Northwest Florida.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "CS MANTECH",
+  "doi": "",
+  "first_seen": "2026-12-23",
+  "fit": "network",
+  "focus": "",
+  "id": "126b709433af94f9",
+  "kind": "conference",
+  "kw_score": 4,
+  "matched": [
+   "GaN"
+  ],
+  "mytools": [],
+  "page_excerpt": "Homepage - CS MANTECH Conference CS MANTECH Conference Grab Your CSMANTECH Swag May 17 - 20, 2027 International Conference on Compound Semiconductor Manufacturing Technology Serving the compound semiconductor manufacturing industry since 1986. Planning to join us in Sandestin? Everything you need to know about the 2027 CS MANTECH Conference is just a click away! Visit our Conference Information Center for the latest details on registration, speakers and presentations, exhibit hall, sponsorship opportunities, hotel accommodations, travel information, and more. Start exploring and get ready for an outstanding conference, May 17–20, 2027! ROCS Workshop The ROCS Workshop brings together researchers, manufacturers, and users of compound semiconductor devices to share the latest advances in the field. Papers highlighting new research, innovative approaches, and recent developments across all aspects of Compound Semiconductor Reliability are invited. Click here to view the complete Call for Papers (PDF) 2027 CS MANTECH will be held at the Sandestin resort in Northwest Florida. Sandestin is located in the Florida Panhandle, near Pensacola between Destin & Panama City. It’s part of the Miramar Beach area in Walton County.",
+  "published": "2026-12-23",
+  "relevance": 3,
+  "score": 4,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "Dates are May 17–20, 2027. The page links to the complete Call for Papers (PDF); the abstract submission deadline is not stated on the page excerpt.",
+   "impact": "Possibly a fit for the GaN/AlGaN HEMT multiscale thermal modeling project, particularly the ROCS reliability workshop. It is industry-oriented, so check the CFP PDF for the deadline before deciding whether to submit.",
+   "what": "CS MANTECH 2027 (International Conference on Compound Semiconductor Manufacturing Technology) is listed for May 17–20, 2027 at the Sandestin resort in Northwest Florida, with a ROCS Workshop call for papers on compound semiconductor reliability.",
+   "why": "The conference serves the compound semiconductor manufacturing industry and the ROCS Workshop invites work on reliability, including GaN devices."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "CS MANTECH — website updated",
+  "url": "https://csmantech.org/",
+  "venue": "Compound semiconductor manufacturing (GaN)",
+  "watched": []
+ },
+ {
   "abstract": "Device/package thermal modeling, cooling; strong industry attendance (Intel, AMD, Meta, NVIDIA). No deadline sentences found on the page.",
   "always": true,
   "authors": [],

@@ -1,0 +1,166 @@
+{
+ "summaries": {
+  "719ecc792db4a948": {
+   "what": "Combines in situ Raman, laser-flash measurements and first-principles anharmonic lattice dynamics to quantify the crossover from three-phonon to four-phonon-dominated transport in single-crystal ZnO.",
+   "why": "Four-phonon scattering can dominate high-temperature transport in strongly anharmonic semiconductors, and three-phonon-only theory overestimates thermal conductivity.",
+   "how": "Three-phonon-only calculations overestimate κ by 35% at 300 K and 188% at 1273 K; including four-phonon scattering and temperature-dependent force constants improves agreement with experiment. The added four-phonon resistance equals the three-phonon reference resistance near 985 K. The authors propose a dimensionless normalized phonon band gap parameter η that correlates negatively with the four-phonon transition temperature.",
+   "impact": "Relevant to the boron arsenide and GaN/AlGaN HEMT projects as a benchmark for when four-phonon scattering and temperature-dependent force constants are needed in lattice-dynamics/BTE pipelines (for example phono3py/ALAMODE workflows); the η descriptor could be tested on GaN and BAs.",
+   "relevance": 4
+  },
+  "0806577c0cec1224": {
+   "what": "Calibrated 2D TCAD study of slanted (5–30°) gate-connected field plates in ScAlN/GaN HEMTs, comparing them with horizontal and no field plates.",
+   "why": "Field plates reduce gate-edge fields and localized self-heating but add capacitive coupling that limits RF performance.",
+   "how": "Calibrated 2D TCAD at fixed FP extension. At 5° the peak lattice temperature drops from 665 to 619 K, the lateral field from 3.39 to 0.57 MV/cm, and the cutoff frequency falls from 47.4 to 19.7 GHz (34.6 GHz at 30°).",
+   "impact": "Relevant to the GaN/AlGaN HEMT multiscale thermal modeling project as a device-level self-heating reference. Its TCAD uses a bulk thermal conductivity, so it does not include the phonon-resolved BTE heat source that the project targets. Moderate relevance.",
+   "relevance": 3
+  },
+  "e23dc05fc06952ae": {
+   "what": "Fine-tunes MACE-MatPES-r²SCAN on 26,507 configurations from 27 zeolites and 4 dense SiO₂ polymorphs sampled under pressure (-0.4 to 1.5 GPa) to produce MACE-SiO₂.",
+   "why": "MLIPs for zeolites are normally trained on many frameworks near ambient pressure, so compressibility has to be inferred indirectly.",
+   "how": "Equation-of-state sampling by MD at fixed cell and constant pressure, with r²SCAN+rVV10 energies, forces and stresses. On 941 DFT states of 199 frameworks, MAE is 1.0 meV/atom and volume error 1.6%, against 9.2 meV/atom and 2.8% for DeePMD and 45.8 meV/atom and 6.3% for MACE-MP-0. It uses 11 times less data than the DeePMD potential.",
+   "impact": "Relevant to the InGaAs MACE vs Deep Potential comparison and to MLIP data-efficiency work: a compact, diverse, pressure-sampled fine-tuning set of a foundation MACE model beats a specialised DeePMD potential, and the approach could be tried for the AlGaN pipeline. No thermal transport is reported.",
+   "relevance": 4
+  },
+  "84f83a6953c7e7d6": {
+   "what": "Lattice-dynamics study of phonon and thermal transport in the 2D metal–organic framework Ni3(HITP)2, including a newly found half-lattice-shifted (HLS) stacking.",
+   "why": "2D-MOFs combine anisotropic transport with strong anharmonicity, which is attractive for thermoelectrics.",
+   "how": "Density-functional tight-binding lattice dynamics validated against DFT. The monolayer κ is 1.46 W/m/K at 300 K. Out-of-plane κ drops from 0.477 to 0.046 W/m/K in HLS stacking because flat out-of-plane branches reduce the breathing-mode group velocities. Coherent transport is 50.7% of κl in the monolayer and about 20% when stacked.",
+   "impact": "Relevant mainly as a method example: a cheap DFTB route to anharmonic lattice dynamics, plus the coherent-versus-propagating decomposition of κ. Weak link to the GaN, InGaAs or BAs projects (and to interlayer/interface transport ideas).",
+   "relevance": 3
+  },
+  "ca345e64b9552f22": {
+   "what": "Review of wide-bandgap semiconductor sensors (SiC, GaN, Ga2O3, AlN, diamond, BN) for harsh environments, organised as materials–properties–devices–applications.",
+   "why": "Wide-bandgap materials go beyond silicon limits in harsh-environment sensing, and the field lacks a systematic comparison.",
+   "how": "Synthesis of over 100 studies covering Schottky diodes, HEMTs, MEMS resonators and photodetectors across five harsh domains. It identifies gaps in long-term drift understanding, standardized protocols and sensitivity–selectivity trade-offs.",
+   "impact": "Low relevance. Sensor-focused and experimental; only background on GaN/AlN device contexts for the HEMT project.",
+   "relevance": 1
+  },
+  "4aa3696a313994c7": {
+   "what": "Review of how polymer chemistry, polymer–nanomaterial interfaces and filler organization affect charge and heat transport in thermoelectric nanocomposites.",
+   "why": "Flexible polymer thermoelectrics for wearables need design rules linking molecular structure and interfaces to S, σ and κ.",
+   "how": "Literature review comparing carbon-nanotube and inorganic composites, with representative values and measurement conditions. It notes that κ trends cannot be explained by filler class or interface formation alone.",
+   "impact": "Low relevance. Polymer composites and mostly experimental; at most a loose link to interfacial phonon transport.",
+   "relevance": 1
+  },
+  "2e0b18b38f35ac9e": {
+   "what": "Silvaco TCAD simulation of high-power PIN diodes based on GaN, AlN, AlGaN and CuO, comparing breakdown and forward characteristics.",
+   "why": "Material selection for compact, high-power electronics needs a link between intrinsic material parameters and device-level performance.",
+   "how": "Simulated breakdown voltages are 2000 V (AlGaN, 11 μm), 1989 V (AlN, 10 μm), 1500 V (GaN, 10 μm) and 143 V (CuO, 6 μm). AlGaN reaches 2.4×10⁶ V/cm under reverse bias.",
+   "impact": "Low relevance to the thermal modeling work. It is electrical-only TCAD with no self-heating or thermal analysis, although it covers AlGaN/GaN device context.",
+   "relevance": 2
+  },
+  "4273542bc92e52ed": {
+   "what": "First-principles study showing that photocurrent from linearly polarized light distinguishes opposite rotations of coherent phonon modes in ferroelectric BaTiO₃.",
+   "why": "The two rotation directions visit the same atomic configurations, so it is unclear whether an electronic response can tell them apart.",
+   "how": "The difference comes from interference between optical transitions assisted by the two rotating modes and has injection-current symmetry. Comparing opposite rotations isolates it from the bulk photovoltaic background.",
+   "impact": "Low relevance. It concerns BaTiO₃ photocurrents, not thermal transport, though it is loosely connected to the BaTiO₃ dislocation project through phonon-mode handedness.",
+   "relevance": 2
+  },
+  "c4373d42408b47ac": {
+   "what": "Classical MD study of dislocation nucleation in coherently strained Ge films on Si(001), with and without hemispherical surface defects.",
+   "why": "Understanding the atomic-scale origin of dislocation nucleation would enable controlled defect engineering in strained epitaxial films.",
+   "how": "In defect-free films, dislocations nucleate from amorphous surface regions formed by thermal agitation, mostly as 90° misfit dislocations. Amorphous, vacancy-rich or cavity defects trigger nucleation at smaller thicknesses through stress-field distortion and a transient disordered state.",
+   "impact": "Low-to-moderate relevance. Classical MD of dislocation formation in a semiconductor heteroepitaxy system is loosely related to the GaN/Al₂O₃ dislocation-core work, but it has no phonon or thermal analysis.",
+   "relevance": 2
+  },
+  "847071f3fe3f283b": {
+   "what": "Combines low-temperature specific heat, mechanical loss and sound-velocity measurements with atomistic simulations in amorphous silicon films to test the single-coupling-constant assumption of the tunneling model.",
+   "why": "The microscopic origin of tunneling two-level systems and their phonon coupling remains unresolved, and thermal and acoustic measurements give inconsistent TLS densities.",
+   "how": "Films with tunable atomic density show TLS density from specific heat varying by more than three orders of magnitude, while the mechanical-loss plateau saturates. Atomistic simulations support a log-normal distribution of TLS deformation potentials, which reconciles the discrepancies.",
+   "impact": "Moderate relevance: TLS–phonon coupling and excess vibrational states in amorphous solids connect to phonon scattering at disordered or amorphous interfaces. Low direct overlap with current projects.",
+   "relevance": 3
+  },
+  "3d0725a9b6b913ac": {
+   "what": "First-principles and particle-swarm search of Li-rich sulfides up to 100 GPa, relating electron–phonon coupling to the spatial topology of interstitial anionic electrons in electride superconductors.",
+   "why": "How interstitial-electron topology controls electron-phonon coupling strength in electrides is poorly understood.",
+   "how": "Several new metallic phases (Li₃S to Li₇S) were found. C2/m Li₆S has a predicted Tc of 10.6 K at 50 GPa, rising to 24.6 K at 90 GPa. Strong-coupling phonon modes involve Li vibrations near connected interstitial regions.",
+   "impact": "Low relevance. Superconductivity under pressure, with no thermal transport or MLIP content for the reader's projects.",
+   "relevance": 1
+  },
+  "a042d7533f49db62": {
+   "what": "Review of nanocarbon (graphene, CNT, nanodiamond) polymer composites for thermal management, covering interfacial engineering and microstructural engineering.",
+   "why": "Polymers are light and processable but have low intrinsic thermal conductivity, which limits heat dissipation in power electronics, EVs and AI hardware.",
+   "how": "Literature review of surface modification, interfacial bonding and welding, three-dimensional filler networks and hybrid networks, with applications in thermal interface materials, phase-change materials and flexible electronics.",
+   "impact": "Low-to-moderate relevance: gives context on thermal interface materials and filler–matrix interfacial resistance for electronics cooling, but it is a mostly experimental review with no computational method.",
+   "relevance": 2
+  },
+  "f36c073351e25447": {
+   "what": "Presents pyKMC, an open-source Python framework for adaptive off-lattice kinetic Monte Carlo that builds its event catalog on the fly.",
+   "why": "Thermally activated processes such as radiation-damage annealing need time scales far beyond MD.",
+   "how": "Uses NAUTY neighbor-graph classification, pARTn saddle-point search in LAMMPS, symmetry-equivalent event generation, first-passage-time basin handling and an MPI manager-worker scheme with swappable energy backends. Validated against MD for vacancy and interstitial diffusion in Fe, Cu and Si, reaching millisecond time scales; on a Ni benchmark it runs 39 times faster than kinetic ART.",
+   "impact": "Moderate relevance: a new open-source LAMMPS-based atomistic framework that could be paired with MLIPs (MACE/DeePMD) for defect kinetics in GaN or BAs. It does not address phonons or thermal transport directly.",
+   "relevance": 3
+  },
+  "6a76c288012189b3": {
+   "what": "Computes Kohn-Sham band structures for 24,020 experimentally known non-magnetic inorganic crystals and represents 22,085 of them with about 2 million maximally localised Wannier functions.",
+   "why": "Ultra-fine Brillouin-zone integration is needed for numerically precise properties and for large-scale materials discovery.",
+   "how": "Wannier-based interpolation is applied to thermoelectrics screening, nonlinear Hall responses and 2D electron gas heterostructures. The data, database and full provenance tree are openly distributed.",
+   "impact": "Low-to-moderate relevance: an open electronic-structure dataset that could feed ML work, with thermoelectric screening of electronic transport only. It contains no phonon data for the reader's projects.",
+   "relevance": 2
+  },
+  "2a579fb706d710db": {
+   "what": "Experimental synthesis of A-site medium- and high-entropy SrTiO3 perovskites (Sr1/2Ba1/4Ca1/4)1−x(La1/3Nd1/3Sm1/3)xTiO3 with x = 0.08–0.18 as thermoelectrics.",
+   "why": "SrTiO3-based thermoelectric oxides have low performance that limits practical use.",
+   "how": "Rare-earth donor doping tunes carrier concentration, and A-site entropy engineering induces disorder and strain that reduce lattice thermal conductivity. The x = 0.14 sample reaches a power factor of 1.24 mW/m/K², κ of 3.08 W/m/K and ZT of 0.31 at 773 K.",
+   "impact": "Low relevance. Mostly experimental; it only touches the SrTiO₃ grain-boundary work through SrTiO3 lattice thermal conductivity suppression by disorder.",
+   "relevance": 2
+  },
+  "04ce95fae835cf3a": {
+   "what": "Semiconductor Engineering blog roundup covering GPU-native mask rule checking, multi-die design, AI agent autonomy in chip design, open chiplets, post-quantum cryptography and SEMI standards.",
+   "why": "Summarizes current EDA and semiconductor-industry topics for the week.",
+   "how": "Short blog summaries from Siemens, Cadence, Synopsys, Arm, Keysight and SEMI. Not stated in the abstract: any thermal-specific content.",
+   "impact": "Low relevance. Only context on chiplets and AI agents in chip design as industry-trend background for semiconductor thermal modeling.",
+   "relevance": 1
+  },
+  "1584d9f7aa13e655": {
+   "what": "Year-end review of 2026 engineering trends: AI agents in design flows, trust and verification, and physical limits including power and cooling.",
+   "why": "Describes how AI changed engineering work and how physical constraints increasingly shape AI hardware.",
+   "how": "Industry-expert commentary. It reports that first-silicon success fell to 5% from 14% two years earlier (Siemens EDA / Wilson Research Group study), that power and cooling cap data center growth, and that 3D-IC designs couple thermal, power delivery and signal integrity.",
+   "impact": "Moderate relevance as industry-trend context: it supports the market need for electro-thermal simulation in 3D-IC and AI hardware, and for agents that chain simulators, which is related to the reader's agent-workflow interests.",
+   "relevance": 3
+  },
+  "2ca96f9096047623": {
+   "what": "Article arguing that multi-die systems need a system-level data-movement architecture beyond a die-to-die link (controller and PHY).",
+   "why": "Treating each die boundary independently raises integration and verification effort and reduces chiplet reuse.",
+   "how": "Discusses separating the physical transport interface from the architecture that handles QoS, routing, address handling and observability across dies.",
+   "impact": "Low relevance. Chiplet interconnect architecture with no thermal content, only general packaging context.",
+   "relevance": 1
+  },
+  "62ded767e5322f39": {
+   "what": "Explains the scale-up versus scale-out interconnect hierarchy for AI factories (UALink, Ultra Ethernet, UCIe, PCIe).",
+   "why": "AI infrastructure is becoming a data-movement challenge, and interconnect choice depends on traffic type.",
+   "how": "Conceptual comparison of tightly coupled accelerator domains with cross-rack networking. Not stated in the abstract: thermal aspects.",
+   "impact": "Low relevance. Networking architecture with no connection to phonon or thermal modeling projects.",
+   "relevance": 1
+  },
+  "012422104307d6bc": {
+   "what": "Argues that physics-based EDA engines supply the quantitative feedback needed to guide agentic design and optimization as AI generates many more design alternatives.",
+   "why": "The bottleneck is shifting from creating design alternatives to evaluating their physical viability, especially with heterogeneous integration, advanced packaging and stacked dies where electrical, thermal and mechanical effects are coupled.",
+   "how": "Opinion piece. AI-based physics models must satisfy governing physical relationships and be validated, and their suitability varies with phenomenon, scope, maturity and training-data coverage.",
+   "impact": "Relevant to the reader's industry interests: it supports demand for fast, validated thermal and multiphysics simulation (including ML surrogates) and for agentic simulation workflows, in line with the MLIP-to-device multiscale pipeline.",
+   "relevance": 3
+  },
+  "27e2d3ec0e095c51": {
+   "what": "BluGlass (Australia, visible GaN lasers) announced the public filing of a Form F-1 with the US SEC for a proposed US IPO of ADSs.",
+   "why": "Not stated in the abstract.",
+   "how": "Registration statement on Form F-1 for American Depositary Shares, with a proposed Nasdaq listing.",
+   "impact": "Low relevance. Corporate news about GaN lasers, not about HEMTs or thermal transport.",
+   "relevance": 1
+  },
+  "267bd7d6ff73c294": {
+   "what": "Innoscience (GaN-on-silicon power chips on 8-inch wafers) is collaborating with Uniontec Intelligent on the Dexa Cyclo cycloidal joint module series for robots.",
+   "why": "The module integrates power electronics, mechanical components and control into one actuator for next-generation robots.",
+   "how": "Industry partnership announcement. Not stated in the abstract: technical details.",
+   "impact": "Low relevance. Shows GaN power devices entering robotics, a market-trend note for GaN thermal management, but no technical content for the GaN HEMT project.",
+   "relevance": 1
+  },
+  "126b709433af94f9": {
+   "what": "CS MANTECH 2027 (International Conference on Compound Semiconductor Manufacturing Technology) is listed for May 17–20, 2027 at the Sandestin resort in Northwest Florida, with a ROCS Workshop call for papers on compound semiconductor reliability.",
+   "why": "The conference serves the compound semiconductor manufacturing industry and the ROCS Workshop invites work on reliability, including GaN devices.",
+   "how": "Dates are May 17–20, 2027. The page links to the complete Call for Papers (PDF); the abstract submission deadline is not stated on the page excerpt.",
+   "impact": "Possibly a fit for the GaN/AlGaN HEMT multiscale thermal modeling project, particularly the ROCS reliability workshop. It is industry-oriented, so check the CFP PDF for the deadline before deciding whether to submit.",
+   "relevance": 3
+  }
+ },
+ "new_items": []
+}
