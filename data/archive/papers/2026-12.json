@@ -1,5 +1,1075 @@
 [
  {
+  "abstract": "",
+  "authors": [
+   "Yudong Liang",
+   "Chang Liu",
+   "Tao Zhang",
+   "Yiqiang Chen"
+  ],
+  "cat": "papers",
+  "doi": "10.1109/ted.2026.3761881",
+  "first_seen": "2026-12-24",
+  "focus": "",
+  "id": "354a099bb6d2a7d8",
+  "kind": "paper",
+  "kw_score": 5,
+  "matched": [
+   "HEMTs",
+   "GaN",
+   "AlGaN"
+  ],
+  "mytools": [],
+  "published": "2026-12-23",
+  "score": 5,
+  "source": "Crossref",
+  "summary": {
+   "by": "rules",
+   "how": "",
+   "impact": "Possibly relevant to GaN/AlGaN HEMT multiscale thermal modeling (MLIP → BTE → device) (matched: GaN, AlGaN, HEMTs).",
+   "what": "The Effect of RF Stress on Electrical Characteristics of AlGaN/GaN HEMTs Treated With Hydrogen",
+   "why": ""
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "The Effect of RF Stress on Electrical Characteristics of AlGaN/GaN HEMTs Treated With Hydrogen",
+  "url": "https://doi.org/10.1109/ted.2026.3761881",
+  "venue": "IEEE Transactions on Electron Devices",
+  "watched": []
+ },
+ {
+  "abstract": "",
+  "authors": [
+   "Huizhu Yang",
+   "Yibin Xie",
+   "Jingwen Hu",
+   "Zhengduo Zhu",
+   "Yonggang Zhu",
+   "Binjian Ma"
+  ],
+  "cat": "papers",
+  "doi": "10.1016/j.icheatmasstransfer.2026.113491",
+  "first_seen": "2026-12-24",
+  "focus": "",
+  "id": "101b8a5bdb3d112f",
+  "kind": "paper",
+  "kw_score": 5,
+  "matched": [
+   "HEMTs",
+   "GaN",
+   "AlGaN",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-22",
+  "score": 5,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "rules",
+   "how": "",
+   "impact": "Possibly relevant to GaN/AlGaN HEMT multiscale thermal modeling (MLIP → BTE → device) (matched: GaN, AlGaN, HEMTs).",
+   "what": "AlGaN barrier composition design for GaN HEMTs based on thermal-SOA and added-resistance margins",
+   "why": ""
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "AlGaN barrier composition design for GaN HEMTs based on thermal-SOA and added-resistance margins",
+  "url": "https://doi.org/10.1016/j.icheatmasstransfer.2026.113491",
+  "venue": "International Communications in Heat and Mass Transfer",
+  "watched": []
+ },
+ {
+  "abstract": "Chirality is a fundamental concept and plays a central role in physics, chemistry and biology. In crystals, chirality is commonly associated with the spatial arrangement of atoms or magnetic moments. Here we show that chirality can also have a relativistic origin. Spin--orbit coupling, a relativistic interaction with no intrinsic handedness, can induce electronic chirality in a collinear magnet whose crystal structure and spin configuration are both achiral. This seemingly counterintuitive phenomenon arises because spin--orbit coupling ties the spin orientation to the crystal lattice, thereby breaking the symmetries that would otherwise forbid chirality. We identify 27 collinear spin point groups that permit relativistic chirality and divide them into ten classes according to its dependence on angular and spin--orbit coupling. To quantify this effect, we introduce a new and easily computable quantity based on the spin magnetization density. Our first-principles calculations reveal intrinsic relativistic chirality in the collinear antiferromagnet CaFeO₂ and show that rotating the magnetization can reverse the chirality in the ferromagnet PtMnSb. Both the emergence and reversal of relativistic chirality are predicted to be experimentally detectable through natural optical activity. Beyond these two materials, high-throughput screening of materials databases identifies more than 400 candidates for relativistic chirality. Our work establishes a relativistic mechanism for the emergence of chirality and reveals a direct link between chirality and spin orientation, opening a general route to the magnetic control of chirality.",
+  "authors": [
+   "Yilin Han",
+   "Chaoxi Cui",
+   "Zhi-Ming Yu",
+   "Yugui Yao"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-24",
+  "focus": "computational",
+  "id": "317547853fe47f9f",
+  "kind": "preprint",
+  "kw_score": 6,
+  "matched": [
+   "first-principles",
+   "high-throughput",
+   "database",
+   "materials",
+   "chemistry",
+   "physics"
+  ],
+  "mytools": [],
+  "published": "2026-12-23",
+  "relevance": 1,
+  "score": 0,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Symmetry analysis, a new spin-magnetization-density measure, first-principles calculations and database screening.",
+   "impact": "Low relevance.",
+   "what": "Shows that spin-orbit coupling can induce electronic chirality in achiral collinear magnets, classifies 27 spin point groups, and identifies over 400 candidates via high-throughput screening; first-principles results for CaFeO2 and PtMnSb.",
+   "why": "To establish a relativistic origin of chirality."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "A relativistic origin of chirality",
+  "url": "https://arxiv.org/abs/2612.39542v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "We study current fluctuations in the equilibrium Ising lattice gas with conserved (Kawasaki) dynamics on a d-dimensional hypercubic lattice for arbitrary density ρ and interaction strength J. The transport properties are characterized by two density- and interaction-strength-dependent coefficients: The bulk-diffusion coefficient D(ρ,J) and the mobility χ(ρ,J). We derive a Green-Kubo-like expression for the mobility in terms of a sum of n-point correlation functions and identify the leading contributions to the transport coefficients, which involve correlations up to order n ≤ 4d. In one dimension, we calculate these leading contributions exactly and obtain explicit analytical expressions for the transport coefficients. Although approximate, these expressions show reasonably good agreement with simulations and captures the large-scale transport properties quite well. Interestingly, at the half filling (ρ=1/2) and in the limit of zero temperature (1/|J| → 0), the mobility in one dimension vanishes in both attractive and repulsive cases, but it vanishes faster in the former case; the analysis further predicts the dynamic exponent z=5 and z=2 for attractive and repulsive interaction, respectively. We also quantify the non-gradient correction to the mobility, which originates from higher-order correlations involving n=8d sites. Finally, we extend the analysis to the two-dimensional Ising lattice gas, where, compared with one dimension, the relative magnitude of the non-gradient correction is larger, particularly near the critical points.",
+  "authors": [
+   "Animesh Hazra",
+   "Anol Bandyopadhyay",
+   "Rajit Sen",
+   "Punyabrata Pradhan"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-24",
+  "focus": "computational",
+  "id": "655005cee8011f14",
+  "kind": "preprint",
+  "kw_score": 6,
+  "matched": [
+   "Green-Kubo",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-23",
+  "relevance": 1,
+  "score": 0,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Correlation-function expansion, exact 1D calculation, comparison with simulations, extension to 2D.",
+   "impact": "Low relevance: lattice-gas stat-mech; Green-Kubo is only a loose link to thermal-transport methods.",
+   "what": "Derives a Green-Kubo-like expression for the mobility in the conserved Ising lattice gas (Kawasaki dynamics), with exact one-dimensional coefficients and predicted dynamic exponents z=5 and z=2 for attractive and repulsive interactions.",
+   "why": "To characterize current fluctuations and transport coefficients for arbitrary density and interaction."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Current fluctuations in the conserved Ising lattice gas",
+  "url": "https://arxiv.org/abs/2612.38966v1",
+  "venue": "arXiv · cond-mat.stat-mech",
+  "watched": []
+ },
+ {
+  "abstract": "Ion implantation can drive unconventional phase transformations in wide-bandgap oxides, yet the atomic-scale mechanisms linking defect formation to polymorph stability remain poorly understood. In this work Ni implantation into beta-Ga2O3 produces an epitaxial cubic gamma-phase containing a dense network of {100} antiphase boundaries (APBs). Combining multi-zone-axis transmission electron microscopy, atomic-resolution HAADF-STEM, three-dimensional structural reconstruction and density functional theory (DFT), the atomic structure and energetic stabilization of these boundaries are determined. Ga vacancies preferentially order at APBs, whose local polyhedral topology closely resembles a characteristic layer of beta-Ga2O3. This structural correspondence provides a pathway for the gamma to beta phase transformation, with the APB geometry dictating the orientations of emerging beta nanocrystals at 700-800C. At 1100-1200C, Ni segregates into stable gamma-NiGa2O4 spinel relicts as the Ga2O3 layer recrystallizes into beta-Ga2O3. Furthermore, the calculated electronic bandgap associated with APBs closely matches the measured optical bandgap. Our results uncover APB-mediated transformation pathways in defect-spinel Ga2O3 and establish vacancy-rich APB networks as key structural motifs governing polymorph stability, strain evolution, and high-temperature phase selection, highlighting phase engineering as a promising route to tailoring the optical properties of ultrawide-bandgap oxides.",
+  "authors": [
+   "Ildiko Cora",
+   "Peter Vancso",
+   "Andras Kovacs",
+   "Marton Szendro",
+   "Zsolt Fogarassy",
+   "Augustinas Galeckas",
+   "Alexander Azarov",
+   "Andrej Kuznetsov",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-24",
+  "focus": "mixed",
+  "id": "180015e20e7500d8",
+  "kind": "preprint",
+  "kw_score": 6,
+  "matched": [
+   "wide-bandgap",
+   "Ga2O3",
+   "DFT"
+  ],
+  "mytools": [],
+  "published": "2026-12-23",
+  "relevance": 1,
+  "score": 0,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Multi-zone-axis TEM, HAADF-STEM, 3D reconstruction and DFT.",
+   "impact": "Low relevance: mostly experimental structural study; Ga2O3 is a wide-bandgap material with no thermal results stated.",
+   "what": "Ni-implanted β-Ga2O3 forms a cubic γ-phase with a dense network of {100} antiphase boundaries; TEM and DFT show Ga vacancies order at the boundaries, giving a pathway to β-phase transformation.",
+   "why": "Atomic-scale mechanisms linking defects to polymorph stability in implanted oxides are poorly understood."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "From Structural Stabilization to Phase Transformation: the Role of Antiphase Boundaries in gamma-Ga2O3",
+  "url": "https://arxiv.org/abs/2612.38883v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "",
+  "authors": [
+   "Rico Pohle",
+   "Yukitoshi Motome",
+   "Terumasa Tadano",
+   "Shintaro Hoshino"
+  ],
+  "cat": "papers",
+  "doi": "10.1103/36mm-tbf1",
+  "first_seen": "2026-12-24",
+  "focus": "",
+  "id": "056b354204e4ebab",
+  "kind": "paper",
+  "kw_score": 6,
+  "matched": [
+   "phonon",
+   "electron-phonon"
+  ],
+  "mytools": [],
+  "published": "2026-12-23",
+  "relevance": 2,
+  "score": 3,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract. The title indicates a Langevin dynamics method for coupled electron-phonon systems.",
+   "impact": "Low-to-moderate relevance: Tadano is the developer of ALAMODE, but the topic (correlated insulators) is not directly tied to the projects. Worth a quick look for the dynamics method.",
+   "what": "Paper on electron-phonon-coupled Langevin dynamics for strongly correlated insulators, by authors including Terumasa Tadano (a watched author). Not stated in the abstract (no abstract provided).",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Electron-phonon-coupled Langevin dynamics for strongly correlated insulators",
+  "url": "https://doi.org/10.1103/36mm-tbf1",
+  "venue": "Physical Review B",
+  "watched": [
+   "Terumasa Tadano"
+  ]
+ },
+ {
+  "abstract": "ABSTRACT The proliferation of integrated high‐frequency electronics drives the demand for devices combining electromagnetic wave absorption and thermal management. Heterointerface engineering enhances interfacial polarization, yet dense heterointerfaces trigger phonon scattering and elevated local conductivity, creating an intrinsic conflict between strong polarization loss and high infrared emissivity. Herein, we report a novel nano‐heterostructured material with spontaneously formed Dy 2 O 3 /DyFeO 3 nanocrystals embedded on reduced graphene oxide (rGO) networks (DYFO). Densely distributed nanocrystals with abundant grain boundaries could overcome this conflict. Meanwhile, interfacial Fe–C coordination modulates local charge distribution to further strengthen interfacial polarization, while Dy 2 O 3 tailors the dielectric environment for efficient electrothermal conversion. This design circumvents the emissivity degradation of dense interfaces, with mesoporous rough surfaces boosting infrared photon scattering and asymmetric Fe–C dipoles coupling with infrared‐active lattice vibrations. DYFO delivers a minimum reflection loss of −56.15 dB and an effective absorption bandwidth of 8.06 GHz at only 5 wt% filler loading, with a remarkable IR emissivity of 0.883. Device measurements confirm that the DYFO coating reduces electric field intensity from 550 to 75 V m −1 . This work uncovers the coupling mechanism between nano‐heterostructures and electromagnetic‐thermal dual responses, offering a new strategy for broadband multifunctional absorbers with integrated thermal management.",
+  "authors": [
+   "Liang Yan",
+   "Yujing Zhang",
+   "Yilin Zhang",
+   "Xuexia Liu",
+   "Wenxuan Wang",
+   "Haoqiang Shen",
+   "Chuyang Liu",
+   "Xiaopeng Li",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "10.1002/adfm.80474",
+  "first_seen": "2026-12-24",
+  "focus": "experimental",
+  "id": "da607465586d084e",
+  "kind": "paper",
+  "kw_score": 6,
+  "matched": [
+   "phonon",
+   "electrothermal",
+   "electro-thermal",
+   "interface",
+   "heterostructure",
+   "heterointerface",
+   "oxide",
+   "filler",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-23",
+  "score": 6,
+  "source": "Crossref",
+  "summary": {
+   "by": "rules",
+   "how": "",
+   "impact": "Possibly relevant to GaN/AlGaN HEMT multiscale thermal modeling (MLIP → BTE → device) (matched: electrothermal, electro-thermal).",
+   "what": "Device measurements confirm that the DYFO coating reduces electric field intensity from 550 to 75 V m −1 .",
+   "why": "ABSTRACT The proliferation of integrated high‐frequency electronics drives the demand for devices combining electromagnetic wave absorption and thermal management."
+  },
+  "themes": [
+   "interface"
+  ],
+  "title": "Nanocrystalline Heterojunction‐Induced High‐Density Interfacial Electronic Coupling for Broadband Microwave Absorption and Enhanced Infrared Radiation",
+  "url": "https://doi.org/10.1002/adfm.80474",
+  "venue": "Advanced Functional Materials",
+  "watched": []
+ },
+ {
+  "abstract": "ABSTRACT Biological compound eyes of bees deliver panoramic, low‐power dynamic vision via densely packed ommatidia that integrate light sensing and synaptic neural computation, yet hardware replication of such high‐density curved neuromorphic visual systems remains hindered by severe miniaturization‐induced performance degradation, lithography distortion on curved substrates, and inter‐device optical crosstalk. Here, we report a bee‐inspired hemispherical organic optoelectronic synaptic transistor (OOST) array achieving an ultrahigh device density of 3.4 × 10 5 units/cm 2 , which is 1.55‐fold greater than the ommatidial density of natural bee compound eyes. Scaling down channel dimensions simultaneously enhances photoresponsivity and multilevel synaptic storage capacity without sacrificing device uniformity; physically patterned semiconductor layers fully eliminate lateral carrier diffusion and inter‐pixel optical crosstalk, delivering a 100% fabrication yield across large‐area arrays. Leveraging continuously light‐ and electrically tunable channel conductance as artificial synaptic weights that recapitulate neurotransmitter‐mediated biological synaptic plasticity, our hemispherical OOST array supports in‐sensor spatiotemporal visual computation. In motion classification tasks covering eight directional motion modes, the system attains 96.25% recognition accuracy, drastically outperforming traditional vision sensors (< 20%). This work resolves the longstanding trade‐off between integration density, device performance, and curved conformal fabrication for organic neuromorphic hardware, bridging the performance gap between biological insect vision and artificial optoelectronic systems.",
+  "authors": [
+   "Hongyan Yu",
+   "Peng Xue",
+   "Xiaoli Zhao",
+   "Yijun Shi",
+   "Juntong Li",
+   "Yanping Ni",
+   "Junru Zhang",
+   "Haiyang Xu",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "10.1002/adfm.80407",
+  "first_seen": "2026-12-24",
+  "focus": "computational",
+  "id": "5c3d9827012dd12d",
+  "kind": "paper",
+  "kw_score": 6,
+  "matched": [
+   "transistor",
+   "semiconductor",
+   "substrate"
+  ],
+  "mytools": [],
+  "published": "2026-12-23",
+  "score": 6,
+  "source": "Crossref",
+  "summary": {
+   "by": "rules",
+   "how": "",
+   "impact": "Background reading for Electronics thermal management & cooling.",
+   "what": "In motion classification tasks covering eight directional motion modes, the system attains 96.25% recognition accuracy, drastically outperforming traditional vision sensors (< 20%).",
+   "why": "ABSTRACT Biological compound eyes of bees deliver panoramic, low‐power dynamic vision via densely packed ommatidia that integrate light sensing and synaptic neural computation, yet hardware replication of such high‐density curved neuromorphic visual systems remains hindered by severe miniaturization‐induced…"
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "A Bee‐Inspired Hemispherical Synaptic Array with Density Surpassing Compound Eyes",
+  "url": "https://doi.org/10.1002/adfm.80407",
+  "venue": "Advanced Functional Materials",
+  "watched": []
+ },
+ {
+  "abstract": "",
+  "authors": [
+   "Gajendra Prasad Gadkar"
+  ],
+  "cat": "papers",
+  "doi": "10.5281/zenodo.25537319",
+  "first_seen": "2026-12-24",
+  "focus": "computational",
+  "id": "152acae382bf5eae",
+  "kind": "preprint",
+  "kw_score": 6,
+  "matched": [
+   "thermoelectric"
+  ],
+  "mytools": [],
+  "published": "2026-12-22",
+  "score": 6,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "rules",
+   "how": "",
+   "impact": "Background reading for Phonon & thermal transport.",
+   "what": "Non-Equilibrium Thermodynamic Modelling, Entropy Generation and Energy Efficiency Optimization in Thermoelectric Energy Conversion Systems",
+   "why": ""
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Non-Equilibrium Thermodynamic Modelling, Entropy Generation and Energy Efficiency Optimization in Thermoelectric Energy Conversion Systems",
+  "url": "https://doi.org/10.5281/zenodo.25537319",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "watched": []
+ },
+ {
+  "abstract": "In 5G/6G systems, the high peak-to-average power ratio (PAPR) and ultra-wide bandwidth of the transmitted signals, together with the sharp increase in the number of RF chains introduced by massive multiple-input multiple-output (MIMO), make it difficult for radio-frequency power amplifiers (PAs) to achieve wide bandwidth, high back-off efficiency, and high linearity simultaneously. As a result, the PA has become a major bottleneck for base-station energy consumption and terminal heat dissipation. This paper reviews key PA technologies for 5G/6G at three levels. At the metric level, the trade-offs among bandwidth, efficiency, and linearity are traced back to the intrinsic physical characteristics of transistors. At the circuit and architecture level, the principles, application boundaries, and limitations of three technical routes, namely RF architectures, supply modulation, and digital linearization, are summarized. At the device and process level, the technology landscape is outlined, in which GaN and LDMOS dominate the sub-6 GHz bands while millimeter-wave PAs evolve toward highly integrated CMOS/SiGe solutions; advanced packaging and thermal management are identified as the keys to overcoming the power-density limit. This review shows that existing techniques remain limited in terms of the bandwidth-versus-back-off-range trade-off, the overhead of array linearization, and the output power of high-frequency monolithic PAs, and that PA design calls for co-optimization across circuit architectures, linearization algorithms, device technologies, and packaging and thermal management. Finally, future directions are discussed, including artificial intelligence (AI)-assisted design, distributed low-power PAs for 6G, and low-power and zero-power terminals in support of…",
+  "authors": [
+   "Jiawei Lyu"
+  ],
+  "cat": "papers",
+  "doi": "10.54691/zvcf8546",
+  "first_seen": "2026-12-24",
+  "focus": "computational",
+  "id": "2eafcfd8770a4b76",
+  "kind": "paper",
+  "kw_score": 6,
+  "matched": [
+   "GaN",
+   "transistor",
+   "packaging",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-21",
+  "score": 6,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "rules",
+   "how": "",
+   "impact": "Possibly relevant to GaN/AlGaN HEMT multiscale thermal modeling (MLIP → BTE → device) (matched: GaN).",
+   "what": "In 5G/6G systems, the high peak-to-average power ratio (PAPR) and ultra-wide bandwidth of the transmitted signals, together with the sharp increase in the number of RF chains introduced by massive multiple-input multiple-output (MIMO), make it difficult for radio-frequency power amplifiers (PAs) to achieve wide…",
+   "why": "As a result, the PA has become a major bottleneck for base-station energy consumption and terminal heat dissipation."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Radio-Frequency Power Amplifier Technologies for 5G/6G Wireless Communications: A Review",
+  "url": "https://doi.org/10.54691/zvcf8546",
+  "venue": "Frontiers in Science and Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Atomic-scale spin arrangements in crystals underpin diverse emergent quantum phenomena and spintronic functionalities. Predicting magnetic configurations remains challenging owing to the vast space of possible spin orientations, while experimental constraints leave most magnetic structures undetermined. Recent approaches to magnetic structure prediction typically combine symmetry-guided candidate enumeration with first-principles energy screening, a strategy that remains computationally demanding and has limited applicability to low-symmetry systems. Here we present an E(3)-equivariant graph neural network that directly predicts atom-resolved magnetic configurations from crystal structures alone. The network learns local geometric representations through self-supervised pretraining on a large dataset of crystal structures from the Materials Project and is subsequently fine-tuned on approximately 2,500 magnetic structures from MAGNDATA to predict atomic magnetic moments as axial vectors. High-throughput density functional theory (DFT) calculations demonstrate the energetic viability and fidelity of the predicted magnetic configurations. The resulting DFT-converged states further enable iterative model refinement, improving predictive accuracy. Finally, large-scale predictions reveal a rich landscape of spin arrangements and facilitate the exploration of emergent physical properties. Our work establishes a scalable and iterative framework for predicting complex magnetic structures and accelerating the discovery of functional magnetic materials.",
+  "authors": [
+   "Jiefeng Ye",
+   "Haotian Liu",
+   "Yongping Zheng",
+   "Zhigao Huang",
+   "Jian-Min Zhang"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-24",
+  "focus": "computational",
+  "id": "cd6bf172b02822ca",
+  "kind": "preprint",
+  "kw_score": 7,
+  "matched": [
+   "fine-tun",
+   "first-principles",
+   "DFT",
+   "high-throughput",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-23",
+  "relevance": 2,
+  "score": 4,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Equivariant GNN, self-supervised pretraining, fine-tuning, DFT loop for active refinement.",
+   "impact": "Low relevance to the projects; the pretrain, fine-tune and DFT-refine loop is loosely analogous to MLIP active learning.",
+   "what": "E(3)-equivariant graph neural network that predicts atom-resolved magnetic configurations from crystal structure, pretrained self-supervised on Materials Project and fine-tuned on about 2,500 MAGNDATA structures, with DFT validation and iterative refinement.",
+   "why": "Magnetic structure prediction by symmetry enumeration plus DFT is costly and weak for low-symmetry systems."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Magnetic structure prediction with E(3)-equivariant graph neural networks",
+  "url": "https://arxiv.org/abs/2612.38605v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "We calculate the effect of doping on Seebeck coefficient S of Dirac electrons in organic conductors α-(ET)₂I₃ under hydrostatic pressure, where ET [=BEDT-TTF=bis(ethylenedithio)tetrathiafulvalene]. Seebeck coefficient, S=L₁₂/(TL₁₁), with T being temperature is given by a ratio of the thermoelectric conductivity L₁₂ to the electric conductivity L₁₁. The electron doping (ρ> 0) increases the chemical potential from that of the three-quarter-filled band. The T dependence of S is evaluated using a tight-binding model derived from first principles. It is shown that the x component of S is always positive for ρ= 0 and S in the presence of doping decreases at low temperatures leading to the sign change of S at T = T_c [S(T_c) = 0]. With increasing ρ. T_c increases, where the relevance to the experiment is discussed.",
+  "authors": [
+   "Yoshikazu Suzumura",
+   "Takao Tsumuraya",
+   "Masao Ogata"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-24",
+  "focus": "computational",
+  "id": "443687f98a26a1a4",
+  "kind": "preprint",
+  "kw_score": 7,
+  "matched": [
+   "thermoelectric",
+   "first-principles"
+  ],
+  "mytools": [],
+  "published": "2026-12-23",
+  "relevance": 1,
+  "score": 1,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Tight-binding model with linear response (L12/L11).",
+   "impact": "Low relevance: electronic transport only, no phonons.",
+   "what": "Calculates the doping effect on the Seebeck coefficient of Dirac electrons in α-(ET)2I3 under pressure with a first-principles-derived tight-binding model; doping produces a sign change at Tc.",
+   "why": "To understand thermoelectric response of Dirac electrons in organic conductors."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Effect of doping on Seebeck coefficient of Dirac electrons in organic conductors α-(ET)₂I₃ under hydrostatic pressure",
+  "url": "https://arxiv.org/abs/2612.38507v1",
+  "venue": "arXiv · cond-mat.mes-hall",
+  "watched": []
+ },
+ {
+  "abstract": "Diagrammatic Monte Carlo for first-principles electron-phonon Hamiltonians (FEP-DMC), introduced by Luo et al., in principle gives access to numerically exact polaron ground states. Its efficiency depends on the reference state of the diagrammatic expansion and the sampled projection amplitude. Here, we derive a sum rule for the imaginary-time evolution of sampled projection amplitudes. For the connected projection amplitude sampled in conventional DMC and a reduced ensemble sampled in FEP-DMC, the rule prescribes that the estimator must pass below the ground-state energy before it can converge. We showcase this on strongly coupled hole polarons in LiF and NaCl. For the hole polaron in LiF the average sign in the bare frame expansion decays before this undershoot is fully resolved. We introduce D2-DMC, which expands around a displaced phonon vacuum and can absorb the classical lattice response into the reference. The method remains exact in the infinite imaginary-time limit and alleviates the sign problem for the strongly coupled systems studied here. D2-DMC yields a binding energy of -1.94(1) eV for the hole polaron in LiF, agreeing with recent variational and perturbative results and 0.32 eV above the published FEP-DMC energy. For the hole polaron in NaCl we find a binding energy of -0.61(1) eV and, in the intermediate coupling regime, we find a binding energy of -0.39(2) eV for the electron polaron in LiF, which is in agreement with the FEP-DMC value.",
+  "authors": [
+   "Moritz K. A. Baumgarten",
+   "Hamlin Wu",
+   "Joonho Lee"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-24",
+  "focus": "computational",
+  "id": "c65ef73187a19264",
+  "kind": "preprint",
+  "kw_score": 8,
+  "matched": [
+   "phonon",
+   "electron-phonon",
+   "first-principles"
+  ],
+  "mytools": [],
+  "published": "2026-12-23",
+  "relevance": 2,
+  "score": 5,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Analytical sum rule and a new reference state for the diagrammatic expansion, tested on LiF and NaCl.",
+   "impact": "Low relevance: electron-phonon polaron theory, not related to phonon thermal transport projects.",
+   "what": "Derives a sum rule for sampled projection amplitudes in first-principles diagrammatic Monte Carlo for polarons and introduces D2-DMC, expanding around a displaced phonon vacuum to ease the sign problem. Gives a binding energy of -1.94(1) eV for the hole polaron in LiF.",
+   "why": "Efficiency and sign problems limit FEP-DMC for strongly coupled polarons."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Small polaron challenges in first-principles diagrammatic Monte Carlo",
+  "url": "https://arxiv.org/abs/2612.39730v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Traditional fossil fuels have been overused as a primary resource; alternative energy sources must be investigated immediately. Thermoelectric conversion represents a solution based on solid-state semiconductors for viable energy conversion. The pressure-dependent structural, electronic, optical, mechanical, thermodynamic, and thermoelectric properties of In2TeCl6 and Tl2TeCl6 have been investigated at pressures of 0, 20, and 40 GPa using first-principles calculations. Hybrid bandgaps decrease from 3.528 to 1.346 eV for In2TeCl6 and from 3.234 to 1.537 eV for Tl2TeCl6; the corresponding GGA values decrease from 2.805 to 0.772 eV and 2.526 to 0.948 eV, respectively. The transition from ductile to brittle behaviour with increasing pressure is reflected in the decrease in the Pugh ratio from 2.802 to 0.918 for In2TeCl6 and 2.247 to 0.805 for Tl2TeCl6. The formation enthalpies of -0.713 and -0.661 eV per atom suggest that the formation reactions of both species are exothermic, with respect to the elemental reference states. The simulated X-ray diffraction pattern exhibits a shift in peaks towards higher 2θ angles under pressure, without any new peaks. The pressure-corrected Born stability criteria are fulfilled, as confirmed by the elastic calculations. Ab initio molecular dynamics simulations were performed for 50 ps at 300 K, with a 1 fs time step. The thermodynamic properties were evaluated up to 1000 K, and BoltzTraP calculations were performed to examine the n- and p-type transport properties at 300, 500, and 700 K. From these results, it is concluded that the physical properties of both compounds can be controlled by tuning pressure.",
+  "authors": [
+   "Muhammad Alian",
+   "Muhammad Adnan Samhi",
+   "S. Azam",
+   "Shafaat Hussain Mirza",
+   "Salah Knani",
+   "Reem Alreshidi",
+   "A. Alqahtani",
+   "Samar S. Almojadah"
+  ],
+  "cat": "papers",
+  "doi": "10.1039/d6ra08227k",
+  "first_seen": "2026-12-24",
+  "focus": "computational",
+  "id": "a11f393ed595e8f1",
+  "kind": "paper",
+  "kw_score": 8,
+  "matched": [
+   "thermoelectric",
+   "semiconductor",
+   "first-principles",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2027-01-01",
+  "relevance": 1,
+  "score": 2,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "DFT with GGA and hybrid functionals, elastic calculations, 50 ps AIMD, BoltzTraP.",
+   "impact": "Low relevance: a standard property survey with no lattice thermal conductivity stated.",
+   "what": "Pressure-dependent (0, 20, 40 GPa) first-principles study of In2TeCl6 and Tl2TeCl6: band gaps, mechanical, thermodynamic and BoltzTraP thermoelectric properties, plus AIMD.",
+   "why": "To show properties can be tuned with pressure for optoelectronic and thermoelectric use."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Hybrid and GGA exchange–correlation potential study of tellurium-based hexachlorides for efficient optoelectronic and thermoelectric performance",
+  "url": "https://doi.org/10.1039/d6ra08227k",
+  "venue": "RSC Advances",
+  "watched": []
+ },
+ {
+  "abstract": "We present a systematic high-throughput study of conventional superconductivity across eight kagome-derived intermetallic families, spanning binary and ternary chemical spaces. These kagome structures were generated by exhaustive atomic substitution of experimental prototypes. A multistage screening workflow combining a universal machine-learning interatomic potential, a machinelearning thermodynamic stability model and density-functional theory is applied to identify stable metallic candidates. To compute their electron-phonon coupling and superconducting transition temperatures, density-functional perturbation theory, was used for binary families and a machinelearning superconducting transition temperature model was used for the larger ternary chemical spaces. The characteristic kagome electronic signatures (flat bands, Dirac-like crossings, and Van Hove singularities) are present in all families, but in the thermodynamically stable compounds these features often lie well below the Fermi level and play no direct role in electron-phonon coupling. Superconducting transition temperatures are consequently relatively small. In fact, most thermodynamically stable compounds have values of Tc that fall below 3 K, with the highest value among thermodynamically stable Ni3Sn-type compounds reaching 5.6 K. If we consider metastable compounds close to the convex hull, a higher value of 13.3 K is found for ReTc3, being 3 meV/atom above the hull. The root cause for this behavior lies in the chemistry. Across the eight families, roughly two-thirds (63%) of thermodynamically stable compounds place a heavy noble or post-transition metal at the kagome site, suppressing phonon frequencies and correspondingly lowering the median Tc relative to the lighter-transition-metal minority. The…",
+  "authors": [
+   "Sumit Mondal",
+   "Paulo R. Pires",
+   "Théo Cavignac",
+   "Hai‐Chen Wang",
+   "Bogdan Andrei Bernevig",
+   "Yi Jiang",
+   "Hanqi Pi",
+   "K. P. Sajilesh",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "10.1088/2515-7639/aed250",
+  "first_seen": "2026-12-24",
+  "focus": "computational",
+  "id": "b433e97db5ebec37",
+  "kind": "paper",
+  "kw_score": 9,
+  "matched": [
+   "phonon",
+   "electron-phonon",
+   "high-throughput",
+   "workflow",
+   "materials",
+   "chemistry"
+  ],
+  "mytools": [],
+  "published": "2026-12-22",
+  "relevance": 2,
+  "score": 6,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Multistage screening: universal MLIP, ML stability model, DFT, DFPT and an ML Tc model.",
+   "impact": "Low relevance to the thermal projects; mildly interesting as an MLIP-based screening workflow.",
+   "what": "High-throughput screening of eight kagome-derived intermetallic families for superconductivity, using a universal MLIP, an ML stability model, DFT and DFPT electron-phonon coupling. Most stable compounds have Tc below 3 K; the highest among stable Ni3Sn-type is 5.6 K.",
+   "why": "To find out whether kagome electronic features give conventional superconductivity."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "High-throughput screening of kagome lattice materials for superconductivity",
+  "url": "https://doi.org/10.1088/2515-7639/aed250",
+  "venue": "Journal of Physics: Materials",
+  "watched": []
+ },
+ {
+  "abstract": "The electronic structure, lattice dynamics, thermoelectric transport, and thermodynamic properties of the shurikagome compound Dy 2 Ti 6 Bi 9 are investigated using first-principles density functional theory and semiclassical Boltzmann transport calculations. The calculated electronic structure reveals metallic behavior, with the Seebeck coefficient exhibiting a pronounced dependence on the chemical potential and changing sign across the Fermi-level region, indicating the possibility of both electron- and hole-dominated transport. At the intrinsic Fermi level, a slightly negative Seebeck coefficient indicates electron-dominated conduction. The lattice thermal conductivity is calculated to be 9.20 W m − 1 K − 1 at room temperature and decreases with increasing temperature, primarily due to enhanced phonon–phonon scattering and Umklapp processes. Notably, the thermoelectric figure of merit ( ZT ) increases monotonically with temperature, reaching a maximum value of 2.0 at 400 K, suggesting promising thermoelectric potential. The thermodynamic analysis further reveals a gradual increase in the heat capacities and entropy, accompanied by a continuous decrease in Gibbs free energy over the investigated temperature range, without pronounced anomalies. These findings provide a comprehensive theoretical assessment of the coupled electronic, vibrational, and thermal properties of Dy 2 Ti 6 Bi 9 and identify this shurikagome compound as a promising candidate for further investigation of thermoelectric materials.",
+  "authors": [
+   "Saeedeh Mohammadi",
+   "Aliasghar Shokri"
+  ],
+  "cat": "papers",
+  "doi": "10.1038/s41598-026-85057-y",
+  "first_seen": "2026-12-24",
+  "focus": "computational",
+  "id": "b7b5e3ef74086d79",
+  "kind": "paper",
+  "kw_score": 10,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "first-principles",
+   "heat",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-22",
+  "relevance": 2,
+  "score": 7,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "DFT, lattice dynamics and Boltzmann transport calculations.",
+   "impact": "Low relevance: a routine thermoelectric screening study; the abstract does not mention anharmonic or MLIP methods. Note ZT 2.0 for a metal is questionable.",
+   "what": "First-principles DFT and semiclassical BTE study of shurikagome Dy2Ti6Bi9: metallic, lattice thermal conductivity 9.20 W/m/K at room temperature, ZT reaching 2.0 at 400 K.",
+   "why": "To assess its thermoelectric potential."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "First-principles insights into the thermodynamic response of shurikagome Dy2Ti6Bi9",
+  "url": "https://doi.org/10.1038/s41598-026-85057-y",
+  "venue": "Scientific Reports",
+  "watched": []
+ },
+ {
+  "abstract": "This paper provides a comprehensive examination of improving Off-state Breakdown Voltage of AlGaN/AlN/GaN High Electron Mobility Transistors (HEMT) by using oxide engineering and gate field plate engineering. A standard T-shaped gate HEMT with a foot length of 150 nm is changed into a Pi-shaped gate by using different oxide materials of SiO 2 , Al 2 O 3 , and HfO 2 . To provide a uniform threshold voltage across all configurations, the device characteristics were calibrated carefully, facilitating an equitable comparative analysis. Among the materials, HfO 2 exhibited the most beneficial electric field distribution compared to others. In addition to that, a gate field plate was incorporated into the standard device in the gate-drain access region. Based on the observation, when the gate field plate length is 630 nm, the electric field peak value is at 0.73 MV/cm, which results in higher breakdown voltage. The integration of the Pi-shaped gate with HfO 2 and the gate field plate results in an increase of off-state breakdown voltage to 216 V. This novel design of the gate engineering approach allows usage of GaN-based HEMTs in advanced high-power and RF applications.",
+  "authors": [
+   "Madhava Rao Pabathula",
+   "Shuvam Pawar",
+   "Satish Maheshwaram"
+  ],
+  "cat": "papers",
+  "doi": "10.1088/2631-8695/aed1b2",
+  "first_seen": "2026-12-24",
+  "focus": "",
+  "id": "d067a5b9d85e7b70",
+  "kind": "paper",
+  "kw_score": 10,
+  "matched": [
+   "HEMT",
+   "HEMTs",
+   "GaN",
+   "AlGaN",
+   "AlN",
+   "transistor",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-21",
+  "relevance": 1,
+  "score": 4,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Calibrated device simulation comparing oxide materials and field plate length (630 nm).",
+   "impact": "Low relevance: electrical design only, no thermal or self-heating content stated.",
+   "what": "Simulation study of breakdown voltage in AlGaN/AlN/GaN HEMTs with Pi-shaped gates, different oxides (SiO2, Al2O3, HfO2) and a gate field plate, reaching an off-state breakdown of 216 V.",
+   "why": "To improve breakdown for high-power and RF GaN HEMTs."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Investigation of breakdown behavior in Pi-Gate GaN HEMTs",
+  "url": "https://doi.org/10.1088/2631-8695/aed1b2",
+  "venue": "Engineering Research Express",
+  "watched": []
+ },
+ {
+  "abstract": "Charge-density-wave (CDW) phases in 1T transition metal dichalcogenides arise from strong electron-phonon coupling and accompanying lattice instabilities. Capturing their temperature-dependent structural evolution using conventional first-principles molecular dynamics (MD) remains challenging because of the large supercells and extensive finite-temperature sampling required. Here, we combine density functional theory (DFT), universal machine-learning interatomic potentials (MLIPs), MD, and temperature-dependent effective potential phonon calculations to investigate the structural and vibrational signatures of CDW transitions in monolayer 1T-TaS₂. Benchmarking against DFT displacement energies identifies UMA-s-1p1 universal machine learning potentials with sufficient accuracy for subsequent finite-temperature simulations. Our results show that large-scale MD simulations reproduce the experimentally observed phase transition sequence from the low-temperature Star of David (SoD) distorted structure to the high-temperature primitive hexagonal structure, as quantified by the number of Ta atoms attributed to SoDs. Heating-cooling cycles exhibit thermal hysteresis, and upon cooling, the system develops a nearly commensurate multidomain configuration in which locally commensurate SoD domains of opposite chirality, \\ensuremath{α} and \\ensuremath{β}, nucleate independently and remain separated by interdomain regions, even at temperatures well below the bulk nearly commensurate-to-commensurate CDW transition temperature of ensuremath∼180 K. These findings demonstrate that spontaneous SoD domain formation does not necessarily lead to the formation of long-range commensurate order in an idealized freestanding monolayer of 1T-TaS₂.",
+  "authors": [
+   "Valentina Nesterova",
+   "Tribhuwan Pandey",
+   "Tom Berlijn",
+   "Fariborz Kargar",
+   "Lucas R. Lindsay",
+   "Konstantin Klyukin"
+  ],
+  "cat": "papers",
+  "doi": "10.1103/jw3d-3l9q",
+  "first_seen": "2026-12-24",
+  "focus": "computational",
+  "id": "a3630d56ec2db9ca",
+  "kind": "paper",
+  "kw_score": 12,
+  "matched": [
+   "phonon",
+   "benchmark",
+   "cooling",
+   "electron-phonon",
+   "first-principles",
+   "DFT",
+   "thermal",
+   "MLIP",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-23",
+  "relevance": 3,
+  "score": 12,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Benchmark of universal MLIPs against DFT displacement energies, MD heating/cooling cycles, TDEP phonons.",
+   "impact": "Useful as an example of benchmarking universal MLIPs for finite-temperature lattice dynamics; relevant to MLIP failure-mode and validation thinking, but not to a specific project directly.",
+   "what": "Uses DFT-benchmarked universal MLIPs (UMA-s-1p1) with large-scale MD and temperature-dependent effective potential phonons to model CDW transitions in monolayer 1T-TaS2, reproducing the star-of-David to hexagonal transition and hysteresis.",
+   "why": "First-principles MD cannot reach the supercell sizes and sampling needed for CDW phase evolution."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Charge-density-wave phase transitions in monolayer 1 T − Ta S 2 from universal machine learning molecular dynamics",
+  "url": "https://doi.org/10.1103/jw3d-3l9q",
+  "venue": "Physical Review Materials",
+  "watched": []
+ },
+ {
+  "abstract": "In this work, Si-doped double-barrier AlGaN/GaN high-electron-mobility transistors (DB-HEMTs) are investigated to simultaneously achieve an ultrahigh two-dimensional electron gas (2DEG) density. The device employs two Si-doped AlGaN layers with different Al compositions, forming a main quantum well at the AlGaN/GaN interface and a subquantum well at the AlGaN/AlGaN interface. TCAD simulations indicate that the introduction of the Si-doped quantum well redistributes the horizontal electric field, meanwhile increasing the electron concentration. To validate the simulation results, we fabricated a Si-doped DB-HEMT with a 2DEG density up to 2.47 × 1013 cm–2 and an average sheet resistance as low as 279 Ω/sq. The drain current exceeded 1 A/mm at 4 V gate bias, showing good transfer characteristics. The proposed device delivers a tiny VTH shift of 0.10 V during 10000 s of stress at room temperature. These results clarify the physical mechanism responsible for drain current enhancement in Si-doped DB-HEMTs and provide a practical design strategy for GaN power devices.",
+  "authors": [
+   "Lei Li",
+   "YaoZe Li",
+   "Zhijian Zhou",
+   "Qianqian Luo",
+   "Jianyu Deng",
+   "Wenhong Sun"
+  ],
+  "cat": "papers",
+  "doi": "10.1021/acsomega.6c10757",
+  "first_seen": "2026-12-24",
+  "focus": "computational",
+  "id": "71b95db5b958235d",
+  "kind": "paper",
+  "kw_score": 12,
+  "matched": [
+   "HEMT",
+   "HEMTs",
+   "GaN",
+   "AlGaN",
+   "transistor",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-21",
+  "relevance": 1,
+  "score": 6,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "TCAD simulation plus fabrication and electrical stress measurements.",
+   "impact": "Low relevance: electrical device design with no thermal analysis stated; only context for the GaN/AlGaN HEMT project.",
+   "what": "Si-doped double-barrier AlGaN/GaN HEMT with TCAD simulation and a fabricated device: 2DEG density up to 2.47e13 cm-2, sheet resistance 279 Ω/sq, drain current above 1 A/mm.",
+   "why": "To raise 2DEG density and drain current for GaN power devices."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Si-Doped Double-Barrier AlGaN/GaN HEMT with High Drain Current Density",
+  "url": "https://doi.org/10.1021/acsomega.6c10757",
+  "venue": "ACS Omega",
+  "watched": []
+ },
+ {
+  "abstract": "We investigate the lattice thermal conductivity κ L of the isostructural rutile dioxides TiO 2 , GeO 2 , and SnO 2 from 200 to 600 K, combining machine-learned interatomic potentials of r 2 SCAN accuracy with interatomic force constants up to fourth order and finite-temperature phonon renormalization within the Boltzmann transport equation. Despite carrying the lightest cation, TiO 2 exhibits the lowest κ L (7.6 and 11.6 W m − 1 K − 1 along the a and c axes at 300 K), roughly four to six times lower than GeO 2 (39.8 and 62.9 W m − 1 K − 1 ) and SnO 2 (37.3 and 58.4 W m − 1 K − 1 ), opposite to the mass scaling of classical lattice-dynamics theory. Because the elastic moduli of TiO 2 lie between those of the heavier members, the anomaly cannot be attributed to uniformly weak elasticity. Crystal orbital Hamilton population and local harmonic force-constant analyses identify the short Ti-O bond as the weakest of the three: it lacks the s - p covalent framework of GeO 2 and SnO 2 and relies on weaker, directional Ti 3 d -O 2 p hybridization. The resulting shallow, strongly quartic Ti-O potential softens and flattens the harmonic (0 K) transverse-acoustic branches near 2.7 THz, localizing the associated phonons and suppressing their group velocities. Driven by an enlarged three-phonon phase space and strong quartic anharmonicity, the three- and four-phonon scattering rates in TiO 2 far exceed those of the heavier GeO 2 and SnO 2 , severely suppressing transverse-acoustic heat transport. Finite-temperature renormalization hardens these flat sheets by about 0.5 THz (shifting the plateau to ∼ 3.2 THz at 300 K) and partially delocalizes the modes, flattening the temperature decay of TiO 2 to ∼ T − 0.53 and, together with four-phonon scattering, bringing the calculated TiO 2…",
+  "authors": [
+   "Jinquan Zhang",
+   "Kuan Kuang",
+   "Wenyu Fang",
+   "Mingxin Zhang",
+   "Xiaojihao Qiu",
+   "Junrui Yuan",
+   "Yuelin Zhang",
+   "Yunbin He",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "10.1103/79xk-wmpn",
+  "first_seen": "2026-12-24",
+  "focus": "computational",
+  "id": "7c926d2e605ba226",
+  "kind": "paper",
+  "kw_score": 14,
+  "matched": [
+   "phonon",
+   "anharmonic",
+   "four-phonon",
+   "three-phonon",
+   "harmonic",
+   "heat",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-22",
+  "relevance": 5,
+  "score": 20,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "MLIPs, IFCs to 4th order, three- and four-phonon scattering in the BTE, crystal orbital Hamilton population and local force-constant analysis, temperature-dependent renormalization.",
+   "impact": "Highly relevant to the MLIP → lattice dynamics → BTE pipeline (MLPhonon, InGaAs, BAs): a template for MLIP-driven 4-phonon BTE with renormalization and bonding-based explanation of anomalous κ.",
+   "what": "Computes lattice thermal conductivity of rutile TiO2, GeO2 and SnO2 (200–600 K) with r2SCAN-accuracy MLIPs, force constants up to fourth order and finite-temperature phonon renormalization in the BTE. TiO2 has the lowest κL (7.6 and 11.6 W/m/K along a and c at 300 K), 4–6 times below GeO2 and SnO2.",
+   "why": "To explain why TiO2, with the lightest cation, has the lowest κL, opposite to mass scaling."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Directional d − p orbital bonding induces phonon localization and the unconventional mass-dependent lattice thermal conductivity of rutile M O 2 (M = Ti, Ge, Sn)",
+  "url": "https://doi.org/10.1103/79xk-wmpn",
+  "venue": "Physical review. B./Physical review. B",
+  "watched": []
+ },
+ {
+  "abstract": "Coherent interfaces between yttria-stabilized zirconia (YSZ) and SrTiO₃ (STO) dramatically enhance oxygen-ion conductivity, yet their thermal transport remains poorly understood. More broadly, structurally and chemically dissimilar oxide superlattices with intrinsic oxygen-vacancy disorder are underexplored for phonon thermal engineering. Here, non-equilibrium molecular dynamics simulations are used to investigate coherent YSZ/STO superlattices. At 600 K, from the longest to the shortest periodic length, their thermal conductivity falls to less than one-third, while the thermal interface conductance increases more than twofold. Despite the strong dependence of bulk YSZ thermal conductivity on yttria content and oxygen-vacancy concentration, superlattices with different YSZ compositions exhibit counterintuitively similar thermal conductivities over most periods. Independent bulk calculations show that the nominal 7% biaxial coherency strain reduces YSZ thermal conductivity by approximately 41–60% and substantially narrows these composition- and vacancy-related contrasts. A thermal-resistivity decomposition further shows that the remaining chemistry-dependent differences are moderated by opposing layer and interface contributions, while increasing interface density outweighs the enhanced conductance of individual interfaces at short periods. As the period approaches its minimum, the proximity of neighboring interfaces induces STO-side cation-sublattice reorganization, a loss of bulk-like vibrational character, and an excess layer resistance that reaches up to approximately 43% of the total resistivity. Unlike the U-shaped period dependence of structurally compatible superlattices, these coherent fluorite/perovskite superlattices exhibit a monotonic decrease in thermal…",
+  "authors": [
+   "Jan Zavaleta Molina",
+   "Xiang Chen"
+  ],
+  "cat": "papers",
+  "doi": "10.1016/j.ijheatmasstransfer.2026.130080",
+  "first_seen": "2026-12-24",
+  "focus": "computational",
+  "id": "054e74abc923bd2e",
+  "kind": "paper",
+  "kw_score": 14,
+  "matched": [
+   "phonon",
+   "superlattice",
+   "SrTiO₃",
+   "interface",
+   "vacanc",
+   "strain",
+   "oxide",
+   "heat",
+   "thermal",
+   "atomistic",
+   "simulation",
+   "chemistry"
+  ],
+  "mytools": [],
+  "published": "2026-12-21",
+  "relevance": 4,
+  "score": 17,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Non-equilibrium MD, independent bulk strained calculations and a thermal-resistivity decomposition into layer and interface parts.",
+   "impact": "Relevant to interfacial transport work (GaN/Al2O3 interfaces, SrTiO3 grain boundaries): the resistivity decomposition and strain/disorder analysis are transferable, though the material system differs.",
+   "what": "NEMD study of coherent YSZ/SrTiO3 superlattices at 600 K. Thermal conductivity falls to under one-third and interface conductance rises more than twofold from the longest to the shortest period; 7% coherency strain cuts YSZ κ by about 41–60%.",
+   "why": "Thermal transport in these oxygen-ion-conducting coherent interfaces is poorly understood."
+  },
+  "themes": [
+   "interface"
+  ],
+  "title": "Thermal transport in coherent yttria-stabilized zirconia/strontium titanate superlattices: Atomistic insights into the competing effects of interfaces, strain, and disorder",
+  "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130080",
+  "venue": "International Journal of Heat and Mass Transfer",
+  "watched": []
+ },
+ {
+  "abstract": "The association between the spatial topology of the charge distribution of interstitial anionic electrons (IAEs) in electride superconductors and electron-phonon coupling (EPC) strength remains poorly understood. Here, we investigate this relationship in lithium-rich sulfides identified through particle swarm optimization combined with first-principles calculations at pressure up to 100 GPa. Several previously unreported metallic phases were uncovered ranging from rm Li₃S to rm Li₇S with IAEs found in all phases. Interestingly, C2/m rm Li₆S exhibits a connected IAE geometry and a predicted critical temperature (Tᵣₘ C) of 10.6 K at 50 GPa. Its Tᵣₘ C further increases to 24.6 K at 90 GPa, which is one of the highest Tᵣₘ C values among electride superconductors at this pressure. Our analyses indicate that in C2/m rm Li₆S at 50 GPa, strong-EPC phonon modes preferentially involve Li vibrations near connected interstitial regions (IAE3) over those near localized cages (IAE1), demonstrating spatial selectivity among distinct IAE environments. Such spatial selectivity is enhanced following by elevated Tᵣₘ C with increasing pressure. More importantly, the state-resolved EPC strength is positively correlated with the itk-resolved local density of states integrated over the real-space basins of IAE3, but negatively correlated with that integrated over the localized IAE1 basin. Together, these observations highlight the unequal participation of interstitial electrons in superconductivity depending on their spatial topology. Our work provides insights into Li-S electride superconductors below megabar pressures and establishes a quantitative framework to examine the influence of IAE spatial topology on superconductivity in electrides.",
+  "authors": [
+   "Qiuzaicheng Tian",
+   "Wei Nong",
+   "Kostya S. Novoselov",
+   "Kedar Hippalgaonkar"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-23",
+  "focus": "computational",
+  "id": "3d0725a9b6b913ac",
+  "kind": "preprint",
+  "kw_score": 8,
+  "matched": [
+   "phonon",
+   "electron-phonon",
+   "first-principles"
+  ],
+  "mytools": [],
+  "published": "2026-12-21",
+  "relevance": 1,
+  "score": 2,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Several new metallic phases (Li₃S to Li₇S) were found. C2/m Li₆S has a predicted Tc of 10.6 K at 50 GPa, rising to 24.6 K at 90 GPa. Strong-coupling phonon modes involve Li vibrations near connected interstitial regions.",
+   "impact": "Low relevance. Superconductivity under pressure, with no thermal transport or MLIP content for the reader's projects.",
+   "what": "First-principles and particle-swarm search of Li-rich sulfides up to 100 GPa, relating electron–phonon coupling to the spatial topology of interstitial anionic electrons in electride superconductors.",
+   "why": "How interstitial-electron topology controls electron-phonon coupling strength in electrides is poorly understood."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Correlation of Electron-phonon Coupling Strength with Interstitial Anionic Electrons in Li-S Superconducting Electrides under Pressure",
+  "url": "https://arxiv.org/abs/2612.35383v1",
+  "venue": "arXiv · cond-mat.supr-con",
+  "watched": []
+ },
+ {
+  "abstract": "Powered by recent algorithmic developments, we systematically calculate the Kohn-Sham band structure of unique, stoichiometric, inorganic, and experimentally known crystalline solids. Once materials that are predicted to be magnetic or that contain lanthanides or actinides are discarded, we are left with 24,020 crystals; we capture the electronic structure of 22,085 of these with ~2 million maximally localised Wannier functions. Thanks to this exact mapping and most compact representation, we are able to perform the ultra-fine Brillouin zone integrations needed to compute numerically precise properties, and demonstrate here their power in three distinct applications: identifying high-performance thermoelectrics, discovering candidate materials with large nonlinear Hall responses, and designing heterostructures that host two-dimensional electron gases. In addition, the curated data, the full database, and the entire provenance tree of all calculations are openly distributed, showcasing complete accessibility and reproducibility, and supporting further efforts in machine learning and materials discovery. The work highlights the power of electronic-structure driven and Wannier-based approaches in accelerating computational materials discovery for complex properties.",
+  "authors": [
+   "Junfeng Qiao",
+   "Giovanni Pizzi",
+   "Nicola Marzari"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-23",
+  "focus": "computational",
+  "id": "6a76c288012189b3",
+  "kind": "preprint",
+  "kw_score": 7,
+  "matched": [
+   "thermoelectric",
+   "database",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-21",
+  "relevance": 2,
+  "score": 4,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Wannier-based interpolation is applied to thermoelectrics screening, nonlinear Hall responses and 2D electron gas heterostructures. The data, database and full provenance tree are openly distributed.",
+   "impact": "Low-to-moderate relevance: an open electronic-structure dataset that could feed ML work, with thermoelectric screening of electronic transport only. It contains no phonon data for the reader's projects.",
+   "what": "Computes Kohn-Sham band structures for 24,020 experimentally known non-magnetic inorganic crystals and represents 22,085 of them with about 2 million maximally localised Wannier functions.",
+   "why": "Ultra-fine Brillouin-zone integration is needed for numerically precise properties and for large-scale materials discovery."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Charting the electronic structure of experimentally known inorganic crystals",
+  "url": "https://arxiv.org/abs/2612.34988v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "SrTiO3-based thermoelectric oxides are promising candidates for high-temperature energy conversion because of their low cost, environmental compatibility, and excellent thermal stability. However, their relatively low thermoelectric performance remains a key limitation to practical applications. In this work, a series of multicomponent A-site medium- and high-entropy perovskite oxides, (Sr1/2Ba1/4Ca1/4)1−x(La1/3Nd1/3Sm1/3)xTiO3 (SBC-REx; x = 0.08–0.18), were developed to simultaneously regulate electron and phonon transport. All samples maintain a cubic SrTiO3 perovskite phase with Pm 3¯m symmetry and a homogeneous elemental distribution. The doping of La3+, Nd3+, and Sm3+ electron donors modulates the electron carrier concentration, thereby increasing electrical conductivity while preserving moderate carrier mobility and effective mass, leading to an enhanced power factor at x = 0.14. Meanwhile, entropy engineering via the coincorporation of multielement rare earth cations at the A-site induces chemical disorder, local lattice distortion and strain fields, which suppress grain growth and intensify phonon scattering, leading to reduced lattice thermal conductivity. Consequently, the optimized SBC-RE0.14 sample achieves a power factor of 1.24 mW·m−1·K−2 and thermal conductivity of 3.08 W·m−1·K−1, reaching a maximum thermoelectric figure of merit (ZT) of 0.31 at 773 K. This work demonstrates that A-site entropy engineering offers an effective strategy to balance electron and phonon transport in SrTiO3-based oxide thermoelectrics.",
+  "authors": [
+   "Hui Zhang",
+   "Jianyun Cao",
+   "Yifan Sun",
+   "Yu Tan",
+   "Liping Hao",
+   "Jiyang Xie",
+   "Guoliang Chen",
+   "Yaming Wang",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "10.26599/jac.2026.9221402",
+  "first_seen": "2026-12-23",
+  "focus": "experimental",
+  "id": "2a579fb706d710db",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "SrTiO3",
+   "strain",
+   "oxide",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-21",
+  "relevance": 2,
+  "score": 4,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Rare-earth donor doping tunes carrier concentration, and A-site entropy engineering induces disorder and strain that reduce lattice thermal conductivity. The x = 0.14 sample reaches a power factor of 1.24 mW/m/K², κ of 3.08 W/m/K and ZT of 0.31 at 773 K.",
+   "impact": "Low relevance. Mostly experimental; it only touches the SrTiO₃ grain-boundary work through SrTiO3 lattice thermal conductivity suppression by disorder.",
+   "what": "Experimental synthesis of A-site medium- and high-entropy SrTiO3 perovskites (Sr1/2Ba1/4Ca1/4)1−x(La1/3Nd1/3Sm1/3)xTiO3 with x = 0.08–0.18 as thermoelectrics.",
+   "why": "SrTiO3-based thermoelectric oxides have low performance that limits practical use."
+  },
+  "themes": [
+   "interface",
+   "phonon"
+  ],
+  "title": "Synergistic regulation of electron and phonon transport in SrTiO 3 -based thermoelectric perovskites via entropy engineering of A-site cations",
+  "url": "https://doi.org/10.26599/jac.2026.9221402",
+  "venue": "Journal of Advanced Ceramics",
+  "watched": []
+ },
+ {
+  "abstract": "Polymer-based thermoelectric nanocomposites combining flexible, lightweight, solution-processable polymers with nanomaterials are studied for wearable applications. Starting from the polymer molecular structure and pre-existing chemical conditions, this review examines how these inputs relate to actual polymer structural organization and electronic state. It relates polymer–nanomaterial interactions, physical contacts, interface formation, and filler organization to post-formation changes in polymer structural organization, composite electronic state, and the vibrational environment near interfaces. The Seebeck coefficient (S) and composite carrier concentration changed oppositely in some but not all comparisons of carbon nanotube and inorganic thermoelectric composites. Electrical conductivity (σ) reflected mobility, filler–filler junctions, and connectivity; improved dispersion indicators did not necessarily coincide with increased σ. Authors have proposed energy filtering to interpret S changes; work-function differences alone cannot establish actual interfacial transport barriers. Thermal conductivity (κ) trends cannot be explained solely by filler class or interface formation; constituent heat transport properties, composite composition, organization, and reference conditions matter. Power factor (PF) depends on S and σ; the dimensionless figure of merit (ZT) depends on PF, κ, and absolute temperature. Representative thermoelectric values are presented with measurement and calculation conditions. Relating control of polymer molecular structure, chemical treatments, and composite organization to charge and heat transport informs chemical design.",
+  "authors": [
+   "Jongwan Choi"
+  ],
+  "cat": "papers",
+  "doi": "10.3390/polym18243241",
+  "first_seen": "2026-12-23",
+  "focus": "computational",
+  "id": "4aa3696a313994c7",
+  "kind": "paper",
+  "kw_score": 10,
+  "matched": [
+   "thermoelectric",
+   "interface",
+   "nanocomposite",
+   "filler",
+   "polymer",
+   "thermal",
+   "chemistry"
+  ],
+  "mytools": [],
+  "published": "2026-12-20",
+  "relevance": 1,
+  "score": 4,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Literature review comparing carbon-nanotube and inorganic composites, with representative values and measurement conditions. It notes that κ trends cannot be explained by filler class or interface formation alone.",
+   "impact": "Low relevance. Polymer composites and mostly experimental; at most a loose link to interfacial phonon transport.",
+   "what": "Review of how polymer chemistry, polymer–nanomaterial interfaces and filler organization affect charge and heat transport in thermoelectric nanocomposites.",
+   "why": "Flexible polymer thermoelectrics for wearables need design rules linking molecular structure and interfaces to S, σ and κ."
+  },
+  "themes": [
+   "interface",
+   "phonon"
+  ],
+  "title": "Polymer Chemistry, Interfaces, and Transport in Thermoelectric Nanocomposites",
+  "url": "https://doi.org/10.3390/polym18243241",
+  "venue": "Polymers",
+  "watched": []
+ },
+ {
   "abstract": "Project Sovereign Genesis: Offset Tri-Hexagon High-Entropy Ceramic Skin Methodology (v2.1)A Modular Open-Hardware Blueprint in Bio-Solar-Mechatronics Conventional vacuum-sealed UV ceramic coatings suffer from volumetric cure shrinkage, shadowed photoinitiator outgassing, and catastrophic hermetic failure when a single micro-crack or pinhole propagates across a continuous film. Building directly on the Universal Gen-Hex Design & System Methodology (DOI: 10.5281/zenodo.24615939), this eight-part open-hardware specification establishes the Hex-Tek High-Entropy Ceramic Skin Standard (DOI: 10.5281/zenodo.25466861) for cranial neural interfaces, powered exoskeletons, aerospace/orbital hulls, and subsea Marine Gen M infrastructure. Key Architectural & Material Innovations Three-Layer Offset Brick-and-Mortar Labyrinth: Laminates three micro-layers of individually vacuum-sealed High-Entropy Oxide Ceramic (HEOC) micro-hexagons with a spatially offset middle layer (shifted half a cell pitch and rotated 30°/120°), forcing gas diffusion into a tortuous lateral path and blunting vertical fractures so impact damage remains isolated to a single microscopic cell. Configurational Entropy & Anisotropic Thermal Routing: Utilizes multi-cation rare-earth zirconate/silicate HEOCs to suppress vertical phonon conduction (kₚₑᵣₚ 45\\ W/mcdotK) and >92% optical window transmission over Bio-Solar Skins. Percolation-Tuned EMP Shielding & Tangential Magnetic Polarization: Embeds 1.5–2.5 vol% 3-strand nano-twisted tungsten perimeter cages across the staggered layers for 70–120+ dB EMP/EMI attenuation alongside 3–6 vol% graphene-passivated nano-ferrous dipoles polarized tangentially to pin micro-cracks via dipole attraction, shunt stray magnetic fields away from femtotesla OPM sensors, and damp…",
   "authors": [
    "David Michael Seagal",
@@ -36,6 +1106,184 @@
   "title": "Project Sovereign Genesis: Offset Tri-Hexagon High-Entropy Ceramic Skin Methodology — A Modular Open-Hardware Blueprint in Bio-Solar-Mechatronics (Version 2.1, Hex-Tek High-Entropy Ceramic Skin Standard)",
   "url": "https://doi.org/10.5281/zenodo.25466860",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "watched": []
+ },
+ {
+  "abstract": "Imagine the same ions traversing their orbits forward and then backward: both motions visit the same atomic configurations. We show from first principles that, in ferroelectric BaTiO₃, the photocurrent generated by linearly polarized light nevertheless tells the two motions apart. The difference arises from interference between optical transitions assisted by the two rotating modes and has the symmetry of an injection current. Comparing the photocurrents for opposite ionic rotations offers a way to isolate it from the background bulk photovoltaic response.",
+  "authors": [
+   "C. Pereyra Huelmo",
+   "Marc E. Segovia",
+   "Ricardo Faccio",
+   "Federico Iribarne"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-23",
+  "focus": "computational",
+  "id": "4273542bc92e52ed",
+  "kind": "preprint",
+  "kw_score": 8,
+  "matched": [
+   "phonon",
+   "BaTiO₃",
+   "first-principles"
+  ],
+  "mytools": [],
+  "published": "2026-12-22",
+  "relevance": 2,
+  "score": 5,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "The difference comes from interference between optical transitions assisted by the two rotating modes and has injection-current symmetry. Comparing opposite rotations isolates it from the bulk photovoltaic background.",
+   "impact": "Low relevance. It concerns BaTiO₃ photocurrents, not thermal transport, though it is loosely connected to the BaTiO₃ dislocation project through phonon-mode handedness.",
+   "what": "First-principles study showing that photocurrent from linearly polarized light distinguishes opposite rotations of coherent phonon modes in ferroelectric BaTiO₃.",
+   "why": "The two rotation directions visit the same atomic configurations, so it is unclear whether an electronic response can tell them apart."
+  },
+  "themes": [
+   "interface"
+  ],
+  "title": "Handedness-odd photoinjection from coherent phonon rotation in BaTiO₃",
+  "url": "https://arxiv.org/abs/2612.37475v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Classical molecular dynamics simulations were used to investigate the atomic-scale origin of dislocation nucleation in coherently strained Ge films on Si(001), comparing defect-free films with films containing controlled hemispherical surface defects. In defect-free Ge films well above the critical thickness, dislocations nucleated from sufficiently large amorphous regions that spontaneously formed at the surface through thermal agitation. They were predominantly 90^° misfit dislocations with a random location, propagating mostly perpendicular to the surface dimer rows. In contrast, amorphous, vacancy-rich, or cavity-type surface defects induced the nucleation of dislocations at smaller film thicknesses, always starting at the defective region. The trigger was a strong distortion of the stress field caused by these defects, which produces intense compressive stress at their bottom and promotes an order-to-disorder transition. The resulting amorphous region acted as a transient high-energy state with enhanced atomic mobility, which favored diffusion toward the film surface and recrystallization into a dislocation half-loop that relaxes the film as it evolved. Localized defects allow for control over the nucleation site and, through defect channels, over the propagation direction, offering a route to deterministic defect engineering in strained epitaxial films.",
+  "authors": [
+   "Luis Martín-Encinar",
+   "Luis A. Marqués",
+   "Lourdes Pelaz"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-23",
+  "focus": "computational",
+  "id": "c4373d42408b47ac",
+  "kind": "preprint",
+  "kw_score": 8,
+  "matched": [
+   "amorphous",
+   "dislocation",
+   "vacanc",
+   "thermal",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-22",
+  "relevance": 2,
+  "score": 5,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "In defect-free films, dislocations nucleate from amorphous surface regions formed by thermal agitation, mostly as 90° misfit dislocations. Amorphous, vacancy-rich or cavity defects trigger nucleation at smaller thicknesses through stress-field distortion and a transient disordered state.",
+   "impact": "Low-to-moderate relevance. Classical MD of dislocation formation in a semiconductor heteroepitaxy system is loosely related to the GaN/Al₂O₃ dislocation-core work, but it has no phonon or thermal analysis.",
+   "what": "Classical MD study of dislocation nucleation in coherently strained Ge films on Si(001), with and without hemispherical surface defects.",
+   "why": "Understanding the atomic-scale origin of dislocation nucleation would enable controlled defect engineering in strained epitaxial films."
+  },
+  "themes": [
+   "interface"
+  ],
+  "title": "Surface defect-driven nucleation of dislocations in coherent Ge films on Si(001): A classical molecular dynamics study",
+  "url": "https://arxiv.org/abs/2612.36583v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "The rapid development of high-power electronics, electric vehicles, advanced batteries, artificial intelligence hardware, and flexible electronic systems has created an increasing demand for thermal management materials that combine high thermal conductivity with low density and mechanical compliance for efficient heat dissipation. Polymers are attractive candidates owing to their low density, flexibility, chemical tunability, corrosion resistance, and facile processing. However, their intrinsically low thermal conductivity remains a major limitation for practical thermal management applications. Incorporating nanocarbon materials, including graphene, carbon nanotubes (CNTs), and nanodiamond, provides an effective strategy for transforming polymers into high-performance thermal management materials because these fillers combine high intrinsic thermal conductivity, low density, and tunable nanoscale architectures. This review examines two complementary design strategies for developing high-performance nanocarbon-based polymer composites: interfacial engineering and microstructural engineering. Interfacial engineering strategies, including surface modification, interfacial bonding, interfacial welding, and surface morphology regulation, are discussed in terms of their effectiveness in reducing thermal resistance and improving filler–matrix and/or filler–filler coupling. Microstructural engineering strategies are focused on constructing three-dimensional interconnected nanocarbon networks, controlling filler orientation, and designing hybrid networks that combine nanocarbons of different dimensionalities. Representative key applications are summarized in thermal interface materials, phase-change thermal management, flexible and wearable electronics, and active thermal…",
+  "authors": [
+   "Fei Zhang",
+   "Beate Krause",
+   "Chun-Hui Wang"
+  ],
+  "cat": "papers",
+  "doi": "10.1007/s44562-026-00032-3",
+  "first_seen": "2026-12-23",
+  "focus": "",
+  "id": "a042d7533f49db62",
+  "kind": "paper",
+  "kw_score": 8,
+  "matched": [
+   "phonon",
+   "multiscale",
+   "reliability",
+   "interface",
+   "filler",
+   "polymer",
+   "heat",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-21",
+  "relevance": 2,
+  "score": 5,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Literature review of surface modification, interfacial bonding and welding, three-dimensional filler networks and hybrid networks, with applications in thermal interface materials, phase-change materials and flexible electronics.",
+   "impact": "Low-to-moderate relevance: gives context on thermal interface materials and filler–matrix interfacial resistance for electronics cooling, but it is a mostly experimental review with no computational method.",
+   "what": "Review of nanocarbon (graphene, CNT, nanodiamond) polymer composites for thermal management, covering interfacial engineering and microstructural engineering.",
+   "why": "Polymers are light and processable but have low intrinsic thermal conductivity, which limits heat dissipation in power electronics, EVs and AI hardware."
+  },
+  "themes": [
+   "interface"
+  ],
+  "title": "Design of nanocarbon-based polymer composites for thermal management applications: interfacial and microstructural engineering approaches to increase thermal conductivity",
+  "url": "https://doi.org/10.1007/s44562-026-00032-3",
+  "venue": "Thermal Functional Materials",
+  "watched": []
+ },
+ {
+  "abstract": "Wide-bandgap (WBG) semiconductors (bandgap >3.0 eV) surpass silicon limits for harsh-environment sensing. This review uses a materials–properties–devices–applications framework to examine six platforms: silicon carbide (SiC), gallium nitride (GaN), gallium oxide (Ga2O3), aluminum nitride (AlN), diamond, and boron nitride (BN). We analyze how intrinsic properties (bandgap, thermal conductivity, mobility, stability) define sensing boundaries, and how device architectures─Schottky diodes, high-electron-mobility transistors (HEMTs), microelectro-mechanical systems (MEMS) resonators, and photodetectors─convert these properties into outputs. The review covers gas, ultraviolet (UV) photodetectors, pressure, biosensors, temperature, and radiation sensors across five harsh domains: high-temperature, corrosive, nuclear/space, high-pressure, and implantable biomedical. Performance comparisons show that SiC and GaN are commercially mature for high-temperature pressure/gas sensing; Ga2O3 and AlN dominate solar-blind UV detection; diamond and BN lead in radiation-hard and chemically resilient sensing. Key gaps include limited long-term drift understanding under combined stressors, lack of standardized protocols, and sensitivity–selectivity trade-offs in chemiresistive sensors. Synthesis of over 100 studies indicates that WBG sensors are transitioning from proof-of-concept to engineered products, with heterogeneous integration and artificial intelligence (AI)-assisted signal processing poised to accelerate commercialization.",
+  "authors": [
+   "Shan Peng",
+   "Xunyu Yang",
+   "Zekai You",
+   "Wenjuan Cheng",
+   "Hongyun Zhao",
+   "Ji Li",
+   "Debing Long"
+  ],
+  "cat": "papers",
+  "doi": "10.1021/acsomega.6c11273",
+  "first_seen": "2026-12-23",
+  "focus": "experimental",
+  "id": "ca345e64b9552f22",
+  "kind": "paper",
+  "kw_score": 11,
+  "matched": [
+   "HEMTs",
+   "wide-bandgap",
+   "GaN",
+   "AlN",
+   "SiC",
+   "Ga2O3",
+   "diamond",
+   "transistor",
+   "semiconductor",
+   "oxide",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-21",
+  "relevance": 1,
+  "score": 5,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Synthesis of over 100 studies covering Schottky diodes, HEMTs, MEMS resonators and photodetectors across five harsh domains. It identifies gaps in long-term drift understanding, standardized protocols and sensitivity–selectivity trade-offs.",
+   "impact": "Low relevance. Sensor-focused and experimental; only background on GaN/AlN device contexts for the HEMT project.",
+   "what": "Review of wide-bandgap semiconductor sensors (SiC, GaN, Ga2O3, AlN, diamond, BN) for harsh environments, organised as materials–properties–devices–applications.",
+   "why": "Wide-bandgap materials go beyond silicon limits in harsh-environment sensing, and the field lacks a systematic comparison."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Wide-Bandgap Semiconductor Sensors: Materials, Devices, and Applications",
+  "url": "https://doi.org/10.1021/acsomega.6c11273",
+  "venue": "ACS Omega",
   "watched": []
  },
  {
@@ -200,172 +1448,49 @@
   "watched": []
  },
  {
-  "abstract": "Powered by recent algorithmic developments, we systematically calculate the Kohn-Sham band structure of unique, stoichiometric, inorganic, and experimentally known crystalline solids. Once materials that are predicted to be magnetic or that contain lanthanides or actinides are discarded, we are left with 24,020 crystals; we capture the electronic structure of 22,085 of these with ~2 million maximally localised Wannier functions. Thanks to this exact mapping and most compact representation, we are able to perform the ultra-fine Brillouin zone integrations needed to compute numerically precise properties, and demonstrate here their power in three distinct applications: identifying high-performance thermoelectrics, discovering candidate materials with large nonlinear Hall responses, and designing heterostructures that host two-dimensional electron gases. In addition, the curated data, the full database, and the entire provenance tree of all calculations are openly distributed, showcasing complete accessibility and reproducibility, and supporting further efforts in machine learning and materials discovery. The work highlights the power of electronic-structure driven and Wannier-based approaches in accelerating computational materials discovery for complex properties.",
+  "abstract": "Wide bandgap (WBG) and ultra-wide bandgap (UWBG) materials such as gallium nitride (GaN), aluminum nitride (AlN) and aluminum gallium nitride (AlGaN) have become crucial in advancing semiconductor technology, particularly in power electronics. This study uses Silvaco TCAD simulations to explore the design and performance of high-power PIN diodes based on these materials and, as a narrow-bandgap reference, on copper oxide (CuO). The simulated breakdown voltages are 2000 V for AlGaN at an 11 μm i-layer thickness, 1989 V for AlN at 10 μm, 1500 V for GaN at 10 μm and 143 V for CuO at 6 μm, indicating that the nitride diodes are suitable for high-voltage applications. The AlGaN-based PIN diode reaches an electric field of 2.4×10⁶ V/cm under reverse bias and 7×10⁵ V/cm at equilibrium. By linking intrinsic material parameters (bandgap, critical electric field, permittivity and carrier mobility) to the device-level breakdown and forward characteristics, this study provides a comparative framework for assessing the performance of various semiconductor materials using different models in high-power PIN diodes. The findings provide materials-level guidance for the selection and design of WBG and UWBG semiconductors that can support the development of compact, energy-efficient and high-power electronic devices.",
   "authors": [
-   "Junfeng Qiao",
-   "Giovanni Pizzi",
-   "Nicola Marzari"
+   "Arfa Asif",
+   "Gul Hassan",
+   "Habib Ahmad",
+   "Ahmed Shuja",
+   "Bilal Mushtaq",
+   "Hammad Shakil"
   ],
   "cat": "papers",
-  "doi": "",
+  "doi": "10.62762/jaem.2026.750672",
   "first_seen": "2026-12-23",
   "focus": "computational",
-  "id": "6a76c288012189b3",
-  "kind": "preprint",
-  "kw_score": 7,
+  "id": "2e0b18b38f35ac9e",
+  "kind": "paper",
+  "kw_score": 10,
   "matched": [
-   "thermoelectric",
-   "database",
+   "wide-bandgap",
+   "GaN",
+   "AlGaN",
+   "AlN",
+   "semiconductor",
+   "simulation",
    "materials"
   ],
   "mytools": [],
-  "published": "2026-12-21",
+  "published": "2026-12-20",
   "relevance": 2,
-  "score": 4,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "Wannier-based interpolation is applied to thermoelectrics screening, nonlinear Hall responses and 2D electron gas heterostructures. The data, database and full provenance tree are openly distributed.",
-   "impact": "Low-to-moderate relevance: an open electronic-structure dataset that could feed ML work, with thermoelectric screening of electronic transport only. It contains no phonon data for the reader's projects.",
-   "what": "Computes Kohn-Sham band structures for 24,020 experimentally known non-magnetic inorganic crystals and represents 22,085 of them with about 2 million maximally localised Wannier functions.",
-   "why": "Ultra-fine Brillouin-zone integration is needed for numerically precise properties and for large-scale materials discovery."
-  },
-  "themes": [
-   "phonon"
-  ],
-  "title": "Charting the electronic structure of experimentally known inorganic crystals",
-  "url": "https://arxiv.org/abs/2612.34988v1",
-  "venue": "arXiv · cond-mat.mtrl-sci",
-  "watched": []
- },
- {
-  "abstract": "SrTiO3-based thermoelectric oxides are promising candidates for high-temperature energy conversion because of their low cost, environmental compatibility, and excellent thermal stability. However, their relatively low thermoelectric performance remains a key limitation to practical applications. In this work, a series of multicomponent A-site medium- and high-entropy perovskite oxides, (Sr1/2Ba1/4Ca1/4)1−x(La1/3Nd1/3Sm1/3)xTiO3 (SBC-REx; x = 0.08–0.18), were developed to simultaneously regulate electron and phonon transport. All samples maintain a cubic SrTiO3 perovskite phase with Pm 3¯m symmetry and a homogeneous elemental distribution. The doping of La3+, Nd3+, and Sm3+ electron donors modulates the electron carrier concentration, thereby increasing electrical conductivity while preserving moderate carrier mobility and effective mass, leading to an enhanced power factor at x = 0.14. Meanwhile, entropy engineering via the coincorporation of multielement rare earth cations at the A-site induces chemical disorder, local lattice distortion and strain fields, which suppress grain growth and intensify phonon scattering, leading to reduced lattice thermal conductivity. Consequently, the optimized SBC-RE0.14 sample achieves a power factor of 1.24 mW·m−1·K−2 and thermal conductivity of 3.08 W·m−1·K−1, reaching a maximum thermoelectric figure of merit (ZT) of 0.31 at 773 K. This work demonstrates that A-site entropy engineering offers an effective strategy to balance electron and phonon transport in SrTiO3-based oxide thermoelectrics.",
-  "authors": [
-   "Hui Zhang",
-   "Jianyun Cao",
-   "Yifan Sun",
-   "Yu Tan",
-   "Liping Hao",
-   "Jiyang Xie",
-   "Guoliang Chen",
-   "Yaming Wang",
-   "et al."
-  ],
-  "cat": "papers",
-  "doi": "10.26599/jac.2026.9221402",
-  "first_seen": "2026-12-23",
-  "focus": "experimental",
-  "id": "2a579fb706d710db",
-  "kind": "paper",
-  "kw_score": 7,
-  "matched": [
-   "thermoelectric",
-   "phonon",
-   "SrTiO3",
-   "strain",
-   "oxide",
-   "thermal"
-  ],
-  "mytools": [],
-  "published": "2026-12-21",
-  "relevance": 2,
-  "score": 4,
+  "score": 7,
   "source": "OpenAlex",
   "summary": {
    "by": "claude",
-   "how": "Rare-earth donor doping tunes carrier concentration, and A-site entropy engineering induces disorder and strain that reduce lattice thermal conductivity. The x = 0.14 sample reaches a power factor of 1.24 mW/m/K², κ of 3.08 W/m/K and ZT of 0.31 at 773 K.",
-   "impact": "Low relevance. Mostly experimental; it only touches the SrTiO₃ grain-boundary work through SrTiO3 lattice thermal conductivity suppression by disorder.",
-   "what": "Experimental synthesis of A-site medium- and high-entropy SrTiO3 perovskites (Sr1/2Ba1/4Ca1/4)1−x(La1/3Nd1/3Sm1/3)xTiO3 with x = 0.08–0.18 as thermoelectrics.",
-   "why": "SrTiO3-based thermoelectric oxides have low performance that limits practical use."
+   "how": "Simulated breakdown voltages are 2000 V (AlGaN, 11 μm), 1989 V (AlN, 10 μm), 1500 V (GaN, 10 μm) and 143 V (CuO, 6 μm). AlGaN reaches 2.4×10⁶ V/cm under reverse bias.",
+   "impact": "Low relevance to the thermal modeling work. It is electrical-only TCAD with no self-heating or thermal analysis, although it covers AlGaN/GaN device context.",
+   "what": "Silvaco TCAD simulation of high-power PIN diodes based on GaN, AlN, AlGaN and CuO, comparing breakdown and forward characteristics.",
+   "why": "Material selection for compact, high-power electronics needs a link between intrinsic material parameters and device-level performance."
   },
   "themes": [
-   "interface",
-   "phonon"
+   "device"
   ],
-  "title": "Synergistic regulation of electron and phonon transport in SrTiO 3 -based thermoelectric perovskites via entropy engineering of A-site cations",
-  "url": "https://doi.org/10.26599/jac.2026.9221402",
-  "venue": "Journal of Advanced Ceramics",
-  "watched": []
- },
- {
-  "abstract": "Imagine the same ions traversing their orbits forward and then backward: both motions visit the same atomic configurations. We show from first principles that, in ferroelectric BaTiO₃, the photocurrent generated by linearly polarized light nevertheless tells the two motions apart. The difference arises from interference between optical transitions assisted by the two rotating modes and has the symmetry of an injection current. Comparing the photocurrents for opposite ionic rotations offers a way to isolate it from the background bulk photovoltaic response.",
-  "authors": [
-   "C. Pereyra Huelmo",
-   "Marc E. Segovia",
-   "Ricardo Faccio",
-   "Federico Iribarne"
-  ],
-  "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-23",
-  "focus": "computational",
-  "id": "4273542bc92e52ed",
-  "kind": "preprint",
-  "kw_score": 8,
-  "matched": [
-   "phonon",
-   "BaTiO₃",
-   "first-principles"
-  ],
-  "mytools": [],
-  "published": "2026-12-22",
-  "relevance": 2,
-  "score": 5,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "The difference comes from interference between optical transitions assisted by the two rotating modes and has injection-current symmetry. Comparing opposite rotations isolates it from the bulk photovoltaic background.",
-   "impact": "Low relevance. It concerns BaTiO₃ photocurrents, not thermal transport, though it is loosely connected to the BaTiO₃ dislocation project through phonon-mode handedness.",
-   "what": "First-principles study showing that photocurrent from linearly polarized light distinguishes opposite rotations of coherent phonon modes in ferroelectric BaTiO₃.",
-   "why": "The two rotation directions visit the same atomic configurations, so it is unclear whether an electronic response can tell them apart."
-  },
-  "themes": [
-   "interface"
-  ],
-  "title": "Handedness-odd photoinjection from coherent phonon rotation in BaTiO₃",
-  "url": "https://arxiv.org/abs/2612.37475v1",
-  "venue": "arXiv · cond-mat.mtrl-sci",
-  "watched": []
- },
- {
-  "abstract": "Classical molecular dynamics simulations were used to investigate the atomic-scale origin of dislocation nucleation in coherently strained Ge films on Si(001), comparing defect-free films with films containing controlled hemispherical surface defects. In defect-free Ge films well above the critical thickness, dislocations nucleated from sufficiently large amorphous regions that spontaneously formed at the surface through thermal agitation. They were predominantly 90^° misfit dislocations with a random location, propagating mostly perpendicular to the surface dimer rows. In contrast, amorphous, vacancy-rich, or cavity-type surface defects induced the nucleation of dislocations at smaller film thicknesses, always starting at the defective region. The trigger was a strong distortion of the stress field caused by these defects, which produces intense compressive stress at their bottom and promotes an order-to-disorder transition. The resulting amorphous region acted as a transient high-energy state with enhanced atomic mobility, which favored diffusion toward the film surface and recrystallization into a dislocation half-loop that relaxes the film as it evolved. Localized defects allow for control over the nucleation site and, through defect channels, over the propagation direction, offering a route to deterministic defect engineering in strained epitaxial films.",
-  "authors": [
-   "Luis Martín-Encinar",
-   "Luis A. Marqués",
-   "Lourdes Pelaz"
-  ],
-  "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-23",
-  "focus": "computational",
-  "id": "c4373d42408b47ac",
-  "kind": "preprint",
-  "kw_score": 8,
-  "matched": [
-   "amorphous",
-   "dislocation",
-   "vacanc",
-   "thermal",
-   "simulation"
-  ],
-  "mytools": [],
-  "published": "2026-12-22",
-  "relevance": 2,
-  "score": 5,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "In defect-free films, dislocations nucleate from amorphous surface regions formed by thermal agitation, mostly as 90° misfit dislocations. Amorphous, vacancy-rich or cavity defects trigger nucleation at smaller thicknesses through stress-field distortion and a transient disordered state.",
-   "impact": "Low-to-moderate relevance. Classical MD of dislocation formation in a semiconductor heteroepitaxy system is loosely related to the GaN/Al₂O₃ dislocation-core work, but it has no phonon or thermal analysis.",
-   "what": "Classical MD study of dislocation nucleation in coherently strained Ge films on Si(001), with and without hemispherical surface defects.",
-   "why": "Understanding the atomic-scale origin of dislocation nucleation would enable controlled defect engineering in strained epitaxial films."
-  },
-  "themes": [
-   "interface"
-  ],
-  "title": "Surface defect-driven nucleation of dislocations in coherent Ge films on Si(001): A classical molecular dynamics study",
-  "url": "https://arxiv.org/abs/2612.36583v1",
-  "venue": "arXiv · cond-mat.mtrl-sci",
+  "title": "Performance Analysis and Design Optimization of High-Power PIN Diodes Using Wide and Ultra-Wide Bandgap Materials",
+  "url": "https://doi.org/10.62762/jaem.2026.750672",
+  "venue": "Journal of Advanced Electronic Materials",
   "watched": []
  },
  {
@@ -419,179 +1544,6 @@
   "watched": []
  },
  {
-  "abstract": "The association between the spatial topology of the charge distribution of interstitial anionic electrons (IAEs) in electride superconductors and electron-phonon coupling (EPC) strength remains poorly understood. Here, we investigate this relationship in lithium-rich sulfides identified through particle swarm optimization combined with first-principles calculations at pressure up to 100 GPa. Several previously unreported metallic phases were uncovered ranging from rm Li₃S to rm Li₇S with IAEs found in all phases. Interestingly, C2/m rm Li₆S exhibits a connected IAE geometry and a predicted critical temperature (Tᵣₘ C) of 10.6 K at 50 GPa. Its Tᵣₘ C further increases to 24.6 K at 90 GPa, which is one of the highest Tᵣₘ C values among electride superconductors at this pressure. Our analyses indicate that in C2/m rm Li₆S at 50 GPa, strong-EPC phonon modes preferentially involve Li vibrations near connected interstitial regions (IAE3) over those near localized cages (IAE1), demonstrating spatial selectivity among distinct IAE environments. Such spatial selectivity is enhanced following by elevated Tᵣₘ C with increasing pressure. More importantly, the state-resolved EPC strength is positively correlated with the itk-resolved local density of states integrated over the real-space basins of IAE3, but negatively correlated with that integrated over the localized IAE1 basin. Together, these observations highlight the unequal participation of interstitial electrons in superconductivity depending on their spatial topology. Our work provides insights into Li-S electride superconductors below megabar pressures and establishes a quantitative framework to examine the influence of IAE spatial topology on superconductivity in electrides.",
-  "authors": [
-   "Qiuzaicheng Tian",
-   "Wei Nong",
-   "Kostya S. Novoselov",
-   "Kedar Hippalgaonkar"
-  ],
-  "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-23",
-  "focus": "computational",
-  "id": "3d0725a9b6b913ac",
-  "kind": "preprint",
-  "kw_score": 8,
-  "matched": [
-   "phonon",
-   "electron-phonon",
-   "first-principles"
-  ],
-  "mytools": [],
-  "published": "2026-12-21",
-  "relevance": 1,
-  "score": 2,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "Several new metallic phases (Li₃S to Li₇S) were found. C2/m Li₆S has a predicted Tc of 10.6 K at 50 GPa, rising to 24.6 K at 90 GPa. Strong-coupling phonon modes involve Li vibrations near connected interstitial regions.",
-   "impact": "Low relevance. Superconductivity under pressure, with no thermal transport or MLIP content for the reader's projects.",
-   "what": "First-principles and particle-swarm search of Li-rich sulfides up to 100 GPa, relating electron–phonon coupling to the spatial topology of interstitial anionic electrons in electride superconductors.",
-   "why": "How interstitial-electron topology controls electron-phonon coupling strength in electrides is poorly understood."
-  },
-  "themes": [
-   "atomistic"
-  ],
-  "title": "Correlation of Electron-phonon Coupling Strength with Interstitial Anionic Electrons in Li-S Superconducting Electrides under Pressure",
-  "url": "https://arxiv.org/abs/2612.35383v1",
-  "venue": "arXiv · cond-mat.supr-con",
-  "watched": []
- },
- {
-  "abstract": "The rapid development of high-power electronics, electric vehicles, advanced batteries, artificial intelligence hardware, and flexible electronic systems has created an increasing demand for thermal management materials that combine high thermal conductivity with low density and mechanical compliance for efficient heat dissipation. Polymers are attractive candidates owing to their low density, flexibility, chemical tunability, corrosion resistance, and facile processing. However, their intrinsically low thermal conductivity remains a major limitation for practical thermal management applications. Incorporating nanocarbon materials, including graphene, carbon nanotubes (CNTs), and nanodiamond, provides an effective strategy for transforming polymers into high-performance thermal management materials because these fillers combine high intrinsic thermal conductivity, low density, and tunable nanoscale architectures. This review examines two complementary design strategies for developing high-performance nanocarbon-based polymer composites: interfacial engineering and microstructural engineering. Interfacial engineering strategies, including surface modification, interfacial bonding, interfacial welding, and surface morphology regulation, are discussed in terms of their effectiveness in reducing thermal resistance and improving filler–matrix and/or filler–filler coupling. Microstructural engineering strategies are focused on constructing three-dimensional interconnected nanocarbon networks, controlling filler orientation, and designing hybrid networks that combine nanocarbons of different dimensionalities. Representative key applications are summarized in thermal interface materials, phase-change thermal management, flexible and wearable electronics, and active thermal…",
-  "authors": [
-   "Fei Zhang",
-   "Beate Krause",
-   "Chun-Hui Wang"
-  ],
-  "cat": "papers",
-  "doi": "10.1007/s44562-026-00032-3",
-  "first_seen": "2026-12-23",
-  "focus": "",
-  "id": "a042d7533f49db62",
-  "kind": "paper",
-  "kw_score": 8,
-  "matched": [
-   "phonon",
-   "multiscale",
-   "reliability",
-   "interface",
-   "filler",
-   "polymer",
-   "heat",
-   "thermal",
-   "materials"
-  ],
-  "mytools": [],
-  "published": "2026-12-21",
-  "relevance": 2,
-  "score": 5,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "Literature review of surface modification, interfacial bonding and welding, three-dimensional filler networks and hybrid networks, with applications in thermal interface materials, phase-change materials and flexible electronics.",
-   "impact": "Low-to-moderate relevance: gives context on thermal interface materials and filler–matrix interfacial resistance for electronics cooling, but it is a mostly experimental review with no computational method.",
-   "what": "Review of nanocarbon (graphene, CNT, nanodiamond) polymer composites for thermal management, covering interfacial engineering and microstructural engineering.",
-   "why": "Polymers are light and processable but have low intrinsic thermal conductivity, which limits heat dissipation in power electronics, EVs and AI hardware."
-  },
-  "themes": [
-   "interface"
-  ],
-  "title": "Design of nanocarbon-based polymer composites for thermal management applications: interfacial and microstructural engineering approaches to increase thermal conductivity",
-  "url": "https://doi.org/10.1007/s44562-026-00032-3",
-  "venue": "Thermal Functional Materials",
-  "watched": []
- },
- {
-  "abstract": "Polymer-based thermoelectric nanocomposites combining flexible, lightweight, solution-processable polymers with nanomaterials are studied for wearable applications. Starting from the polymer molecular structure and pre-existing chemical conditions, this review examines how these inputs relate to actual polymer structural organization and electronic state. It relates polymer–nanomaterial interactions, physical contacts, interface formation, and filler organization to post-formation changes in polymer structural organization, composite electronic state, and the vibrational environment near interfaces. The Seebeck coefficient (S) and composite carrier concentration changed oppositely in some but not all comparisons of carbon nanotube and inorganic thermoelectric composites. Electrical conductivity (σ) reflected mobility, filler–filler junctions, and connectivity; improved dispersion indicators did not necessarily coincide with increased σ. Authors have proposed energy filtering to interpret S changes; work-function differences alone cannot establish actual interfacial transport barriers. Thermal conductivity (κ) trends cannot be explained solely by filler class or interface formation; constituent heat transport properties, composite composition, organization, and reference conditions matter. Power factor (PF) depends on S and σ; the dimensionless figure of merit (ZT) depends on PF, κ, and absolute temperature. Representative thermoelectric values are presented with measurement and calculation conditions. Relating control of polymer molecular structure, chemical treatments, and composite organization to charge and heat transport informs chemical design.",
-  "authors": [
-   "Jongwan Choi"
-  ],
-  "cat": "papers",
-  "doi": "10.3390/polym18243241",
-  "first_seen": "2026-12-23",
-  "focus": "computational",
-  "id": "4aa3696a313994c7",
-  "kind": "paper",
-  "kw_score": 10,
-  "matched": [
-   "thermoelectric",
-   "interface",
-   "nanocomposite",
-   "filler",
-   "polymer",
-   "thermal",
-   "chemistry"
-  ],
-  "mytools": [],
-  "published": "2026-12-20",
-  "relevance": 1,
-  "score": 4,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "Literature review comparing carbon-nanotube and inorganic composites, with representative values and measurement conditions. It notes that κ trends cannot be explained by filler class or interface formation alone.",
-   "impact": "Low relevance. Polymer composites and mostly experimental; at most a loose link to interfacial phonon transport.",
-   "what": "Review of how polymer chemistry, polymer–nanomaterial interfaces and filler organization affect charge and heat transport in thermoelectric nanocomposites.",
-   "why": "Flexible polymer thermoelectrics for wearables need design rules linking molecular structure and interfaces to S, σ and κ."
-  },
-  "themes": [
-   "interface",
-   "phonon"
-  ],
-  "title": "Polymer Chemistry, Interfaces, and Transport in Thermoelectric Nanocomposites",
-  "url": "https://doi.org/10.3390/polym18243241",
-  "venue": "Polymers",
-  "watched": []
- },
- {
-  "abstract": "Wide bandgap (WBG) and ultra-wide bandgap (UWBG) materials such as gallium nitride (GaN), aluminum nitride (AlN) and aluminum gallium nitride (AlGaN) have become crucial in advancing semiconductor technology, particularly in power electronics. This study uses Silvaco TCAD simulations to explore the design and performance of high-power PIN diodes based on these materials and, as a narrow-bandgap reference, on copper oxide (CuO). The simulated breakdown voltages are 2000 V for AlGaN at an 11 μm i-layer thickness, 1989 V for AlN at 10 μm, 1500 V for GaN at 10 μm and 143 V for CuO at 6 μm, indicating that the nitride diodes are suitable for high-voltage applications. The AlGaN-based PIN diode reaches an electric field of 2.4×10⁶ V/cm under reverse bias and 7×10⁵ V/cm at equilibrium. By linking intrinsic material parameters (bandgap, critical electric field, permittivity and carrier mobility) to the device-level breakdown and forward characteristics, this study provides a comparative framework for assessing the performance of various semiconductor materials using different models in high-power PIN diodes. The findings provide materials-level guidance for the selection and design of WBG and UWBG semiconductors that can support the development of compact, energy-efficient and high-power electronic devices.",
-  "authors": [
-   "Arfa Asif",
-   "Gul Hassan",
-   "Habib Ahmad",
-   "Ahmed Shuja",
-   "Bilal Mushtaq",
-   "Hammad Shakil"
-  ],
-  "cat": "papers",
-  "doi": "10.62762/jaem.2026.750672",
-  "first_seen": "2026-12-23",
-  "focus": "computational",
-  "id": "2e0b18b38f35ac9e",
-  "kind": "paper",
-  "kw_score": 10,
-  "matched": [
-   "wide-bandgap",
-   "GaN",
-   "AlGaN",
-   "AlN",
-   "semiconductor",
-   "simulation",
-   "materials"
-  ],
-  "mytools": [],
-  "published": "2026-12-20",
-  "relevance": 2,
-  "score": 7,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "Simulated breakdown voltages are 2000 V (AlGaN, 11 μm), 1989 V (AlN, 10 μm), 1500 V (GaN, 10 μm) and 143 V (CuO, 6 μm). AlGaN reaches 2.4×10⁶ V/cm under reverse bias.",
-   "impact": "Low relevance to the thermal modeling work. It is electrical-only TCAD with no self-heating or thermal analysis, although it covers AlGaN/GaN device context.",
-   "what": "Silvaco TCAD simulation of high-power PIN diodes based on GaN, AlN, AlGaN and CuO, comparing breakdown and forward characteristics.",
-   "why": "Material selection for compact, high-power electronics needs a link between intrinsic material parameters and device-level performance."
-  },
-  "themes": [
-   "device"
-  ],
-  "title": "Performance Analysis and Design Optimization of High-Power PIN Diodes Using Wide and Ultra-Wide Bandgap Materials",
-  "url": "https://doi.org/10.62762/jaem.2026.750672",
-  "venue": "Journal of Advanced Electronic Materials",
-  "watched": []
- },
- {
   "abstract": "Two-dimensional metal–organic frameworks (2D-MOFs) combine nanostructuring and anisotropic transport properties with strong anharmonicity, an appealing combination for thermoelectrics. We study phonon and thermal transport in Ni3(HITP)2 by lattice dynamics within density-functional tight-binding, validated against density-functional theory. The isolated monolayer is dynamically stable, with an ultralow lattice thermal conductivity of 1.46 W m–1 K–1 at 300 K. The exploration of the stacking configuration space reveals, besides the known AA arrangement, a previously unreported half-lattice shifting (HLS) one. The in-plane conductivity is nearly insensitive to stacking, while the out-of-plane one drops by an order of magnitude, from 0.477 to 0.046 W m–1 K–1, a 10-fold rise in anisotropy. In HLS the layers are no longer aligned, resulting in flat out-of-plane branches. As a consequence, the group velocities of the breathing modes, which carry most of the cross-plane heat, are strongly reduced, making stacking a route to suppress cross-plane conduction. Coherent transport accounts for 50.7% of κl in the monolayer and about 20% when stacked.",
   "authors": [
    "Federica Melis",
@@ -635,55 +1587,48 @@
   "watched": []
  },
  {
-  "abstract": "Wide-bandgap (WBG) semiconductors (bandgap >3.0 eV) surpass silicon limits for harsh-environment sensing. This review uses a materials–properties–devices–applications framework to examine six platforms: silicon carbide (SiC), gallium nitride (GaN), gallium oxide (Ga2O3), aluminum nitride (AlN), diamond, and boron nitride (BN). We analyze how intrinsic properties (bandgap, thermal conductivity, mobility, stability) define sensing boundaries, and how device architectures─Schottky diodes, high-electron-mobility transistors (HEMTs), microelectro-mechanical systems (MEMS) resonators, and photodetectors─convert these properties into outputs. The review covers gas, ultraviolet (UV) photodetectors, pressure, biosensors, temperature, and radiation sensors across five harsh domains: high-temperature, corrosive, nuclear/space, high-pressure, and implantable biomedical. Performance comparisons show that SiC and GaN are commercially mature for high-temperature pressure/gas sensing; Ga2O3 and AlN dominate solar-blind UV detection; diamond and BN lead in radiation-hard and chemically resilient sensing. Key gaps include limited long-term drift understanding under combined stressors, lack of standardized protocols, and sensitivity–selectivity trade-offs in chemiresistive sensors. Synthesis of over 100 studies indicates that WBG sensors are transitioning from proof-of-concept to engineered products, with heterogeneous integration and artificial intelligence (AI)-assisted signal processing poised to accelerate commercialization.",
+  "abstract": "Scandium aluminum nitride (ScAlN) barriers support a high-density two-dimensional electron gas in gallium nitride (GaN) high-electron-mobility transistors (HEMTs). Gate-connected field plates (FPs) mitigate high gate-edge fields and localized self-heating but introduce capacitive coupling limiting radio-frequency (RF) performance. Calibrated two-dimensional technology computer-aided design (TCAD) simulations compare FPs with a fixed extension and inclinations of 5–30° with an FP-free reference and with horizontal FPs. At gate and drain voltages of −8 and 20 V, the maximum lateral channel field decreases from 3.39 to 0.57 MV/cm at 5°. At −1 and 8 V, the peak lattice temperature decreases from 665 to 619 K at 5°, mainly through heat-source redistribution. An ionization-integral voltage indicator increases from 60 V without an FP to 182–266 V. The gate capacitance increases from 0.98 to 2.51 pF/mm at 5°, and the quasi-static cutoff frequency decreases from 47.4 to 19.7 GHz, recovering to 34.6 GHz at 30°. At an equal-voltage indicator, the slanted FP lowers the 20 V channel field by 73–78% relative to horizontal FPs, and graded-clearance FPs show that the gate-side clearance mainly affects this field and the termination clearance the voltage indicator. These trends expose a trade-off among the voltage indicator, heating, and RF performance.",
   "authors": [
-   "Shan Peng",
-   "Xunyu Yang",
-   "Zekai You",
-   "Wenjuan Cheng",
-   "Hongyun Zhao",
-   "Ji Li",
-   "Debing Long"
+   "Wookyeong Kang",
+   "Jonghyeon Yun",
+   "Hyunjung Park",
+   "Taewoong Eom",
+   "Daewon Kim"
   ],
   "cat": "papers",
-  "doi": "10.1021/acsomega.6c11273",
+  "doi": "10.3390/mi17121467",
   "first_seen": "2026-12-23",
-  "focus": "experimental",
-  "id": "ca345e64b9552f22",
+  "focus": "computational",
+  "id": "0806577c0cec1224",
   "kind": "paper",
-  "kw_score": 11,
+  "kw_score": 13,
   "matched": [
+   "self-heating",
    "HEMTs",
-   "wide-bandgap",
    "GaN",
-   "AlN",
-   "SiC",
-   "Ga2O3",
-   "diamond",
    "transistor",
-   "semiconductor",
-   "oxide",
-   "thermal",
-   "materials"
+   "electrothermal",
+   "electro-thermal",
+   "simulation"
   ],
   "mytools": [],
-  "published": "2026-12-21",
-  "relevance": 1,
-  "score": 5,
+  "published": "2026-12-19",
+  "relevance": 3,
+  "score": 13,
   "source": "OpenAlex",
   "summary": {
    "by": "claude",
-   "how": "Synthesis of over 100 studies covering Schottky diodes, HEMTs, MEMS resonators and photodetectors across five harsh domains. It identifies gaps in long-term drift understanding, standardized protocols and sensitivity–selectivity trade-offs.",
-   "impact": "Low relevance. Sensor-focused and experimental; only background on GaN/AlN device contexts for the HEMT project.",
-   "what": "Review of wide-bandgap semiconductor sensors (SiC, GaN, Ga2O3, AlN, diamond, BN) for harsh environments, organised as materials–properties–devices–applications.",
-   "why": "Wide-bandgap materials go beyond silicon limits in harsh-environment sensing, and the field lacks a systematic comparison."
+   "how": "Calibrated 2D TCAD at fixed FP extension. At 5° the peak lattice temperature drops from 665 to 619 K, the lateral field from 3.39 to 0.57 MV/cm, and the cutoff frequency falls from 47.4 to 19.7 GHz (34.6 GHz at 30°).",
+   "impact": "Relevant to the GaN/AlGaN HEMT multiscale thermal modeling project as a device-level self-heating reference. Its TCAD uses a bulk thermal conductivity, so it does not include the phonon-resolved BTE heat source that the project targets. Moderate relevance.",
+   "what": "Calibrated 2D TCAD study of slanted (5–30°) gate-connected field plates in ScAlN/GaN HEMTs, comparing them with horizontal and no field plates.",
+   "why": "Field plates reduce gate-edge fields and localized self-heating but add capacitive coupling that limits RF performance."
   },
   "themes": [
    "device"
   ],
-  "title": "Wide-Bandgap Semiconductor Sensors: Materials, Devices, and Applications",
-  "url": "https://doi.org/10.1021/acsomega.6c11273",
-  "venue": "ACS Omega",
+  "title": "Field-Plate Angle-Dependent Electric-Field, Electrothermal, and RF Trade-Offs in ScAlN/GaN HEMTs: A TCAD Study",
+  "url": "https://doi.org/10.3390/mi17121467",
+  "venue": "Micromachines",
   "watched": []
  },
  {
@@ -730,51 +1675,6 @@
   "title": "Efficient learning for accurate modeling large pore zeolites and the response to temperature and pressure",
   "url": "https://arxiv.org/abs/2612.35239v1",
   "venue": "arXiv · cond-mat.mtrl-sci",
-  "watched": []
- },
- {
-  "abstract": "Scandium aluminum nitride (ScAlN) barriers support a high-density two-dimensional electron gas in gallium nitride (GaN) high-electron-mobility transistors (HEMTs). Gate-connected field plates (FPs) mitigate high gate-edge fields and localized self-heating but introduce capacitive coupling limiting radio-frequency (RF) performance. Calibrated two-dimensional technology computer-aided design (TCAD) simulations compare FPs with a fixed extension and inclinations of 5–30° with an FP-free reference and with horizontal FPs. At gate and drain voltages of −8 and 20 V, the maximum lateral channel field decreases from 3.39 to 0.57 MV/cm at 5°. At −1 and 8 V, the peak lattice temperature decreases from 665 to 619 K at 5°, mainly through heat-source redistribution. An ionization-integral voltage indicator increases from 60 V without an FP to 182–266 V. The gate capacitance increases from 0.98 to 2.51 pF/mm at 5°, and the quasi-static cutoff frequency decreases from 47.4 to 19.7 GHz, recovering to 34.6 GHz at 30°. At an equal-voltage indicator, the slanted FP lowers the 20 V channel field by 73–78% relative to horizontal FPs, and graded-clearance FPs show that the gate-side clearance mainly affects this field and the termination clearance the voltage indicator. These trends expose a trade-off among the voltage indicator, heating, and RF performance.",
-  "authors": [
-   "Wookyeong Kang",
-   "Jonghyeon Yun",
-   "Hyunjung Park",
-   "Taewoong Eom",
-   "Daewon Kim"
-  ],
-  "cat": "papers",
-  "doi": "10.3390/mi17121467",
-  "first_seen": "2026-12-23",
-  "focus": "computational",
-  "id": "0806577c0cec1224",
-  "kind": "paper",
-  "kw_score": 13,
-  "matched": [
-   "self-heating",
-   "HEMTs",
-   "GaN",
-   "transistor",
-   "electrothermal",
-   "electro-thermal",
-   "simulation"
-  ],
-  "mytools": [],
-  "published": "2026-12-19",
-  "relevance": 3,
-  "score": 13,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "Calibrated 2D TCAD at fixed FP extension. At 5° the peak lattice temperature drops from 665 to 619 K, the lateral field from 3.39 to 0.57 MV/cm, and the cutoff frequency falls from 47.4 to 19.7 GHz (34.6 GHz at 30°).",
-   "impact": "Relevant to the GaN/AlGaN HEMT multiscale thermal modeling project as a device-level self-heating reference. Its TCAD uses a bulk thermal conductivity, so it does not include the phonon-resolved BTE heat source that the project targets. Moderate relevance.",
-   "what": "Calibrated 2D TCAD study of slanted (5–30°) gate-connected field plates in ScAlN/GaN HEMTs, comparing them with horizontal and no field plates.",
-   "why": "Field plates reduce gate-edge fields and localized self-heating but add capacitive coupling that limits RF performance."
-  },
-  "themes": [
-   "device"
-  ],
-  "title": "Field-Plate Angle-Dependent Electric-Field, Electrothermal, and RF Trade-Offs in ScAlN/GaN HEMTs: A TCAD Study",
-  "url": "https://doi.org/10.3390/mi17121467",
-  "venue": "Micromachines",
   "watched": []
  },
  {

@@ -1,5 +1,247 @@
 [
  {
+  "abstract": "China-based Innoscience (Suzhou) Technology Holding Co Ltd (which manufactures GaN-on-silicon power chips on 8” silicon wafers) has reported what it describes as two favorable developments in its German dispute over the gallium nitride (GaN) patent DE 10 2017 103 054 B4 of Infineon Technologies AG of Munich, Germany. Together, the rulings “narrow the patent rights that Infineon can rely on and fundamentally undermine the legal basis of the earlier infringement judgment against Innoscience,” claims the firm...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-24",
+  "focus": "",
+  "id": "1f7b00644717eb0c",
+  "kind": "news",
+  "kw_score": 4,
+  "matched": [
+   "GaN"
+  ],
+  "mytools": [],
+  "published": "2026-12-23",
+  "relevance": 1,
+  "score": -2,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "Legal rulings reported by the company.",
+   "impact": "Low relevance: GaN patent dispute; industry context only.",
+   "what": "Innoscience reports German Federal Patent Court rulings that narrow Infineon's GaN patent DE 10 2017 103 054 B4 and undermine the earlier infringement judgment.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/innoscience-infineon-231226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "Release v4.15.0",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-24",
+  "focus": "",
+  "id": "f81746524c338648",
+  "kind": "tool",
+  "kw_score": 6,
+  "matched": [],
+  "mytools": [
+   "phonopy / phono3py"
+  ],
+  "published": "2026-12-23",
+  "relevance": 3,
+  "score": 6,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Release notes not provided.",
+   "impact": "Direct relevance: phonopy is in the reader's toolchain (MLPhonon, lattice dynamics). Check release notes before updating.",
+   "what": "phonopy release v4.15.0.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [],
+  "title": "Merge pull request #1182 from phonopy/release-v4.15.0",
+  "url": "https://github.com/phonopy/phonopy/releases/tag/v4.15.0",
+  "venue": "phonopy",
+  "watched": []
+ },
+ {
+  "abstract": "Release v4.15.0",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-24",
+  "focus": "",
+  "id": "9dc930ae998f0e1c",
+  "kind": "tool",
+  "kw_score": 6,
+  "matched": [],
+  "mytools": [
+   "phonopy / phono3py"
+  ],
+  "published": "2026-12-23",
+  "relevance": 3,
+  "score": 6,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Release notes not provided.",
+   "impact": "Direct relevance: phono3py is in the reader's toolchain for three-phonon BTE in the InGaAs, GaN and BAs work. Check release notes before updating.",
+   "what": "phono3py release v4.15.0.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [],
+  "title": "phono3py Merge pull request #737 from phonopy/release-v4.15.0",
+  "url": "https://github.com/phonopy/phono3py/releases/tag/v4.15.0",
+  "venue": "phono3py",
+  "watched": []
+ },
+ {
+  "abstract": "Efficient Power Conversion Corp (EPC) of El Segundo, CA, USA — which makes enhancement-mode gallium nitride on silicon (eGaN) power field-effect transistors (FETs) and integrated circuits for power management applications — has started mass production of the EPC2375, a 100V eGaN FET that delivers what is claimed to be outstanding efficiency, power density, and switching performance for high-current power conversion applications, including AI data-center power modules, industrial power supplies, and motor drives...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-24",
+  "focus": "",
+  "id": "367673ff36d10ea2",
+  "kind": "news",
+  "kw_score": 6,
+  "matched": [
+   "GaN",
+   "transistor"
+  ],
+  "mytools": [],
+  "published": "2026-12-23",
+  "relevance": 1,
+  "score": 0,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "Product announcement.",
+   "impact": "Low relevance: GaN power device industry context; no thermal data stated.",
+   "what": "EPC started mass production of the EPC2375, a 100V eGaN FET for AI data-center power, industrial supplies and motor drives.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "EPC mass producing EPC2375 100V GaN FET for AI data-center, industrial and motor drive power systems",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/epc-231226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "Monte Carlo simulator of phonon and heat transport in nanostructures Topics: monte-carlo-simulation, nanostructures, phonons, physics-simulation, python, raytracing, thermal-conductivity, thermodynamics.",
+  "authors": [
+   "anufrievroman"
+  ],
+  "cat": "industry",
+  "created": "2018-09-02",
+  "doi": "",
+  "first_seen": "2026-12-24",
+  "focus": "",
+  "id": "d5682164e4362cec",
+  "kind": "repo",
+  "kw_score": 9,
+  "matched": [
+   "phonon",
+   "heat",
+   "thermal",
+   "simulation",
+   "physics"
+  ],
+  "mytools": [],
+  "published": "2026-12-24",
+  "relevance": 4,
+  "score": 12,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 30,
+  "summary": {
+   "by": "claude",
+   "how": "Monte Carlo and ray tracing of phonons in nanostructures, in Python.",
+   "impact": "Relevant as a possible cross-check against JAX-BTE for nanostructure and interface phonon transport; a particle-based alternative to deterministic BTE. License and maturity not stated.",
+   "what": "GitHub repository freepaths: a Python Monte Carlo ray-tracing simulator of phonon and heat transport in nanostructures.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "anufrievroman/freepaths",
+  "url": "https://github.com/anufrievroman/freepaths",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "New technical papers recently added to Semiconductor Engineering’s library: Technical Paper Research Organizations Energy–reliability tradeoffs at the limits of CMOS voltage scaling MIT Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices ETH Zurich, Empa, Emory University Yield-Aware I/O Planning for Hybrid-Bonded Chiplets UCLA, imec A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing Google, Micron Technology Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores MIT High-performance wavelength division multiplexers enabled by co-optimized inverse design Stanford University Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans George Mason University, University of Florida Find more semiconductor research papers here . The post Chip Industry Technical Paper Roundup: Dec. 23 appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-24",
+  "focus": "",
+  "id": "28d4a63752077f69",
+  "kind": "news",
+  "kw_score": 10,
+  "matched": [
+   "chiplet",
+   "semiconductor",
+   "reliability",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-23",
+  "relevance": 1,
+  "score": 4,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Listing of titles and research organizations only.",
+   "impact": "Low relevance to the projects; the chiplet and agent items are mild industry-context reading. No thermal item is listed.",
+   "what": "Semiconductor Engineering roundup of new technical papers, including energy-reliability tradeoffs of CMOS voltage scaling, hybrid-bonded chiplet I/O planning and a multi-agent framework for semiconductor-manufacturing root-cause analysis.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+  "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Navitas Semiconductor Corp of Torrance, CA, USA — which provides GaNFast gallium nitride (GaN), GeneSiC silicon carbide (SiC) power semiconductors and integrated voltage regulator (IVR) technologies — says that the United States District Court for the District of Delaware stayed litigation between it and Wolfspeed Inc of Durham, NC, USA...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-24",
+  "focus": "",
+  "id": "a42da52de812a943",
+  "kind": "news",
+  "kw_score": 10,
+  "matched": [
+   "GaN",
+   "SiC",
+   "semiconductor"
+  ],
+  "mytools": [],
+  "published": "2026-12-23",
+  "relevance": 1,
+  "score": 4,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "Litigation stay pending reexamination.",
+   "impact": "Low relevance: GaN/SiC industry news with no technical or thermal content; only market context.",
+   "what": "A US Delaware court stayed the Wolfspeed patent suit against Navitas pending patent office reexaminations.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Wolfspeed’s patent infringement lawsuit against Navitas paused for patent office reexaminations",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/navitas-wolfspeed-231226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
   "abstract": "BluGlass Ltd of Silverwater, Australia, a vertically integrated developer and manufacturer of visible gallium nitride (GaN) lasers, has announced the public filing of a registration statement on Form F-1 with the US Securities and Exchange Commission (SEC) for a proposed initial public offering (US IPO) of American Depositary Shares (ADSs) in the USA...",
   "authors": [],
   "cat": "industry",
@@ -101,44 +343,6 @@
   "watched": []
  },
  {
-  "abstract": "Key Takeaways: Physics-based EDA engines increasingly provide the quantitative feedback needed to guide agentic design and optimization, potentially shifting the design bottleneck from creating alternatives to evaluating their physical viability. AI can accelerate physics computation and expand design exploration, but results must satisfy governing physical relationships and be validated to the accuracy required for their intended use. The suitability of AI-based physics models varies with the physical phenomenon, the scope of the problem, the technology’s maturity, and the coverage and fidelity of the training data. AI is accelerating many aspects of chip design, but navigating through a growing number of alternative design options is becoming a daunting challenge. Historically, much of the effort in semiconductor design has focused on translating engineering intent into a physical implementation. Designers made decisions based on their knowledge of semiconductor technology, proven methodologies, previous designs, and simulation results. AI is beginning to change the economics of that process, making it possible to generate and explore far more design alternatives with less human intervention. However, the ability to generate designs faster does not necessarily translate into the ability to design better chips. Each alternative introduces physical consequences that must be understood, and each additional degree of design freedom expands the number of potential interactions that may need evaluation. This is especially significant as the industry moves toward heterogeneous integration, advanced packaging, and stacked dies, where electrical, thermal, and mechanical effects are tightly coupled. A big challenge is scaling the industry’s capacity to evaluate the physical…",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-23",
-  "focus": "",
-  "id": "012422104307d6bc",
-  "kind": "news",
-  "kw_score": 8,
-  "matched": [
-   "semiconductor",
-   "packaging",
-   "thermal",
-   "simulation",
-   "physics",
-   "agent"
-  ],
-  "mytools": [],
-  "published": "2026-12-22",
-  "relevance": 3,
-  "score": 8,
-  "source": "Semiconductor Engineering",
-  "summary": {
-   "by": "claude",
-   "how": "Opinion piece. AI-based physics models must satisfy governing physical relationships and be validated, and their suitability varies with phenomenon, scope, maturity and training-data coverage.",
-   "impact": "Relevant to the reader's industry interests: it supports demand for fast, validated thermal and multiphysics simulation (including ML surrogates) and for agentic simulation workflows, in line with the MLIP-to-device multiscale pipeline.",
-   "what": "Argues that physics-based EDA engines supply the quantitative feedback needed to guide agentic design and optimization as AI generates many more design alternatives.",
-   "why": "The bottleneck is shifting from creating design alternatives to evaluating their physical viability, especially with heterogeneous integration, advanced packaging and stacked dies where electrical, thermal and mechanical effects are coupled."
-  },
-  "themes": [
-   "industry"
-  ],
-  "title": "Physics Matters More In AI-Driven EDA",
-  "url": "https://semiengineering.com/physics-matters-more-in-ai-driven-eda/",
-  "venue": "Semiconductor Engineering",
-  "watched": []
- },
- {
   "abstract": "The system-on-chip (SoC) transformed semiconductor design by bringing the major functions of an electronic system onto one die, an integration that shaped chip architecture for years. Multi-die design is now changing the model again, distributing system functionality across multiple dies within a single package. While this approach gives engineers greater flexibility to align semiconductor design with system requirements, bringing these designs to life takes more than a die-to-die link to transport transactions across the package. It requires a system architecture that manages how data moves between dies. Data movement gets more complicated In AI and high-performance computing (HPC) systems, multi-die architectures enable teams to scale compute and select an appropriate process technology for each part of the design. These partitioning choices determine which transactions remain within a die and which must cross die boundaries. Treating each boundary independently increases integration and verification effort, complicates performance management, and reduces the practical value of chiplet reuse. Still, managing communication across these die boundaries requires a clear separation between the physical interface that transports transactions and the system architecture that manages them. Extending the system’s data-movement architecture across die boundaries allows engineers to repartition or scale designs without rebuilding the entire communication architecture. The die-to-die controller and PHY provide transport between dies: the controller handles protocol functions, while the PHY provides the electrical interface. The link does not automatically preserve the traffic management, quality of service (QoS), routing, address handling, and observability established by the…",
   "authors": [],
   "cat": "industry",
@@ -174,19 +378,18 @@
   "watched": []
  },
  {
-  "abstract": "Key Takeaways: AI shifted from a helpful tool to an active participant in the engineering workflow. Trust, security, and verification became top priorities as designs grew more complex. Physical limits increasingly shaped how AI hardware and systems are built, from the data center to the edge and physical AI. AI dominated the conversation in 2026, but for engineers the bigger story was how it changed the work itself. Agents moved beyond prompt engineering and began stitching simulators, DRC engines, and other tools into multi-step flows. Coding agents learned specialized instruction sets fast enough to shrink model porting from weeks to hours, and physics models let agents check their own designs. At the same time, physical limits became harder to ignore. Power and cooling capped data center growth, memory shortages spread well beyond HBM, and 3D-IC designs turned thermal, power delivery, and signal integrity into a single coupled problem. Meanwhile, edge AI pushed long-stable camera, display, and wireless interfaces into new roles. Trust and first-silicon success As AI became more capable, trust became a bigger concern. “Two things happened at once in 2026 to drive changes,” said Ashish Darbari, founder and CEO of Axiomise . “AI moved from writing code and RTL to writing proofs, and first-silicon success fell to 5% from 14% two years earlier. We are producing more designs, faster, and with more automation, but fewer chips work the first time. My worry for 2027 is that we will have plenty of proofs and not enough reason to trust them.” These first-silicon figures were backed up by the functional verification study from Siemens EDA and Wilson Research Group. In formal verification, the biggest challenges to overcome in 2026 were AI-chip fabrics, mixed-precision…",
+  "abstract": "Key Takeaways: Physics-based EDA engines increasingly provide the quantitative feedback needed to guide agentic design and optimization, potentially shifting the design bottleneck from creating alternatives to evaluating their physical viability. AI can accelerate physics computation and expand design exploration, but results must satisfy governing physical relationships and be validated to the accuracy required for their intended use. The suitability of AI-based physics models varies with the physical phenomenon, the scope of the problem, the technology’s maturity, and the coverage and fidelity of the training data. AI is accelerating many aspects of chip design, but navigating through a growing number of alternative design options is becoming a daunting challenge. Historically, much of the effort in semiconductor design has focused on translating engineering intent into a physical implementation. Designers made decisions based on their knowledge of semiconductor technology, proven methodologies, previous designs, and simulation results. AI is beginning to change the economics of that process, making it possible to generate and explore far more design alternatives with less human intervention. However, the ability to generate designs faster does not necessarily translate into the ability to design better chips. Each alternative introduces physical consequences that must be understood, and each additional degree of design freedom expands the number of potential interactions that may need evaluation. This is especially significant as the industry moves toward heterogeneous integration, advanced packaging, and stacked dies, where electrical, thermal, and mechanical effects are tightly coupled. A big challenge is scaling the industry’s capacity to evaluate the physical…",
   "authors": [],
   "cat": "industry",
   "doi": "",
   "first_seen": "2026-12-23",
   "focus": "",
-  "id": "1584d9f7aa13e655",
+  "id": "012422104307d6bc",
   "kind": "news",
-  "kw_score": 13,
+  "kw_score": 8,
   "matched": [
-   "HBM",
-   "cooling",
-   "interface",
+   "semiconductor",
+   "packaging",
    "thermal",
    "simulation",
    "physics",
@@ -195,20 +398,20 @@
   "mytools": [],
   "published": "2026-12-22",
   "relevance": 3,
-  "score": 13,
+  "score": 8,
   "source": "Semiconductor Engineering",
   "summary": {
    "by": "claude",
-   "how": "Industry-expert commentary. It reports that first-silicon success fell to 5% from 14% two years earlier (Siemens EDA / Wilson Research Group study), that power and cooling cap data center growth, and that 3D-IC designs couple thermal, power delivery and signal integrity.",
-   "impact": "Moderate relevance as industry-trend context: it supports the market need for electro-thermal simulation in 3D-IC and AI hardware, and for agents that chain simulators, which is related to the reader's agent-workflow interests.",
-   "what": "Year-end review of 2026 engineering trends: AI agents in design flows, trust and verification, and physical limits including power and cooling.",
-   "why": "Describes how AI changed engineering work and how physical constraints increasingly shape AI hardware."
+   "how": "Opinion piece. AI-based physics models must satisfy governing physical relationships and be validated, and their suitability varies with phenomenon, scope, maturity and training-data coverage.",
+   "impact": "Relevant to the reader's industry interests: it supports demand for fast, validated thermal and multiphysics simulation (including ML surrogates) and for agentic simulation workflows, in line with the MLIP-to-device multiscale pipeline.",
+   "what": "Argues that physics-based EDA engines supply the quantitative feedback needed to guide agentic design and optimization as AI generates many more design alternatives.",
+   "why": "The bottleneck is shifting from creating design alternatives to evaluating their physical viability, especially with heterogeneous integration, advanced packaging and stacked dies where electrical, thermal and mechanical effects are coupled."
   },
   "themes": [
-   "device"
+   "industry"
   ],
-  "title": "2026 In Review: Faster Design, Harder To Trust",
-  "url": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
+  "title": "Physics Matters More In AI-Driven EDA",
+  "url": "https://semiengineering.com/physics-matters-more-in-ai-driven-eda/",
   "venue": "Semiconductor Engineering",
   "watched": []
  },
@@ -248,6 +451,45 @@
   ],
   "title": "Blog Review: Dec. 23",
   "url": "https://semiengineering.com/blog-review-dec-23-2/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Key Takeaways: AI shifted from a helpful tool to an active participant in the engineering workflow. Trust, security, and verification became top priorities as designs grew more complex. Physical limits increasingly shaped how AI hardware and systems are built, from the data center to the edge and physical AI. AI dominated the conversation in 2026, but for engineers the bigger story was how it changed the work itself. Agents moved beyond prompt engineering and began stitching simulators, DRC engines, and other tools into multi-step flows. Coding agents learned specialized instruction sets fast enough to shrink model porting from weeks to hours, and physics models let agents check their own designs. At the same time, physical limits became harder to ignore. Power and cooling capped data center growth, memory shortages spread well beyond HBM, and 3D-IC designs turned thermal, power delivery, and signal integrity into a single coupled problem. Meanwhile, edge AI pushed long-stable camera, display, and wireless interfaces into new roles. Trust and first-silicon success As AI became more capable, trust became a bigger concern. “Two things happened at once in 2026 to drive changes,” said Ashish Darbari, founder and CEO of Axiomise . “AI moved from writing code and RTL to writing proofs, and first-silicon success fell to 5% from 14% two years earlier. We are producing more designs, faster, and with more automation, but fewer chips work the first time. My worry for 2027 is that we will have plenty of proofs and not enough reason to trust them.” These first-silicon figures were backed up by the functional verification study from Siemens EDA and Wilson Research Group. In formal verification, the biggest challenges to overcome in 2026 were AI-chip fabrics, mixed-precision…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-23",
+  "focus": "",
+  "id": "1584d9f7aa13e655",
+  "kind": "news",
+  "kw_score": 13,
+  "matched": [
+   "HBM",
+   "cooling",
+   "interface",
+   "thermal",
+   "simulation",
+   "physics",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-22",
+  "relevance": 3,
+  "score": 13,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Industry-expert commentary. It reports that first-silicon success fell to 5% from 14% two years earlier (Siemens EDA / Wilson Research Group study), that power and cooling cap data center growth, and that 3D-IC designs couple thermal, power delivery and signal integrity.",
+   "impact": "Moderate relevance as industry-trend context: it supports the market need for electro-thermal simulation in 3D-IC and AI hardware, and for agents that chain simulators, which is related to the reader's agent-workflow interests.",
+   "what": "Year-end review of 2026 engineering trends: AI agents in design flows, trust and verification, and physical limits including power and cooling.",
+   "why": "Describes how AI changed engineering work and how physical constraints increasingly shape AI hardware."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "2026 In Review: Faster Design, Harder To Trust",
+  "url": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
   "venue": "Semiconductor Engineering",
   "watched": []
  },
