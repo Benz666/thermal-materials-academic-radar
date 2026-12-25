@@ -1,5 +1,113 @@
 [
  {
+  "abstract": "Density Functional Theory in real space, for atoms, LDA and LSDA Topics: atom, computational-physics, density-functional-theory, dft, gauss-seidel, gauss-seidel-relaxation, multigrid, non-uniform-grid, numerov, orbital, physics, poisson, quantum, relaxation, shooting-method, wxwidgets, wxwidgets-applications.",
+  "authors": [
+   "aromanro"
+  ],
+  "cat": "industry",
+  "created": "2019-03-11",
+  "doi": "",
+  "first_seen": "2026-12-25",
+  "focus": "",
+  "id": "79f2366722a5e650",
+  "kind": "repo",
+  "kw_score": 1,
+  "matched": [
+   "physics"
+  ],
+  "mytools": [],
+  "published": "2026-12-24",
+  "relevance": 1,
+  "score": -5,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 31,
+  "summary": {
+   "by": "claude",
+   "how": "Real-space radial solver for atoms on a non-uniform grid with Poisson solving and Gauss-Seidel relaxation.",
+   "impact": "Low relevance. It is a single-atom teaching-style DFT code and does not address solids, phonons or MLIPs.",
+   "what": "DFTAtom, a C++ real-space density functional theory code for atoms (LDA and LSDA) with a wxWidgets GUI, using multigrid, Numerov and shooting methods.",
+   "why": "Not stated beyond the repository description."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "aromanro/DFTAtom",
+  "url": "https://github.com/aromanro/DFTAtom",
+  "venue": "GitHub · C++",
+  "watched": []
+ },
+ {
+  "abstract": "A flexible and performant framework for training machine learning potentials. Topics: computational-chemistry, force-fields, interatomic-potentials, jax, machine-learning, materials-science, molecular-dynamics, quantum-chemistry.",
+  "authors": [
+   "apax-hub"
+  ],
+  "cat": "industry",
+  "created": "2022-11-18",
+  "doi": "",
+  "first_seen": "2026-12-25",
+  "focus": "",
+  "id": "786a56df4f8bc741",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "materials",
+   "chemistry"
+  ],
+  "mytools": [],
+  "published": "2026-12-21",
+  "relevance": 4,
+  "score": 5,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 40,
+  "summary": {
+   "by": "claude",
+   "how": "A JAX-based training framework; topics include interatomic potentials, force fields and molecular dynamics.",
+   "impact": "Relevant to the MLIP projects (InGaAs, GaN/AlGaN, BAs) as a JAX-based alternative to DeePMD-kit and MACE, and a possible fit with JAX-BTE tooling. The text does not say whether it supports phonon workflows or how it compares in accuracy.",
+   "what": "apax, a flexible and performant framework for training machine-learning potentials, built on JAX.",
+   "why": "Not stated beyond the repository description."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "apax-hub/apax",
+  "url": "https://github.com/apax-hub/apax",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "Release v4.15.1",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-25",
+  "focus": "",
+  "id": "4dde1cc72ad53433",
+  "kind": "tool",
+  "kw_score": 6,
+  "matched": [],
+  "mytools": [
+   "phonopy / phono3py"
+  ],
+  "published": "2026-12-25",
+  "relevance": 3,
+  "score": 6,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the provided text; the item is a GitHub release tag.",
+   "impact": "phonopy/phono3py is part of the reader's toolchain for MLPhonon and the InGaAs and BAs lattice dynamics, so check the release notes before upgrading pinned environments.",
+   "what": "Release v4.15.1 of phonopy, shown as a merged release pull request. The provided text gives no change list.",
+   "why": "Not stated in the provided text."
+  },
+  "themes": [],
+  "title": "Merge pull request #1184 from phonopy/release-v4.15.1",
+  "url": "https://github.com/phonopy/phonopy/releases/tag/v4.15.1",
+  "venue": "phonopy",
+  "watched": []
+ },
+ {
   "abstract": "China-based Innoscience (Suzhou) Technology Holding Co Ltd (which manufactures GaN-on-silicon power chips on 8” silicon wafers) has reported what it describes as two favorable developments in its German dispute over the gallium nitride (GaN) patent DE 10 2017 103 054 B4 of Infineon Technologies AG of Munich, Germany. Together, the rulings “narrow the patent rights that Infineon can rely on and fundamentally undermine the legal basis of the earlier infringement judgment against Innoscience,” claims the firm...",
   "authors": [],
   "cat": "industry",
@@ -30,68 +138,6 @@
   "title": "German Federal Patent Court invalidates key Infineon claims underlying infringement judgment, says Innoscience",
   "url": "https://www.semiconductor-today.com/news_items/2026/dec/innoscience-infineon-231226.shtml",
   "venue": "Semiconductor Today",
-  "watched": []
- },
- {
-  "abstract": "Release v4.15.0",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-24",
-  "focus": "",
-  "id": "f81746524c338648",
-  "kind": "tool",
-  "kw_score": 6,
-  "matched": [],
-  "mytools": [
-   "phonopy / phono3py"
-  ],
-  "published": "2026-12-23",
-  "relevance": 3,
-  "score": 6,
-  "source": "GitHub releases",
-  "summary": {
-   "by": "claude",
-   "how": "Release notes not provided.",
-   "impact": "Direct relevance: phonopy is in the reader's toolchain (MLPhonon, lattice dynamics). Check release notes before updating.",
-   "what": "phonopy release v4.15.0.",
-   "why": "Not stated in the abstract."
-  },
-  "themes": [],
-  "title": "Merge pull request #1182 from phonopy/release-v4.15.0",
-  "url": "https://github.com/phonopy/phonopy/releases/tag/v4.15.0",
-  "venue": "phonopy",
-  "watched": []
- },
- {
-  "abstract": "Release v4.15.0",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-24",
-  "focus": "",
-  "id": "9dc930ae998f0e1c",
-  "kind": "tool",
-  "kw_score": 6,
-  "matched": [],
-  "mytools": [
-   "phonopy / phono3py"
-  ],
-  "published": "2026-12-23",
-  "relevance": 3,
-  "score": 6,
-  "source": "GitHub releases",
-  "summary": {
-   "by": "claude",
-   "how": "Release notes not provided.",
-   "impact": "Direct relevance: phono3py is in the reader's toolchain for three-phonon BTE in the InGaAs, GaN and BAs work. Check release notes before updating.",
-   "what": "phono3py release v4.15.0.",
-   "why": "Not stated in the abstract."
-  },
-  "themes": [],
-  "title": "phono3py Merge pull request #737 from phonopy/release-v4.15.0",
-  "url": "https://github.com/phonopy/phono3py/releases/tag/v4.15.0",
-  "venue": "phono3py",
   "watched": []
  },
  {
@@ -126,48 +172,6 @@
   "title": "EPC mass producing EPC2375 100V GaN FET for AI data-center, industrial and motor drive power systems",
   "url": "https://www.semiconductor-today.com/news_items/2026/dec/epc-231226.shtml",
   "venue": "Semiconductor Today",
-  "watched": []
- },
- {
-  "abstract": "Monte Carlo simulator of phonon and heat transport in nanostructures Topics: monte-carlo-simulation, nanostructures, phonons, physics-simulation, python, raytracing, thermal-conductivity, thermodynamics.",
-  "authors": [
-   "anufrievroman"
-  ],
-  "cat": "industry",
-  "created": "2018-09-02",
-  "doi": "",
-  "first_seen": "2026-12-24",
-  "focus": "",
-  "id": "d5682164e4362cec",
-  "kind": "repo",
-  "kw_score": 9,
-  "matched": [
-   "phonon",
-   "heat",
-   "thermal",
-   "simulation",
-   "physics"
-  ],
-  "mytools": [],
-  "published": "2026-12-24",
-  "relevance": 4,
-  "score": 12,
-  "source": "GitHub search",
-  "star_delta": null,
-  "stars": 30,
-  "summary": {
-   "by": "claude",
-   "how": "Monte Carlo and ray tracing of phonons in nanostructures, in Python.",
-   "impact": "Relevant as a possible cross-check against JAX-BTE for nanostructure and interface phonon transport; a particle-based alternative to deterministic BTE. License and maturity not stated.",
-   "what": "GitHub repository freepaths: a Python Monte Carlo ray-tracing simulator of phonon and heat transport in nanostructures.",
-   "why": "Not stated in the abstract."
-  },
-  "themes": [
-   "industry"
-  ],
-  "title": "anufrievroman/freepaths",
-  "url": "https://github.com/anufrievroman/freepaths",
-  "venue": "GitHub · Python",
   "watched": []
  },
  {
@@ -239,6 +243,110 @@
   "title": "Wolfspeed’s patent infringement lawsuit against Navitas paused for patent office reexaminations",
   "url": "https://www.semiconductor-today.com/news_items/2026/dec/navitas-wolfspeed-231226.shtml",
   "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "Release v4.15.0",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-24",
+  "focus": "",
+  "id": "f81746524c338648",
+  "kind": "tool",
+  "kw_score": 6,
+  "matched": [],
+  "mytools": [
+   "phonopy / phono3py"
+  ],
+  "published": "2026-12-23",
+  "relevance": 3,
+  "score": 6,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Release notes not provided.",
+   "impact": "Direct relevance: phonopy is in the reader's toolchain (MLPhonon, lattice dynamics). Check release notes before updating.",
+   "what": "phonopy release v4.15.0.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [],
+  "title": "Merge pull request #1182 from phonopy/release-v4.15.0",
+  "url": "https://github.com/phonopy/phonopy/releases/tag/v4.15.0",
+  "venue": "phonopy",
+  "watched": []
+ },
+ {
+  "abstract": "Release v4.15.0",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-24",
+  "focus": "",
+  "id": "9dc930ae998f0e1c",
+  "kind": "tool",
+  "kw_score": 6,
+  "matched": [],
+  "mytools": [
+   "phonopy / phono3py"
+  ],
+  "published": "2026-12-23",
+  "relevance": 3,
+  "score": 6,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Release notes not provided.",
+   "impact": "Direct relevance: phono3py is in the reader's toolchain for three-phonon BTE in the InGaAs, GaN and BAs work. Check release notes before updating.",
+   "what": "phono3py release v4.15.0.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [],
+  "title": "phono3py Merge pull request #737 from phonopy/release-v4.15.0",
+  "url": "https://github.com/phonopy/phono3py/releases/tag/v4.15.0",
+  "venue": "phono3py",
+  "watched": []
+ },
+ {
+  "abstract": "Monte Carlo simulator of phonon and heat transport in nanostructures Topics: monte-carlo-simulation, nanostructures, phonons, physics-simulation, python, raytracing, thermal-conductivity, thermodynamics.",
+  "authors": [
+   "anufrievroman"
+  ],
+  "cat": "industry",
+  "created": "2018-09-02",
+  "doi": "",
+  "first_seen": "2026-12-24",
+  "focus": "",
+  "id": "d5682164e4362cec",
+  "kind": "repo",
+  "kw_score": 9,
+  "matched": [
+   "phonon",
+   "heat",
+   "thermal",
+   "simulation",
+   "physics"
+  ],
+  "mytools": [],
+  "published": "2026-12-24",
+  "relevance": 4,
+  "score": 12,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 30,
+  "summary": {
+   "by": "claude",
+   "how": "Monte Carlo and ray tracing of phonons in nanostructures, in Python.",
+   "impact": "Relevant as a possible cross-check against JAX-BTE for nanostructure and interface phonon transport; a particle-based alternative to deterministic BTE. License and maturity not stated.",
+   "what": "GitHub repository freepaths: a Python Monte Carlo ray-tracing simulator of phonon and heat transport in nanostructures.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "anufrievroman/freepaths",
+  "url": "https://github.com/anufrievroman/freepaths",
+  "venue": "GitHub · Python",
   "watched": []
  },
  {
