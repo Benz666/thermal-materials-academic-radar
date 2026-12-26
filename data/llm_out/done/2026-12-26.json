@@ -1,0 +1,33 @@
+{
+ "summaries": {
+  "8dda9e8628a60dbe": {
+   "what": "An IEEE Electron Device Letters paper on the velocity–field transition in AlGaN/GaN HEMTs at cryogenic temperature; the title says it becomes sharper. No abstract was provided.",
+   "why": "Not stated in the abstract.",
+   "how": "Not stated in the abstract.",
+   "impact": "Relevant to the GaN/AlGaN HEMT multiscale thermal modeling project, since the velocity–field behavior affects the device-scale self-heating picture. It is a device measurement paper with no stated phonon or thermal data, and no details are available.",
+   "relevance": 2
+  },
+  "581c56f63f109a19": {
+   "what": "A compact waste-heat-recovery hydrovoltaic generator that combines microporous liquid cooling with electricity harvesting. It cools a 1 cm², 2.17 W heat source from 226.88°C to 40.96°C at 0.6 mL/s while delivering 101.86 µW/cm². Without forced flow it reaches 160.18 µW/cm².",
+   "why": "Rising electronic power densities increase thermal-management demands and produce low-grade waste heat.",
+   "how": "A CF@CuO@Zn scaffold serves as heat-transfer framework and negative electrode, with UA-Gel for ion transport and CC@MnO2 as positive electrode. 3D fluid-solid-thermal simulations pick a linear inlet-outlet layout. A preliminary test was done on a commercial processor package.",
+   "impact": "Low relevance to the phonon and MLIP projects. It is only loosely connected to electronics cooling trends for industry, and the work is mainly experimental and device-level.",
+   "relevance": 1
+  },
+  "fa270c9f18604170": {
+   "what": "A separable physics-informed DeepONet for the MHD mixed-convection boundary layer of a Walter-B nanofluid with Cattaneo-Christov heat flux. It maps 14 parameters to six coupled fields. Mean field RMSE was 0.0069, against 0.0241 for the best of nine classical surrogates.",
+   "why": "Parametric simulation of these boundary layers needs repeated solution of stiff, multi-branch boundary value problems, and classical collocation solvers only supply direct labels in the Newtonian, Fourier limit.",
+   "how": "It uses exact wall-value imposition and single-pass fourth-order Taylor-mode differentiation. Training used 68 branch-tracked labelled cases plus equation residuals, with 20 unseen test cases and 21 label-free cases for evaluation.",
+   "impact": "Low relevance. It is continuum fluid transport, not phonon transport. The idea of physics-informed operator learning with exact boundary imposition is only loosely transferable to JAX-BTE surrogate ideas.",
+   "relevance": 2
+  },
+  "6f177034223537f3": {
+   "what": "A DFT study of the lead-free double perovskites K2LuXCl6 (X = Cu, Au). It covers structural, optoelectronic, mechanical and thermoelectric properties. Band gaps are 2.40 eV (Cu) and 1.76 eV (Au) with mBJ+SOC. Calculated ZT is about 0.83 and 0.92.",
+   "why": "Lead-free halide double perovskites are sought for lower toxicity and better stability than lead-based perovskites.",
+   "how": "DFT with the mBJ+SOC approach. Both are found mechanically stable under the Born criteria, with room-temperature Seebeck coefficients of 211.36 and 701.86 µV/K.",
+   "impact": "Low relevance. It is a standard DFT screening study with no stated lattice-dynamics or MLIP content, and it has no direct link to the listed projects.",
+   "relevance": 1
+  }
+ },
+ "new_items": []
+}

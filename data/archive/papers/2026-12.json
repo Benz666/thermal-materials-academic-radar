@@ -1,44 +1,172 @@
 [
  {
-  "abstract": "Functional second-order nonlinear optical (NLO) crystals require a delicate balance of multiple, often competing properties. While a large second-harmonic generation (SHG) coefficient and a wide band gap are fundamental requirements, practical NLO performance also depends critically on refractive index, birefringence and phase-matchability, as well as thermal stability. Achieving an optimal combination of these interdependent properties remains a significant challenge, further compounded by the computational cost of evaluating them from first principles. An eleven-member ensemble of Atomistic Line Graph Neural Network (ALIGNN) models, trained to predict the Kurtz-Perry (KP) coefficient, is used to screen the Alexandria database, and every prediction carries a confidence measure from the spread of the ensemble. The 67,619 stable non-centrosymmetric structures were divided into non-cubic and cubic subsets, and three ranks of Pareto fronts of predicted coefficient against band gap were built over the full and the high-confidence set of each. Crystal structures that overlap between the ensemble's training set and the fronts are reproduced to the ensemble's reported accuracy. Experimentally measured NLO crystals recovered by the fronts, including CdGeAs2, LiB3O5 and Ga4PbS7, are predicted close to their measured coefficients, and for materials whose SHG response had been computed before, such as LiHgPS4, Mg(AlTe2)2 and the nitride NaNbN2, the calculations add the HSE06 band gaps and birefringences that decide their usefulness. First-principles calculations confirm 23 front members never studied for SHG as promising infrared and ultraviolet NLO materials, among them the nitride Na2HfWN4 (HSE06 gap 3.79 eV, 0.76 x AgGaS2), Be(GaS2)2 (3.00 eV, 1.17 x AgGaS2), the tellurides…",
+  "abstract": "",
   "authors": [
-   "Yomn Alkabakibi",
-   "Abudukadi Tudi",
-   "Artem R. Oganov"
+   "Avishak Ray",
+   "Inho Song",
+   "Takuya Hoshi",
+   "Hyuk-Min Kwon",
+   "Dae-Hyun Kim",
+   "Taewoo Kim"
   ],
   "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-25",
-  "focus": "mixed",
-  "id": "f6be4d365ed62622",
-  "kind": "preprint",
+  "doi": "10.1109/led.2026.3768445",
+  "first_seen": "2026-12-26",
+  "focus": "",
+  "id": "8dda9e8628a60dbe",
+  "kind": "paper",
   "kw_score": 5,
   "matched": [
-   "first-principles",
-   "harmonic",
-   "database",
+   "HEMTs",
+   "GaN",
+   "AlGaN"
+  ],
+  "mytools": [],
+  "published": "2026-12-25",
+  "relevance": 2,
+  "score": 2,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract.",
+   "impact": "Relevant to the GaN/AlGaN HEMT multiscale thermal modeling project, since the velocity–field behavior affects the device-scale self-heating picture. It is a device measurement paper with no stated phonon or thermal data, and no details are available.",
+   "what": "An IEEE Electron Device Letters paper on the velocity–field transition in AlGaN/GaN HEMTs at cryogenic temperature; the title says it becomes sharper. No abstract was provided.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Cryogenic Sharpening of the Velocity–Field Transition in AlGaN/GaN HEMTs",
+  "url": "https://doi.org/10.1109/led.2026.3768445",
+  "venue": "IEEE Electron Device Letters",
+  "watched": []
+ },
+ {
+  "abstract": "ABSTRACT Increasing electronic power densities intensify thermal‐management demands while generating substantial low‐grade waste heat. Here, we develop a compact waste‐heat‐recovery hydrovoltaic electricity generator (WHR‐HEG) that integrates microporous liquid cooling with electrical energy harvesting. The CF@CuO@Zn scaffold simultaneously serves as the heat‐transfer framework and negative electrode, while UA‐Gel maintains hydrated ion transport and CC@MnO 2 functions as the positive electrode. 3D fluid‐solid‐thermal simulations identify a linear inlet‐outlet configuration that improves coolant coverage and temperature uniformity. The integrated porous architecture enables simultaneous heat extraction, water transport, and electrical generation within a single device. At a flow rate of 0.6 mL s −1 , the WHR‐HEG cools a 1 cm 2 , 2.17 W heat source from 226.88°C to 40.96°C while delivering 101.86 µW cm −2 . Without forced flow, it also suppresses heat accumulation and achieves a power density of 160.18 µW cm −2 . Demonstrations using a commercial LED and micromotor further validate concurrent cooling and electrical generation. A preliminary test on a commercial processor package demonstrates the feasibility of device‐level integration, suggesting that, with improved sealing and packaging reliability, this architecture could be extended to chip thermal management.",
+  "authors": [
+   "Yi Gao",
+   "Fei Yu",
+   "Yaohao Zhang",
+   "Liying Wang",
+   "Xijia Yang",
+   "Yue Yang",
+   "Xuesong Li",
+   "Wei Lü",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "10.1002/adfm.80510",
+  "first_seen": "2026-12-26",
+  "focus": "computational",
+  "id": "581c56f63f109a19",
+  "kind": "paper",
+  "kw_score": 6,
+  "matched": [
+   "packaging",
+   "reliability",
+   "cooling",
    "thermal",
-   "atomistic",
-   "materials"
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-25",
+  "relevance": 1,
+  "score": 0,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "A CF@CuO@Zn scaffold serves as heat-transfer framework and negative electrode, with UA-Gel for ion transport and CC@MnO2 as positive electrode. 3D fluid-solid-thermal simulations pick a linear inlet-outlet layout. A preliminary test was done on a commercial processor package.",
+   "impact": "Low relevance to the phonon and MLIP projects. It is only loosely connected to electronics cooling trends for industry, and the work is mainly experimental and device-level.",
+   "what": "A compact waste-heat-recovery hydrovoltaic generator that combines microporous liquid cooling with electricity harvesting. It cools a 1 cm², 2.17 W heat source from 226.88°C to 40.96°C at 0.6 mL/s while delivering 101.86 µW/cm². Without forced flow it reaches 160.18 µW/cm².",
+   "why": "Rising electronic power densities increase thermal-management demands and produce low-grade waste heat."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Thermal Management System Based on a Microporous Channel Integrated Hydrovoltaic Electricity Generator",
+  "url": "https://doi.org/10.1002/adfm.80510",
+  "venue": "Advanced Functional Materials",
+  "watched": []
+ },
+ {
+  "abstract": "Viscoelastic nanofluids are studied as heat transfer fluids for thermal energy storage in solar, industrial and building systems, and the parametric simulation of their boundary layers requires repeated solution of stiff, multi-branch boundary value problems, and classical collocation solvers supply direct labels only in the Newtonian, Fourier flux limit. A separable physics-informed deep operator network (PI-DeepONet) with exact wall value imposition and single pass fourth-order Taylor-mode differentiation was developed for the magnetohydrodynamic mixed-convection boundary layer of a Walter-B nanofluid over a stretching sheet with Cattaneo-Christov heat flux, reduced by second-level local non-similarity truncation. The operator maps 14 varying dimensionless parameters to six coupled fields and all η-derivatives up to fourth order, trained on 68 branch-tracked labelled cases together with governing equation residuals at random parameter vectors. All errors are relative to the second-level local non-similarity model. On 20 unseen test cases, the mean field root mean square error was 0.0069 against 0.0241 for the best of nine classical surrogates (95% bootstrap intervals 0.0058 to 0.0082 and 0.0202 to 0.0280, lower in 20 of 20 cases, Holm-corrected p = 4.6 × 10−5), and the normalized wall error was 0.047 against 0.107 for Gaussian process regression with automatic relevance determination (Holm-corrected p = 0.019). On 21 viscoelastic and thermal relaxation cases without any training labels, the skin friction gradient error was 0.0052 for the five-network ensemble mean (0.0071 per network) against 0.087 for the best baseline, which was trained on other information. A standard PI-DeepONet trained on the same equations and cases reached a field root mean square error of…",
+  "authors": [
+   "Syed Azeem Inam"
+  ],
+  "cat": "papers",
+  "doi": "10.3390/dynamics0004757580",
+  "first_seen": "2026-12-26",
+  "focus": "computational",
+  "id": "fa270c9f18604170",
+  "kind": "paper",
+  "kw_score": 6,
+  "matched": [
+   "Cattaneo",
+   "thermal",
+   "simulation",
+   "physics"
   ],
   "mytools": [],
   "published": "2026-12-24",
   "relevance": 2,
-  "score": 2,
-  "source": "arXiv",
+  "score": 3,
+  "source": "OpenAlex",
   "summary": {
    "by": "claude",
-   "how": "Ensemble spread serves as a confidence measure, and HSE06 band gaps and birefringences are computed for the candidates.",
-   "impact": "Low relevance to thermal transport. Ensemble-uncertainty screening is a generic ML approach that could be borrowed for MLIP active learning.",
-   "what": "An eleven-member ensemble of ALIGNN models predicting the Kurtz-Perry SHG coefficient screens 67,619 stable non-centrosymmetric structures from the Alexandria database, with Pareto fronts against band gap. First-principles calculations confirm 23 front members never studied for SHG as promising IR/UV nonlinear optical materials.",
-   "why": "NLO crystals need several competing properties at once, and evaluating them from first principles is costly."
+   "how": "It uses exact wall-value imposition and single-pass fourth-order Taylor-mode differentiation. Training used 68 branch-tracked labelled cases plus equation residuals, with 20 unseen test cases and 21 label-free cases for evaluation.",
+   "impact": "Low relevance. It is continuum fluid transport, not phonon transport. The idea of physics-informed operator learning with exact boundary imposition is only loosely transferable to JAX-BTE surrogate ideas.",
+   "what": "A separable physics-informed DeepONet for the MHD mixed-convection boundary layer of a Walter-B nanofluid with Cattaneo-Christov heat flux. It maps 14 parameters to six coupled fields. Mean field RMSE was 0.0069, against 0.0241 for the best of nine classical surrogates.",
+   "why": "Parametric simulation of these boundary layers needs repeated solution of stiff, multi-branch boundary value problems, and classical collocation solvers only supply direct labels in the Newtonian, Fourier limit."
   },
   "themes": [
-   "atomistic"
+   "bte"
   ],
-  "title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
-  "url": "https://arxiv.org/abs/2612.41232v1",
-  "venue": "arXiv · cond-mat.mtrl-sci",
+  "title": "Physics-Informed Operator Learning for Reliable Prediction of Heat and Mass Transfer in Viscoelastic Nanofluids for Thermal Energy Storage",
+  "url": "https://doi.org/10.3390/dynamics0004757580",
+  "venue": "Dynamics",
+  "watched": []
+ },
+ {
+  "abstract": "The search for lead-free halide double perovskites (HDPs) has intensified due to their lower toxicity and stability compared with lead-based perovskites. We have studied the structural, optoelectronic, mechanical, and thermoelectric (TE) properties of the chloride-based K2LuXCl6 (X = Cu, Au) DP using a DFT approach. The structural investigation suggests a cubic structure for the materials based on tolerance and octahedral factors, while a negative formation enthalpy indicates their thermodynamic stability. Both HDPs are mechanically stable, as they fulfill the Born stability conditions and exhibit ductility. The calculated electronic structures reveal indirect semiconducting behavior, with band gaps (E g) of 2.40 eV for K2LuCuCl6 and 1.76 eV for K2LuAuCl6 by the mBJ+SOC approach. The optical spectra exhibit low reflectivity and strong absorption in the UV region. Positive Seebeck coefficients indicate hole-dominated transport, with room-temperature values of 211.36 and 701.86 µV K-1 for K2LuCuCl6 and K2LuAuCl6, correspondingly. The calculated figure of merit (ZT) is around 0.83 for K2LuCuCl6 and 0.92 for K2LuAuCl6. These results highlight both HDPs as favorable candidates for photovoltaic and TE usages.",
+  "authors": [
+   "Mehwish Khalid Butt",
+   "Hongyan Liu",
+   "Muhammad Shahzad Yaseen",
+   "Nada Alfryyan",
+   "Zuo Jun",
+   "Anisah Farooq Hashmi",
+   "Imed Boukhris"
+  ],
+  "cat": "papers",
+  "doi": "10.1039/d6ra11322b",
+  "first_seen": "2026-12-26",
+  "focus": "computational",
+  "id": "6f177034223537f3",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "thermoelectric",
+   "DFT",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2027-01-01",
+  "relevance": 1,
+  "score": 1,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "DFT with the mBJ+SOC approach. Both are found mechanically stable under the Born criteria, with room-temperature Seebeck coefficients of 211.36 and 701.86 µV/K.",
+   "impact": "Low relevance. It is a standard DFT screening study with no stated lattice-dynamics or MLIP content, and it has no direct link to the listed projects.",
+   "what": "A DFT study of the lead-free double perovskites K2LuXCl6 (X = Cu, Au). It covers structural, optoelectronic, mechanical and thermoelectric properties. Band gaps are 2.40 eV (Cu) and 1.76 eV (Au) with mBJ+SOC. Calculated ZT is about 0.83 and 0.92.",
+   "why": "Lead-free halide double perovskites are sought for lower toxicity and better stability than lead-based perovskites."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Exploring physical properties of K 2 LuXCl 6 (X = Cu, Au) double perovskites for photovoltaic and thermoelectric applications: a DFT study",
+  "url": "https://doi.org/10.1039/d6ra11322b",
+  "venue": "RSC Advances",
   "watched": []
  },
  {
@@ -79,47 +207,6 @@
   "title": "A hybrid physics-based and statistical optimization of Cattaneo–Christov thermal transport in Forchheimer bioconvective Ree–Eyring nanofluid flow in nano-electromechanical systems using RSM and analysis of variance",
   "url": "https://doi.org/10.1016/j.rsurfi.2026.101113",
   "venue": "Results in Surfaces and Interfaces",
-  "watched": []
- },
- {
-  "abstract": "Quantum-chemical solvation models such as COSMO-SAC predict liquid-mixture thermodynamics from molecular structure, but their need for DFT calculations limits the number and size of molecules. We present CosMACE, an equivariant neural network that learns only the electrostatic potential on the solute cavity from frozen MACE-OMol features; an exact solve then gives the screening charges, σ-profile and dielectric energy. For a 104-atom peptide, CosMACE is 86 times faster than its ωB97M-V/def2-TZVP reference, and on one GPU it has been demonstrated for proteins of up to 10,357 atoms. For held-out molecules of up to 580 atoms, σ-profiles differ from the reference by 1-3% (median), closer than cheaper DFT levels. COSMO-SAC predicts nearly the same phase equilibria on CosMACE and DFT surfaces, also with a model trained without these compounds. Octanol/water partition coefficients of 8,984 molecules reveal a size-dependent error of COSMO-SAC, shared by DFT surfaces, that one empirical parameter substantially reduces.",
-  "authors": [
-   "Yue Yang",
-   "Hsuan-Hao Hsu",
-   "Shiang-Tai Lin"
-  ],
-  "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-25",
-  "focus": "computational",
-  "id": "21a03db62333e433",
-  "kind": "preprint",
-  "kw_score": 7,
-  "matched": [
-   "MACE",
-   "DFT",
-   "GPU"
-  ],
-  "mytools": [
-   "MACE"
-  ],
-  "published": "2026-12-24",
-  "relevance": 2,
-  "score": 4,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "Frozen MACE-OMol features with a learned cavity potential; σ-profiles for held-out molecules of up to 580 atoms differ from the reference by 1-3% (median).",
-   "impact": "Low relevance: solvation chemistry. It is an example of reusing frozen MACE features for a downstream task.",
-   "what": "Presents CosMACE, an equivariant network that learns the electrostatic potential on the solute cavity from frozen MACE-OMol features, then solves exactly for screening charges, σ-profile and dielectric energy. It is 86 times faster than the ωB97M-V/def2-TZVP reference for a 104-atom peptide and is demonstrated on proteins up to 10,357 atoms.",
-   "why": "COSMO-SAC solvation models need DFT calculations, which limits the number and size of molecules."
-  },
-  "themes": [
-   "mlip"
-  ],
-  "title": "DFT-level continuum solvation from small molecules to proteins with an equivariant neural network",
-  "url": "https://arxiv.org/abs/2612.40956v1",
-  "venue": "arXiv · physics.chem-ph",
   "watched": []
  },
  {
@@ -216,47 +303,132 @@
   "watched": []
  },
  {
-  "abstract": "Universal machine-learning interatomic potentials (MLIPs) enable atomistic simulations at substantially lower computational cost than first-principles methods, but their reliability across structural geometries remains insufficiently understood. Here, we construct a density-functional-theory dataset of ZrO2 configurations spanning bulk, slab, particle, neck, and atomically thin wire environments motivated by an experimentally observed ZrO2 desintering process involving neck thinning and atomic wire formation. We first benchmark 26 pretrained MLIPs and observe pronounced geometry-dependent degradation in zero-shot predictions. Without any target-domain training, and after training-only reference-energy alignment, ORB-V3 yields an aligned energy RMSE of 31.27 meV atom−1 and the lowest force RMSE among the evaluated models, 197.3 meV Å−1. We then compare zero-shot inference, fine-tuning, and training from scratch strategies. Using validation-based early stopping and best-validation checkpoint selection, fine-tuning yields lower energy and force prediction errors than training from scratch under the adopted optimization protocol. Geometry-specific fine-tuning improves in-domain accuracy but frequently produces negative transfer to other structural classes, whereas mixed-geometry fine-tuning reduces cross-geometry errors. Evaluations of elastic and vibrational properties, surface energies, and neck dynamics further show that rankings based on average energy and force errors do not universally predict property-level behavior. These results demonstrate that geometry-diverse target data and independent physical validations are necessary when adapting universal MLIPs to low-coordination (ionic) nanostructures.",
+  "abstract": "Functional second-order nonlinear optical (NLO) crystals require a delicate balance of multiple, often competing properties. While a large second-harmonic generation (SHG) coefficient and a wide band gap are fundamental requirements, practical NLO performance also depends critically on refractive index, birefringence and phase-matchability, as well as thermal stability. Achieving an optimal combination of these interdependent properties remains a significant challenge, further compounded by the computational cost of evaluating them from first principles. An eleven-member ensemble of Atomistic Line Graph Neural Network (ALIGNN) models, trained to predict the Kurtz-Perry (KP) coefficient, is used to screen the Alexandria database, and every prediction carries a confidence measure from the spread of the ensemble. The 67,619 stable non-centrosymmetric structures were divided into non-cubic and cubic subsets, and three ranks of Pareto fronts of predicted coefficient against band gap were built over the full and the high-confidence set of each. Crystal structures that overlap between the ensemble's training set and the fronts are reproduced to the ensemble's reported accuracy. Experimentally measured NLO crystals recovered by the fronts, including CdGeAs2, LiB3O5 and Ga4PbS7, are predicted close to their measured coefficients, and for materials whose SHG response had been computed before, such as LiHgPS4, Mg(AlTe2)2 and the nitride NaNbN2, the calculations add the HSE06 band gaps and birefringences that decide their usefulness. First-principles calculations confirm 23 front members never studied for SHG as promising infrared and ultraviolet NLO materials, among them the nitride Na2HfWN4 (HSE06 gap 3.79 eV, 0.76 x AgGaS2), Be(GaS2)2 (3.00 eV, 1.17 x AgGaS2), the tellurides…",
   "authors": [
-   "Pedro H. M. Zanineli",
-   "Bruno Focassio",
-   "Gabriel Ravanhani Schleder"
+   "Yomn Alkabakibi",
+   "Abudukadi Tudi",
+   "Artem R. Oganov"
   ],
   "cat": "papers",
-  "doi": "10.1021/acsanm.6c03788",
+  "doi": "",
   "first_seen": "2026-12-25",
-  "focus": "computational",
-  "id": "41ef22dbc26c5e3d",
-  "kind": "paper",
-  "kw_score": 7,
+  "focus": "mixed",
+  "id": "f6be4d365ed62622",
+  "kind": "preprint",
+  "kw_score": 5,
   "matched": [
-   "fine-tun",
-   "transferab",
-   "benchmark",
    "first-principles",
-   "MLIP",
+   "harmonic",
+   "database",
+   "thermal",
    "atomistic",
-   "simulation",
    "materials"
   ],
   "mytools": [],
   "published": "2026-12-24",
-  "relevance": 5,
-  "score": 13,
-  "source": "OpenAlex",
+  "relevance": 2,
+  "score": 2,
+  "source": "arXiv",
   "summary": {
    "by": "claude",
-   "how": "Geometry-diverse DFT reference data; zero-shot, fine-tuning (with validation-based early stopping) and from-scratch training are compared. Elastic and vibrational properties, surface energies and neck dynamics are evaluated as property-level checks.",
-   "impact": "Directly relevant to the InGaAs (MACE vs Deep Potential), GaN/AlGaN and BAs MLIP projects: it documents geometry-dependent failure modes, negative transfer from geometry-specific fine-tuning, and the finding that average energy/force errors do not predict property-level (e.g. vibrational) accuracy. This supports validating MLIPs on phonon properties and on interface/defect geometries such as GaN/Al2O3 and dislocation cores.",
-   "what": "Builds a DFT dataset of ZrO2 configurations (bulk, slab, particle, neck, atomic wire) and benchmarks 26 pretrained universal MLIPs, then compares zero-shot, fine-tuning and training from scratch. ORB-V3 gives the best zero-shot result (aligned energy RMSE 31.27 meV/atom, force RMSE 197.3 meV/Å).",
-   "why": "The reliability of universal MLIPs across different structural geometries is poorly understood, especially for low-coordination ionic nanostructures."
+   "how": "Ensemble spread serves as a confidence measure, and HSE06 band gaps and birefringences are computed for the candidates.",
+   "impact": "Low relevance to thermal transport. Ensemble-uncertainty screening is a generic ML approach that could be borrowed for MLIP active learning.",
+   "what": "An eleven-member ensemble of ALIGNN models predicting the Kurtz-Perry SHG coefficient screens 67,619 stable non-centrosymmetric structures from the Alexandria database, with Pareto fronts against band gap. First-principles calculations confirm 23 front members never studied for SHG as promising IR/UV nonlinear optical materials.",
+   "why": "NLO crystals need several competing properties at once, and evaluating them from first principles is costly."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
+  "url": "https://arxiv.org/abs/2612.41232v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Quantum-chemical solvation models such as COSMO-SAC predict liquid-mixture thermodynamics from molecular structure, but their need for DFT calculations limits the number and size of molecules. We present CosMACE, an equivariant neural network that learns only the electrostatic potential on the solute cavity from frozen MACE-OMol features; an exact solve then gives the screening charges, σ-profile and dielectric energy. For a 104-atom peptide, CosMACE is 86 times faster than its ωB97M-V/def2-TZVP reference, and on one GPU it has been demonstrated for proteins of up to 10,357 atoms. For held-out molecules of up to 580 atoms, σ-profiles differ from the reference by 1-3% (median), closer than cheaper DFT levels. COSMO-SAC predicts nearly the same phase equilibria on CosMACE and DFT surfaces, also with a model trained without these compounds. Octanol/water partition coefficients of 8,984 molecules reveal a size-dependent error of COSMO-SAC, shared by DFT surfaces, that one empirical parameter substantially reduces.",
+  "authors": [
+   "Yue Yang",
+   "Hsuan-Hao Hsu",
+   "Shiang-Tai Lin"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-25",
+  "focus": "computational",
+  "id": "21a03db62333e433",
+  "kind": "preprint",
+  "kw_score": 7,
+  "matched": [
+   "MACE",
+   "DFT",
+   "GPU"
+  ],
+  "mytools": [
+   "MACE"
+  ],
+  "published": "2026-12-24",
+  "relevance": 2,
+  "score": 4,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Frozen MACE-OMol features with a learned cavity potential; σ-profiles for held-out molecules of up to 580 atoms differ from the reference by 1-3% (median).",
+   "impact": "Low relevance: solvation chemistry. It is an example of reusing frozen MACE features for a downstream task.",
+   "what": "Presents CosMACE, an equivariant network that learns the electrostatic potential on the solute cavity from frozen MACE-OMol features, then solves exactly for screening charges, σ-profile and dielectric energy. It is 86 times faster than the ωB97M-V/def2-TZVP reference for a 104-atom peptide and is demonstrated on proteins up to 10,357 atoms.",
+   "why": "COSMO-SAC solvation models need DFT calculations, which limits the number and size of molecules."
   },
   "themes": [
    "mlip"
   ],
-  "title": "Cross-Geometry Transferability Assessment of Universal Machine Learning Interatomic Potentials: From Bulk Materials to Atomic Nanowires",
-  "url": "https://doi.org/10.1021/acsanm.6c03788",
-  "venue": "ACS Applied Nano Materials",
+  "title": "DFT-level continuum solvation from small molecules to proteins with an equivariant neural network",
+  "url": "https://arxiv.org/abs/2612.40956v1",
+  "venue": "arXiv · physics.chem-ph",
+  "watched": []
+ },
+ {
+  "abstract": "First-principles calculations were used to investigate the structural, elastic, electronic, magnetic, optical, and thermoelectric properties of cubic KCoO3 and KRuO3. Total-energy comparisons favor a ferromagnetic ground state in both compounds. Structural optimization shows that KRuO3 has the larger lattice constant and bulk modulus, while phonon spectra free of imaginary modes confirm the dynamical stability of both materials. The elastic constants satisfy the Born criteria: KCoO3 is ductile and strongly anisotropic, whereas KRuO3 is nearly isotropic and close to the brittle–ductile limit. TB-mBJ calculations give spin-polarized metallic states, with a larger magnetic moment for KCoO3. Additional GGA+U, spin–orbit coupling (SOC), and HSE06 band-structure calculations show that both compounds remain metallic, and the GGA+U and HSE06 results preserve the larger moment of KCoO3. Both materials absorb strongly in the ultraviolet region, while KCoO3 shows the higher static refractive index and low-energy reflectivity. Boltzmann transport calculations show that KRuO3 has much higher electrical and electronic thermal conductivities, whereas KCoO3 has a larger Seebeck coefficient and a higher electronic figure of merit. These results suggest KCoO3 as a candidate for spintronic and thermoelectric applications and KRuO3 for conducting electrodes and mechanically robust components.",
+  "authors": [
+   "Fareesa Tasneem Tahir",
+   "Rafique Azam",
+   "Xiaoqing Tian",
+   "Sadia Yasin",
+   "Qing-Feng Sun",
+   "Zhirui Gong",
+   "Yadong Wei"
+  ],
+  "cat": "papers",
+  "doi": "10.3390/nano0004746778",
+  "first_seen": "2026-12-25",
+  "focus": "computational",
+  "id": "b5985c073d6c7215",
+  "kind": "paper",
+  "kw_score": 10,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "first-principles",
+   "DFT",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-24",
+  "relevance": 1,
+  "score": 4,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "DFT with TB-mBJ, GGA+U, SOC and HSE06, phonon spectra for stability, and Boltzmann transport.",
+   "impact": "Low relevance. It is a routine property survey of metallic compounds; the abstract reports no lattice thermal conductivity or new method.",
+   "what": "A DFT study of cubic KCoO3 and KRuO3 covering structural, elastic, electronic, magnetic, optical and thermoelectric properties. Both are dynamically stable and metallic, and Boltzmann transport gives KRuO3 much higher electrical and electronic thermal conductivity.",
+   "why": "To screen these compounds for spintronic, thermoelectric and electrode applications."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Comprehensive DFT Study of Structural, Mechanical, Optical, Thermal, and Magnetic Properties of Cubic KXO3 (X = Co, Ru)",
+  "url": "https://doi.org/10.3390/nano0004746778",
+  "venue": "Nanomaterials",
   "watched": []
  },
  {
@@ -434,52 +606,6 @@
   "watched": []
  },
  {
-  "abstract": "First-principles calculations were used to investigate the structural, elastic, electronic, magnetic, optical, and thermoelectric properties of cubic KCoO3 and KRuO3. Total-energy comparisons favor a ferromagnetic ground state in both compounds. Structural optimization shows that KRuO3 has the larger lattice constant and bulk modulus, while phonon spectra free of imaginary modes confirm the dynamical stability of both materials. The elastic constants satisfy the Born criteria: KCoO3 is ductile and strongly anisotropic, whereas KRuO3 is nearly isotropic and close to the brittle–ductile limit. TB-mBJ calculations give spin-polarized metallic states, with a larger magnetic moment for KCoO3. Additional GGA+U, spin–orbit coupling (SOC), and HSE06 band-structure calculations show that both compounds remain metallic, and the GGA+U and HSE06 results preserve the larger moment of KCoO3. Both materials absorb strongly in the ultraviolet region, while KCoO3 shows the higher static refractive index and low-energy reflectivity. Boltzmann transport calculations show that KRuO3 has much higher electrical and electronic thermal conductivities, whereas KCoO3 has a larger Seebeck coefficient and a higher electronic figure of merit. These results suggest KCoO3 as a candidate for spintronic and thermoelectric applications and KRuO3 for conducting electrodes and mechanically robust components.",
-  "authors": [
-   "Fareesa Tasneem Tahir",
-   "Rafique Azam",
-   "Xiaoqing Tian",
-   "Sadia Yasin",
-   "Qing-Feng Sun",
-   "Zhirui Gong",
-   "Yadong Wei"
-  ],
-  "cat": "papers",
-  "doi": "10.3390/nano0004746778",
-  "first_seen": "2026-12-25",
-  "focus": "computational",
-  "id": "b5985c073d6c7215",
-  "kind": "paper",
-  "kw_score": 10,
-  "matched": [
-   "thermoelectric",
-   "phonon",
-   "first-principles",
-   "DFT",
-   "thermal",
-   "materials"
-  ],
-  "mytools": [],
-  "published": "2026-12-24",
-  "relevance": 1,
-  "score": 4,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "DFT with TB-mBJ, GGA+U, SOC and HSE06, phonon spectra for stability, and Boltzmann transport.",
-   "impact": "Low relevance. It is a routine property survey of metallic compounds; the abstract reports no lattice thermal conductivity or new method.",
-   "what": "A DFT study of cubic KCoO3 and KRuO3 covering structural, elastic, electronic, magnetic, optical and thermoelectric properties. Both are dynamically stable and metallic, and Boltzmann transport gives KRuO3 much higher electrical and electronic thermal conductivity.",
-   "why": "To screen these compounds for spintronic, thermoelectric and electrode applications."
-  },
-  "themes": [
-   "phonon"
-  ],
-  "title": "Comprehensive DFT Study of Structural, Mechanical, Optical, Thermal, and Magnetic Properties of Cubic KXO3 (X = Co, Ru)",
-  "url": "https://doi.org/10.3390/nano0004746778",
-  "venue": "Nanomaterials",
-  "watched": []
- },
- {
   "abstract": "α-MnTe is an altermagnetic semiconductor with spin-split energy bands, and the electronic states near the valence-band maximum are particularly sensitive to the orientation of the Mn moments. Here we demonstrate how this sensitivity affects the thermoelectric properties of altermagnetic MnTe by combining first-principles calculations of electron-phonon scattering with Boltzmann transport theory. For the two in-plane orientations of the Néel vector, we obtain nearly the same p-type power factor despite the different numbers of hole pockets near the Γ point. A much larger change occurs when the Neel vector is aligned along the c axis, where the spin-orbit coupling raises the upper valence band at the A point and the corresponding holes have a larger in-plane velocity weight and a longer effective relaxation time. Although the Seebeck coefficient decreases, the enhancement in electrical conductivity leads to an increase of more than a factor of two in the peak power factor along the x direction. At 300 K, the p-type figure of merit along the x direction increases from 0.5 to 1.1, which is comparable to that of n-type value of 1.3.",
   "authors": [
    "Fuyun Lv",
@@ -520,6 +646,50 @@
   "title": "Neel-vector control of electrical transport in altermagnetic MnTe",
   "url": "https://arxiv.org/abs/2612.41049v1",
   "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Universal machine-learning interatomic potentials (MLIPs) enable atomistic simulations at substantially lower computational cost than first-principles methods, but their reliability across structural geometries remains insufficiently understood. Here, we construct a density-functional-theory dataset of ZrO2 configurations spanning bulk, slab, particle, neck, and atomically thin wire environments motivated by an experimentally observed ZrO2 desintering process involving neck thinning and atomic wire formation. We first benchmark 26 pretrained MLIPs and observe pronounced geometry-dependent degradation in zero-shot predictions. Without any target-domain training, and after training-only reference-energy alignment, ORB-V3 yields an aligned energy RMSE of 31.27 meV atom−1 and the lowest force RMSE among the evaluated models, 197.3 meV Å−1. We then compare zero-shot inference, fine-tuning, and training from scratch strategies. Using validation-based early stopping and best-validation checkpoint selection, fine-tuning yields lower energy and force prediction errors than training from scratch under the adopted optimization protocol. Geometry-specific fine-tuning improves in-domain accuracy but frequently produces negative transfer to other structural classes, whereas mixed-geometry fine-tuning reduces cross-geometry errors. Evaluations of elastic and vibrational properties, surface energies, and neck dynamics further show that rankings based on average energy and force errors do not universally predict property-level behavior. These results demonstrate that geometry-diverse target data and independent physical validations are necessary when adapting universal MLIPs to low-coordination (ionic) nanostructures.",
+  "authors": [
+   "Pedro H. M. Zanineli",
+   "Bruno Focassio",
+   "Gabriel Ravanhani Schleder"
+  ],
+  "cat": "papers",
+  "doi": "10.1021/acsanm.6c03788",
+  "first_seen": "2026-12-25",
+  "focus": "computational",
+  "id": "41ef22dbc26c5e3d",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "fine-tun",
+   "transferab",
+   "benchmark",
+   "first-principles",
+   "MLIP",
+   "atomistic",
+   "simulation",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-24",
+  "relevance": 5,
+  "score": 13,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Geometry-diverse DFT reference data; zero-shot, fine-tuning (with validation-based early stopping) and from-scratch training are compared. Elastic and vibrational properties, surface energies and neck dynamics are evaluated as property-level checks.",
+   "impact": "Directly relevant to the InGaAs (MACE vs Deep Potential), GaN/AlGaN and BAs MLIP projects: it documents geometry-dependent failure modes, negative transfer from geometry-specific fine-tuning, and the finding that average energy/force errors do not predict property-level (e.g. vibrational) accuracy. This supports validating MLIPs on phonon properties and on interface/defect geometries such as GaN/Al2O3 and dislocation cores.",
+   "what": "Builds a DFT dataset of ZrO2 configurations (bulk, slab, particle, neck, atomic wire) and benchmarks 26 pretrained universal MLIPs, then compares zero-shot, fine-tuning and training from scratch. ORB-V3 gives the best zero-shot result (aligned energy RMSE 31.27 meV/atom, force RMSE 197.3 meV/Å).",
+   "why": "The reliability of universal MLIPs across different structural geometries is poorly understood, especially for low-coordination ionic nanostructures."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Cross-Geometry Transferability Assessment of Universal Machine Learning Interatomic Potentials: From Bulk Materials to Atomic Nanowires",
+  "url": "https://doi.org/10.1021/acsanm.6c03788",
+  "venue": "ACS Applied Nano Materials",
   "watched": []
  },
  {
