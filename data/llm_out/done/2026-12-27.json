@@ -1,0 +1,54 @@
+{
+ "summaries": {
+  "5f41178cac8897c8": {
+   "what": "A Zenodo preprint reviewing developments in semiconductor materials (SiC, GaN, GaAs, graphene) and emerging electrical devices such as power transistors, sensors and solar cells.",
+   "why": "Demand for high-performance electrical devices and advanced semiconductors is growing, and the article aims to summarize performance, applications, challenges and future directions.",
+   "how": "Not stated in the abstract. It appears to be a general discussion of performance parameters (conductivity, switching speed, thermal stability, efficiency, reliability).",
+   "impact": "Low relevance. A generic overview that mentions GaN but has no thermal-transport data or computational method useful for the GaN/AlGaN HEMT project.",
+   "relevance": 1
+  },
+  "7c97954daee7d989": {
+   "what": "kALDo 2.5.0 is released, a physics-accuracy and storage release of the kALDo anharmonic lattice dynamics / BTE code.",
+   "why": "Earlier versions had eigensolver-basis dependence in degenerate-mode BTE (about 1-2% conductivity shift and spurious cubic anisotropy on Si), gauge mismatches in polar NAC anharmonic projections, and inconsistent frequency windows.",
+   "how": "Changes include exact degenerate-subspace velocity traces with Schur-complement BTE solves in float64, a C-type gauge for non-analytic dynamical matrices (checked against polar MgO references), exclusion of nonpositive modes, and a corrected QHGK antiresonant prefactor and quantum heat capacity.",
+   "impact": "Relevant to the InGaAs, GaN/AlGaN HEMT and boron arsenide projects as a cross-check for BTE and QHGK results. The degenerate-mode and polar NAC fixes bear on polar III-V materials, and the release notes point to pitfalls to check in your own BTE solvers, including JAX-BTE. Results from earlier kALDo versions should be rechecked.",
+   "relevance": 4
+  },
+  "c34318a316d016aa": {
+   "what": "NequIP v0.19.3 is released, with a breaking removal of nequip-compile --data-path and a change to how the training data sampler orders epochs.",
+   "why": "Fixes include PyTorch 2.16 compatibility, wrong or NaN energies and forces from AOTInductor-compiled models in ASE after a default dtype change, and the LAMMPS ML-IAP path dropping forces or energies on processes with at most one pair or atom.",
+   "how": "The data sampler now orders each epoch from data.seed and the epoch number. Per-type metrics are averaged only over the types present in a batch. Floating-point data is built in float64, and TorchSim integration reads per-system PBC.",
+   "impact": "Useful if you run NequIP or Allegro models through LAMMPS ML-IAP or ASE, for example when comparing MLIPs against Deep Potential and MACE in the InGaAs and GaN projects. The training-order change means results will not exactly reproduce those from earlier versions.",
+   "relevance": 3
+  },
+  "ec89d657bc93f9c3": {
+   "what": "phonopy v4.16.0 is released, merged from PR #1191.",
+   "why": "Not stated in the abstract.",
+   "how": "Not stated in the abstract; the entry only says release v4.16.0.",
+   "impact": "phonopy is a core tool for the MLPhonon workflow and the lattice dynamics in the InGaAs, BaTiO3 and BAs work. Check the release notes before upgrading, since the entry gives no details.",
+   "relevance": 3
+  },
+  "3b20f040eeb0432c": {
+   "what": "phono3py v4.16.0 is released, merged from PR #746, alongside phonopy v4.16.0.",
+   "why": "Not stated in the abstract.",
+   "how": "Not stated in the abstract; the entry only says Release v4.16.0.",
+   "impact": "phono3py is used for three-phonon κ in the InGaAs, BAs and GaN projects. Read the release notes for changes to the solver or force-constant handling before upgrading.",
+   "relevance": 3
+  },
+  "933053cceb9d9b10": {
+   "what": "A curated GitHub list of Python packages for chemistry, covering atomistic simulation, molecular dynamics and quantum chemistry.",
+   "why": "Not stated in the abstract.",
+   "how": "Not stated in the abstract; it is a curated list organized by topic tags.",
+   "impact": "Low relevance. A general index that may help discover tools, but it names no phonon or thermal-transport code or any project-specific method.",
+   "relevance": 1
+  },
+  "b72bc6bd4f832b47": {
+   "what": "libra-code, a Python/C++ library repository for nonadiabatic dynamics and semiempirical methods.",
+   "why": "Not stated in the abstract.",
+   "how": "Listed topics include electronic structure, nonadiabatic dynamics, molecular dynamics and semiempirical methods; no further detail is given.",
+   "impact": "Low relevance. It targets nonadiabatic quantum dynamics rather than phonon BTE, MLIPs or interfacial thermal transport.",
+   "relevance": 1
+  }
+ },
+ "new_items": []
+}

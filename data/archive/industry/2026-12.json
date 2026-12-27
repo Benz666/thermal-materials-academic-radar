@@ -1,5 +1,222 @@
 [
  {
+  "abstract": "Topics: atomic-orbitals, do-it-yourself, dynamics, electronic-structure, library, methodology-development, molecular-dynamics, nonadiabatic, object-oriented, quantum, quantum-chemistry, semiempirical-methods, utilities.",
+  "authors": [
+   "Quantum-Dynamics-Hub"
+  ],
+  "cat": "industry",
+  "created": "2017-08-24",
+  "doi": "",
+  "first_seen": "2026-12-27",
+  "focus": "",
+  "id": "b72bc6bd4f832b47",
+  "kind": "repo",
+  "kw_score": 1,
+  "matched": [
+   "chemistry"
+  ],
+  "mytools": [],
+  "published": "2026-12-24",
+  "relevance": 1,
+  "score": -5,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 62,
+  "summary": {
+   "by": "claude",
+   "how": "Listed topics include electronic structure, nonadiabatic dynamics, molecular dynamics and semiempirical methods; no further detail is given.",
+   "impact": "Low relevance. It targets nonadiabatic quantum dynamics rather than phonon BTE, MLIPs or interfacial thermal transport.",
+   "what": "libra-code, a Python/C++ library repository for nonadiabatic dynamics and semiempirical methods.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Quantum-Dynamics-Hub/libra-code",
+  "url": "https://github.com/Quantum-Dynamics-Hub/libra-code",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "A curated list of Python packages related to chemistry Topics: atomistic-simulations, chemistry, computational-chemistry, molecular-dynamics, python-chemistry, quantum-chemistry, simulation.",
+  "authors": [
+   "lmmentel"
+  ],
+  "cat": "industry",
+  "created": "2017-01-30",
+  "doi": "",
+  "first_seen": "2026-12-27",
+  "focus": "",
+  "id": "933053cceb9d9b10",
+  "kind": "repo",
+  "kw_score": 5,
+  "matched": [
+   "atomistic",
+   "simulation",
+   "chemistry"
+  ],
+  "mytools": [],
+  "published": "2026-12-26",
+  "relevance": 1,
+  "score": -1,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 1460,
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract; it is a curated list organized by topic tags.",
+   "impact": "Low relevance. A general index that may help discover tools, but it names no phonon or thermal-transport code or any project-specific method.",
+   "what": "A curated GitHub list of Python packages for chemistry, covering atomistic simulation, molecular dynamics and quantum chemistry.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "lmmentel/awesome-python-chemistry",
+  "url": "https://github.com/lmmentel/awesome-python-chemistry",
+  "venue": "GitHub",
+  "watched": []
+ },
+ {
+  "abstract": "release v4.16.0",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-27",
+  "focus": "",
+  "id": "ec89d657bc93f9c3",
+  "kind": "tool",
+  "kw_score": 6,
+  "matched": [],
+  "mytools": [
+   "phonopy / phono3py"
+  ],
+  "published": "2026-12-26",
+  "relevance": 3,
+  "score": 6,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract; the entry only says release v4.16.0.",
+   "impact": "phonopy is a core tool for the MLPhonon workflow and the lattice dynamics in the InGaAs, BaTiO3 and BAs work. Check the release notes before upgrading, since the entry gives no details.",
+   "what": "phonopy v4.16.0 is released, merged from PR #1191.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [],
+  "title": "Merge pull request #1191 from phonopy/release-v4.16.0",
+  "url": "https://github.com/phonopy/phonopy/releases/tag/v4.16.0",
+  "venue": "phonopy",
+  "watched": []
+ },
+ {
+  "abstract": "Release v4.16.0",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-27",
+  "focus": "",
+  "id": "3b20f040eeb0432c",
+  "kind": "tool",
+  "kw_score": 6,
+  "matched": [],
+  "mytools": [
+   "phonopy / phono3py"
+  ],
+  "published": "2026-12-26",
+  "relevance": 3,
+  "score": 6,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract; the entry only says Release v4.16.0.",
+   "impact": "phono3py is used for three-phonon κ in the InGaAs, BAs and GaN projects. Read the release notes for changes to the solver or force-constant handling before upgrading.",
+   "what": "phono3py v4.16.0 is released, merged from PR #746, alongside phonopy v4.16.0.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [],
+  "title": "phono3py Merge pull request #746 from phonopy/release-v4.16.0",
+  "url": "https://github.com/phonopy/phono3py/releases/tag/v4.16.0",
+  "venue": "phono3py",
+  "watched": []
+ },
+ {
+  "abstract": "[0.19.3] Removed [Breaking] nequip-compile --data-path Changed NequIP now builds the training data sampler itself (for torch.utils.data.DataLoader configs without a sampler or batch_sampler ), ordering each epoch from data.seed and the epoch number. Training data orders therefore differ from previous versions for shuffle: true configs and for all DDP configs Fixed MetricsManager : per_type metrics that are not NaN without data (e.g. MaximumAbsoluteError , which is -inf ) were -inf for every batch missing one of the atom types, instead of averaging over the types present in the batch PyTorch 2.16 compatibility: every entry point failed because torch.jit.set_fusion_strategy was removed in PyTorch 2.16 loading TorchScript ( .nequip.pth ) models with PyTorch >= 2.16 now raises a clear error instead of an AttributeError ASE integration: AOTInductor compiled models returning wrong or NaN energies and forces when torch's default dtype was changed after the model was loaded ( #626 ). Floating-point data is now built in float64 regardless of torch's default dtype LAMMPS ML-IAP: a process with at most one pair skipped the model, dropping that pair's force and reporting its atoms' energies as 0 (e.g. a process owning a single atom with one neighbor, or an isolated atom). Every process that owns atoms is now evaluated; inputs with at most one owned atom or one pair, which torch.compile(dynamic=True) would specialize and recompile for, run on the uncompiled model. With message passing (the LAMMPS ML-IAP ghost exchange), a process owning no atoms now also evaluates the model, so it takes part in the exchanges its neighboring processes wait for TorchSim integration reads per-system periodic boundary conditions ( SimState.pbc of shape [n_systems, 3] since TorchSim/torch-sim#594 ), so…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-27",
+  "focus": "",
+  "id": "c34318a316d016aa",
+  "kind": "tool",
+  "kw_score": 9,
+  "matched": [],
+  "mytools": [
+   "LAMMPS",
+   "NequIP / Allegro",
+   "ASE / pymatgen"
+  ],
+  "published": "2026-12-26",
+  "relevance": 3,
+  "score": 9,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "The data sampler now orders each epoch from data.seed and the epoch number. Per-type metrics are averaged only over the types present in a batch. Floating-point data is built in float64, and TorchSim integration reads per-system PBC.",
+   "impact": "Useful if you run NequIP or Allegro models through LAMMPS ML-IAP or ASE, for example when comparing MLIPs against Deep Potential and MACE in the InGaAs and GaN projects. The training-order change means results will not exactly reproduce those from earlier versions.",
+   "what": "NequIP v0.19.3 is released, with a breaking removal of nequip-compile --data-path and a change to how the training data sampler orders epochs.",
+   "why": "Fixes include PyTorch 2.16 compatibility, wrong or NaN energies and forces from AOTInductor-compiled models in ASE after a default dtype change, and the LAMMPS ML-IAP path dropping forces or energies on processes with at most one pair or atom."
+  },
+  "themes": [],
+  "title": "NequIP v0.19.3",
+  "url": "https://github.com/mir-group/nequip/releases/tag/v0.19.3",
+  "venue": "NequIP",
+  "watched": []
+ },
+ {
+  "abstract": "kALDo 2.5.0 is a major physics-accuracy and storage-hygiene release on the 2.x series. Users of crystal BTE, polar NAC anharmonic transport, QHGK, finite-size BTE, or disk-cached runs should review the changes below before reusing prior output directories. Changes that affect results Degenerate-mode BTE and TDEP broadening are now U(d)-invariant ( #362 ): Crystal rta , sc , and inverse conductivity now use exact degenerate-subspace velocity traces and Schur-complement BTE solves, removing eigensolver-basis dependence (~1–2% conductivity shift and spurious cubic anisotropy on Si) and upgrading calculate_mfp_inverse to float64 np.linalg.solve . Adaptive TDEP broadening now uses subspace RMS speeds. Also fixes Phonons.bandwidth aliasing anharmonic_bandwidth when include_isotopes=True and isolates zero-linewidth modes in BTE solves. Polar NAC C-type gauge ( #364 ): Non-analytic dynamical matrices, eigenvectors, and derivatives are now returned in the C-type gauge, fixing gauge mismatches in polar 3-phonon anharmonic projections (verified against full-strength polar MgO references). Nonpositive frequencies and frequency windows ( #365 ): Nonpositive modes are now excluded from harmonic thermal observables, and Phonons frequency windows are honored consistently across transport and free-energy paths. Degenerate QHGK 2D heat capacity ( #358 ): Uses a relative frequency tolerance for ULP-split degenerate mode pairs in HarmonicWithQTemp.heat_capacity_2d , restoring cubic isotropy in QHGK. Antiresonant QHGK prefactor and quantum weight ( #361 ): is_diffusivity_including_antiresonant=True now applies the exact (ωₙ - ωₘ)² / (4ωₙωₘ) prefactor (vanishing identically when ωₙ = ωₘ), uses the quantum antiresonant two-mode heat capacity caⁿtⁱₙₘ = fracħωₙωₘTfrac1+nₙ+nₘωₙ+ωₘ, and…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-27",
+  "focus": "",
+  "id": "7c97954daee7d989",
+  "kind": "tool",
+  "kw_score": 25,
+  "matched": [
+   "phonon",
+   "anharmonic",
+   "BTE",
+   "kALDo",
+   "TDEP",
+   "harmonic",
+   "heat",
+   "thermal",
+   "physics"
+  ],
+  "mytools": [
+   "kALDo"
+  ],
+  "published": "2026-12-26",
+  "relevance": 4,
+  "score": 28,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Changes include exact degenerate-subspace velocity traces with Schur-complement BTE solves in float64, a C-type gauge for non-analytic dynamical matrices (checked against polar MgO references), exclusion of nonpositive modes, and a corrected QHGK antiresonant prefactor and quantum heat capacity.",
+   "impact": "Relevant to the InGaAs, GaN/AlGaN HEMT and boron arsenide projects as a cross-check for BTE and QHGK results. The degenerate-mode and polar NAC fixes bear on polar III-V materials, and the release notes point to pitfalls to check in your own BTE solvers, including JAX-BTE. Results from earlier kALDo versions should be rechecked.",
+   "what": "kALDo 2.5.0 is released, a physics-accuracy and storage release of the kALDo anharmonic lattice dynamics / BTE code.",
+   "why": "Earlier versions had eigensolver-basis dependence in degenerate-mode BTE (about 1-2% conductivity shift and spurious cubic anisotropy on Si), gauge mismatches in polar NAC anharmonic projections, and inconsistent frequency windows."
+  },
+  "themes": [
+   "atomistic",
+   "bte"
+  ],
+  "title": "kALDo 2.5.0",
+  "url": "https://github.com/nanotheorygroup/kaldo/releases/tag/2.5.0",
+  "venue": "kALDo",
+  "watched": []
+ },
+ {
   "abstract": "Density Functional Theory in real space, for atoms, LDA and LSDA Topics: atom, computational-physics, density-functional-theory, dft, gauss-seidel, gauss-seidel-relaxation, multigrid, non-uniform-grid, numerov, orbital, physics, poisson, quantum, relaxation, shooting-method, wxwidgets, wxwidgets-applications.",
   "authors": [
    "aromanro"

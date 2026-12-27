@@ -1,44 +1,43 @@
 [
  {
-  "abstract": "",
+  "abstract": "The rapid development of electrical and electronic technologies has increased the demand for high-performance electrical devices and advanced semiconductor materials. Semiconductor materials play an important role in modern electronic systems, including computers, mobile phones, electric vehicles, renewable energy systems, and communication devices. Recent developments in materials such as silicon carbide (SiC), gallium nitride (GaN), gallium arsenide (GaAs), and graphene have improved the efficiency, speed, and reliability of electronic devices. Emerging electrical devices, including power transistors, semiconductor sensors, solar cells, and energy-efficient switching devices, are designed to provide better performance with lower power consumption. Performance analysis helps evaluate important parameters such as electrical conductivity, switching speed, thermal stability, power efficiency, and device reliability. This article discusses the major developments in semiconductor materials, emerging electrical devices, their performance characteristics, applications, challenges, and future research directions.",
   "authors": [
-   "Avishak Ray",
-   "Inho Song",
-   "Takuya Hoshi",
-   "Hyuk-Min Kwon",
-   "Dae-Hyun Kim",
-   "Taewoo Kim"
+   "K.P.Sri Devi, S.Atchayasri, M.Sathya"
   ],
   "cat": "papers",
-  "doi": "10.1109/led.2026.3768445",
-  "first_seen": "2026-12-26",
+  "doi": "10.5281/zenodo.25628129",
+  "first_seen": "2026-12-27",
   "focus": "",
-  "id": "8dda9e8628a60dbe",
-  "kind": "paper",
+  "id": "5f41178cac8897c8",
+  "kind": "preprint",
   "kw_score": 5,
   "matched": [
-   "HEMTs",
    "GaN",
-   "AlGaN"
+   "SiC",
+   "transistor",
+   "semiconductor",
+   "reliability",
+   "thermal",
+   "materials"
   ],
   "mytools": [],
   "published": "2026-12-25",
-  "relevance": 2,
-  "score": 2,
-  "source": "Crossref",
+  "relevance": 1,
+  "score": -1,
+  "source": "OpenAlex",
   "summary": {
    "by": "claude",
-   "how": "Not stated in the abstract.",
-   "impact": "Relevant to the GaN/AlGaN HEMT multiscale thermal modeling project, since the velocity–field behavior affects the device-scale self-heating picture. It is a device measurement paper with no stated phonon or thermal data, and no details are available.",
-   "what": "An IEEE Electron Device Letters paper on the velocity–field transition in AlGaN/GaN HEMTs at cryogenic temperature; the title says it becomes sharper. No abstract was provided.",
-   "why": "Not stated in the abstract."
+   "how": "Not stated in the abstract. It appears to be a general discussion of performance parameters (conductivity, switching speed, thermal stability, efficiency, reliability).",
+   "impact": "Low relevance. A generic overview that mentions GaN but has no thermal-transport data or computational method useful for the GaN/AlGaN HEMT project.",
+   "what": "A Zenodo preprint reviewing developments in semiconductor materials (SiC, GaN, GaAs, graphene) and emerging electrical devices such as power transistors, sensors and solar cells.",
+   "why": "Demand for high-performance electrical devices and advanced semiconductors is growing, and the article aims to summarize performance, applications, challenges and future directions."
   },
   "themes": [
    "device"
   ],
-  "title": "Cryogenic Sharpening of the Velocity–Field Transition in AlGaN/GaN HEMTs",
-  "url": "https://doi.org/10.1109/led.2026.3768445",
-  "venue": "IEEE Electron Device Letters",
+  "title": "Performance Analysis of Emerging Electrical Devices and Semiconductor Materials",
+  "url": "https://doi.org/10.5281/zenodo.25628129",
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "watched": []
  },
  {
@@ -89,44 +88,6 @@
   "watched": []
  },
  {
-  "abstract": "Viscoelastic nanofluids are studied as heat transfer fluids for thermal energy storage in solar, industrial and building systems, and the parametric simulation of their boundary layers requires repeated solution of stiff, multi-branch boundary value problems, and classical collocation solvers supply direct labels only in the Newtonian, Fourier flux limit. A separable physics-informed deep operator network (PI-DeepONet) with exact wall value imposition and single pass fourth-order Taylor-mode differentiation was developed for the magnetohydrodynamic mixed-convection boundary layer of a Walter-B nanofluid over a stretching sheet with Cattaneo-Christov heat flux, reduced by second-level local non-similarity truncation. The operator maps 14 varying dimensionless parameters to six coupled fields and all η-derivatives up to fourth order, trained on 68 branch-tracked labelled cases together with governing equation residuals at random parameter vectors. All errors are relative to the second-level local non-similarity model. On 20 unseen test cases, the mean field root mean square error was 0.0069 against 0.0241 for the best of nine classical surrogates (95% bootstrap intervals 0.0058 to 0.0082 and 0.0202 to 0.0280, lower in 20 of 20 cases, Holm-corrected p = 4.6 × 10−5), and the normalized wall error was 0.047 against 0.107 for Gaussian process regression with automatic relevance determination (Holm-corrected p = 0.019). On 21 viscoelastic and thermal relaxation cases without any training labels, the skin friction gradient error was 0.0052 for the five-network ensemble mean (0.0071 per network) against 0.087 for the best baseline, which was trained on other information. A standard PI-DeepONet trained on the same equations and cases reached a field root mean square error of…",
-  "authors": [
-   "Syed Azeem Inam"
-  ],
-  "cat": "papers",
-  "doi": "10.3390/dynamics0004757580",
-  "first_seen": "2026-12-26",
-  "focus": "computational",
-  "id": "fa270c9f18604170",
-  "kind": "paper",
-  "kw_score": 6,
-  "matched": [
-   "Cattaneo",
-   "thermal",
-   "simulation",
-   "physics"
-  ],
-  "mytools": [],
-  "published": "2026-12-24",
-  "relevance": 2,
-  "score": 3,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "It uses exact wall-value imposition and single-pass fourth-order Taylor-mode differentiation. Training used 68 branch-tracked labelled cases plus equation residuals, with 20 unseen test cases and 21 label-free cases for evaluation.",
-   "impact": "Low relevance. It is continuum fluid transport, not phonon transport. The idea of physics-informed operator learning with exact boundary imposition is only loosely transferable to JAX-BTE surrogate ideas.",
-   "what": "A separable physics-informed DeepONet for the MHD mixed-convection boundary layer of a Walter-B nanofluid with Cattaneo-Christov heat flux. It maps 14 parameters to six coupled fields. Mean field RMSE was 0.0069, against 0.0241 for the best of nine classical surrogates.",
-   "why": "Parametric simulation of these boundary layers needs repeated solution of stiff, multi-branch boundary value problems, and classical collocation solvers only supply direct labels in the Newtonian, Fourier limit."
-  },
-  "themes": [
-   "bte"
-  ],
-  "title": "Physics-Informed Operator Learning for Reliable Prediction of Heat and Mass Transfer in Viscoelastic Nanofluids for Thermal Energy Storage",
-  "url": "https://doi.org/10.3390/dynamics0004757580",
-  "venue": "Dynamics",
-  "watched": []
- },
- {
   "abstract": "The search for lead-free halide double perovskites (HDPs) has intensified due to their lower toxicity and stability compared with lead-based perovskites. We have studied the structural, optoelectronic, mechanical, and thermoelectric (TE) properties of the chloride-based K2LuXCl6 (X = Cu, Au) DP using a DFT approach. The structural investigation suggests a cubic structure for the materials based on tolerance and octahedral factors, while a negative formation enthalpy indicates their thermodynamic stability. Both HDPs are mechanically stable, as they fulfill the Born stability conditions and exhibit ductility. The calculated electronic structures reveal indirect semiconducting behavior, with band gaps (E g) of 2.40 eV for K2LuCuCl6 and 1.76 eV for K2LuAuCl6 by the mBJ+SOC approach. The optical spectra exhibit low reflectivity and strong absorption in the UV region. Positive Seebeck coefficients indicate hole-dominated transport, with room-temperature values of 211.36 and 701.86 µV K-1 for K2LuCuCl6 and K2LuAuCl6, correspondingly. The calculated figure of merit (ZT) is around 0.83 for K2LuCuCl6 and 0.92 for K2LuAuCl6. These results highlight both HDPs as favorable candidates for photovoltaic and TE usages.",
   "authors": [
    "Mehwish Khalid Butt",
@@ -167,6 +128,86 @@
   "title": "Exploring physical properties of K 2 LuXCl 6 (X = Cu, Au) double perovskites for photovoltaic and thermoelectric applications: a DFT study",
   "url": "https://doi.org/10.1039/d6ra11322b",
   "venue": "RSC Advances",
+  "watched": []
+ },
+ {
+  "abstract": "",
+  "authors": [
+   "Avishak Ray",
+   "Inho Song",
+   "Takuya Hoshi",
+   "Hyuk-Min Kwon",
+   "Dae-Hyun Kim",
+   "Taewoo Kim"
+  ],
+  "cat": "papers",
+  "doi": "10.1109/led.2026.3768445",
+  "first_seen": "2026-12-26",
+  "focus": "",
+  "id": "8dda9e8628a60dbe",
+  "kind": "paper",
+  "kw_score": 5,
+  "matched": [
+   "HEMTs",
+   "GaN",
+   "AlGaN"
+  ],
+  "mytools": [],
+  "published": "2026-12-25",
+  "relevance": 2,
+  "score": 2,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract.",
+   "impact": "Relevant to the GaN/AlGaN HEMT multiscale thermal modeling project, since the velocity–field behavior affects the device-scale self-heating picture. It is a device measurement paper with no stated phonon or thermal data, and no details are available.",
+   "what": "An IEEE Electron Device Letters paper on the velocity–field transition in AlGaN/GaN HEMTs at cryogenic temperature; the title says it becomes sharper. No abstract was provided.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Cryogenic Sharpening of the Velocity–Field Transition in AlGaN/GaN HEMTs",
+  "url": "https://doi.org/10.1109/led.2026.3768445",
+  "venue": "IEEE Electron Device Letters",
+  "watched": []
+ },
+ {
+  "abstract": "Viscoelastic nanofluids are studied as heat transfer fluids for thermal energy storage in solar, industrial and building systems, and the parametric simulation of their boundary layers requires repeated solution of stiff, multi-branch boundary value problems, and classical collocation solvers supply direct labels only in the Newtonian, Fourier flux limit. A separable physics-informed deep operator network (PI-DeepONet) with exact wall value imposition and single pass fourth-order Taylor-mode differentiation was developed for the magnetohydrodynamic mixed-convection boundary layer of a Walter-B nanofluid over a stretching sheet with Cattaneo-Christov heat flux, reduced by second-level local non-similarity truncation. The operator maps 14 varying dimensionless parameters to six coupled fields and all η-derivatives up to fourth order, trained on 68 branch-tracked labelled cases together with governing equation residuals at random parameter vectors. All errors are relative to the second-level local non-similarity model. On 20 unseen test cases, the mean field root mean square error was 0.0069 against 0.0241 for the best of nine classical surrogates (95% bootstrap intervals 0.0058 to 0.0082 and 0.0202 to 0.0280, lower in 20 of 20 cases, Holm-corrected p = 4.6 × 10−5), and the normalized wall error was 0.047 against 0.107 for Gaussian process regression with automatic relevance determination (Holm-corrected p = 0.019). On 21 viscoelastic and thermal relaxation cases without any training labels, the skin friction gradient error was 0.0052 for the five-network ensemble mean (0.0071 per network) against 0.087 for the best baseline, which was trained on other information. A standard PI-DeepONet trained on the same equations and cases reached a field root mean square error of…",
+  "authors": [
+   "Syed Azeem Inam"
+  ],
+  "cat": "papers",
+  "doi": "10.3390/dynamics0004757580",
+  "first_seen": "2026-12-26",
+  "focus": "computational",
+  "id": "fa270c9f18604170",
+  "kind": "paper",
+  "kw_score": 6,
+  "matched": [
+   "Cattaneo",
+   "thermal",
+   "simulation",
+   "physics"
+  ],
+  "mytools": [],
+  "published": "2026-12-24",
+  "relevance": 2,
+  "score": 3,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "It uses exact wall-value imposition and single-pass fourth-order Taylor-mode differentiation. Training used 68 branch-tracked labelled cases plus equation residuals, with 20 unseen test cases and 21 label-free cases for evaluation.",
+   "impact": "Low relevance. It is continuum fluid transport, not phonon transport. The idea of physics-informed operator learning with exact boundary imposition is only loosely transferable to JAX-BTE surrogate ideas.",
+   "what": "A separable physics-informed DeepONet for the MHD mixed-convection boundary layer of a Walter-B nanofluid with Cattaneo-Christov heat flux. It maps 14 parameters to six coupled fields. Mean field RMSE was 0.0069, against 0.0241 for the best of nine classical surrogates.",
+   "why": "Parametric simulation of these boundary layers needs repeated solution of stiff, multi-branch boundary value problems, and classical collocation solvers only supply direct labels in the Newtonian, Fourier limit."
+  },
+  "themes": [
+   "bte"
+  ],
+  "title": "Physics-Informed Operator Learning for Reliable Prediction of Heat and Mass Transfer in Viscoelastic Nanofluids for Thermal Energy Storage",
+  "url": "https://doi.org/10.3390/dynamics0004757580",
+  "venue": "Dynamics",
   "watched": []
  },
  {
