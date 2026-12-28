@@ -1,84 +1,60 @@
 {
  "candidates": [
   {
-   "count": 25,
-   "term": "interatomic potentials"
-  },
-  {
-   "count": 15,
+   "count": 14,
    "term": "first-principles calculations"
   },
   {
-   "count": 12,
-   "term": "electronic structure"
-  },
-  {
-   "count": 11,
-   "term": "power factor"
-  },
-  {
-   "count": 11,
-   "term": "transport properties"
+   "count": 10,
+   "term": "force fields"
   },
   {
    "count": 10,
+   "term": "electron-phonon coupling"
+  },
+  {
+   "count": 10,
+   "term": "interatomic potentials"
+  },
+  {
+   "count": 9,
    "term": "computational cost"
   },
   {
    "count": 9,
-   "term": "thermoelectric performance"
+   "term": "magnetic structures"
+  },
+  {
+   "count": 9,
+   "term": "mev atom"
+  },
+  {
+   "count": 9,
+   "term": "room temperature"
   },
   {
    "count": 8,
-   "term": "electrical conductivity"
+   "term": "seebeck coefficient"
+  },
+  {
+   "count": 8,
+   "term": "electronic structure"
+  },
+  {
+   "count": 8,
+   "term": "theory dft"
   },
   {
    "count": 7,
-   "term": "reference data"
+   "term": "gan hemts"
   },
   {
    "count": 7,
-   "term": "fermi level"
+   "term": "elastic constants"
   },
   {
    "count": 7,
-   "term": "thermoelectric properties"
-  },
-  {
-   "count": 7,
-   "term": "atomistic simulations"
-  },
-  {
-   "count": 6,
-   "term": "force fields"
-  },
-  {
-   "count": 6,
-   "term": "diamond si"
-  },
-  {
-   "count": 6,
-   "term": "thin films"
-  },
-  {
-   "count": 6,
-   "term": "smoqyelphqmc jl"
-  },
-  {
-   "count": 6,
-   "term": "basis set"
-  },
-  {
-   "count": 6,
-   "term": "universal machine-learning"
-  },
-  {
-   "count": 6,
-   "term": "mean absolute"
-  },
-  {
-   "count": 6,
-   "term": "potentials mlips"
+   "term": "angular momentum"
   },
   {
    "count": 6,
@@ -86,27 +62,31 @@
   },
   {
    "count": 6,
-   "term": "energy conversion"
+   "term": "dynamics simulations"
   },
   {
    "count": 6,
-   "term": "half-heusler compounds"
+   "term": "power factor"
+  },
+  {
+   "count": 6,
+   "term": "transport properties"
+  },
+  {
+   "count": 6,
+   "term": "electric field"
+  },
+  {
+   "count": 6,
+   "term": "four-phonon scattering"
+  },
+  {
+   "count": 6,
+   "term": "diamond si"
   },
   {
    "count": 5,
-   "term": "transport across"
-  },
-  {
-   "count": 5,
-   "term": "neural networks"
-  },
-  {
-   "count": 5,
-   "term": "phase transition"
-  },
-  {
-   "count": 5,
-   "term": "seebeck coefficient"
+   "term": "semiconductor materials"
   },
   {
    "count": 5,
@@ -114,52 +94,72 @@
   },
   {
    "count": 5,
-   "term": "room temperature"
+   "term": "algan gan"
   },
   {
    "count": 5,
-   "term": "two-dimensional materials"
+   "term": "transverse thermoelectric"
   },
   {
    "count": 5,
-   "term": "thermoelectric materials"
+   "term": "thermoelectric properties"
   },
   {
    "count": 5,
-   "term": "electronic thermal"
+   "term": "neural networks"
   },
   {
    "count": 5,
-   "term": "transport regime"
+   "term": "dft calculations"
   },
   {
    "count": 5,
-   "term": "conversion efficiency"
+   "term": "machine-learned force"
   },
   {
    "count": 5,
-   "term": "chemical space"
+   "term": "kcal mol"
   },
   {
    "count": 5,
-   "term": "gan hemts"
+   "term": "atomistic simulations"
   },
   {
    "count": 5,
-   "term": "phase transitions"
+   "term": "transition temperature"
   },
   {
    "count": 5,
-   "term": "phonon drag"
+   "term": "cu snse"
   },
   {
-   "count": 5,
-   "term": "polycrystalline diamond"
+   "count": 4,
+   "term": "electrical devices"
   },
   {
-   "count": 5,
-   "term": "debye temperature"
+   "count": 4,
+   "term": "nitride gan"
+  },
+  {
+   "count": 4,
+   "term": "electrical conductivity"
+  },
+  {
+   "count": 4,
+   "term": "thermal stability"
+  },
+  {
+   "count": 4,
+   "term": "crystal structures"
+  },
+  {
+   "count": 4,
+   "term": "magnetic materials"
+  },
+  {
+   "count": 4,
+   "term": "fermi level"
   }
  ],
- "week_of": "2026-12-21"
+ "week_of": "2026-12-28"
 }
