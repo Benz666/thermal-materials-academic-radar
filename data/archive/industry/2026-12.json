@@ -1,5 +1,405 @@
 [
  {
+  "abstract": "Agent Skills for small-molecule and protein therapeutics: cheminformatics, molecular ML, docking and dynamics, protein design platforms, and target-discovery knowledge graphs. Topics: agent-plugins, agent-skills, ai-agents, bioinformatics, cheminformatics, claude-code, computational-chemistry, deep-learning, deepchem, drug-discovery, knowledge-graph, llm, machine-learning, molecular-docking, molecular-dynamics, protein-design, python, rdkit, skills, structural-biology.",
+  "authors": [
+   "K-Dense-AI"
+  ],
+  "cat": "industry",
+  "created": "2026-08-16",
+  "doi": "",
+  "first_seen": "2026-12-29",
+  "focus": "",
+  "id": "ff60e268e021a8ce",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "chemistry",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-28",
+  "score": 2,
+  "source": "GitHub search",
+  "star_delta": 6,
+  "stars": 110,
+  "summary": {
+   "by": "rules",
+   "how": "",
+   "impact": "Background reading for Industry & tools.",
+   "what": "Agent Skills for small-molecule and protein therapeutics: cheminformatics, molecular ML, docking and dynamics, protein design platforms, and target-discovery knowledge graphs. Topics: agent-plugins, agent-skills, ai-agents, bioinformatics, cheminformatics, claude-code, computational-chemistry, deep-learning, deepchem, drug-discovery, knowledge-graph, llm,…",
+   "why": ""
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "K-Dense-AI/drug-discovery-agent-skills",
+  "url": "https://github.com/K-Dense-AI/drug-discovery-agent-skills",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs , et al. Abstract Excerpt: “We present ALDTwin, a hybrid physics-based and data-driven digital twin with an LLM agent-coordinated workflow for weakly labeled ALD monitoring.” Find the technical paper here . December 2026. Shah, Jainil Dharmil, Shao-Heng Yang, Xinyu Jia, Rishi Parikh, Shantanu Gupta, Vijay Gupta, Aditya Balu et al. “ALDTwin-A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing.” arXiv preprint arXiv:2612.29634 (2026). CC BY-NC-ND 4.0 The post AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.) appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-29",
+  "focus": "",
+  "id": "9101fa83e59467ef",
+  "kind": "news",
+  "kw_score": 4,
+  "matched": [
+   "semiconductor",
+   "physics",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-28",
+  "relevance": 2,
+  "score": 1,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Combines physics-based and data-driven models in a digital twin, with LLM agents coordinating the workflow. Not stated in the abstract: results or metrics.",
+   "impact": "Low relevance. The LLM-agent workflow idea loosely parallels agents for simulation workflows, but this is process monitoring, not first-principles or thermal calculation.",
+   "what": "A Purdue University and S2 Labs paper presents ALDTwin, a hybrid physics-based and data-driven digital twin of atomic layer deposition, with an LLM agent-coordinated workflow for weakly labeled ALD monitoring.",
+   "why": "Not stated in the abstract beyond the aim of monitoring ALD for semiconductor manufacturing."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+  "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "At the 72nd annual IEEE International Electron Devices Meeting (IEDM 2026) in San Francisco, CA, USA (12–16 December), researchers at Nanjing University and Hefei Laboratory in China presented a silicon carbide (SiC) ultraviolet single-photon avalanche diode (SPAD) with more than a 100-fold reduction in dark counts compared with previously reported SiC SPADs at comparable detection efficiency...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-29",
+  "focus": "",
+  "id": "0bf662e1cee8a1cf",
+  "kind": "news",
+  "kw_score": 4,
+  "matched": [
+   "SiC"
+  ],
+  "mytools": [],
+  "published": "2026-12-28",
+  "relevance": 1,
+  "score": -2,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "A device demonstration presented at IEDM (San Francisco, 12–16 December). Not stated in the abstract: fabrication details.",
+   "impact": "Low relevance. It is an experimental photodetector result with no thermal transport content.",
+   "what": "At IEDM 2026, Nanjing University and Hefei Laboratory researchers presented a SiC ultraviolet single-photon avalanche diode with more than a 100-fold reduction in dark counts versus earlier SiC SPADs at comparable detection efficiency.",
+   "why": "Not stated in the abstract beyond the goal of lowering dark counts in SiC UV SPADs."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Silicon carbide UV single-photon detector with record-low dark count rate",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/nanjing-281226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "DFT-FE: Real-space DFT calculations using Finite Elements Topics: cplusplus, cuda, density-functional-theory, finite-elements, high-performance-computing, hip, material-science, sycl.",
+  "authors": [
+   "dftfeDevelopers"
+  ],
+  "cat": "industry",
+  "created": "2018-07-04",
+  "doi": "",
+  "first_seen": "2026-12-29",
+  "focus": "",
+  "id": "d302416165c21ba0",
+  "kind": "repo",
+  "kw_score": 4,
+  "matched": [
+   "DFT"
+  ],
+  "mytools": [],
+  "published": "2026-12-28",
+  "relevance": 3,
+  "score": 4,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 167,
+  "summary": {
+   "by": "claude",
+   "how": "Finite-element discretization with GPU support (CUDA, HIP, SYCL) for high-performance computing. Not stated in the abstract: scaling or accuracy figures.",
+   "impact": "Moderate interest as a GPU-accelerated first-principles code. The reader's DFT work uses VASP, and the abstract mentions no phonon or force-constant features. It could matter for defect or dislocation-core supercells such as BaTiO3 and GaN/Al2O3 only if large-scale DFT is needed.",
+   "what": "DFT-FE is an open-source real-space density functional theory code that uses finite elements. The repo is C++ with CUDA, HIP and SYCL topics.",
+   "why": "Not stated in the abstract beyond a real-space finite-element alternative to plane-wave DFT."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "dftfeDevelopers/dftfe",
+  "url": "https://github.com/dftfeDevelopers/dftfe",
+  "venue": "GitHub · C++",
+  "watched": []
+ },
+ {
+  "abstract": "I saw a lot of presentations on new semiconductor R&D this year . As you might expect, most of them had something to do with AI. As a technology sector, AI makes a lot of demands on semiconductors—more and weirder memory, chips wholly dedicated to its structure, new ways to keep silicon from melting while training models, and on and on. But it also gives back. Recently, that’s been in the form of new ways to design chips. And that’s where we start our top semiconductors story list this year. 1. AI Is Designing Radio Chips That Humans Couldn’t Even Imagine Chad Hagen When I first saw IEEE Fellow Kaushik Sengupta present his group’s research on AI-generated radio circuits , I thought: “Those look awesomely weird.” They could have been alien creatures straight out of some poorly pixelated universe. But they were really some of machine learning’s first thrusts at the heart of one of the most arcane corners of electronics engineering. Designing integrated circuits to steer, filter, and amplify RF signals relies heavily on human intuition and a soul-grinding amount of iteration. What will it be like when machines are doing it too? We’re about to find out. 2. The Lab Mistake That Might Revolutionize Computing Dan Page Transistors have been around for more than 75 years . You’d think we’d know all about them, but I’m happy to find that they still hold some unexpected behavior. That’s what engineers in Singapore discovered when exploring a student’s error. They found that if you manipulate some of the safeguards meant to keep unwanted effects in check, you can get completely ordinary silicon transistors to behave like artificial neurons . With more work, that could mean a simple path to efficient AI that’s technologically in reach for a lot of the world. 3. How OpenAI Used Its…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-29",
+  "focus": "",
+  "id": "552bfcb7e6295bc5",
+  "kind": "news",
+  "kw_score": 5,
+  "matched": [
+   "transistor",
+   "semiconductor",
+   "GPU"
+  ],
+  "mytools": [],
+  "published": "2026-12-28",
+  "relevance": 1,
+  "score": -1,
+  "source": "IEEE Spectrum – Semiconductors",
+  "summary": {
+   "by": "claude",
+   "how": "An editorial year-end list. Not stated in the abstract beyond the first two stories.",
+   "impact": "Low relevance. It gives general industry context only. The excerpt mentions keeping silicon from melting during AI training, but gives no thermal details.",
+   "what": "IEEE Spectrum's list of the top semiconductor stories of 2026. The excerpt covers AI-designed radio chips and silicon transistors made to behave like artificial neurons, and cuts off at a third story on OpenAI.",
+   "why": "AI places new demands on semiconductors (memory, dedicated chips, cooling) and is also changing how chips are designed."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "The Top 5 Semiconductor Stories of 2026",
+  "url": "https://spectrum.ieee.org/top-semiconductor-news-2026",
+  "venue": "IEEE Spectrum – Semiconductors",
+  "watched": []
+ },
+ {
+  "abstract": "Executive Summary Modern satellites and defense avionics integrate high-power electronics within compact, enclosed systems. Thermal interface selection often prioritizes the highest bulk thermal conductivity (W/m·K) on a datasheet. This approach can introduce significant reliability risks in orbital environments, where extreme […] The post Beyond Thermal Conductivity: Material Selection and Reliability Challenges in Aerospace Electronics appeared first on Electronics Cooling .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-29",
+  "focus": "",
+  "id": "788a2352c5d28e5a",
+  "kind": "news",
+  "kw_score": 5,
+  "matched": [
+   "reliability",
+   "cooling",
+   "interface",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-28",
+  "relevance": 2,
+  "score": 2,
+  "source": "Electronics Cooling",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract; only an executive summary excerpt is given.",
+   "impact": "Of some interest for industry-oriented electronics thermal management, especially the point that interface and reliability matter beyond bulk κ. It is a qualitative article that offers nothing a computational study could use directly. Low relevance to the current projects.",
+   "what": "An Electronics Cooling article argues that thermal interface material selection for satellites and defense avionics should not rest on the highest datasheet bulk thermal conductivity alone.",
+   "why": "Choosing by bulk conductivity can introduce reliability risks in orbital environments with extreme conditions."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Beyond Thermal Conductivity: Material Selection and Reliability Challenges in Aerospace Electronics",
+  "url": "https://www.electronics-cooling.com/2026/12/beyond-thermal-conductivity-material-selection-and-reliability-challenges-in-aerospace-electronics/",
+  "venue": "Electronics Cooling",
+  "watched": []
+ },
+ {
+  "abstract": "In findings that are said to help to solve a major challenge in semiconductor manufacturing, a new computational framework predicts how gallium nitride (GaN) crystals grow along the boundary between liquid metal and solid crystal, according to a University of Michigan Engineering-led study (‘The role of solid-melt interfaces in self-catalyzed growth kinetics of III–nitride semiconductors’, published in npj Computational Materials; DOI: 10.1038/s41524-026-02371-9). Brookhaven National Laboratory and the University of Pittsburgh also contributed to the study...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-29",
+  "focus": "",
+  "id": "8d41687a8272109e",
+  "kind": "news",
+  "kw_score": 7,
+  "matched": [
+   "GaN",
+   "semiconductor",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-28",
+  "relevance": 3,
+  "score": 7,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "A computational model of solid-melt interface growth kinetics. Not stated in the abstract: the specific method (first principles, MD or continuum) and any numerical results.",
+   "impact": "Moderate relevance to the GaN/AlGaN HEMT project, as computational GaN work on interfaces and growth. It concerns growth kinetics, not phonon transport, so the direct use is limited. Worth checking the paper for atomistic methods.",
+   "what": "A University of Michigan-led study (with Brookhaven and Pittsburgh) presents a computational framework that predicts how GaN crystals grow along the liquid-metal/solid-crystal boundary. It was published in npj Computational Materials.",
+   "why": "The work is said to address a major challenge in semiconductor manufacturing, namely self-catalyzed growth of III-nitrides."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "New model predicts how GaN grows along boundary between liquid metal and solid crystal",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/universityofmichigan-281226.shtml",
+  "venue": "Semiconductor Today",
+  "watched": []
+ },
+ {
+  "abstract": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University . Abstract Excerpt: “Contemporary large language models (LLMs) exhibit heterogeneous memory access patterns: bulk sequential transfers for model weights and variable, sparse accesses for key-value cache under emerging sparse attention mechanisms. This hybrid spatial locality exposes a fundamental drawback in fixed-granularity memory interfaces. Fine-grained interfaces (e.g., conventional HBM) incur high command/address (C/A) overhead and scheduling complexity during bulk transfers. By contrast, recent coarse-grained, row-level memory systems (e.g., RoMe) suffer from data overfetch and energy waste as spatial locality deteriorates. To break this trade-off, we propose VG-HBM, a variable-granularity HBM architecture that combines column-level selectivity with a compact row-level command abstraction.” Find the technical paper here . December 2026. Baek, Seungmin, Hwayong Nam, Jumin Kim, and Jung Ho Ahn. “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality.” arXiv preprint arXiv:2612.36913 (2026). https://doi.org/10.48550/arXiv.2612.36913. The post Variable-Granularity HBM For More Efficient LLM Decoding (SNU) appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-29",
+  "focus": "",
+  "id": "cf432551b2b6cb91",
+  "kind": "news",
+  "kw_score": 8,
+  "matched": [
+   "HBM",
+   "semiconductor"
+  ],
+  "mytools": [],
+  "published": "2026-12-28",
+  "relevance": 1,
+  "score": 2,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "A new memory architecture proposal; the abstract excerpt gives no evaluation numbers. Not stated in the abstract.",
+   "impact": "Low relevance. It is a memory-architecture paper with no thermal transport or materials modeling content.",
+   "what": "A Seoul National University paper proposes VG-HBM, a variable-granularity high bandwidth memory architecture that combines column-level selectivity with a compact row-level command abstraction.",
+   "why": "LLMs mix bulk sequential weight transfers with sparse, variable key-value cache accesses. Fine-grained HBM interfaces have high command/address overhead, while coarse row-level systems such as RoMe overfetch and waste energy."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
+  "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis . Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent computation and communication, identifying four architectural root causes: cross-die synchronization, shared I/O contention, physical link asymmetry, and insufficient die-level isolation. Based on these findings, we propose three design guidelines for chiplet-aware LLM serving: selecting resource-efficient transports according to physical datapaths, coordinating execution through hardware-aware queue placement and synchronization management, and respecting physical resource boundaries through topology-aware placement and die-level partitioning. We build a chiplet-aware serving system atop vLLM and evaluate disaggregated prefill-decode serving across four LLMs ranging from 30B to 671B parameters on an eight-GPU MI300X server. Our prototype achieves up to 5.08x the throughput and 16.3x lower tail latency of colocated serving, while eliminating observed runtime crashes under tensor-parallel serving.” Find the technical paper here . December 2026. Cui, Chihan, Yang Zhou, and Ming Liu. “Characterizing and Optimizing LLM Serving on Chiplet GPUs.” arXiv preprint arXiv:2612.39729 (2026). https://doi.org/10.48550/arXiv.2612.39729. The post Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis) appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-29",
+  "focus": "",
+  "id": "2725f282a74eb911",
+  "kind": "news",
+  "kw_score": 9,
+  "matched": [
+   "chiplet",
+   "semiconductor",
+   "GPU"
+  ],
+  "mytools": [],
+  "published": "2026-12-28",
+  "relevance": 1,
+  "score": 3,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Systematic characterization, then three design guidelines (transport choice by physical datapath, hardware-aware queue placement and synchronization, topology-aware placement and die-level partitioning). Evaluated on four LLMs from 30B to 671B parameters.",
+   "impact": "Low relevance. It is a computer-architecture and software paper with no thermal or materials content for the reader's projects.",
+   "what": "A UW–Madison and UC Davis paper characterizes LLM serving on chiplet GPUs and builds a chiplet-aware serving system on vLLM. It reports up to 5.08x throughput and 16.3x lower tail latency than colocated serving on an eight-GPU MI300X server.",
+   "why": "Concurrent computation and communication on chiplet GPUs suffer from four architectural root causes: cross-die synchronization, shared I/O contention, physical link asymmetry and insufficient die-level isolation."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+  "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Open-source local computational materials-science workspace: Quantum ESPRESSO, LAMMPS, analysis and figures. GNU AGPL v3. Topics: computational-physics, crystallography, density-functional-theory, dft, electronic-structure, lammps, local-first, material-science, molecular-dynamics, ovito, quantum-espresso, simulation.",
+  "authors": [
+   "phynite-lab"
+  ],
+  "cat": "industry",
+  "created": "2026-10-30",
+  "doi": "",
+  "first_seen": "2026-12-29",
+  "focus": "",
+  "id": "ffd5b0265557a0f1",
+  "kind": "repo",
+  "kw_score": 9,
+  "matched": [
+   "LAMMPS",
+   "simulation",
+   "materials",
+   "physics"
+  ],
+  "mytools": [
+   "LAMMPS"
+  ],
+  "published": "2026-12-29",
+  "relevance": 2,
+  "score": 6,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 31,
+  "summary": {
+   "by": "claude",
+   "how": "Wraps Quantum ESPRESSO, LAMMPS and OVITO-style analysis in one workspace. Not stated in the abstract: whether it supports MLIPs, phonons or thermal transport.",
+   "impact": "Possibly useful as a workflow reference, since the reader uses LAMMPS. Nothing in the abstract mentions MLIPs, phonons or BTE, so it is a low-to-moderate fit for the MLPhonon and InGaAs workflows.",
+   "what": "An open-source (AGPL v3), local-first computational materials-science workspace that combines Quantum ESPRESSO and LAMMPS with analysis and figure generation. The repo is written in TypeScript.",
+   "why": "Not stated in the abstract beyond a general description of a local workspace for DFT and molecular dynamics."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "phynite-lab/phynite-lab",
+  "url": "https://github.com/phynite-lab/phynite-lab",
+  "venue": "GitHub · TypeScript",
+  "watched": []
+ },
+ {
+  "abstract": "The continued build-out of AI data centers, the proliferation of intelligence at the edge, and the shift toward increasingly complex multi-die systems are driving changes across virtually every segment of the semiconductor industry. At the same time, AI is playing a growing role in how chips are designed, verified, manufactured, and tested. Throughout the year, Semiconductor Engineering’s editors spoke with industry experts about the technologies behind these changes, the engineering challenges that remain, and where the industry is headed. Below are 39 of those video interviews, organized by topic. Chiplets & Advanced Packaging Interconnects & Data Movement AI Processors & Data Centers Edge AI & IoT Memory AI Agents & Design Automation Verification & Signoff Test & Reliability Manufacturing & Yield More videos on YouTube Chiplets & Advanced Packaging What Comes After AXI Bridges explains where AXI-to-UCIe bridges reach their limits and how a network on chip can simplify data movement across multiple chiplets. Accelerating Plug-And-Play Prototyping In Chiplet-Based Designs examines how engineers combine simulation, emulation, and FPGA prototyping to verify multi-die designs with shared memory. The Evolution Of UCIe traces how the standard expanded from connecting two dies to supporting data transfers and chiplet validation in advanced packages. System-in-Package Challenges explores how engineers place chiplets and balance power and performance to keep the package reliable over its expected lifetime. Interconnects & Data Movement Scaling Data Movement For Physical AI weighs the benefits of coherent links for CPUs and non-coherent links for AI accelerators. New USB Standards: Benefits And Incompatibilities explains why different versions of USB and embedded USB don’t…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-29",
+  "focus": "",
+  "id": "8a7c86259c9b0d77",
+  "kind": "news",
+  "kw_score": 13,
+  "matched": [
+   "chiplet",
+   "semiconductor",
+   "packaging",
+   "reliability",
+   "simulation",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-29",
+  "relevance": 1,
+  "score": 7,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "A curated list of video interviews grouped by topic, with one-line descriptions. Not stated in the abstract beyond that.",
+   "impact": "Low relevance as a source of results. It gives a general view of chiplet and advanced-packaging trends that matter for thermal management jobs in industry, but the abstract does not mention thermal topics specifically.",
+   "what": "Semiconductor Engineering's year-end roundup of 39 video interviews on AI data centers, edge AI, multi-die systems, chiplets and advanced packaging, memory, AI agents for design automation, test and reliability, and manufacturing.",
+   "why": "AI build-out and multi-die systems are driving change across the semiconductor industry, and AI is also changing how chips are designed, verified, manufactured and tested."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Semiconductor Engineering’s Top Tech Videos",
+  "url": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
   "abstract": "Topics: atomic-orbitals, do-it-yourself, dynamics, electronic-structure, library, methodology-development, molecular-dynamics, nonadiabatic, object-oriented, quantum, quantum-chemistry, semiempirical-methods, utilities.",
   "authors": [
    "Quantum-Dynamics-Hub"

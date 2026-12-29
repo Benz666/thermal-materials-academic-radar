@@ -1,5 +1,50 @@
 [
  {
+  "abstract": "Conventional AlGaN-based ultraviolet (UV) laser diodes (LDs) employ a p-GaN contact layer, whose strong interband absorption at UV wavelengths constrains the optical design of the p-side structure. Here, we demonstrate room-temperature pulsed lasing near 298 nm in AlGaN UV-B LDs incorporating a 10-nm-thick Mg-doped p-Al0.45Ga0.55N contact layer and a 240-nm-thick 1st p-AlGaN cladding layer. The reference design employed a p-GaN contact and a 320-nm-thick 1st p-AlGaN cladding layer. Optical waveguide calculations show that the wide-bandgap contact design suppresses direct interband absorption in the p-side layers as the 1st p-AlGaN cladding layer is thinned. For three devices of each design with a cavity length of 700 μm and a p-electrode width of 5.5 μm, the threshold current densities were 5.4–6.2 kA/cm2 for the p-AlGaN-contact devices and 5.7–6.5 kA/cm2 for the p-GaN-contact devices. Both sets of devices exhibited threshold voltages of 12–13 V. These results demonstrate that a wide-bandgap p-AlGaN contact can be integrated into UV-B LDs with a thinner 1st p-AlGaN cladding layer while maintaining threshold voltages comparable to those of the reference devices.",
+  "authors": [
+   "Takumu Saito",
+   "Rintaro Miyake",
+   "Seiya Kato",
+   "Naoki Kitta",
+   "Ryota Watanabe",
+   "Tomoya Tanikawa",
+   "Yuma Miyamoto",
+   "Shion Kamiya",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "10.1063/5.0356847",
+  "first_seen": "2026-12-29",
+  "focus": "computational",
+  "id": "432631de201f9bce",
+  "kind": "paper",
+  "kw_score": 8,
+  "matched": [
+   "wide-bandgap",
+   "GaN",
+   "AlGaN"
+  ],
+  "mytools": [],
+  "published": "2026-12-28",
+  "relevance": 1,
+  "score": 2,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Fabricated three devices per design (700 μm cavity, 5.5 μm p-electrode) and compared them with a p-GaN-contact reference with a 320-nm cladding, supported by optical waveguide calculations. Threshold current densities were 5.4–6.2 kA/cm2 (p-AlGaN contact) vs 5.7–6.5 kA/cm2 (p-GaN contact); threshold voltages were 12–13 V for both.",
+   "impact": "Low relevance. This is an experimental device paper with no thermal transport content. It only touches the AlGaN materials system of the GaN/AlGaN HEMT project.",
+   "what": "Demonstrates room-temperature pulsed lasing near 298 nm in AlGaN UV-B laser diodes that use a 10-nm Mg-doped p-Al0.45Ga0.55N contact layer and a 240-nm first p-AlGaN cladding layer.",
+   "why": "The usual p-GaN contact layer absorbs strongly at UV wavelengths and constrains the optical design of the p-side structure."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Room-temperature current-injection lasing in AlGaN UV-B laser diodes with wide-bandgap p-AlGaN contact layers",
+  "url": "https://doi.org/10.1063/5.0356847",
+  "venue": "Applied Physics Letters",
+  "watched": []
+ },
+ {
   "abstract": "The rapid development of electrical and electronic technologies has increased the demand for high-performance electrical devices and advanced semiconductor materials. Semiconductor materials play an important role in modern electronic systems, including computers, mobile phones, electric vehicles, renewable energy systems, and communication devices. Recent developments in materials such as silicon carbide (SiC), gallium nitride (GaN), gallium arsenide (GaAs), and graphene have improved the efficiency, speed, and reliability of electronic devices. Emerging electrical devices, including power transistors, semiconductor sensors, solar cells, and energy-efficient switching devices, are designed to provide better performance with lower power consumption. Performance analysis helps evaluate important parameters such as electrical conductivity, switching speed, thermal stability, power efficiency, and device reliability. This article discusses the major developments in semiconductor materials, emerging electrical devices, their performance characteristics, applications, challenges, and future research directions.",
   "authors": [
    "K.P.Sri Devi, S.Atchayasri, M.Sathya"

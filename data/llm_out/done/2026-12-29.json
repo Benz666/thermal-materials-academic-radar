@@ -1,0 +1,82 @@
+{
+ "summaries": {
+  "432631de201f9bce": {
+   "what": "Demonstrates room-temperature pulsed lasing near 298 nm in AlGaN UV-B laser diodes that use a 10-nm Mg-doped p-Al0.45Ga0.55N contact layer and a 240-nm first p-AlGaN cladding layer.",
+   "why": "The usual p-GaN contact layer absorbs strongly at UV wavelengths and constrains the optical design of the p-side structure.",
+   "how": "Fabricated three devices per design (700 μm cavity, 5.5 μm p-electrode) and compared them with a p-GaN-contact reference with a 320-nm cladding, supported by optical waveguide calculations. Threshold current densities were 5.4–6.2 kA/cm2 (p-AlGaN contact) vs 5.7–6.5 kA/cm2 (p-GaN contact); threshold voltages were 12–13 V for both.",
+   "impact": "Low relevance. This is an experimental device paper with no thermal transport content. It only touches the AlGaN materials system of the GaN/AlGaN HEMT project.",
+   "relevance": 1
+  },
+  "8a7c86259c9b0d77": {
+   "what": "Semiconductor Engineering's year-end roundup of 39 video interviews on AI data centers, edge AI, multi-die systems, chiplets and advanced packaging, memory, AI agents for design automation, test and reliability, and manufacturing.",
+   "why": "AI build-out and multi-die systems are driving change across the semiconductor industry, and AI is also changing how chips are designed, verified, manufactured and tested.",
+   "how": "A curated list of video interviews grouped by topic, with one-line descriptions. Not stated in the abstract beyond that.",
+   "impact": "Low relevance as a source of results. It gives a general view of chiplet and advanced-packaging trends that matter for thermal management jobs in industry, but the abstract does not mention thermal topics specifically.",
+   "relevance": 1
+  },
+  "2725f282a74eb911": {
+   "what": "A UW–Madison and UC Davis paper characterizes LLM serving on chiplet GPUs and builds a chiplet-aware serving system on vLLM. It reports up to 5.08x throughput and 16.3x lower tail latency than colocated serving on an eight-GPU MI300X server.",
+   "why": "Concurrent computation and communication on chiplet GPUs suffer from four architectural root causes: cross-die synchronization, shared I/O contention, physical link asymmetry and insufficient die-level isolation.",
+   "how": "Systematic characterization, then three design guidelines (transport choice by physical datapath, hardware-aware queue placement and synchronization, topology-aware placement and die-level partitioning). Evaluated on four LLMs from 30B to 671B parameters.",
+   "impact": "Low relevance. It is a computer-architecture and software paper with no thermal or materials content for the reader's projects.",
+   "relevance": 1
+  },
+  "ffd5b0265557a0f1": {
+   "what": "An open-source (AGPL v3), local-first computational materials-science workspace that combines Quantum ESPRESSO and LAMMPS with analysis and figure generation. The repo is written in TypeScript.",
+   "why": "Not stated in the abstract beyond a general description of a local workspace for DFT and molecular dynamics.",
+   "how": "Wraps Quantum ESPRESSO, LAMMPS and OVITO-style analysis in one workspace. Not stated in the abstract: whether it supports MLIPs, phonons or thermal transport.",
+   "impact": "Possibly useful as a workflow reference, since the reader uses LAMMPS. Nothing in the abstract mentions MLIPs, phonons or BTE, so it is a low-to-moderate fit for the MLPhonon and InGaAs workflows.",
+   "relevance": 2
+  },
+  "cf432551b2b6cb91": {
+   "what": "A Seoul National University paper proposes VG-HBM, a variable-granularity high bandwidth memory architecture that combines column-level selectivity with a compact row-level command abstraction.",
+   "why": "LLMs mix bulk sequential weight transfers with sparse, variable key-value cache accesses. Fine-grained HBM interfaces have high command/address overhead, while coarse row-level systems such as RoMe overfetch and waste energy.",
+   "how": "A new memory architecture proposal; the abstract excerpt gives no evaluation numbers. Not stated in the abstract.",
+   "impact": "Low relevance. It is a memory-architecture paper with no thermal transport or materials modeling content.",
+   "relevance": 1
+  },
+  "8d41687a8272109e": {
+   "what": "A University of Michigan-led study (with Brookhaven and Pittsburgh) presents a computational framework that predicts how GaN crystals grow along the liquid-metal/solid-crystal boundary. It was published in npj Computational Materials.",
+   "why": "The work is said to address a major challenge in semiconductor manufacturing, namely self-catalyzed growth of III-nitrides.",
+   "how": "A computational model of solid-melt interface growth kinetics. Not stated in the abstract: the specific method (first principles, MD or continuum) and any numerical results.",
+   "impact": "Moderate relevance to the GaN/AlGaN HEMT project, as computational GaN work on interfaces and growth. It concerns growth kinetics, not phonon transport, so the direct use is limited. Worth checking the paper for atomistic methods.",
+   "relevance": 3
+  },
+  "552bfcb7e6295bc5": {
+   "what": "IEEE Spectrum's list of the top semiconductor stories of 2026. The excerpt covers AI-designed radio chips and silicon transistors made to behave like artificial neurons, and cuts off at a third story on OpenAI.",
+   "why": "AI places new demands on semiconductors (memory, dedicated chips, cooling) and is also changing how chips are designed.",
+   "how": "An editorial year-end list. Not stated in the abstract beyond the first two stories.",
+   "impact": "Low relevance. It gives general industry context only. The excerpt mentions keeping silicon from melting during AI training, but gives no thermal details.",
+   "relevance": 1
+  },
+  "788a2352c5d28e5a": {
+   "what": "An Electronics Cooling article argues that thermal interface material selection for satellites and defense avionics should not rest on the highest datasheet bulk thermal conductivity alone.",
+   "why": "Choosing by bulk conductivity can introduce reliability risks in orbital environments with extreme conditions.",
+   "how": "Not stated in the abstract; only an executive summary excerpt is given.",
+   "impact": "Of some interest for industry-oriented electronics thermal management, especially the point that interface and reliability matter beyond bulk κ. It is a qualitative article that offers nothing a computational study could use directly. Low relevance to the current projects.",
+   "relevance": 2
+  },
+  "9101fa83e59467ef": {
+   "what": "A Purdue University and S2 Labs paper presents ALDTwin, a hybrid physics-based and data-driven digital twin of atomic layer deposition, with an LLM agent-coordinated workflow for weakly labeled ALD monitoring.",
+   "why": "Not stated in the abstract beyond the aim of monitoring ALD for semiconductor manufacturing.",
+   "how": "Combines physics-based and data-driven models in a digital twin, with LLM agents coordinating the workflow. Not stated in the abstract: results or metrics.",
+   "impact": "Low relevance. The LLM-agent workflow idea loosely parallels agents for simulation workflows, but this is process monitoring, not first-principles or thermal calculation.",
+   "relevance": 2
+  },
+  "0bf662e1cee8a1cf": {
+   "what": "At IEDM 2026, Nanjing University and Hefei Laboratory researchers presented a SiC ultraviolet single-photon avalanche diode with more than a 100-fold reduction in dark counts versus earlier SiC SPADs at comparable detection efficiency.",
+   "why": "Not stated in the abstract beyond the goal of lowering dark counts in SiC UV SPADs.",
+   "how": "A device demonstration presented at IEDM (San Francisco, 12–16 December). Not stated in the abstract: fabrication details.",
+   "impact": "Low relevance. It is an experimental photodetector result with no thermal transport content.",
+   "relevance": 1
+  },
+  "d302416165c21ba0": {
+   "what": "DFT-FE is an open-source real-space density functional theory code that uses finite elements. The repo is C++ with CUDA, HIP and SYCL topics.",
+   "why": "Not stated in the abstract beyond a real-space finite-element alternative to plane-wave DFT.",
+   "how": "Finite-element discretization with GPU support (CUDA, HIP, SYCL) for high-performance computing. Not stated in the abstract: scaling or accuracy figures.",
+   "impact": "Moderate interest as a GPU-accelerated first-principles code. The reader's DFT work uses VASP, and the abstract mentions no phonon or force-constant features. It could matter for defect or dislocation-core supercells such as BaTiO3 and GaN/Al2O3 only if large-scale DFT is needed.",
+   "relevance": 3
+  }
+ },
+ "new_items": []
+}
