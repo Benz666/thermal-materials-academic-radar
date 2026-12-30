@@ -1,75 +1,79 @@
 [
  {
-  "abstract": "Agent Skills for small-molecule and protein therapeutics: cheminformatics, molecular ML, docking and dynamics, protein design platforms, and target-discovery knowledge graphs. Topics: agent-plugins, agent-skills, ai-agents, bioinformatics, cheminformatics, claude-code, computational-chemistry, deep-learning, deepchem, drug-discovery, knowledge-graph, llm, machine-learning, molecular-docking, molecular-dynamics, protein-design, python, rdkit, skills, structural-biology.",
+  "abstract": "Weighted Ensemble simulation framework in Python Topics: enhanced-sampling, molecular-dynamics, simulation, weighted-ensemble.",
   "authors": [
-   "K-Dense-AI"
+   "ADicksonLab"
   ],
   "cat": "industry",
-  "created": "2026-08-16",
+  "created": "2017-08-22",
   "doi": "",
-  "first_seen": "2026-12-29",
+  "first_seen": "2026-12-30",
   "focus": "",
-  "id": "ff60e268e021a8ce",
+  "id": "447db252618c6b04",
   "kind": "repo",
-  "kw_score": 2,
+  "kw_score": 1,
   "matched": [
-   "chemistry",
-   "agent"
+   "simulation"
   ],
   "mytools": [],
-  "published": "2026-12-28",
-  "score": 2,
+  "published": "2026-12-29",
+  "relevance": 1,
+  "score": -5,
   "source": "GitHub search",
-  "star_delta": 6,
-  "stars": 110,
+  "star_delta": null,
+  "stars": 62,
   "summary": {
-   "by": "rules",
-   "how": "",
-   "impact": "Background reading for Industry & tools.",
-   "what": "Agent Skills for small-molecule and protein therapeutics: cheminformatics, molecular ML, docking and dynamics, protein design platforms, and target-discovery knowledge graphs. Topics: agent-plugins, agent-skills, ai-agents, bioinformatics, cheminformatics, claude-code, computational-chemistry, deep-learning, deepchem, drug-discovery, knowledge-graph, llm,…",
-   "why": ""
+   "by": "claude",
+   "how": "Python framework. Details are not stated in the provided text.",
+   "impact": "Low relevance: a biomolecular-style enhanced sampling tool, with no stated link to phonon transport or MLIPs.",
+   "what": "GitHub repo wepy: a weighted-ensemble simulation framework in Python for enhanced sampling and molecular dynamics.",
+   "why": "Not stated beyond the topic list: enhanced sampling, MD, weighted ensemble."
   },
   "themes": [
    "industry"
   ],
-  "title": "K-Dense-AI/drug-discovery-agent-skills",
-  "url": "https://github.com/K-Dense-AI/drug-discovery-agent-skills",
+  "title": "ADicksonLab/wepy",
+  "url": "https://github.com/ADicksonLab/wepy",
   "venue": "GitHub · Python",
   "watched": []
  },
  {
-  "abstract": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs , et al. Abstract Excerpt: “We present ALDTwin, a hybrid physics-based and data-driven digital twin with an LLM agent-coordinated workflow for weakly labeled ALD monitoring.” Find the technical paper here . December 2026. Shah, Jainil Dharmil, Shao-Heng Yang, Xinyu Jia, Rishi Parikh, Shantanu Gupta, Vijay Gupta, Aditya Balu et al. “ALDTwin-A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing.” arXiv preprint arXiv:2612.29634 (2026). CC BY-NC-ND 4.0 The post AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.) appeared first on Semiconductor Engineering .",
+  "abstract": "Highlights DPA4 / DPA4C / DPA4.5 Modeling and Performance Long-range, bridged heads, and DPA4.6 infrastructure : Adds pt_expt support for DPA4 long-range models and DPA4C short-range bridging with latent charges ( #6186 ), descriptor sharing across bridged energy heads ( #6152 ), and shared core infrastructure for DPA4.6 ( #6274 ). Faster inference & MD : Accelerates DPA4.5 CUDA inference ( #6199 ), skips unused source CSR construction in DPA4C inference ( #6139 ), compacts DPA4C host graphs before device transfer in LAMMPS ( #6250 ), reuses pinned memory for Kokkos centroid stress ( #6229 ), and eliminates O(nₗoc · nₐll) atom-type tiling in nlist_distinguish_types ( #6243 ). Spin, ASE, Training, and Data Workflows Spin & ASE : Supports magnetic moment relaxation in ASE ( #6151 ), adds soc and non-soc aliases for native spin ( #6231 ), forwards frame and atom parameters to host dpa4spin in LAMMPS ( #6183 ), and builds ASE neighbor graphs from packed frames ( #6208 ). Training, diagnostics, & LMDB : Exposes single-rank freeze on the CLI ( #6194 ), logs pt_expt training metrics to TensorBoard ( #6224 ), records training profiler traces ( #6223 ), adds fixed-step task sampling by nominal epoch length ( #6202 ), ports the grid density fitting head to dpmodel ( #6209 ), and reads/preserves exact label availability from LMDB metadata ( #6207 , #6235 ). Key Fixes LAMMPS & CUDA : Preloads nvJitLink before its CUDA consumers ( #6179 ), loads models on the GPU selected by Kokkos ( #6154 ), supports current LAMMPS Modify and style registration APIs ( #6149 ), and preserves explicit deepmd virials under hybrid overlays ( #6219 ). Training, statistics, & JAX C++ : Fixes JAX C++ ConfigProto thread counts, padding hangs, empty-system outputs, and aparam broadcast ( #6142 ), keeps…",
   "authors": [],
   "cat": "industry",
   "doi": "",
-  "first_seen": "2026-12-29",
+  "first_seen": "2026-12-30",
   "focus": "",
-  "id": "9101fa83e59467ef",
-  "kind": "news",
-  "kw_score": 4,
+  "id": "26d7ba3b048e038c",
+  "kind": "tool",
+  "kw_score": 10,
   "matched": [
-   "semiconductor",
-   "physics",
-   "agent"
+   "GPU"
   ],
-  "mytools": [],
-  "published": "2026-12-28",
-  "relevance": 2,
-  "score": 1,
-  "source": "Semiconductor Engineering",
+  "mytools": [
+   "LAMMPS",
+   "DeePMD-kit",
+   "JAX",
+   "CUDA",
+   "ASE / pymatgen"
+  ],
+  "published": "2026-12-30",
+  "relevance": 4,
+  "score": 13,
+  "source": "GitHub releases",
   "summary": {
    "by": "claude",
-   "how": "Combines physics-based and data-driven models in a digital twin, with LLM agents coordinating the workflow. Not stated in the abstract: results or metrics.",
-   "impact": "Low relevance. The LLM-agent workflow idea loosely parallels agents for simulation workflows, but this is process monitoring, not first-principles or thermal calculation.",
-   "what": "A Purdue University and S2 Labs paper presents ALDTwin, a hybrid physics-based and data-driven digital twin of atomic layer deposition, with an LLM agent-coordinated workflow for weakly labeled ALD monitoring.",
-   "why": "Not stated in the abstract beyond the aim of monitoring ALD for semiconductor manufacturing."
+   "how": "Changes include DPA4.5 CUDA inference speedups, compacted host graphs in LAMMPS, magnetic moment relaxation in ASE, TensorBoard logging, LMDB label handling, and fixes for LAMMPS/CUDA, JAX C++ and virials under hybrid overlays.",
+   "impact": "Directly relevant: the reader uses DeePMD-kit and LAMMPS for the InGaAs, GaN/AlGaN and BAs MLIPs. Worth checking the upgrade, especially LAMMPS API compatibility, the GPU speedups and the virial fixes (relevant to stress and thermal-transport MD).",
+   "what": "Release v3.2.2 of DeePMD-kit, adding DPA4/DPA4C/DPA4.5 long-range and bridged-head support, DPA4.6 infrastructure, faster CUDA inference, and LAMMPS and ASE improvements.",
+   "why": "Faster, more capable inference and MD, and more robust training workflows."
   },
   "themes": [
    "industry"
   ],
-  "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
-  "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
-  "venue": "Semiconductor Engineering",
+  "title": "DeePMD-kit v3.2.2",
+  "url": "https://github.com/deepmodeling/deepmd-kit/releases/tag/v3.2.2",
+  "venue": "DeePMD-kit",
   "watched": []
  },
  {
@@ -103,44 +107,6 @@
   "title": "Silicon carbide UV single-photon detector with record-low dark count rate",
   "url": "https://www.semiconductor-today.com/news_items/2026/dec/nanjing-281226.shtml",
   "venue": "Semiconductor Today",
-  "watched": []
- },
- {
-  "abstract": "DFT-FE: Real-space DFT calculations using Finite Elements Topics: cplusplus, cuda, density-functional-theory, finite-elements, high-performance-computing, hip, material-science, sycl.",
-  "authors": [
-   "dftfeDevelopers"
-  ],
-  "cat": "industry",
-  "created": "2018-07-04",
-  "doi": "",
-  "first_seen": "2026-12-29",
-  "focus": "",
-  "id": "d302416165c21ba0",
-  "kind": "repo",
-  "kw_score": 4,
-  "matched": [
-   "DFT"
-  ],
-  "mytools": [],
-  "published": "2026-12-28",
-  "relevance": 3,
-  "score": 4,
-  "source": "GitHub search",
-  "star_delta": null,
-  "stars": 167,
-  "summary": {
-   "by": "claude",
-   "how": "Finite-element discretization with GPU support (CUDA, HIP, SYCL) for high-performance computing. Not stated in the abstract: scaling or accuracy figures.",
-   "impact": "Moderate interest as a GPU-accelerated first-principles code. The reader's DFT work uses VASP, and the abstract mentions no phonon or force-constant features. It could matter for defect or dislocation-core supercells such as BaTiO3 and GaN/Al2O3 only if large-scale DFT is needed.",
-   "what": "DFT-FE is an open-source real-space density functional theory code that uses finite elements. The repo is C++ with CUDA, HIP and SYCL topics.",
-   "why": "Not stated in the abstract beyond a real-space finite-element alternative to plane-wave DFT."
-  },
-  "themes": [
-   "industry"
-  ],
-  "title": "dftfeDevelopers/dftfe",
-  "url": "https://github.com/dftfeDevelopers/dftfe",
-  "venue": "GitHub · C++",
   "watched": []
  },
  {
@@ -179,6 +145,79 @@
   "watched": []
  },
  {
+  "abstract": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs , et al. Abstract Excerpt: “We present ALDTwin, a hybrid physics-based and data-driven digital twin with an LLM agent-coordinated workflow for weakly labeled ALD monitoring.” Find the technical paper here . December 2026. Shah, Jainil Dharmil, Shao-Heng Yang, Xinyu Jia, Rishi Parikh, Shantanu Gupta, Vijay Gupta, Aditya Balu et al. “ALDTwin-A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing.” arXiv preprint arXiv:2612.29634 (2026). CC BY-NC-ND 4.0 The post AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.) appeared first on Semiconductor Engineering .",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-29",
+  "focus": "",
+  "id": "9101fa83e59467ef",
+  "kind": "news",
+  "kw_score": 4,
+  "matched": [
+   "semiconductor",
+   "physics",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-28",
+  "relevance": 2,
+  "score": 1,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "Combines physics-based and data-driven models in a digital twin, with LLM agents coordinating the workflow. Not stated in the abstract: results or metrics.",
+   "impact": "Low relevance. The LLM-agent workflow idea loosely parallels agents for simulation workflows, but this is process monitoring, not first-principles or thermal calculation.",
+   "what": "A Purdue University and S2 Labs paper presents ALDTwin, a hybrid physics-based and data-driven digital twin of atomic layer deposition, with an LLM agent-coordinated workflow for weakly labeled ALD monitoring.",
+   "why": "Not stated in the abstract beyond the aim of monitoring ALD for semiconductor manufacturing."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+  "url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
+  "abstract": "Agent Skills for small-molecule and protein therapeutics: cheminformatics, molecular ML, docking and dynamics, protein design platforms, and target-discovery knowledge graphs. Topics: agent-plugins, agent-skills, ai-agents, bioinformatics, cheminformatics, claude-code, computational-chemistry, deep-learning, deepchem, drug-discovery, knowledge-graph, llm, machine-learning, molecular-docking, molecular-dynamics, protein-design, python, rdkit, skills, structural-biology.",
+  "authors": [
+   "K-Dense-AI"
+  ],
+  "cat": "industry",
+  "created": "2026-08-16",
+  "doi": "",
+  "first_seen": "2026-12-29",
+  "focus": "",
+  "id": "ff60e268e021a8ce",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "chemistry",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-28",
+  "score": 2,
+  "source": "GitHub search",
+  "star_delta": 6,
+  "stars": 110,
+  "summary": {
+   "by": "rules",
+   "how": "",
+   "impact": "Background reading for Industry & tools.",
+   "what": "Agent Skills for small-molecule and protein therapeutics: cheminformatics, molecular ML, docking and dynamics, protein design platforms, and target-discovery knowledge graphs. Topics: agent-plugins, agent-skills, ai-agents, bioinformatics, cheminformatics, claude-code, computational-chemistry, deep-learning, deepchem, drug-discovery, knowledge-graph, llm,…",
+   "why": ""
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "K-Dense-AI/drug-discovery-agent-skills",
+  "url": "https://github.com/K-Dense-AI/drug-discovery-agent-skills",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
   "abstract": "Executive Summary Modern satellites and defense avionics integrate high-power electronics within compact, enclosed systems. Thermal interface selection often prioritizes the highest bulk thermal conductivity (W/m·K) on a datasheet. This approach can introduce significant reliability risks in orbital environments, where extreme […] The post Beyond Thermal Conductivity: Material Selection and Reliability Challenges in Aerospace Electronics appeared first on Electronics Cooling .",
   "authors": [],
   "cat": "industry",
@@ -212,41 +251,6 @@
   "title": "Beyond Thermal Conductivity: Material Selection and Reliability Challenges in Aerospace Electronics",
   "url": "https://www.electronics-cooling.com/2026/12/beyond-thermal-conductivity-material-selection-and-reliability-challenges-in-aerospace-electronics/",
   "venue": "Electronics Cooling",
-  "watched": []
- },
- {
-  "abstract": "In findings that are said to help to solve a major challenge in semiconductor manufacturing, a new computational framework predicts how gallium nitride (GaN) crystals grow along the boundary between liquid metal and solid crystal, according to a University of Michigan Engineering-led study (‘The role of solid-melt interfaces in self-catalyzed growth kinetics of III–nitride semiconductors’, published in npj Computational Materials; DOI: 10.1038/s41524-026-02371-9). Brookhaven National Laboratory and the University of Pittsburgh also contributed to the study...",
-  "authors": [],
-  "cat": "industry",
-  "doi": "",
-  "first_seen": "2026-12-29",
-  "focus": "",
-  "id": "8d41687a8272109e",
-  "kind": "news",
-  "kw_score": 7,
-  "matched": [
-   "GaN",
-   "semiconductor",
-   "materials"
-  ],
-  "mytools": [],
-  "published": "2026-12-28",
-  "relevance": 3,
-  "score": 7,
-  "source": "Semiconductor Today",
-  "summary": {
-   "by": "claude",
-   "how": "A computational model of solid-melt interface growth kinetics. Not stated in the abstract: the specific method (first principles, MD or continuum) and any numerical results.",
-   "impact": "Moderate relevance to the GaN/AlGaN HEMT project, as computational GaN work on interfaces and growth. It concerns growth kinetics, not phonon transport, so the direct use is limited. Worth checking the paper for atomistic methods.",
-   "what": "A University of Michigan-led study (with Brookhaven and Pittsburgh) presents a computational framework that predicts how GaN crystals grow along the liquid-metal/solid-crystal boundary. It was published in npj Computational Materials.",
-   "why": "The work is said to address a major challenge in semiconductor manufacturing, namely self-catalyzed growth of III-nitrides."
-  },
-  "themes": [
-   "industry"
-  ],
-  "title": "New model predicts how GaN grows along boundary between liquid metal and solid crystal",
-  "url": "https://www.semiconductor-today.com/news_items/2026/dec/universityofmichigan-281226.shtml",
-  "venue": "Semiconductor Today",
   "watched": []
  },
  {
@@ -319,6 +323,44 @@
   "watched": []
  },
  {
+  "abstract": "DFT-FE: Real-space DFT calculations using Finite Elements Topics: cplusplus, cuda, density-functional-theory, finite-elements, high-performance-computing, hip, material-science, sycl.",
+  "authors": [
+   "dftfeDevelopers"
+  ],
+  "cat": "industry",
+  "created": "2018-07-04",
+  "doi": "",
+  "first_seen": "2026-12-29",
+  "focus": "",
+  "id": "d302416165c21ba0",
+  "kind": "repo",
+  "kw_score": 4,
+  "matched": [
+   "DFT"
+  ],
+  "mytools": [],
+  "published": "2026-12-28",
+  "relevance": 3,
+  "score": 4,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 167,
+  "summary": {
+   "by": "claude",
+   "how": "Finite-element discretization with GPU support (CUDA, HIP, SYCL) for high-performance computing. Not stated in the abstract: scaling or accuracy figures.",
+   "impact": "Moderate interest as a GPU-accelerated first-principles code. The reader's DFT work uses VASP, and the abstract mentions no phonon or force-constant features. It could matter for defect or dislocation-core supercells such as BaTiO3 and GaN/Al2O3 only if large-scale DFT is needed.",
+   "what": "DFT-FE is an open-source real-space density functional theory code that uses finite elements. The repo is C++ with CUDA, HIP and SYCL topics.",
+   "why": "Not stated in the abstract beyond a real-space finite-element alternative to plane-wave DFT."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "dftfeDevelopers/dftfe",
+  "url": "https://github.com/dftfeDevelopers/dftfe",
+  "venue": "GitHub · C++",
+  "watched": []
+ },
+ {
   "abstract": "Open-source local computational materials-science workspace: Quantum ESPRESSO, LAMMPS, analysis and figures. GNU AGPL v3. Topics: computational-physics, crystallography, density-functional-theory, dft, electronic-structure, lammps, local-first, material-science, molecular-dynamics, ovito, quantum-espresso, simulation.",
   "authors": [
    "phynite-lab"
@@ -359,6 +401,41 @@
   "title": "phynite-lab/phynite-lab",
   "url": "https://github.com/phynite-lab/phynite-lab",
   "venue": "GitHub · TypeScript",
+  "watched": []
+ },
+ {
+  "abstract": "In findings that are said to help to solve a major challenge in semiconductor manufacturing, a new computational framework predicts how gallium nitride (GaN) crystals grow along the boundary between liquid metal and solid crystal, according to a University of Michigan Engineering-led study (‘The role of solid-melt interfaces in self-catalyzed growth kinetics of III–nitride semiconductors’, published in npj Computational Materials; DOI: 10.1038/s41524-026-02371-9). Brookhaven National Laboratory and the University of Pittsburgh also contributed to the study...",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-29",
+  "focus": "",
+  "id": "8d41687a8272109e",
+  "kind": "news",
+  "kw_score": 7,
+  "matched": [
+   "GaN",
+   "semiconductor",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-28",
+  "relevance": 3,
+  "score": 7,
+  "source": "Semiconductor Today",
+  "summary": {
+   "by": "claude",
+   "how": "A computational model of solid-melt interface growth kinetics. Not stated in the abstract: the specific method (first principles, MD or continuum) and any numerical results.",
+   "impact": "Moderate relevance to the GaN/AlGaN HEMT project, as computational GaN work on interfaces and growth. It concerns growth kinetics, not phonon transport, so the direct use is limited. Worth checking the paper for atomistic methods.",
+   "what": "A University of Michigan-led study (with Brookhaven and Pittsburgh) presents a computational framework that predicts how GaN crystals grow along the liquid-metal/solid-crystal boundary. It was published in npj Computational Materials.",
+   "why": "The work is said to address a major challenge in semiconductor manufacturing, namely self-catalyzed growth of III-nitrides."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "New model predicts how GaN grows along boundary between liquid metal and solid crystal",
+  "url": "https://www.semiconductor-today.com/news_items/2026/dec/universityofmichigan-281226.shtml",
+  "venue": "Semiconductor Today",
   "watched": []
  },
  {
