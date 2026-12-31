@@ -1,0 +1,131 @@
+{
+ "summaries": {
+  "c480407f2546ec69": {
+   "what": "Introduces a multivariate numerical uncertainty quantification framework for lattice thermal conductivity, coupling DFPT, a fine-tuned machine-learning interatomic potential and a single phonon BTE solver, applied to Si, wurtzite GaN and θ-TaN at 300 K.",
+   "why": "A single reported κ hides sensitivity to harmonic, anharmonic and transport settings, and one-at-a-time convergence tests cannot quantify joint effects.",
+   "how": "Stratified sampling and Gaussian-process surrogates over a constrained feasible domain propagate joint parameter variations into κ distributions; conditional variance indicators separate main and pairwise effects. Numerical settings alone give coefficients of variation of 7.1% (Si), 14.8% (GaN) and 20.2% (θ-TaN), with the third-order cutoff a common major source.",
+   "impact": "Directly relevant to the GaN/AlGaN HEMT pipeline and the MLPhonon / Phonon Olympics comparisons: it gives a template for an uncertainty budget on MLIP-to-BTE κ and shows GaN has a high-κ tail from numerical settings. Worth reading closely.",
+   "relevance": 5
+  },
+  "40695c87c57d73b9": {
+   "what": "Experimental model-test platform and fitted quadratic temperature-dependent Seebeck coefficient, electrical conductivity and thermal conductivity of commercial thermoelectric cooling modules from -45 to 5 °C, for brine-semiconductor artificial ground freezing.",
+   "why": "Existing simulations use constant room-temperature thermoelectric parameters, which introduces systematic errors in refrigeration-capacity and temperature-field predictions at deep cryogenic conditions.",
+   "how": "1:3 geometric-scale model tests at 4, 7 and 10 A; module-level equivalent parameters (not intrinsic material properties) identified, and a controlled-variable decomposition of the 26.5% net refrigeration-capacity attenuation, with Joule heat contributing most.",
+   "impact": "Low relevance: module-level civil-engineering cooling experiment with no phonon or first-principles content for the GaN, InGaAs or BAs projects.",
+   "relevance": 1
+  },
+  "553497999d1e1380": {
+   "what": "Presents RamanSuite, an open-source GUI-based MATLAB application and library for Raman spectral pre-processing, instrument correction, constrained multipeak fitting with uncertainty estimation and analysis of temperature-dependent phonon lineshapes.",
+   "why": "Quantitative extraction of peak positions, linewidths and spectral weights requires instrumental corrections and physically motivated lineshapes.",
+   "how": "Supports Lorentzian, Voigt, Fano and damped-harmonic-oscillator lineshapes with configurable backgrounds, tracks modes across spectra and fits trends with built-in or user-defined phenomenological and critical-scaling models.",
+   "impact": "Low relevance: an experimental-analysis tool. Only marginally useful for comparing computed phonon linewidths or anharmonic shifts (e.g. from phono3py) against measured Raman data.",
+   "relevance": 2
+  },
+  "b8372188c7a108b2": {
+   "what": "Assesses AI agents for first-principles materials simulation, introduces a benchmark measuring how accurately and efficiently agents compute electronic band structures and phonon frequencies, and provides domain-specific skills and executable recipes from a conventional workflow engine.",
+   "why": "Autonomous materials-discovery campaigns need agents that can choose simulation parameters and coordinate multi-step calculations, and dedicated benchmarks are lacking.",
+   "how": "Skills and workflow-engine recipes help agents without extra reinforcement learning. Agents already estimate many properties with high accuracy, but the efficiency of the calculations still needs improvement.",
+   "impact": "Highly relevant to the interest in agents and automated workflows for first-principles and lattice-dynamics calculations, and to MLPhonon-style workflows. Its phonon-frequency benchmark and skills could be reused or extended to anharmonic and BTE tasks.",
+   "relevance": 5
+  },
+  "b69029418cb8b9ed": {
+   "what": "First-principles plus Boltzmann transport study of Se vacancies and S/Te substitution in monolayer PtSe2. Se vacancies reduce lattice κ to 2.70 W/mK at 700 K; S and Te substitution give 6.26 and 3.74 W/mK, and Te substitution reaches a maximum n-type ZT of 1.52.",
+   "why": "The distinct roles of vacancies and dopants in electronic versus lattice thermal transport in 2D thermoelectrics are insufficiently understood.",
+   "how": "DFT with Boltzmann transport theory for electrons and phonons; reduced κ is attributed to mass disorder and local lattice distortions.",
+   "impact": "Low relevance: a standard defect-phonon calculation on a 2D thermoelectric, not on GaN, InGaAs or BAs. Only loosely related to the mass-disorder scattering picture in InGaAs alloys.",
+   "relevance": 2
+  },
+  "c9fb831ab3150bf9": {
+   "what": "Extends fracton-type gauge theories to dissipative systems with the Schwinger-Keldysh formalism, illustrated with theories dual to Cosserat elasticity, and computes the dispersion and damping of bending waves along a screw dislocation.",
+   "why": "Fracton gauge theories had so far been developed only for nondissipative systems.",
+   "how": "A Schwinger-Keldysh effective theory in 2D and 3D; resonant coupling to a gapped rotational mode can give a second attenuation peak beyond that of transverse sound.",
+   "impact": "Low relevance: a hep-th formal theory. Only tangentially related to phonon behavior at dislocations in the BaTiO3 and GaN dislocation-core projects, with no direct computational method to transfer.",
+   "relevance": 2
+  },
+  "59b886947d2f0511": {
+   "what": "Predicts boron-rich tellurides B13Te (R3m) and B6Te (Cmce) using MLIP-accelerated variable-composition evolutionary searches followed by DFT. B13Te is dynamically and mechanically stable at 0-35 GPa, with bulk modulus 179 GPa and Vickers hardness 36 GPa.",
+   "why": "Tellurium is not known to form crystalline binary compounds with boron, so the B-Te system was unexplored.",
+   "how": "Structure search with a machine-learning interatomic potential, then DFT, elastic and electron-phonon coupling calculations: λ = 1.0 and a predicted Tc of 38-44 K.",
+   "impact": "Low relevance: a superconductivity and hardness study of boron-rich compounds, not BAs thermal transport. It is a modest example of MLIP-accelerated structure search.",
+   "relevance": 2
+  },
+  "0a2bc3dd8d442fdf": {
+   "what": "Extends a thermoelectric theory of the triboelectric series to finite contacts such as asperities, to heat exchange across the interface and to insulators, with frictional heating shifting electrochemical potentials via the Seebeck coefficient.",
+   "why": "To explain the triboelectric series, including why it is hard to reproduce and why charging occurs between identical materials.",
+   "how": "Analytical theory; a temperature rise of about 15 mK at a micrometer asperity suffices for the charge of about 3 μC m⁻² measured between PTFE and nylon.",
+   "impact": "Low relevance: analytical contact-electrification theory with no phonon transport or atomistic method for the listed projects.",
+   "relevance": 1
+  },
+  "b8beae3543fcba80": {
+   "what": "Introduces CatPass, a flow-matching generative framework trained on 239,000 CI-NEB pathways that predicts transition-state barriers for heterogeneous catalysts, querying a frozen interatomic potential between two passes of a shared O(3)-equivariant backbone.",
+   "why": "Catalyst kinetics is split between slow trajectory searches and fast structure-free barrier regressors.",
+   "how": "Median barrier error falls from 0.335 to 0.106 eV across passes and to 0.050 eV after refinement; reports 0.070 eV out-of-distribution median error and a 609-fold screening speedup over CI-NEB.",
+   "impact": "Low-moderate relevance: not thermal transport, but the use of a frozen MLIP in the loop to supply forces and the out-of-distribution evaluation are loosely relevant to MLIP data-efficiency and failure-mode interests.",
+   "relevance": 2
+  },
+  "1db1919bff1ac96d": {
+   "what": "DFT and semiclassical Boltzmann transport study of the structural, electronic, thermodynamic and thermoelectric properties of the ternary alloy Cu2NiPt, finding an orthorhombic metallic n-type material with Seebeck coefficient from -18 to -42 μV/K between 300 and 500 K.",
+   "why": "To assess its potential for solid-state waste-heat recovery.",
+   "how": "Ab-initio DFT with BoltzTraP-type relaxation-time-scaled transport; electronic thermal conductivity follows the Wiedemann-Franz law.",
+   "impact": "Low relevance: a metallic alloy with only electronic transport (no phonon or lattice thermal conductivity) that does not connect to the semiconductor and interface projects.",
+   "relevance": 1
+  },
+  "e5242b50cebd2b94": {
+   "what": "Shows that room-temperature cyclic Brinell scratching creates tunable dislocation densities of about 10^10 to 10^15 m^-2 in SrTiO3 and KTaO3 without cracking, and that thermal conductivity decreases as dislocation density rises.",
+   "why": "Dislocations are rarely used to tune phonon transport in brittle oxides because dislocation engineering there is difficult.",
+   "how": "Experimental mechanical dislocation engineering within plastic zones up to the mesoscale, with thermal conductivity measured as a function of dislocation density.",
+   "impact": "Directly relevant to the SrTiO3 and BaTiO3 dislocation and grain-boundary projects: it provides experimental κ versus dislocation-density data for SrTiO3 that a computational BTE or MD study could be compared against. Experimental, but the data are usable.",
+   "relevance": 4
+  },
+  "b8a0f04cad0405f7": {
+   "what": "Simulates impurity-mediated, temperature-driven melting of a 2D vortex lattice in a rotating Bose-Einstein condensate with the stochastic projected Gross-Pitaevskii equation from 2 to 80 nK, finding two-step BKTHNY melting via a hexatic phase.",
+   "why": "To understand how thermal fluctuations and random impurities combine to break crystalline order.",
+   "how": "Ensemble-averaged simulations with Delaunay-triangulation tracking of topological defects; the Gaussian impurity landscape accelerates unbinding of dislocation pairs and disclinations.",
+   "impact": "Low relevance: cold-atom physics unrelated to phonon thermal transport in the listed materials.",
+   "relevance": 1
+  },
+  "659e33e68b7f41b2": {
+   "what": "Measures the electrical conductivity of head-to-head and tail-to-tail charged domain walls in lithium niobate thin films from 20 to 160 °C and complements it with first-principles band-bending calculations.",
+   "why": "To explain differing activation energies and the conductivity suppression of head-to-head walls above 120 °C.",
+   "how": "Experiments on MgO-doped and congruent films plus DFT; the data are consistent with thermally activated redistribution of compensating charges and mobile ionic defects, not polarization softening.",
+   "impact": "Low relevance: electrical conduction at ferroelectric domain walls, not phonon transport, and only loosely related to the BaTiO3 defect work.",
+   "relevance": 1
+  },
+  "abd8304c8f3708ff": {
+   "what": "Derives an exact branch-transfer criterion for cancellation of the first-order cold-side heat response to common-mode Thomson-profile perturbations in thermoelectric p/n couples, checked with Bi2Te3-based and PbSe properties and 3D finite elements.",
+   "why": "Equal Seebeck changes in p- and n-legs leave their difference unchanged but can still change extracted cold-side heat.",
+   "how": "Analytical criterion based on a cold-side collection measure; a composite device calculation shows how electrodes, contacts and thermal boundaries modify the response.",
+   "impact": "Low relevance: device-level thermoelectric theory without phonon or atomistic content for the listed projects.",
+   "relevance": 1
+  },
+  "bdf3396c5bfbe0f7": {
+   "what": "Multi-objective optimization of a bidirectional jet-manifold microchannel heat sink for interlayer cooling of 3D stacked chips (title only; no abstract provided).",
+   "why": "Not stated in the abstract.",
+   "how": "Not stated in the abstract.",
+   "impact": "Of interest as a trend in electronics cooling for 3D-stacked chips relevant to industry roles, but the content is device-level fluid cooling rather than the user's phonon or atomistic projects. Details are unknown without an abstract.",
+   "relevance": 2
+  },
+  "d0078162c209f40a": {
+   "what": "Semiconductor Engineering year-end compendium of its 2026 special reports on where the chip industry is heading, from process technology, chiplets and advanced packaging to power and thermal management and reliability.",
+   "why": "AI drove much of 2026 chip-industry activity and the packing of multiple die types into advanced packages creates new challenges for power, thermal management and reliability.",
+   "how": "A curated list of links to special reports across topic areas, including Power & Thermal Management and Chiplets & Advanced Packaging; no new data in the excerpt.",
+   "impact": "Useful as an industry-trend index for electronics thermal management and advanced packaging relevant to industry job interests; the thermal-management reports are the ones to skim. No direct project link to GaN HEMT modeling.",
+   "relevance": 3
+  },
+  "e7b44e983e0a3ada": {
+   "what": "LAMMPS feature release of 30 December 2026 with package and library updates, bug fixes and some performance improvements.",
+   "why": "Routine maintenance and feature release.",
+   "how": "Includes an update of the ML-RUNNER package to RuNNer library version 2.1, bug fixes for ML-IAP with KOKKOS, performance improvements for MEAM, Tersoff and Stillinger-Weber, new fix gemc fixes and an updated vendored KISSFFT with OpenMP and vectorization support.",
+   "impact": "Relevant because LAMMPS is a core tool for thermal MD. The ML-IAP with KOKKOS fixes and the Tersoff/SW performance work may matter for MLIP-based MD (DeePMD/MACE) on GPUs; worth updating and checking the changelog for compatibility with the GaN and InGaAs workflows.",
+   "relevance": 3
+  },
+  "22eb466fb218ae69": {
+   "what": "easyunfold, a Python repository from the SMTG-Bham group for band structure unfolding, with topics including VASP, DFT, defects and disorder.",
+   "why": "Unfolding makes supercell band structures of defective or disordered systems interpretable.",
+   "how": "Python package for ab-initio band-structure unfolding; usage details are not stated in the provided text.",
+   "impact": "Modest relevance: could help interpret electronic structure of VASP supercells with defects, e.g. alloys or dislocation cores, but it covers electrons rather than phonons.",
+   "relevance": 2
+  }
+ },
+ "new_items": []
+}

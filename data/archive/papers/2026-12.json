@@ -1,44 +1,684 @@
 [
  {
-  "abstract": "The microscopic nature of polyamorphic transitions in tetrahedral network glasses remains a fundamental challenge, partly due to difficulties in identifying a proper order parameter. We find that the fraction of distorted tetrahedral motifs provides a natural order parameter. Using high-fidelity machine-learning interatomic potentials, we show that the transition between low-density and high-density amorphous silicon near 10 GPa is governed by a percolation transition satisfying both the scaling and hyperscaling relations of the 3D random percolation universality class. We further uncover a hidden crossover near 6.5 GPa that divides the low-density glass into two subregions. Above this pressure, the proliferation of bond-bending and rocking motions triggers anomalous properties: negative thermal expansion, a peak in tension--compression asymmetry, and elastic softening. Because these local motifs are tetrahedral rather than silicon-specific, this motif-based percolation framework should apply to other tetrahedral glasses.",
+  "abstract": "",
   "authors": [
-   "Xu Zhibin",
-   "Li Mengmeng",
-   "Wang Xipeng",
-   "Zhang Huijun",
-   "Han Yilong"
+   "YunFei Zhang",
+   "Jian Zhang",
+   "YuBin Zhuang",
+   "Jing Wang",
+   "Wei Liu",
+   "Zhichun Liu"
+  ],
+  "cat": "papers",
+  "doi": "10.1016/j.ijheatmasstransfer.2026.130066",
+  "first_seen": "2026-12-31",
+  "focus": "",
+  "id": "bdf3396c5bfbe0f7",
+  "kind": "paper",
+  "kw_score": 5,
+  "matched": [
+   "microchannel",
+   "cooling",
+   "interlayer"
+  ],
+  "mytools": [],
+  "published": "2026-12-30",
+  "relevance": 2,
+  "score": 2,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Not stated in the abstract.",
+   "impact": "Of interest as a trend in electronics cooling for 3D-stacked chips relevant to industry roles, but the content is device-level fluid cooling rather than the user's phonon or atomistic projects. Details are unknown without an abstract.",
+   "what": "Multi-objective optimization of a bidirectional jet-manifold microchannel heat sink for interlayer cooling of 3D stacked chips (title only; no abstract provided).",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Multi-objective optimization of a bidirectional jet–manifold microchannel heat sink for interlayer cooling of 3D stacked chips",
+  "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2026.130066",
+  "venue": "International Journal of Heat and Mass Transfer",
+  "watched": []
+ },
+ {
+  "abstract": "",
+  "authors": [
+   "Yang Xiao",
+   "Zhizhen Yin",
+   "Shaoyu Sun",
+   "Lihang Yin",
+   "Zengyuan Wu",
+   "Heng Wang",
+   "Shang Jiao",
+   "Jingxian Wang",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "10.1109/led.2026.3766490",
+  "first_seen": "2026-12-31",
+  "focus": "",
+  "id": "b4ad466782b086bd",
+  "kind": "paper",
+  "kw_score": 5,
+  "matched": [
+   "HEMT",
+   "GaN",
+   "AlGaN"
+  ],
+  "mytools": [],
+  "published": "2026-12-30",
+  "score": 5,
+  "source": "Crossref",
+  "summary": {
+   "by": "rules",
+   "how": "",
+   "impact": "Possibly relevant to GaN/AlGaN HEMT multiscale thermal modeling (MLIP → BTE → device) (matched: GaN, AlGaN, HEMT).",
+   "what": "Single-Chip 1-kW S-Band RF Output from an AlGaN/GaN HEMT at 200 V Drain Bias",
+   "why": ""
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Single-Chip 1-kW S-Band RF Output from an AlGaN/GaN HEMT at 200 V Drain Bias",
+  "url": "https://doi.org/10.1109/led.2026.3766490",
+  "venue": "IEEE Electron Device Letters",
+  "watched": []
+ },
+ {
+  "abstract": "We investigate the temperature-driven, impurity-mediated melting of a two-dimensional vortex lattice in a rotating Bose-Einstein Condensate. Within the framework of the Stochastic Projected Gross-Pitaevskii Equation (SPGPE), we examine the interplay between thermal fluctuations and a random Gaussian impurity landscape in the breakdown of crystalline order. Through ensemble-averaged numerical simulations across the temperature regime of 2 nK to 80 nK, of relevance to recent experiments on cold-atom systems [R. Sharma et al., Physical Review Letters 133, 143401 (2024)], we track the proliferation of topological defects via Delaunay triangulation. Our analysis uncovers a variety of interesting results, such as the geometric distortion of density profiles, associated with the rapid proliferation of topological defects via the unbinding of dislocation pairs, which drive the system into an intermediate hexatic phase, and their subsequent dissociation into isolated disclinations. By T = 80 nK, the ordered Abrikosov lattice has completely collapsed; the transitions follow the two-step Berezinskii-Kosterlitz-Thouless-Halperin-Nelson-Young (BKTHNY) melting, but with finite-size modifications. We demonstrate that our Gaussian impurity landscape significantly accelerates the unbinding of both dislocation pairs and disclinations. We suggest specific means of introducing such an impurity landscape in experiments on cold-atom systems.",
+  "authors": [
+   "Dipasha Chokeda",
+   "Rahul Pandit",
+   "Mithun Thudiyangal"
   ],
   "cat": "papers",
   "doi": "",
-  "first_seen": "2026-12-30",
-  "focus": "",
-  "id": "94fe487f40c97d2f",
+  "first_seen": "2026-12-31",
+  "focus": "computational",
+  "id": "b8a0f04cad0405f7",
   "kind": "preprint",
   "kw_score": 6,
   "matched": [
-   "amorphous",
-   "glass",
-   "softening",
-   "thermal"
+   "dislocation",
+   "thermal",
+   "simulation"
   ],
   "mytools": [],
-  "published": "2026-12-28",
-  "relevance": 2,
-  "score": 3,
+  "published": "2026-12-30",
+  "relevance": 1,
+  "score": 0,
   "source": "arXiv",
   "summary": {
    "by": "claude",
-   "how": "High-fidelity MLIP simulations with the fraction of distorted tetrahedra as order parameter. A hidden crossover near 6.5 GPa divides the low-density glass, above which negative thermal expansion, a peak in tension-compression asymmetry and elastic softening appear.",
-   "impact": "Low-to-moderate relevance: an MLIP application to amorphous Si. The softening and anomalous properties are tangential to the reader's crystalline phonon work.",
-   "what": "Uses machine-learning interatomic potentials to show the low-to-high density amorphous silicon transition near 10 GPa is a 3D random percolation transition of distorted tetrahedral motifs.",
-   "why": "The microscopic nature of polyamorphic transitions in tetrahedral glasses lacks a proper order parameter."
+   "how": "Ensemble-averaged simulations with Delaunay-triangulation tracking of topological defects; the Gaussian impurity landscape accelerates unbinding of dislocation pairs and disclinations.",
+   "impact": "Low relevance: cold-atom physics unrelated to phonon thermal transport in the listed materials.",
+   "what": "Simulates impurity-mediated, temperature-driven melting of a 2D vortex lattice in a rotating Bose-Einstein condensate with the stochastic projected Gross-Pitaevskii equation from 2 to 80 nK, finding two-step BKTHNY melting via a hexatic phase.",
+   "why": "To understand how thermal fluctuations and random impurities combine to break crystalline order."
+  },
+  "themes": [
+   "interface"
+  ],
+  "title": "Two-Step Thermal Melting of a Vortex Lattice Mediated by Impurity in a Bose-Einstein Condensate",
+  "url": "https://arxiv.org/abs/2612.48453v1",
+  "venue": "arXiv · cond-mat.quant-gas",
+  "watched": []
+ },
+ {
+  "abstract": "Conductive domain walls in lithium niobate (LiNbO₃, LN) provide n-type and p-type conducting channels embedded in an otherwise insulating crystal. Here, we fabricate head-to-head (HH) and tail-to-tail (TT) domain walls in MgO-doped and congruent x-cut lithium niobate thin films on insulator and investigate their electrical conductivity from 20 to 160 ^°C. In both films, the two domain wall types differ in conductivity, activation energy, and high-temperature behavior: HH domain walls show thermally activated transport at low temperature followed by a pronounced conductivity suppression above 120 ^°C, whereas TT domain walls exhibit a monotonic activated increase over the entire measured range with a larger activation energy. First-principles calculations reveal opposite band bending at the two charged domain walls, which shifts the relevant band-edge states toward the Fermi energy and favors electron or hole accumulation. The near-Fermi states are predominantly Nb-d electron-like and spatially extended at the HH domain wall, but O-p hole-like and more strongly localized at the TT domain wall, consistent with the larger activation energy of TT domain walls. A semiquantitative analysis shows that polarization softening reduces the compensating charge by less than 2% between 120 and 160 ^°C and therefore cannot account for the suppression of the HH doamin wall conductivity. Instead, a thermally activated redistribution of compensating charges and mobile ionic defects, such as Li vacancies and protons, which is also reflected in an irreversible conductivity loss after thermal cycling with a preserved domain structure, provides a consistent explanation. These results show that the domain wall electrostatics, the orbital character of the domain wall states, and defect…",
+  "authors": [
+   "Rui Yang",
+   "Jingjun Xu",
+   "Guoquan Zhang"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-31",
+  "focus": "mixed",
+  "id": "659e33e68b7f41b2",
+  "kind": "preprint",
+  "kw_score": 6,
+  "matched": [
+   "softening",
+   "vacanc",
+   "first-principles",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-30",
+  "relevance": 1,
+  "score": 0,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Experiments on MgO-doped and congruent films plus DFT; the data are consistent with thermally activated redistribution of compensating charges and mobile ionic defects, not polarization softening.",
+   "impact": "Low relevance: electrical conduction at ferroelectric domain walls, not phonon transport, and only loosely related to the BaTiO3 defect work.",
+   "what": "Measures the electrical conductivity of head-to-head and tail-to-tail charged domain walls in lithium niobate thin films from 20 to 160 °C and complements it with first-principles band-bending calculations.",
+   "why": "To explain differing activation energies and the conductivity suppression of head-to-head walls above 120 °C."
   },
   "themes": [
    "mlip"
   ],
-  "title": "Percolation and Hidden Structural Transitions in Amorphous Silicon",
-  "url": "https://arxiv.org/abs/2612.45105v1",
-  "venue": "arXiv · cond-mat.dis-nn",
+  "title": "Temperature-Dependent Conductivity and Activation Energies of Charged Domain Walls in Lithium Niobate Thin Films",
+  "url": "https://arxiv.org/abs/2612.47600v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Equal changes in the Seebeck coefficients of p- and n-type thermoelectric legs leave their difference unchanged, but can still change the heat extracted at the cold side. We derive an exact branch-transfer criterion for cancellation of the first-order cold-side heat response. A cold-side collection measure combines each leg’s temperature profile with its thermal response and places both legs on the same temperature coordinate. For a nondegenerate baseline at fixed nonzero current and shared, fixed material-end temperatures, zero first-order response to every continuous common-mode Thomson profile is equivalent to equality of the two measures. Seebeck-magnitude matching alone does not ensure this condition. Controlled comparisons recover complete first-order cancellation in the constant-property limit. Calculations using published Bi 2 Te 3 -based and PbSe properties show that one area ratio can instead cancel a selected perturbation while leaving responses to other shapes. Independent three-dimensional finite elements confirm these results. A composite device calculation shows how electrodes, contacts and thermal boundaries modify the external cold-side response. The criterion connects material pairing to heat transfer through an operating device.",
+  "authors": [
+   "Peng Kang",
+   "Da Wan",
+   "Shulin Bai",
+   "Wei Yin",
+   "Peng Wang",
+   "Chenglong Wen",
+   "Zhen Li",
+   "Yu Liu",
+   "et al."
+  ],
+  "cat": "papers",
+  "doi": "10.1088/0256-307x/44/1/010801",
+  "first_seen": "2026-12-31",
+  "focus": "computational",
+  "id": "abd8304c8f3708ff",
+  "kind": "paper",
+  "kw_score": 6,
+  "matched": [
+   "thermoelectric",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-30",
+  "relevance": 1,
+  "score": 0,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Analytical criterion based on a cold-side collection measure; a composite device calculation shows how electrodes, contacts and thermal boundaries modify the response.",
+   "impact": "Low relevance: device-level thermoelectric theory without phonon or atomistic content for the listed projects.",
+   "what": "Derives an exact branch-transfer criterion for cancellation of the first-order cold-side heat response to common-mode Thomson-profile perturbations in thermoelectric p/n couples, checked with Bi2Te3-based and PbSe properties and 3D finite elements.",
+   "why": "Equal Seebeck changes in p- and n-legs leave their difference unchanged but can still change extracted cold-side heat."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Exact branch-transfer criterion for common-mode Thomson heat cancellation in thermoelectric couples",
+  "url": "https://doi.org/10.1088/0256-307x/44/1/010801",
+  "venue": "Chinese Physics Letters",
+  "watched": []
+ },
+ {
+  "abstract": "We extend our thermoelectric theory of the triboelectric series, developed for an infinite contact, to a finite contact such as an asperity, to heat exchange across the interface, and to insulators. Frictional heat raises the temperature of each surface and shifts its electrochemical potential in proportion to the temperature rise and to the Seebeck coefficient S. The Kelvin part of the shift, the temperature dependence of the chemical potential, changes the work function of the heated surface and acts across the gap as a temperature-dependent contact potential, in conductors and insulators alike. In a conductor the remaining transport part is carried by a thermoelectric double layer, and the full shift appears between the interiors, as in a thermocouple. The polarity and the amount of transfer follow a generalized triboelectric factor, which scales as the triboelectric factor of our earlier work [Phys. Rev. Res. 4, 023131 (2022)] at contacts broader than the thermal penetration depth and as S_K/k at smaller ones, with S_K the Kelvin part of S and k the thermal conductivity. Because the potential acts across a gap of about 1 nm, a temperature rise of about 15 mK at a micrometer asperity suffices for the charge of about 3 μC m⁻² measured between PTFE and nylon, well within the heat dissipated in ordinary sliding. The theory also offers clues to cyclic series and to charging between identical materials, where the body whose surface runs hotter takes the sign of S. The coarse order of the series is set by the materials and its fine order by the contact, which may be why the series is hard to reproduce.",
+  "authors": [
+   "Ji-Ho Mun",
+   "Donggeun Kang",
+   "Jaeuk Seo",
+   "Yong-Hyun Kim"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-31",
+  "focus": "computational",
+  "id": "0a2bc3dd8d442fdf",
+  "kind": "preprint",
+  "kw_score": 7,
+  "matched": [
+   "thermoelectric",
+   "interface",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-30",
+  "relevance": 1,
+  "score": 1,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Analytical theory; a temperature rise of about 15 mK at a micrometer asperity suffices for the charge of about 3 μC m⁻² measured between PTFE and nylon.",
+   "impact": "Low relevance: analytical contact-electrification theory with no phonon transport or atomistic method for the listed projects.",
+   "what": "Extends a thermoelectric theory of the triboelectric series to finite contacts such as asperities, to heat exchange across the interface and to insulators, with frictional heating shifting electrochemical potentials via the Seebeck coefficient.",
+   "why": "To explain the triboelectric series, including why it is hard to reproduce and why charging occurs between identical materials."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Theory of the triboelectric series and thermoelectric charging in conductors and insulators at a finite contact",
+  "url": "https://arxiv.org/abs/2612.48383v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a physics-in-the-loop generative framework trained on CatPass-239k, comprising 239,000 periodic climbing-image nudged elastic band (CI-NEB) pathways spanning 3,296 exposed intermetallic facets, four adsorption-site modes, 88 templates, and 55 elements. Extending weight-tied looping from reasoning and structural-biology transformers, CatPass-Unified (13.26M parameters) runs two flow-matching passes through one shared O(3)-equivariant (l_max = 2) Flow-DiT backbone, querying a frozen interatomic potential between passes so online forces resolve metallic geometry-energy decoupling, lowering validation median barrier error from 0.335 to 0.106 eV across passes and to 0.050 eV after single-step refinement. By pairing 3D saddle physics with ~100 ms throughput, CatPass-Unified expands the accuracy-speed Pareto frontier, achieving 0.070 eV four-domain out-of-distribution median error (44.0% lower MAE and 69.7% lower MedAE than the best direct predictor), 0.125 eV zero-shot error on external DFT pathways, and 609-fold screening speedup over historical CI-NEB production. Across 64 panels, multi-site CatPass-Unified recovers 90.2% of lowest-barrier catalysts at a 20% budget, orders multistep networks (Spearman rho = 0.926-0.980), reproduces selected literature DFT rankings, ranks Ni55Co10Fe35 first among tested oxygen-evolution alloys, and retrieves all three leading methane-cracking catalysts in the Top 50 of 783 candidates (rho = +0.850 across nine tested catalysts).",
+  "authors": [
+   "Wentao Li",
+   "Honghao Chen",
+   "Jiangjie Qiu",
+   "Zemeng Wang",
+   "Yijun Li",
+   "Leyi Zhao",
+   "Xiaonan Wang"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-31",
+  "focus": "computational",
+  "id": "b8beae3543fcba80",
+  "kind": "preprint",
+  "kw_score": 7,
+  "matched": [
+   "out-of-distribution",
+   "DFT",
+   "physics"
+  ],
+  "mytools": [],
+  "published": "2026-12-30",
+  "relevance": 2,
+  "score": 4,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Median barrier error falls from 0.335 to 0.106 eV across passes and to 0.050 eV after refinement; reports 0.070 eV out-of-distribution median error and a 609-fold screening speedup over CI-NEB.",
+   "impact": "Low-moderate relevance: not thermal transport, but the use of a frozen MLIP in the loop to supply forces and the out-of-distribution evaluation are loosely relevant to MLIP data-efficiency and failure-mode interests.",
+   "what": "Introduces CatPass, a flow-matching generative framework trained on 239,000 CI-NEB pathways that predicts transition-state barriers for heterogeneous catalysts, querying a frozen interatomic potential between two passes of a shared O(3)-equivariant backbone.",
+   "why": "Catalyst kinetics is split between slow trajectory searches and fast structure-free barrier regressors."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+  "url": "https://arxiv.org/abs/2612.48191v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "We report the structural, electronic, thermodynamic, and thermoelectric properties of the solid ternary alloy Cu2NiPt using an ab-initio method based on Density Functional Theory (DFT) and semiclassical Boltzmann transport equations. Structural optimization confirms a low-symmetry orthorhombic crystal structure with equilibrium lattice parameters a0 = 4.18 Å, b0 = 5.22 Å, and c0 = 4.51 Å. Thermochemical stability and experimental synthesizability are examined by a positive cohesive energy (+4.82 eV/atom) and a negative formation enthalpy (−0.035 eV/atom). Electronic band structure and density of states analyses reveal metallic conduction arising from localized Ni-3d states hybridized with Pt-5d orbitals near the Fermi level, while the charge density distribution plots indicate mixed metallic–covalent bonding. Over 300–500 K, electronic specific heat (CV) and electronic thermal conductivity (κe/τ) exhibit linear temperature dependencies consistent with the Sommerfeld free-electron model and the Wiedemann–Franz law, converging toward the theoretical Lorenz number. Room-temperature relaxation-time-scaled electrical and electronic thermal conductivities reach 3.0 × 1019 Ω−1 m−1 s−1 and 2.1 × 1014 W m−1 K−1 s−1, respectively. Temperature-dependent transport reveals degenerate n-type metallic behavior, supported by a negative Hall coefficient (RH ≈ −6.6 × 10−9 m3 C−1) and a Seebeck coefficient shifting from −18 μV K−1 at 300 K to −42 μV K−1 at 500 K. Furthermore, the power factor shows pronounced n-type asymmetry with a maximum in-plane value of approximately 3.2 × 1012 W m-1 K-2 s-1 at 300 K. These results highlight the potential of selective donor doping to enhance thermoelectric performance for solid-state waste-heat recovery device applications.",
+  "authors": [
+   "Mithilesh Kumar Jha",
+   "Raj Kumar Rai",
+   "Rajesh Kumar Bachchan",
+   "Vinaya Kumar Jha",
+   "Ganesh Kumar Shrestha",
+   "Ishwar Koirala"
+  ],
+  "cat": "papers",
+  "doi": "10.3126/jist.v31i2.100722",
+  "first_seen": "2026-12-31",
+  "focus": "mixed",
+  "id": "1db1919bff1ac96d",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "thermoelectric",
+   "DFT",
+   "heat",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-29",
+  "relevance": 1,
+  "score": 1,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Ab-initio DFT with BoltzTraP-type relaxation-time-scaled transport; electronic thermal conductivity follows the Wiedemann-Franz law.",
+   "impact": "Low relevance: a metallic alloy with only electronic transport (no phonon or lattice thermal conductivity) that does not connect to the semiconductor and interface projects.",
+   "what": "DFT and semiclassical Boltzmann transport study of the structural, electronic, thermodynamic and thermoelectric properties of the ternary alloy Cu2NiPt, finding an orthorhombic metallic n-type material with Seebeck coefficient from -18 to -42 μV/K between 300 and 500 K.",
+   "why": "To assess its potential for solid-state waste-heat recovery."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Structural, Electronic, and Thermoelectric Properties of Solid Ternary Alloy: Cu2NiPt",
+  "url": "https://doi.org/10.3126/jist.v31i2.100722",
+  "venue": "Journal of Institute of Science and Technology",
+  "watched": []
+ },
+ {
+  "abstract": "Thermal conductivity plays a critical role in energy harvesting and conversion, thermal management, and information processing. However, challenges remain due to the difficulty in manipulating heat‐carrying phonons. The most effective way to modulate phonon transport is through defect engineering to tune thermal conductivity. In advanced oxides, point defects and grain boundary engineering have been widely used, while dislocations as line defects have rarely been adopted to regulate phonon transport due to the difficulty of dislocation engineering in these brittle materials. Here, we propose a facile approach to mechanically tailor dislocations at room temperature in two model perovskite oxides, SrTiO 3 and KTaO 3, without crack formation. Tunable dislocation densities ranging from ~10 10 m −2 to ~10 15 m −2 are achieved inside plastic zones up to the mesoscale via room‐temperature cyclic Brinell scratching. An evident decrease in thermal conductivity is observed as dislocation density increases in both materials, highlighting the significant impact of dislocations in enhancing phonon scattering. This work demonstrates that controllable dislocation engineering in ceramics allows for possible tuning of thermal transport properties in functional oxides.",
+  "authors": [
+   "Jiawen Zhang",
+   "Jinxue Ding",
+   "Xinfu Hou",
+   "Bo Sun",
+   "Wenjun Lu",
+   "Xufei Fang"
+  ],
+  "cat": "papers",
+  "doi": "10.1002/adem.71535",
+  "first_seen": "2026-12-31",
+  "focus": "",
+  "id": "e5242b50cebd2b94",
+  "kind": "paper",
+  "kw_score": 7,
+  "matched": [
+   "phonon",
+   "dislocation",
+   "oxide",
+   "heat",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-28",
+  "relevance": 4,
+  "score": 10,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "Experimental mechanical dislocation engineering within plastic zones up to the mesoscale, with thermal conductivity measured as a function of dislocation density.",
+   "impact": "Directly relevant to the SrTiO3 and BaTiO3 dislocation and grain-boundary projects: it provides experimental κ versus dislocation-density data for SrTiO3 that a computational BTE or MD study could be compared against. Experimental, but the data are usable.",
+   "what": "Shows that room-temperature cyclic Brinell scratching creates tunable dislocation densities of about 10^10 to 10^15 m^-2 in SrTiO3 and KTaO3 without cracking, and that thermal conductivity decreases as dislocation density rises.",
+   "why": "Dislocations are rarely used to tune phonon transport in brittle oxides because dislocation engineering there is difficult."
+  },
+  "themes": [
+   "interface"
+  ],
+  "title": "Impact of Dislocation Densities on Thermal Conductivity in Perovskite Oxides",
+  "url": "https://doi.org/10.1002/adem.71535",
+  "venue": "Advanced Engineering Materials",
+  "watched": []
+ },
+ {
+  "abstract": "Systems with fractons exhibit restrictions on the mobility of charges. Gauge theories with such restrictions have been constructed using higher-form symmetries whose charges do not commute with spatial translations. So far, this approach has been developed for nondissipative systems. In this work, we extend it to include dissipation and thermal fluctuations using the Schwinger-Keldysh formalism. We illustrate the construction using gauge theories dual to Cosserat elasticity - a theory of elastic media supporting both acoustic phonons and local rotational modes - in two and three spatial dimensions. Applying the resulting Schwinger-Keldysh effective theory to bending waves along a screw dislocation in three dimensions, we calculate their dispersion and damping and show that resonant coupling to a gapped rotational mode can produce a second attenuation peak in addition to the one due to transverse sound.",
+  "authors": [
+   "Stephen Angus",
+   "Yuji Hirono",
+   "Genki Yoshimura"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-31",
+  "focus": "computational",
+  "id": "c9fb831ab3150bf9",
+  "kind": "preprint",
+  "kw_score": 8,
+  "matched": [
+   "phonon",
+   "dislocation",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-30",
+  "relevance": 2,
+  "score": 5,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "A Schwinger-Keldysh effective theory in 2D and 3D; resonant coupling to a gapped rotational mode can give a second attenuation peak beyond that of transverse sound.",
+   "impact": "Low relevance: a hep-th formal theory. Only tangentially related to phonon behavior at dislocations in the BaTiO3 and GaN dislocation-core projects, with no direct computational method to transfer.",
+   "what": "Extends fracton-type gauge theories to dissipative systems with the Schwinger-Keldysh formalism, illustrated with theories dual to Cosserat elasticity, and computes the dispersion and damping of bending waves along a screw dislocation.",
+   "why": "Fracton gauge theories had so far been developed only for nondissipative systems."
+  },
+  "themes": [
+   "interface"
+  ],
+  "title": "Dissipative fractonic gauge theories",
+  "url": "https://arxiv.org/abs/2612.48684v1",
+  "venue": "arXiv · hep-th",
+  "watched": []
+ },
+ {
+  "abstract": "Boron-rich solids combine structural diversity with exceptional physical properties. In contrast to the lighter chalcogens, tellurium is not known to form crystalline binary compounds with boron. Here, we explore the B-Te system at pressures up to 35 GPa using variable-composition evolutionary structure searches accelerated by a machine-learning interatomic potential, followed by density functional theory calculations. We identify two low-enthalpy boron-rich tellurides built of B12 icosahedra: rhombohedral (R3m) B13Te and orthorhombic (Cmce) B6Te. Both have positive formation enthalpies over the entire pressure range studied, as small as 59 meV/atom for B13Te at ambient pressure. B6Te is dynamically unstable, whereas B13Te is dynamically stable and satisfies the mechanical stability criteria over the entire range of 0-35 GPa, which makes it a candidate metastable phase. B13Te has a bulk modulus of 179 GPa and a Vickers hardness of 36 GPa, which classifies it as a (super)hard material. Its stiffness and elastic anisotropy increase under compression. Unlike most known boron-rich compounds, B13Te is metallic, with boron-dominated electronic states at the Fermi level. Electron-phonon coupling calculations at ambient pressure yield a coupling constant λ = 1.0 and a superconducting transition temperature of 38-44 K for a Coulomb pseudopotential μ* = 0.13-0.10, comparable to that of MgB2. The combination of high hardness and predicted superconductivity makes B13Te a promising candidate for a hard superconductor, and motivates experimental efforts to synthesize it",
+  "authors": [
+   "Xiaokuan Hao",
+   "Vladimir L. Solozhenko"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-31",
+  "focus": "computational",
+  "id": "59b886947d2f0511",
+  "kind": "preprint",
+  "kw_score": 8,
+  "matched": [
+   "phonon",
+   "electron-phonon",
+   "first-principles"
+  ],
+  "mytools": [],
+  "published": "2026-12-29",
+  "relevance": 2,
+  "score": 5,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Structure search with a machine-learning interatomic potential, then DFT, elastic and electron-phonon coupling calculations: λ = 1.0 and a predicted Tc of 38-44 K.",
+   "impact": "Low relevance: a superconductivity and hardness study of boron-rich compounds, not BAs thermal transport. It is a modest example of MLIP-accelerated structure search.",
+   "what": "Predicts boron-rich tellurides B13Te (R3m) and B6Te (Cmce) using MLIP-accelerated variable-composition evolutionary searches followed by DFT. B13Te is dynamically and mechanically stable at 0-35 GPa, with bulk modulus 179 GPa and Vickers hardness 36 GPa.",
+   "why": "Tellurium is not known to form crystalline binary compounds with boron, so the B-Te system was unexplored."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Evolutionary structure prediction and first-principles study of missing binary compounds in the B-Te system",
+  "url": "https://arxiv.org/abs/2612.47208v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Raman spectroscopy is an inelastic light-scattering technique that probes low-energy excitations, most prominently vibrations, in systems ranging from molecules and biological tissue to minerals and quantum materials. The frequencies (Raman shifts), linewidths, and intensities of these excitations, together with broad scattering continua, encode their energies, lifetimes, and couplings to other degrees of freedom. Tracking them as a function of external parameters, such as temperature, reveals how the excitations interact and how the system evolves across structural, electronic, and other phase transitions. Extracting this information quantitatively requires correcting for instrumental effects and modelling the intrinsic Raman response with physically motivated lineshapes. Here, we introduce RamanSuite, an open-source, GUI-based MATLAB application and library that combines spectral pre-processing, instrumental corrections, constrained multipeak fitting with uncertainty estimation, and analysis of temperature-dependent phonon lineshapes in a single workflow. It supports Lorentzian, Voigt, Fano, and damped-harmonic-oscillator lineshapes with configurable backgrounds, tracks modes across multiple spectra, and extracts peak positions, linewidths, and spectral weights as functions of temperature or another external variable. These trends can then be analysed with built-in phenomenological and critical-scaling models or with user-defined ones. RamanSuite thus provides a reproducible and extensible framework for quantitative Raman spectroscopy, from calibrated spectra to physically interpretable parameters.",
+  "authors": [
+   "Shubham Farswan",
+   "Kaushik Sen"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-31",
+  "focus": "computational",
+  "id": "553497999d1e1380",
+  "kind": "preprint",
+  "kw_score": 10,
+  "matched": [
+   "phonon",
+   "interpretab",
+   "uncertainty",
+   "harmonic",
+   "workflow",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-30",
+  "relevance": 2,
+  "score": 7,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Supports Lorentzian, Voigt, Fano and damped-harmonic-oscillator lineshapes with configurable backgrounds, tracks modes across spectra and fits trends with built-in or user-defined phenomenological and critical-scaling models.",
+   "impact": "Low relevance: an experimental-analysis tool. Only marginally useful for comparing computed phonon linewidths or anharmonic shifts (e.g. from phono3py) against measured Raman data.",
+   "what": "Presents RamanSuite, an open-source GUI-based MATLAB application and library for Raman spectral pre-processing, instrument correction, constrained multipeak fitting with uncertainty estimation and analysis of temperature-dependent phonon lineshapes.",
+   "why": "Quantitative extraction of peak positions, linewidths and spectral weights requires instrumental corrections and physically motivated lineshapes."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "RamanSuite: From Spectral Correction to Lineshape Fitting and Analysis of Temperature-Dependent Phonon Lineshapes",
+  "url": "https://arxiv.org/abs/2612.48708v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the capabilities needed in computational condensed-matter physics and materials science, with the goal of predicting material properties from first principles and ultimately launching autonomous materials discovery campaigns. We underscore the need for dedicated benchmarks that test agents' limits in both routine and advanced simulations and introduce one that measures how accurately and efficiently agents calculate electronic band structures and phonon frequencies. To help agents choose simulation parameters and coordinate multiple steps without additional reinforcement learning, we provide domain-specific skills and executable recipes from a conventional workflow engine. We find that agents can already estimate many properties with high accuracy, whereas the efficiency of these calculations still requires improvement for application in frontier materials simulations.",
+  "authors": [
+   "Guoyuan Liu",
+   "Aleksandr Poliukhin",
+   "Junfeng Qiao",
+   "Nicola Marzari"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-31",
+  "focus": "computational",
+  "id": "b8372188c7a108b2",
+  "kind": "preprint",
+  "kw_score": 10,
+  "matched": [
+   "phonon",
+   "benchmark",
+   "agentic",
+   "first-principles",
+   "workflow",
+   "simulation",
+   "materials",
+   "physics",
+   "agent"
+  ],
+  "mytools": [],
+  "published": "2026-12-29",
+  "relevance": 5,
+  "score": 16,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Skills and workflow-engine recipes help agents without extra reinforcement learning. Agents already estimate many properties with high accuracy, but the efficiency of the calculations still needs improvement.",
+   "impact": "Highly relevant to the interest in agents and automated workflows for first-principles and lattice-dynamics calculations, and to MLPhonon-style workflows. Its phonon-frequency benchmark and skills could be reused or extended to anharmonic and BTE tasks.",
+   "what": "Assesses AI agents for first-principles materials simulation, introduces a benchmark measuring how accurately and efficiently agents compute electronic band structures and phonon frequencies, and provides domain-specific skills and executable recipes from a conventional workflow engine.",
+   "why": "Autonomous materials-discovery campaigns need agents that can choose simulation parameters and coordinate multi-step calculations, and dedicated benchmarks are lacking."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+  "url": "https://arxiv.org/abs/2612.47202v1",
+  "venue": "arXiv · cs.AI",
+  "watched": []
+ },
+ {
+  "abstract": "Defect and dopant engineering provides an effective approach for tuning the electronic and phonon transport properties of two-dimensional thermoelectric materials. However, the distinct roles of different defects and dopants in regulating electronic and lattice thermal transport remain insufficiently understood. Here, first-principles calculations combined with Boltzmann transport theory are employed to systematically investigate the effects of Se vacancies and S/Te substitution on the electronic structure, carrier transport, phonon transport, and thermoelectric performance of two-dimensional PtSe 2 . The results reveal that Se vacancies and S/Te substitution induce distinct electronic and phonon transport responses. Se vacancies strongly suppress lattice thermal transport, reducing the lattice thermal conductivity to 2.70 W•m -1 K -1 at 700 K, but weaken the overall power factor. In contrast, S and Te substitution significantly enhance electron transport, with the electron mobility reaching 1230.56 cm 2 •V -1 •s -1 and 1083.28 cm 2 •V -1 •s -1 , respectively. Meanwhile, the lattice thermal conductivities of the S-and Te-substituted systems are reduced to 6.26 W•m -1 K -1 and 3.74 W•m -1 K -1 at 700 K, respectively, owing to enhanced phonon scattering associated with mass disorder and local lattice distortions. As a result, Te substitution achieves the most favorable balance between electronic and lattice thermal transport, yielding a maximum n-type ZT of 1.52 at 700 K. These results clarify the distinct roles of vacancies and substitutional dopants in regulating coupled electronic and phonon transport in PtSe 2 and demonstrate the potential of defect and dopant engineering for optimizing twodimensional thermoelectric materials.",
+  "authors": [
+   "Jia Hui",
+   "Huaze Zhu",
+   "Jinrong Hu",
+   "Shaorong Li",
+   "Nana Jia",
+   "You Xie",
+   "Min Qun Lin",
+   "Tao Zhang"
+  ],
+  "cat": "papers",
+  "doi": "10.1088/1402-4896/aed3b0",
+  "first_seen": "2026-12-31",
+  "focus": "computational",
+  "id": "b69029418cb8b9ed",
+  "kind": "paper",
+  "kw_score": 10,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "vacanc",
+   "first-principles",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-29",
+  "relevance": 2,
+  "score": 7,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "DFT with Boltzmann transport theory for electrons and phonons; reduced κ is attributed to mass disorder and local lattice distortions.",
+   "impact": "Low relevance: a standard defect-phonon calculation on a 2D thermoelectric, not on GaN, InGaAs or BAs. Only loosely related to the mass-disorder scattering picture in InGaAs alloys.",
+   "what": "First-principles plus Boltzmann transport study of Se vacancies and S/Te substitution in monolayer PtSe2. Se vacancies reduce lattice κ to 2.70 W/mK at 700 K; S and Te substitution give 6.26 and 3.74 W/mK, and Te substitution reaches a maximum n-type ZT of 1.52.",
+   "why": "The distinct roles of vacancies and dopants in electronic versus lattice thermal transport in 2D thermoelectrics are insufficiently understood."
+  },
+  "themes": [
+   "phonon"
+  ],
+  "title": "Defect and substitutional-doping effects on electronic and phonon transport in monolayer PtSe 2",
+  "url": "https://doi.org/10.1088/1402-4896/aed3b0",
+  "venue": "Physica Scripta",
+  "watched": []
+ },
+ {
+  "abstract": "The brine-semiconductor combined artificial ground freezing technology relies on the Peltier effect to achieve localized ultra-low-temperature refrigeration. However, existing numerical simulations and theoretical calculations generally adopt constant Seebeck coefficient, electrical conductivity and thermal conductivity measured at room temperature, neglecting the nonlinear evolution of thermoelectric properties under deep cryogenic conditions; this neglect introduces systematic errors in refrigeration-capacity prediction and formation temperature-field calculation. In this study, an integrated physical model test platform with a geometric similarity ratio of 1:3 and a time similarity ratio of 1:9 was developed, and the hot- and cold-side temperatures of the semiconductor together with the loop voltage and current were synchronously recorded under three operating currents of 4, 7 and 10 A. Quadratic temperature-dependent correlations for the three thermoelectric parameters were fitted over the range of − 45 to 5 ℃; the reported parameters are module-level equivalent quantities identified from complete commercial thermoelectric cooling modules, rather than intrinsic semiconductor-material properties, and the correlations are valid for the investigated module type, temperature interval, current range and test configuration. When the cold-side temperature decreased from 5 to − 45 ℃, the Seebeck coefficient decayed by 1.8%, the electrical conductivity decreased by 4.2%, and the equivalent thermal conductivity increased by 3.2%. A controlled-variable decomposition shows that the electrical conductivity (Joule-heat effect) contributes most to the 26.5% attenuation of the net refrigeration capacity, followed by the thermal conductivity (Fourier backflow) and the Seebeck…",
+  "authors": [
+   "Bingqian Yan",
+   "Xiaomin Zhou",
+   "Kai Hu"
+  ],
+  "cat": "papers",
+  "doi": "10.1016/j.asej.2026.104588",
+  "first_seen": "2026-12-31",
+  "focus": "mixed",
+  "id": "40695c87c57d73b9",
+  "kind": "paper",
+  "kw_score": 11,
+  "matched": [
+   "thermoelectric",
+   "phonon",
+   "semiconductor",
+   "electro-thermal",
+   "COMSOL",
+   "cooling",
+   "heat",
+   "thermal",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-29",
+  "relevance": 1,
+  "score": 5,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "1:3 geometric-scale model tests at 4, 7 and 10 A; module-level equivalent parameters (not intrinsic material properties) identified, and a controlled-variable decomposition of the 26.5% net refrigeration-capacity attenuation, with Joule heat contributing most.",
+   "impact": "Low relevance: module-level civil-engineering cooling experiment with no phonon or first-principles content for the GaN, InGaAs or BAs projects.",
+   "what": "Experimental model-test platform and fitted quadratic temperature-dependent Seebeck coefficient, electrical conductivity and thermal conductivity of commercial thermoelectric cooling modules from -45 to 5 °C, for brine-semiconductor artificial ground freezing.",
+   "why": "Existing simulations use constant room-temperature thermoelectric parameters, which introduces systematic errors in refrigeration-capacity and temperature-field predictions at deep cryogenic conditions."
+  },
+  "themes": [
+   "phonon",
+   "device"
+  ],
+  "title": "Temperature-dependent degradation of semiconductor thermoelectric parameters and its correction model for deep cryogenic ground freezing",
+  "url": "https://doi.org/10.1016/j.asej.2026.104588",
+  "venue": "Ain Shams Engineering Journal",
+  "watched": []
+ },
+ {
+  "abstract": "Reliable first-principles predictions of lattice thermal conductivity require quantifying numerical uncertainty, yet a single reported value hides sensitivity to computational settings. Harmonic, anharmonic, and transport parameters can jointly affect predictions, but the cost of first-principles calculations makes multiparameter scans impractical. Convergence tests therefore vary one parameter at a time, leaving joint and separate contributions unquantified. We introduce a multivariate numerical uncertainty quantification framework coupling density functional perturbation theory, a fine-tuned machine-learning interatomic potential, and a single phonon Boltzmann transport equation solver. Using stratified sampling and Gaussian-process surrogates over a constrained feasible domain, we propagate joint parameter variations into full 300 K thermal conductivity distributions for silicon (Si), wurtzite gallium nitride (GaN), and metallic θ-phase tantalum nitride (θ-TaN). Numerical settings alone yield coefficients of variation of 7.1%, 14.8%, and 20.2%, respectively, with a pronounced high-conductivity tail in GaN. Conditional variance indicators separate main and pairwise effects, identifying the third-order cutoff as a common major source alongside material-specific transport mesh, broadening, and linear-response sensitivities. Mapping joint samples to common transport settings lowers the standard deviation by about 24% for Si and 22% for θ-TaN while leaving GaN nearly unchanged, isolating force-constant uncertainty from transport integration. Together with quantified surrogate and cross-stage correction errors, the framework turns convergence testing into an uncertainty budget that guides pure-DFT calculations.",
+  "authors": [
+   "Xinglei Zhao",
+   "Zeyu Liu"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-31",
+  "focus": "computational",
+  "id": "c480407f2546ec69",
+  "kind": "preprint",
+  "kw_score": 12,
+  "matched": [
+   "phonon",
+   "anharmonic",
+   "fine-tun",
+   "uncertainty",
+   "GaN",
+   "first-principles",
+   "DFT",
+   "harmonic",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-30",
+  "relevance": 5,
+  "score": 18,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Stratified sampling and Gaussian-process surrogates over a constrained feasible domain propagate joint parameter variations into κ distributions; conditional variance indicators separate main and pairwise effects. Numerical settings alone give coefficients of variation of 7.1% (Si), 14.8% (GaN) and 20.2% (θ-TaN), with the third-order cutoff a common major source.",
+   "impact": "Directly relevant to the GaN/AlGaN HEMT pipeline and the MLPhonon / Phonon Olympics comparisons: it gives a template for an uncertainty budget on MLIP-to-BTE κ and shows GaN has a high-κ tail from numerical settings. Worth reading closely.",
+   "what": "Introduces a multivariate numerical uncertainty quantification framework for lattice thermal conductivity, coupling DFPT, a fine-tuned machine-learning interatomic potential and a single phonon BTE solver, applied to Si, wurtzite GaN and θ-TaN at 300 K.",
+   "why": "A single reported κ hides sensitivity to harmonic, anharmonic and transport settings, and one-at-a-time convergence tests cannot quantify joint effects."
+  },
+  "themes": [
+   "atomistic"
+  ],
+  "title": "Quantifying numerical uncertainty in lattice thermal conductivity predictions",
+  "url": "https://arxiv.org/abs/2612.47824v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
   "watched": []
  },
  {
@@ -86,6 +726,88 @@
   "watched": []
  },
  {
+  "abstract": "We predict a large chiral magnon splitting and zero-field exchange-driven thermal magnon spin transport in the insulating orthorhombic phase of the d-wave altermagnet CsCr₂S₂O. Using DFT+U, linear spin-wave theory and Boltzmann transport calculations, we trace both effects to ligand geometry. Linear Cr-O-Cr bridges mediate antiferromagnetic exchange, whereas bent Cr-S-Cr bridges mediate ferromagnetic exchange of nearly equal magnitude. This contrast splits magnons of opposite chirality without spin--orbit coupling. The chiral magnon splitting reaches about 30 meV, roughly ten times that measured in MnTe and hematite. The exchange-driven magnon spin current is purely transverse (dissipative spin Nernst effect) for temperature gradients along either in-plane crystal axis and purely longitudinal (spin Seebeck effect) for gradients along their bisectors. At 100 K, the maximum longitudinal coefficient is 1.8 meV/K per layer for an assumed magnon lifetime of 10 ps. Acoustic magnons contribute 99% of the net response, and momenta with local splittings below 10 meV contribute 72%. Increasing U reduces the peak splitting but enhances spin transport through magnon softening at fixed lifetime.",
+  "authors": [
+   "Nafise Rezaei",
+   "Alireza Qaiumzadeh",
+   "Artem R. Oganov",
+   "Mojtaba Alaei"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-30",
+  "focus": "computational",
+  "id": "3f51d2aa6286b5d0",
+  "kind": "preprint",
+  "kw_score": 8,
+  "matched": [
+   "softening",
+   "DFT",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-26",
+  "relevance": 1,
+  "score": 2,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "DFT+U, linear spin-wave theory and Boltzmann transport. Cr-O-Cr and Cr-S-Cr bridges give opposing exchange. At 100 K the maximum longitudinal coefficient is 1.8 meV/K per layer for an assumed 10 ps magnon lifetime.",
+   "impact": "Low relevance: magnon transport rather than phonon transport in the reader's projects.",
+   "what": "Predicts large chiral magnon splitting (about 30 meV) and exchange-driven thermal magnon spin transport in the altermagnet CsCr2S2O.",
+   "why": "Altermagnets could enable spin transport without spin-orbit coupling."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Large chiral magnon splitting and exchange-driven thermal spin transport in the insulating altermagnet CsCr₂S₂O",
+  "url": "https://arxiv.org/abs/2612.42638v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "The microscopic nature of polyamorphic transitions in tetrahedral network glasses remains a fundamental challenge, partly due to difficulties in identifying a proper order parameter. We find that the fraction of distorted tetrahedral motifs provides a natural order parameter. Using high-fidelity machine-learning interatomic potentials, we show that the transition between low-density and high-density amorphous silicon near 10 GPa is governed by a percolation transition satisfying both the scaling and hyperscaling relations of the 3D random percolation universality class. We further uncover a hidden crossover near 6.5 GPa that divides the low-density glass into two subregions. Above this pressure, the proliferation of bond-bending and rocking motions triggers anomalous properties: negative thermal expansion, a peak in tension--compression asymmetry, and elastic softening. Because these local motifs are tetrahedral rather than silicon-specific, this motif-based percolation framework should apply to other tetrahedral glasses.",
+  "authors": [
+   "Xu Zhibin",
+   "Li Mengmeng",
+   "Wang Xipeng",
+   "Zhang Huijun",
+   "Han Yilong"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-30",
+  "focus": "",
+  "id": "94fe487f40c97d2f",
+  "kind": "preprint",
+  "kw_score": 6,
+  "matched": [
+   "amorphous",
+   "glass",
+   "softening",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-28",
+  "relevance": 2,
+  "score": 3,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "High-fidelity MLIP simulations with the fraction of distorted tetrahedra as order parameter. A hidden crossover near 6.5 GPa divides the low-density glass, above which negative thermal expansion, a peak in tension-compression asymmetry and elastic softening appear.",
+   "impact": "Low-to-moderate relevance: an MLIP application to amorphous Si. The softening and anomalous properties are tangential to the reader's crystalline phonon work.",
+   "what": "Uses machine-learning interatomic potentials to show the low-to-high density amorphous silicon transition near 10 GPa is a 3D random percolation transition of distorted tetrahedral motifs.",
+   "why": "The microscopic nature of polyamorphic transitions in tetrahedral glasses lacks a proper order parameter."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Percolation and Hidden Structural Transitions in Amorphous Silicon",
+  "url": "https://arxiv.org/abs/2612.45105v1",
+  "venue": "arXiv · cond-mat.dis-nn",
+  "watched": []
+ },
+ {
   "abstract": "Chiral phonons can drive spin currents through angular momentum transfer and, as recent experiments show, carry effective magnetic moments comparable to an electron's. Predicting these moments requires identifying which of the many electronic transitions dominate. We find that, beyond the known mirror symmetry selection rule, occupation differences select the contributing transitions, while coupling and detuning set their splitting efficiency. Our first-principles multiband calculations show that an occupied, off-resonant band-edge transition dominates the Eprⁱmeprⁱme moment in monolayer MoS₂. A more strongly coupled transition near resonance remains inactive because both bands are empty. Large detunings weaken the symmetry-allowed E^prime response, explaining its experimentally unresolved splitting. Time-reversal breaking permits Eprⁱmeprⁱme splitting with horizontal mirror symmetry intact, while weak mirror breaking enables the observed cross-circular Raman readout at normal incidence. In WS₂, strong coupling and near resonance coincide at the occupied band edge. We predict a valley-center splitting per valley-polarized electron about 36 times that in MoS₂. Gates and light switch the band-edge contribution on and off. In WS₂, gating more than doubles the splitting efficiency before resonant absorption sets in. Our multiband criterion shows how to design giant phonon magnetic moments through band engineering and tune them by controlling carrier occupations.",
   "authors": [
    "Tingting Wang",
@@ -122,50 +844,6 @@
   ],
   "title": "Tunable Giant Phonon Magnetic Moments from Multiband Electron-Phonon Coupling",
   "url": "https://arxiv.org/abs/2612.46681v1",
-  "venue": "arXiv · cond-mat.mtrl-sci",
-  "watched": []
- },
- {
-  "abstract": "Machine learning interatomic potentials (MLIPs) have expanded system sizes and timescales accessible to accurate atomistic simulations, enabling microscopic descriptions of macroscopic molecular and material properties. Although equivariant representations systematically describe atomic geometry, spherical tensor product costs hinder accurate, fast and stable simulations of large, complex systems. We introduce EMBRACE, which separates angular resolution from the degree of directional tensor coupling. An exact factorization of irreducible Cartesian tensor products reuses shared contractions without changing the retained equivariant maps, while higher degree invariant projections encode finer angular correlations in scalar messages. On 3BPA, hybrid coupling approaches full tensor product force accuracy at substantially lower evaluation cost. Hybrid coupling also achieves high accuracy for both forces and liquid water polarizability in NequIP, demonstrating its transferability beyond EMBRACE. Across molecular and material benchmarks, EMBRACE supports accurate, fast and stable dynamics beyond training conditions and extends to a universal potential for demanding materials simulations.",
-  "authors": [
-   "Minwoo Kim",
-   "Yousung Jung"
-  ],
-  "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-30",
-  "focus": "computational",
-  "id": "31ac0f3b4c1c0955",
-  "kind": "preprint",
-  "kw_score": 8,
-  "matched": [
-   "NequIP",
-   "transferab",
-   "benchmark",
-   "MLIP",
-   "atomistic",
-   "simulation",
-   "materials"
-  ],
-  "mytools": [
-   "NequIP / Allegro"
-  ],
-  "published": "2026-12-29",
-  "relevance": 4,
-  "score": 11,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "An exact factorization of irreducible Cartesian tensor products reuses shared contractions, and higher-degree invariant projections encode finer angular correlations. Hybrid coupling nears full tensor-product force accuracy on 3BPA at lower cost, also helps NequIP on water polarizability, and extends to a universal potential. Code release not stated in the abstract.",
-   "impact": "Relevant to MLIP architecture and efficiency for the MACE/DeePMD-based projects (InGaAs, GaN, BAs). Stable dynamics beyond training conditions matters for phonon and MD κ. Check whether code and thermal benchmarks follow.",
-   "what": "Introduces EMBRACE, an equivariant MLIP that separates angular resolution from the degree of directional tensor coupling.",
-   "why": "Spherical tensor product costs limit accurate, fast and stable simulations of large systems."
-  },
-  "themes": [
-   "mlip"
-  ],
-  "title": "EMBRACE: Reformulating tensor coupling in equivariant interatomic potentials for efficient atomistic simulations",
-  "url": "https://arxiv.org/abs/2612.46233v1",
   "venue": "arXiv · cond-mat.mtrl-sci",
   "watched": []
  },
@@ -248,86 +926,6 @@
   "title": "Constant-Potential Machine Learning Force Field with Explicit Charging Response",
   "url": "https://arxiv.org/abs/2612.42846v1",
   "venue": "arXiv · physics.chem-ph",
-  "watched": []
- },
- {
-  "abstract": "We predict a large chiral magnon splitting and zero-field exchange-driven thermal magnon spin transport in the insulating orthorhombic phase of the d-wave altermagnet CsCr₂S₂O. Using DFT+U, linear spin-wave theory and Boltzmann transport calculations, we trace both effects to ligand geometry. Linear Cr-O-Cr bridges mediate antiferromagnetic exchange, whereas bent Cr-S-Cr bridges mediate ferromagnetic exchange of nearly equal magnitude. This contrast splits magnons of opposite chirality without spin--orbit coupling. The chiral magnon splitting reaches about 30 meV, roughly ten times that measured in MnTe and hematite. The exchange-driven magnon spin current is purely transverse (dissipative spin Nernst effect) for temperature gradients along either in-plane crystal axis and purely longitudinal (spin Seebeck effect) for gradients along their bisectors. At 100 K, the maximum longitudinal coefficient is 1.8 meV/K per layer for an assumed magnon lifetime of 10 ps. Acoustic magnons contribute 99% of the net response, and momenta with local splittings below 10 meV contribute 72%. Increasing U reduces the peak splitting but enhances spin transport through magnon softening at fixed lifetime.",
-  "authors": [
-   "Nafise Rezaei",
-   "Alireza Qaiumzadeh",
-   "Artem R. Oganov",
-   "Mojtaba Alaei"
-  ],
-  "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-30",
-  "focus": "computational",
-  "id": "3f51d2aa6286b5d0",
-  "kind": "preprint",
-  "kw_score": 8,
-  "matched": [
-   "softening",
-   "DFT",
-   "thermal"
-  ],
-  "mytools": [],
-  "published": "2026-12-26",
-  "relevance": 1,
-  "score": 2,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "DFT+U, linear spin-wave theory and Boltzmann transport. Cr-O-Cr and Cr-S-Cr bridges give opposing exchange. At 100 K the maximum longitudinal coefficient is 1.8 meV/K per layer for an assumed 10 ps magnon lifetime.",
-   "impact": "Low relevance: magnon transport rather than phonon transport in the reader's projects.",
-   "what": "Predicts large chiral magnon splitting (about 30 meV) and exchange-driven thermal magnon spin transport in the altermagnet CsCr2S2O.",
-   "why": "Altermagnets could enable spin transport without spin-orbit coupling."
-  },
-  "themes": [
-   "mlip"
-  ],
-  "title": "Large chiral magnon splitting and exchange-driven thermal spin transport in the insulating altermagnet CsCr₂S₂O",
-  "url": "https://arxiv.org/abs/2612.42638v1",
-  "venue": "arXiv · cond-mat.mtrl-sci",
-  "watched": []
- },
- {
-  "abstract": "Foundation machine-learning interatomic potentials are routinely fine-tuned on small density functional theory (DFT) datasets and judged by force error. Fine-tuning can lower this error and still move relaxed structures further from DFT. We study why this happens and whether changes in training can reduce it. We fine-tune two foundation potentials, Orb-v3 and SevenNet, on interfaces between hexagonal boron nitride and a siloxane and test them on eight structures left out of training. Fine-tuning lowers the force error at the DFT minimum on all eight. Yet when the models relax these minima, fine-tuned Orb-v3 moves the atoms further than its stock version on seven of them, and its mean displacement rises from 0.26 to 0.46 angstrom. SevenNet moves further on three and less on five. Using DFT Hessians, we split force error and displacement into vibrational modes. In fine-tuned Orb-v3, modes below 50 cm⁻¹ hold less than 2% of the squared force error at the minimum but over 90% of the squared displacement. Cancelling the force error along these soft modes removes 75 to 91% of the displacement on the four structures where this test finishes, while cancelling all the other force error removes at most about half. We then test three remedies. Weighting force errors by the inverse DFT Hessian helps on some structures but is unstable between seeds on one. Matching the curvature along soft modes removes two spurious unstable modes from SevenNet on one structure and lowers its displacement there from 0.61 to 0.38 angstrom, but raises it on three training structures. Averaging with the stock weights trades force accuracy for smaller displacement. No remedy is reliable. We recommend reporting relaxation error alongside force error.",
-  "authors": [
-   "Shrish Goel",
-   "Stephen A. Adeoye",
-   "Tridip Das"
-  ],
-  "cat": "papers",
-  "doi": "",
-  "first_seen": "2026-12-30",
-  "focus": "computational",
-  "id": "8d8729de94b52a2c",
-  "kind": "preprint",
-  "kw_score": 9,
-  "matched": [
-   "SevenNet",
-   "fine-tun",
-   "interface",
-   "DFT"
-  ],
-  "mytools": [],
-  "published": "2026-12-26",
-  "relevance": 5,
-  "score": 15,
-  "source": "arXiv",
-  "summary": {
-   "by": "claude",
-   "how": "Tested on eight held-out structures. Fine-tuned Orb-v3 raises mean displacement from 0.26 to 0.46 Å. Using DFT Hessians, modes below 50 cm⁻¹ hold under 2% of the squared force error but over 90% of the squared displacement. Three remedies were tested (Hessian-weighted forces, soft-mode curvature matching, weight averaging). None is reliable. The authors recommend reporting relaxation error alongside force error.",
-   "impact": "High relevance to MLIP failure modes, fine-tuning and interface work (GaN/Al2O3, BAs interfaces). The soft-mode error analysis relates to phonon accuracy, so it suggests checking relaxation error and low-frequency modes in the MLPhonon workflow and the Phonon Olympics comparison.",
-   "what": "Shows that fine-tuning foundation MLIPs (Orb-v3, SevenNet) on h-BN/siloxane interfaces lowers force error but can move relaxed structures further from the DFT minimum.",
-   "why": "Fine-tuned potentials are usually judged by force error, which may not reflect structural accuracy."
-  },
-  "themes": [
-   "mlip"
-  ],
-  "title": "Why Better Forces Can Mean Worse Structures in Fine-Tuned Interatomic Potentials",
-  "url": "https://arxiv.org/abs/2612.42744v1",
-  "venue": "arXiv · cond-mat.mtrl-sci",
   "watched": []
  },
  {
@@ -504,6 +1102,179 @@
   "watched": []
  },
  {
+  "abstract": "Machine learning interatomic potentials (MLIPs) have expanded system sizes and timescales accessible to accurate atomistic simulations, enabling microscopic descriptions of macroscopic molecular and material properties. Although equivariant representations systematically describe atomic geometry, spherical tensor product costs hinder accurate, fast and stable simulations of large, complex systems. We introduce EMBRACE, which separates angular resolution from the degree of directional tensor coupling. An exact factorization of irreducible Cartesian tensor products reuses shared contractions without changing the retained equivariant maps, while higher degree invariant projections encode finer angular correlations in scalar messages. On 3BPA, hybrid coupling approaches full tensor product force accuracy at substantially lower evaluation cost. Hybrid coupling also achieves high accuracy for both forces and liquid water polarizability in NequIP, demonstrating its transferability beyond EMBRACE. Across molecular and material benchmarks, EMBRACE supports accurate, fast and stable dynamics beyond training conditions and extends to a universal potential for demanding materials simulations.",
+  "authors": [
+   "Minwoo Kim",
+   "Yousung Jung"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-30",
+  "focus": "computational",
+  "id": "31ac0f3b4c1c0955",
+  "kind": "preprint",
+  "kw_score": 8,
+  "matched": [
+   "NequIP",
+   "transferab",
+   "benchmark",
+   "MLIP",
+   "atomistic",
+   "simulation",
+   "materials"
+  ],
+  "mytools": [
+   "NequIP / Allegro"
+  ],
+  "published": "2026-12-29",
+  "relevance": 4,
+  "score": 11,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "An exact factorization of irreducible Cartesian tensor products reuses shared contractions, and higher-degree invariant projections encode finer angular correlations. Hybrid coupling nears full tensor-product force accuracy on 3BPA at lower cost, also helps NequIP on water polarizability, and extends to a universal potential. Code release not stated in the abstract.",
+   "impact": "Relevant to MLIP architecture and efficiency for the MACE/DeePMD-based projects (InGaAs, GaN, BAs). Stable dynamics beyond training conditions matters for phonon and MD κ. Check whether code and thermal benchmarks follow.",
+   "what": "Introduces EMBRACE, an equivariant MLIP that separates angular resolution from the degree of directional tensor coupling.",
+   "why": "Spherical tensor product costs limit accurate, fast and stable simulations of large systems."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "EMBRACE: Reformulating tensor coupling in equivariant interatomic potentials for efficient atomistic simulations",
+  "url": "https://arxiv.org/abs/2612.46233v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "The ongoing trend toward higher power density and miniaturization in microelectronics has established interfacial thermal resistance (ITR) as a critical bottleneck for heat dissipation. Current research on ITR predominantly focuses on conductive heat transfer at interfaces, often neglecting the potential role of radiative heat transfer. This study investigates the synergistic mechanism between radiative and contact conduction across an interface employing aluminum nitride (AlN) ceramic as a thermal interface material (TIM). The thermal transport characteristics at the interface between AlN and a doped Si/SiC heat source were systematically analyzed under varying contact pressures and surface roughness conditions. A combined theoretical framework, integrating fluctuational electrodynamics and the Persson contact mechanics model, reveals that under a temperature difference of 400 K, a contact pressure of 0.1 MPa, and with CMP-finished surfaces, the near-field radiative contribution at the Si–AlN interface accounts for approximately 15% of the total interfacial heat flux and increases with increasing temperature. This enhancement is attributed to surface plasmon polariton–surface phonon polariton (SPhP) coupling at the Si–AlN interface and SPhP–SPhP coupling at the SiC–AlN interface. The findings clarify the significant role of radiative heat transfer in reducing ITR for AlN-based TIMs, providing a theoretical foundation and a novel design perspective for the thermal management of next-generation microelectronic devices.",
+  "authors": [
+   "Zhekai Chen",
+   "Xingyu Yao",
+   "Yue Yang"
+  ],
+  "cat": "papers",
+  "doi": "10.1063/5.0362933",
+  "first_seen": "2026-12-30",
+  "focus": "computational",
+  "id": "c3d9355608508e94",
+  "kind": "paper",
+  "kw_score": 16,
+  "matched": [
+   "phonon",
+   "TIM",
+   "TIMs",
+   "AlN",
+   "SiC",
+   "interface",
+   "roughness",
+   "heat",
+   "thermal"
+  ],
+  "mytools": [],
+  "published": "2026-12-29",
+  "relevance": 2,
+  "score": 13,
+  "source": "Crossref",
+  "summary": {
+   "by": "claude",
+   "how": "Theory framework analyzed under varying contact pressure and surface roughness. At ΔT = 400 K, 0.1 MPa and CMP-finished surfaces, near-field radiation is about 15% of total interfacial heat flux at the Si–AlN interface, and it grows with temperature. The abstract attributes this to plasmon–phonon-polariton and SPhP–SPhP coupling.",
+   "impact": "Low-to-moderate relevance: a continuum/electrodynamics view of interfaces, not atomistic. It could be a side note for the GaN/Al2O3 interface and GaN HEMT packaging work, as a reminder that near-field radiation can add to interface conductance.",
+   "what": "Combines fluctuational electrodynamics with the Persson contact mechanics model to study radiative plus contact-conductive heat transfer between a doped Si/SiC heat source and an AlN thermal interface material.",
+   "why": "Interfacial thermal resistance is a bottleneck for heat removal in dense microelectronics, and prior work mostly ignores radiative transfer across the interface."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "Synergistic effect of radiative and conductive heat transfer between electronic chip and AlN TIM",
+  "url": "https://doi.org/10.1063/5.0362933",
+  "venue": "Applied Physics Letters",
+  "watched": []
+ },
+ {
+  "abstract": "Foundation machine-learning interatomic potentials are routinely fine-tuned on small density functional theory (DFT) datasets and judged by force error. Fine-tuning can lower this error and still move relaxed structures further from DFT. We study why this happens and whether changes in training can reduce it. We fine-tune two foundation potentials, Orb-v3 and SevenNet, on interfaces between hexagonal boron nitride and a siloxane and test them on eight structures left out of training. Fine-tuning lowers the force error at the DFT minimum on all eight. Yet when the models relax these minima, fine-tuned Orb-v3 moves the atoms further than its stock version on seven of them, and its mean displacement rises from 0.26 to 0.46 angstrom. SevenNet moves further on three and less on five. Using DFT Hessians, we split force error and displacement into vibrational modes. In fine-tuned Orb-v3, modes below 50 cm⁻¹ hold less than 2% of the squared force error at the minimum but over 90% of the squared displacement. Cancelling the force error along these soft modes removes 75 to 91% of the displacement on the four structures where this test finishes, while cancelling all the other force error removes at most about half. We then test three remedies. Weighting force errors by the inverse DFT Hessian helps on some structures but is unstable between seeds on one. Matching the curvature along soft modes removes two spurious unstable modes from SevenNet on one structure and lowers its displacement there from 0.61 to 0.38 angstrom, but raises it on three training structures. Averaging with the stock weights trades force accuracy for smaller displacement. No remedy is reliable. We recommend reporting relaxation error alongside force error.",
+  "authors": [
+   "Shrish Goel",
+   "Stephen A. Adeoye",
+   "Tridip Das"
+  ],
+  "cat": "papers",
+  "doi": "",
+  "first_seen": "2026-12-30",
+  "focus": "computational",
+  "id": "8d8729de94b52a2c",
+  "kind": "preprint",
+  "kw_score": 9,
+  "matched": [
+   "SevenNet",
+   "fine-tun",
+   "interface",
+   "DFT"
+  ],
+  "mytools": [],
+  "published": "2026-12-26",
+  "relevance": 5,
+  "score": 15,
+  "source": "arXiv",
+  "summary": {
+   "by": "claude",
+   "how": "Tested on eight held-out structures. Fine-tuned Orb-v3 raises mean displacement from 0.26 to 0.46 Å. Using DFT Hessians, modes below 50 cm⁻¹ hold under 2% of the squared force error but over 90% of the squared displacement. Three remedies were tested (Hessian-weighted forces, soft-mode curvature matching, weight averaging). None is reliable. The authors recommend reporting relaxation error alongside force error.",
+   "impact": "High relevance to MLIP failure modes, fine-tuning and interface work (GaN/Al2O3, BAs interfaces). The soft-mode error analysis relates to phonon accuracy, so it suggests checking relaxation error and low-frequency modes in the MLPhonon workflow and the Phonon Olympics comparison.",
+   "what": "Shows that fine-tuning foundation MLIPs (Orb-v3, SevenNet) on h-BN/siloxane interfaces lowers force error but can move relaxed structures further from the DFT minimum.",
+   "why": "Fine-tuned potentials are usually judged by force error, which may not reflect structural accuracy."
+  },
+  "themes": [
+   "mlip"
+  ],
+  "title": "Why Better Forces Can Mean Worse Structures in Fine-Tuned Interatomic Potentials",
+  "url": "https://arxiv.org/abs/2612.42744v1",
+  "venue": "arXiv · cond-mat.mtrl-sci",
+  "watched": []
+ },
+ {
+  "abstract": "Silicon channels in nanosheet, Forksheet and complementary field-effect transistors (CFETs) are a few nanometers thick and conduct heat poorly, yet simulations often use bulk or assumed values. The phonon Boltzmann transport equation (BTE) is solved for rectangular silicon sheets. The model is fitted only to bulk silicon data and agrees with measured nanowires within −4% to +14% for diameters of 37–115 nm; results for 3–10 nm sheets remain extrapolations. At 300 K, a 7 nm × 23 nm sheet conducts 8.5 W m−1 K−1, 18 times below bulk silicon and 5.8 times below the value used previously. A closed-form equation reproduces BTE results for 3–10 nm thick, 10–50 nm wide sheets at 250–600 K within 2.2%. Wall scattering causes about 77% of the sheet thermal resistance; partly specular walls, calibrated on silicon layers on oxide, could raise the conductivity about 1.7 times. In device simulations, this conductivity raises thermal resistance 2.0–2.2 times in nanosheet, Forksheet and lower CFET devices (about 1.5–1.7 times with partly specular walls) and 1.2 times in the upper CFET. The increase falls to 1.45 with lower source/drain conductivity and 1.4 with a thicker substrate. The equation lets device simulators include size-dependent channel conductivity.",
+  "authors": [
+   "Bhubesh Chander Joshi"
+  ],
+  "cat": "papers",
+  "doi": "10.1149/2162-8777/aed377",
+  "first_seen": "2026-12-30",
+  "focus": "computational",
+  "id": "75fe2ce1ea468749",
+  "kind": "paper",
+  "kw_score": 15,
+  "matched": [
+   "phonon",
+   "BTE",
+   "self-heating",
+   "transistor",
+   "substrate",
+   "oxide",
+   "heat",
+   "thermal",
+   "simulation"
+  ],
+  "mytools": [],
+  "published": "2026-12-28",
+  "relevance": 4,
+  "score": 18,
+  "source": "OpenAlex",
+  "summary": {
+   "by": "claude",
+   "how": "The model is fitted only to bulk Si data and agrees with measured nanowires (37–115 nm) within −4% to +14%. A 7 nm × 23 nm sheet gives 8.5 W/m/K at 300 K, 18 times below bulk. The closed form matches BTE within 2.2%. Wall scattering causes about 77% of the resistance. Device thermal resistance rises 2.0–2.2 times in nanosheet, Forksheet and lower CFET devices. Results for 3–10 nm sheets are extrapolations.",
+   "impact": "Highly relevant to the GaN/AlGaN HEMT multiscale thermal modeling project and to JAX-BTE. It follows the same chain: BTE-derived size-dependent κ, then a compact model for device self-heating. The closed-form reduction and the boundary specularity treatment are worth borrowing.",
+   "what": "Solves the phonon BTE for rectangular silicon sheets and gives a closed-form size- and temperature-dependent thermal conductivity. The equation is then used in device simulations of nanosheet, Forksheet and CFET transistors.",
+   "why": "Channels a few nm thick conduct heat poorly, yet device simulators often use bulk or assumed conductivities, which underestimates self-heating."
+  },
+  "themes": [
+   "device",
+   "bte"
+  ],
+  "title": "Size and Temperature-Dependent Thermal Conductivity of Silicon Channel Sheets: A Phonon-BTE Model and its Effect on Self-Heating in Nanosheet, Forksheet, and CFET Devices",
+  "url": "https://doi.org/10.1149/2162-8777/aed377",
+  "venue": "ECS Journal of Solid State Science and Technology",
+  "watched": []
+ },
+ {
   "abstract": "Finite-temperature molecular dynamics requires accurate interatomic potentials and extensive sampling. Here we introduce DPA4-OpenMD, a universal machine-learning interatomic potential for such simulations. Its open training dataset, OpenMD, spans 83 elements and combines chemically diverse crystals from databases and structure searches with configurations selected from molecular dynamics trajectories of these crystals at 50--4000 K and 0--10 GPa. Although OpenMD contains only 3.1 million configurations labeled using density functional theory, 97% fewer than in the OMat24 training set, DPA4-OpenMD generally matches or outperforms its OMat24-trained counterpart and other universal potentials in tests of defect energetics, solid--solid phase transitions, melting points and lattice thermal conductivity. In a single-GPU benchmark, it achieves 4.3--19.5 times the estimated saturated throughput of MACE-OMat, PET-MAD and MatterSim and accommodates at least twice as many atoms. We use DPA4-OpenMD to screen scandium nitride alloys for low lattice thermal conductivity, identifying tantalum as the most effective of five proposed dopants. The fine-tuned model predicts lithium self-diffusion coefficients directly from room-temperature simulations of solid electrolytes, revealing microscopic migration pathways. The accuracy and computational efficiency of DPA4-OpenMD make it practical to predict how material properties vary with composition, temperature and pressure across diverse materials, and to identify the atomic processes that drive those changes.",
   "authors": [
    "Jing Wu",
@@ -553,95 +1324,6 @@
   "title": "Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential",
   "url": "https://arxiv.org/abs/2612.46237v1",
   "venue": "arXiv · cond-mat.mtrl-sci",
-  "watched": []
- },
- {
-  "abstract": "Silicon channels in nanosheet, Forksheet and complementary field-effect transistors (CFETs) are a few nanometers thick and conduct heat poorly, yet simulations often use bulk or assumed values. The phonon Boltzmann transport equation (BTE) is solved for rectangular silicon sheets. The model is fitted only to bulk silicon data and agrees with measured nanowires within −4% to +14% for diameters of 37–115 nm; results for 3–10 nm sheets remain extrapolations. At 300 K, a 7 nm × 23 nm sheet conducts 8.5 W m−1 K−1, 18 times below bulk silicon and 5.8 times below the value used previously. A closed-form equation reproduces BTE results for 3–10 nm thick, 10–50 nm wide sheets at 250–600 K within 2.2%. Wall scattering causes about 77% of the sheet thermal resistance; partly specular walls, calibrated on silicon layers on oxide, could raise the conductivity about 1.7 times. In device simulations, this conductivity raises thermal resistance 2.0–2.2 times in nanosheet, Forksheet and lower CFET devices (about 1.5–1.7 times with partly specular walls) and 1.2 times in the upper CFET. The increase falls to 1.45 with lower source/drain conductivity and 1.4 with a thicker substrate. The equation lets device simulators include size-dependent channel conductivity.",
-  "authors": [
-   "Bhubesh Chander Joshi"
-  ],
-  "cat": "papers",
-  "doi": "10.1149/2162-8777/aed377",
-  "first_seen": "2026-12-30",
-  "focus": "computational",
-  "id": "75fe2ce1ea468749",
-  "kind": "paper",
-  "kw_score": 15,
-  "matched": [
-   "phonon",
-   "BTE",
-   "self-heating",
-   "transistor",
-   "substrate",
-   "oxide",
-   "heat",
-   "thermal",
-   "simulation"
-  ],
-  "mytools": [],
-  "published": "2026-12-28",
-  "relevance": 4,
-  "score": 18,
-  "source": "OpenAlex",
-  "summary": {
-   "by": "claude",
-   "how": "The model is fitted only to bulk Si data and agrees with measured nanowires (37–115 nm) within −4% to +14%. A 7 nm × 23 nm sheet gives 8.5 W/m/K at 300 K, 18 times below bulk. The closed form matches BTE within 2.2%. Wall scattering causes about 77% of the resistance. Device thermal resistance rises 2.0–2.2 times in nanosheet, Forksheet and lower CFET devices. Results for 3–10 nm sheets are extrapolations.",
-   "impact": "Highly relevant to the GaN/AlGaN HEMT multiscale thermal modeling project and to JAX-BTE. It follows the same chain: BTE-derived size-dependent κ, then a compact model for device self-heating. The closed-form reduction and the boundary specularity treatment are worth borrowing.",
-   "what": "Solves the phonon BTE for rectangular silicon sheets and gives a closed-form size- and temperature-dependent thermal conductivity. The equation is then used in device simulations of nanosheet, Forksheet and CFET transistors.",
-   "why": "Channels a few nm thick conduct heat poorly, yet device simulators often use bulk or assumed conductivities, which underestimates self-heating."
-  },
-  "themes": [
-   "device",
-   "bte"
-  ],
-  "title": "Size and Temperature-Dependent Thermal Conductivity of Silicon Channel Sheets: A Phonon-BTE Model and its Effect on Self-Heating in Nanosheet, Forksheet, and CFET Devices",
-  "url": "https://doi.org/10.1149/2162-8777/aed377",
-  "venue": "ECS Journal of Solid State Science and Technology",
-  "watched": []
- },
- {
-  "abstract": "The ongoing trend toward higher power density and miniaturization in microelectronics has established interfacial thermal resistance (ITR) as a critical bottleneck for heat dissipation. Current research on ITR predominantly focuses on conductive heat transfer at interfaces, often neglecting the potential role of radiative heat transfer. This study investigates the synergistic mechanism between radiative and contact conduction across an interface employing aluminum nitride (AlN) ceramic as a thermal interface material (TIM). The thermal transport characteristics at the interface between AlN and a doped Si/SiC heat source were systematically analyzed under varying contact pressures and surface roughness conditions. A combined theoretical framework, integrating fluctuational electrodynamics and the Persson contact mechanics model, reveals that under a temperature difference of 400 K, a contact pressure of 0.1 MPa, and with CMP-finished surfaces, the near-field radiative contribution at the Si–AlN interface accounts for approximately 15% of the total interfacial heat flux and increases with increasing temperature. This enhancement is attributed to surface plasmon polariton–surface phonon polariton (SPhP) coupling at the Si–AlN interface and SPhP–SPhP coupling at the SiC–AlN interface. The findings clarify the significant role of radiative heat transfer in reducing ITR for AlN-based TIMs, providing a theoretical foundation and a novel design perspective for the thermal management of next-generation microelectronic devices.",
-  "authors": [
-   "Zhekai Chen",
-   "Xingyu Yao",
-   "Yue Yang"
-  ],
-  "cat": "papers",
-  "doi": "10.1063/5.0362933",
-  "first_seen": "2026-12-30",
-  "focus": "computational",
-  "id": "c3d9355608508e94",
-  "kind": "paper",
-  "kw_score": 16,
-  "matched": [
-   "phonon",
-   "TIM",
-   "TIMs",
-   "AlN",
-   "SiC",
-   "interface",
-   "roughness",
-   "heat",
-   "thermal"
-  ],
-  "mytools": [],
-  "published": "2026-12-29",
-  "relevance": 2,
-  "score": 13,
-  "source": "Crossref",
-  "summary": {
-   "by": "claude",
-   "how": "Theory framework analyzed under varying contact pressure and surface roughness. At ΔT = 400 K, 0.1 MPa and CMP-finished surfaces, near-field radiation is about 15% of total interfacial heat flux at the Si–AlN interface, and it grows with temperature. The abstract attributes this to plasmon–phonon-polariton and SPhP–SPhP coupling.",
-   "impact": "Low-to-moderate relevance: a continuum/electrodynamics view of interfaces, not atomistic. It could be a side note for the GaN/Al2O3 interface and GaN HEMT packaging work, as a reminder that near-field radiation can add to interface conductance.",
-   "what": "Combines fluctuational electrodynamics with the Persson contact mechanics model to study radiative plus contact-conductive heat transfer between a doped Si/SiC heat source and an AlN thermal interface material.",
-   "why": "Interfacial thermal resistance is a bottleneck for heat removal in dense microelectronics, and prior work mostly ignores radiative transfer across the interface."
-  },
-  "themes": [
-   "device"
-  ],
-  "title": "Synergistic effect of radiative and conductive heat transfer between electronic chip and AlN TIM",
-  "url": "https://doi.org/10.1063/5.0362933",
-  "venue": "Applied Physics Letters",
   "watched": []
  },
  {

@@ -1,5 +1,113 @@
 [
  {
+  "abstract": "Band structure unfolding made easy! Topics: ab-initio, band-structure-unfolding, computational-chemistry, computational-materials-science, defects, dft, disorder, electronic-structure, symmetry-breaking, unfolding, vasp.",
+  "authors": [
+   "SMTG-Bham"
+  ],
+  "cat": "industry",
+  "created": "2022-02-20",
+  "doi": "",
+  "first_seen": "2026-12-31",
+  "focus": "",
+  "id": "22eb466fb218ae69",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "materials",
+   "chemistry"
+  ],
+  "mytools": [],
+  "published": "2026-12-30",
+  "relevance": 2,
+  "score": -1,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 72,
+  "summary": {
+   "by": "claude",
+   "how": "Python package for ab-initio band-structure unfolding; usage details are not stated in the provided text.",
+   "impact": "Modest relevance: could help interpret electronic structure of VASP supercells with defects, e.g. alloys or dislocation cores, but it covers electrons rather than phonons.",
+   "what": "easyunfold, a Python repository from the SMTG-Bham group for band structure unfolding, with topics including VASP, DFT, defects and disorder.",
+   "why": "Unfolding makes supercell band structures of defective or disordered systems interpretable."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "SMTG-Bham/easyunfold",
+  "url": "https://github.com/SMTG-Bham/easyunfold",
+  "venue": "GitHub · Python",
+  "watched": []
+ },
+ {
+  "abstract": "Overview This release has mostly updates of packages and their libraries and bugfixes. Also some performance improvements are included. Changelog This release includes the following changes: New features for fix gemc and bug fixes for fix gemc and fix gcme (Stan Moore, SNL) PR #5288 Refresh box geometry, ghost cutoffs and more for MC package fixes with box changing fixes active (Zheng Qian-Chen, Central South University) PR #5353 Update the ML-RUNNER package to use version 2.1 of the RuNNer library (Redouan El Haouari and the RuNNer team, Ruhr-Uni Bochum) PR #5383 Add support for gravitational forces to KSPACE (Joel Clemmer, SNL) PR #5318 Add support for combining comm mode multi with fix rigid/small (Joel Clemmer, SNL) PR #5339 Significant update of the documentation for GRANULAR , multiple bug fixes, updates and missing KOKKOS features (Joel Clemmer, SNL) PR #5390 Update vendored copy of KISSFFT to the latest version, also add support for OpenMP and vectorization (Axel Kohlmeyer, Temple U) PR #5369 Bugfixes and improvements for the SPIN package (Julien Tranchida, CEA, and Matthieu Verstraete Universities of Utrecht and Liege) PR #5281 , PR #5282 , PR #5316 , PR #5331 , PR #5363 , PR #5368 Bugfixes for barostat related issues with the Nose-Hoover versions of fix rigid and fix rigid/small (Trung Nguyen, U Chicago) PR #5299 Bugfixes and improvement for ML-IAP with KOKKOS (Yeongjun Yoon, Hanyang University), PR #5290 , PR #5291 Expand test coverage for MEAM pair style and apply performance improvements used for Tersoff and sw (Axel Kohlmeyer, Temple U) PR #5340 Many small bug fixes, minor code improvements and refactoring, and updates for coding style, build system, testing, documentation, and formatting (multiple authors): PR #5227 , PR #5266 , PR #5287 , PR #5327 , PR…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-31",
+  "focus": "",
+  "id": "e7b44e983e0a3ada",
+  "kind": "tool",
+  "kw_score": 6,
+  "matched": [],
+  "mytools": [
+   "LAMMPS"
+  ],
+  "published": "2026-12-30",
+  "relevance": 3,
+  "score": 6,
+  "source": "GitHub releases",
+  "summary": {
+   "by": "claude",
+   "how": "Includes an update of the ML-RUNNER package to RuNNer library version 2.1, bug fixes for ML-IAP with KOKKOS, performance improvements for MEAM, Tersoff and Stillinger-Weber, new fix gemc fixes and an updated vendored KISSFFT with OpenMP and vectorization support.",
+   "impact": "Relevant because LAMMPS is a core tool for thermal MD. The ML-IAP with KOKKOS fixes and the Tersoff/SW performance work may matter for MLIP-based MD (DeePMD/MACE) on GPUs; worth updating and checking the changelog for compatibility with the GaN and InGaAs workflows.",
+   "what": "LAMMPS feature release of 30 December 2026 with package and library updates, bug fixes and some performance improvements.",
+   "why": "Routine maintenance and feature release."
+  },
+  "themes": [],
+  "title": "LAMMPS Feature release 30 December 2026",
+  "url": "https://github.com/lammps/lammps/releases/tag/patch_30Dec2026",
+  "venue": "LAMMPS",
+  "watched": []
+ },
+ {
+  "abstract": "AI drove a lot of what happened in the chip industry in 2026, and it stretched the limits of semiconductor design, verification, manufacturing, and test. Chipmakers are pushing processes into the angstrom range, and they are simultaneously packing more of different kinds of dies into an advanced package to get better performance. That, in turn, creates new challenges for power optimization, thermal management, and reliability over time. New metrics, like performance per watt and terabits per second are reshaping how data moves, and AI is redefining how much data needs to move, and where it is processed. There are new interconnects, new materials, and novel architectures, and all of it is being abstracted up to enable chip-system-package co-design. Collectively, these changes are fundamental. They set the stage for massive changes at every level of technology. Below is a compendium of special reports that address what’s changing and why, and how these changes will impact the chip industry and engineers tomorrow, next year, and for the foreseeable future. Quick Links Process Technology & Manufacturing Chiplets & Advanced Packaging Memory & Storage Photonics & Optical Interconnects Chip Design, Verification & Security AI & Data Center Architecture Power & Thermal Management Test, Inspection & Reliability Robotics & Medical Devices Capacity, Investment & Workforce Process Technology & Manufacturing Special Report Foundry Capacity Is Limiting Who Competes At Leading Edge Nodes But the inability to utilize leading-edge process nodes has created opportunities for small and midsize chip developers in multi-die design, along with some sophisticated architectural design tradeoffs. High-NA EUV: The Next Generation Of AI Chipmaking Emerges Finer features, simpler patterning, and…",
+  "authors": [],
+  "cat": "industry",
+  "doi": "",
+  "first_seen": "2026-12-31",
+  "focus": "",
+  "id": "d0078162c209f40a",
+  "kind": "news",
+  "kw_score": 13,
+  "matched": [
+   "chiplet",
+   "semiconductor",
+   "packaging",
+   "reliability",
+   "thermal",
+   "materials"
+  ],
+  "mytools": [],
+  "published": "2026-12-30",
+  "relevance": 3,
+  "score": 13,
+  "source": "Semiconductor Engineering",
+  "summary": {
+   "by": "claude",
+   "how": "A curated list of links to special reports across topic areas, including Power & Thermal Management and Chiplets & Advanced Packaging; no new data in the excerpt.",
+   "impact": "Useful as an industry-trend index for electronics thermal management and advanced packaging relevant to industry job interests; the thermal-management reports are the ones to skim. No direct project link to GaN HEMT modeling.",
+   "what": "Semiconductor Engineering year-end compendium of its 2026 special reports on where the chip industry is heading, from process technology, chiplets and advanced packaging to power and thermal management and reliability.",
+   "why": "AI drove much of 2026 chip-industry activity and the packing of multiple die types into advanced packages creates new challenges for power, thermal management and reliability."
+  },
+  "themes": [
+   "device"
+  ],
+  "title": "What This Year’s Special Reports Say About Where Chips Are Headed",
+  "url": "https://semiengineering.com/what-2026s-special-reports-say-about-where-chips-are-headed/",
+  "venue": "Semiconductor Engineering",
+  "watched": []
+ },
+ {
   "abstract": "Weighted Ensemble simulation framework in Python Topics: enhanced-sampling, molecular-dynamics, simulation, weighted-ensemble.",
   "authors": [
    "ADicksonLab"
