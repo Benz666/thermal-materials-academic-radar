@@ -1,0 +1,159 @@
+{
+ "summaries": {
+  "5ec88e32d8cacffd": {
+   "what": "Presents auto-kappa-MLIP, an automated workflow that plugs universal MLIPs into anharmonic lattice dynamics, and benchmarks NequIP-OAM-XL and MACE-MPA-0 against PBE DFT for κ_L of 293 materials.",
+   "why": "To quantify how reliable universal MLIPs are for lattice thermal conductivity, since accurate κ_L with uMLIPs remains a challenge.",
+   "how": "Compares κ_L (NequIP-OAM-XL SRME 0.17, MACE-MPA-0 SRME 0.37), shell-by-shell IFC2/IFC3 errors, and mode-resolved analysis of BiLaPd, AuCs and PbTe. Swapping only DFT IFC3 changes κ_L by 14-20%.",
+   "impact": "Directly relevant to the InGaAs alloys (DP vs MACE for κ), MLPhonon, and GaN/AlGaN MLIP pipeline projects: shows IFC3 error growing with distance and suggests constraining harmonic dispersion and IFC3 in training. The workflow is also a comparison point for MLPhonon. Must read.",
+   "relevance": 5
+  },
+  "ea03fd3b17c8cae1": {
+   "what": "First-principles study of bulk 3R-MoS2 with three- and four-phonon scattering, giving 52.18 (in-plane) and 1.79 (cross-plane) W/m/K at 300 K.",
+   "why": "The influence of four-phonon scattering on 3R-MoS2 thermal conductivity was unclear.",
+   "how": "Anharmonic lattice dynamics with 3ph and 4ph scattering. Phonons below ~2 THz carry 86.7% of cross-plane κ in the 3ph calculation, and four-phonon scattering cuts their contribution by more than 95%. The in-plane/cross-plane ratio rises from 11.95 to 29.21.",
+   "impact": "Low-to-moderate relevance: no listed project uses 3R-MoS2, but the four-phonon treatment is a useful reference for BAs and strongly anharmonic materials.",
+   "relevance": 2
+  },
+  "7c86885aeab1508e": {
+   "what": "First-principles NEGF study of strain-controlled phonon transport in MoS2 monolayers, bilayers and MoS2/WS2 heterobilayers.",
+   "why": "To understand how strain can tune heat transport in layered TMDs for nanoscale thermal management.",
+   "how": "NEGF with first-principles dynamical matrices. 8% biaxial compression raises κ by 24.10% and tension lowers it by up to 10.93%. Bilayer conductance stays near the additive monolayer limit, and in-plane strain matters more than cross-plane compression.",
+   "impact": "Low relevance to the listed projects (2D vdW materials, not GaN/InGaAs/BAs). The NEGF approach offers a small methodological contrast to BTE-based interface work.",
+   "relevance": 2
+  },
+  "5e4f1efbd1623ed3": {
+   "what": "Systematic comparison of nine MLIPs (from-scratch vs fine-tuned MACE foundation models) on reaction energies and barriers for 141 catalytic reactions.",
+   "why": "MLIP performance depends strongly on training-set design, and the needed configurations for transferable catalytic MLIPs were unclear.",
+   "how": "From-scratch models with 5-10% perturbed high-energy configurations cut errors more than twofold. Fine-tuned models generalized better out of distribution. The best model was fine-tuned on 49,860 configurations and screened 90,781 bimetallic alloys at 0.15 eV MAE.",
+   "impact": "Moderate: the findings on data sampling (MD/perturbed configurations) and fine-tuning vs from-scratch training of MACE inform MLIP data efficiency for InGaAs, BAs and GaN/AlGaN, though it is a catalysis study.",
+   "relevance": 3
+  },
+  "b54ea97090164a01": {
+   "what": "Shows that the harmonic phonon spectrum controls anharmonic scattering strength in cubic BAs, with an ab initio model predicting room-temperature κ of 1649 W/m/K.",
+   "why": "Measured κ (~1600 W/m/K) exceeds the ~1200 W/m/K predicted for a defect-free crystal with four-phonon scattering, a discrepancy that was unexpected.",
+   "how": "Ab initio model with accurate harmonic dynamics, which matches measured optical phonon frequencies and gives weaker scattering. Frequency shifts alter phonon populations and reduce inverse-frequency weights of allowed collisions.",
+   "impact": "Very relevant to the boron arsenide project (active-learning MLIPs, lattice dynamics): an MLIP that is too soft harmonically will overestimate scattering, a concrete failure mode to check. Also ties to heat removal in transistors.",
+   "relevance": 5
+  },
+  "691e562c87e778e0": {
+   "what": "Computes electrically generated phonon angular momentum and torque in chiral tellurium.",
+   "why": "A temperature gradient was recently shown to produce a torque in chiral Te. This asks whether a d.c. current at uniform temperature can do the same.",
+   "how": "First-principles electronic structure and electron-phonon coupling combined with machine-learned anharmonic lattice dynamics, computed mode by mode without fitted lifetimes. Detection needs local thermometry because Peltier heating can mimic the signal.",
+   "impact": "Low relevance to the current projects. Only loosely connected through ML anharmonic lattice dynamics and phonon angular momentum.",
+   "relevance": 2
+  },
+  "a5b0613916003ae8": {
+   "what": "Review of polymer thermal conductivity covering chain alignment, morphology control and filler composites.",
+   "why": "Electronics packaging and thermal interface materials need polymers that conduct heat, but most pure polymers are poor conductors.",
+   "how": "Literature review. Drawn polyethylene fibers report ~10^2 W/m/K along the draw direction, and model analysis suggests a ~1 W/m/K matrix is needed for composites above 20 W/m/K. Also discusses MD simulations of transport factors.",
+   "impact": "Low relevance to the listed projects. Only background on packaging and thermal interface materials for industry context.",
+   "relevance": 1
+  },
+  "0e1c9a8c14b86aaf": {
+   "what": "Ab initio many-body perturbation theory study of phonon-assisted photoluminescence and exciton dynamics in 2D h-SiC, benchmarked against h-BN.",
+   "why": "Phonon-assisted emission reveals exciton-phonon interactions in semiconductors.",
+   "how": "Finite-momentum Bethe-Salpeter calculations with explicit exciton-phonon matrix elements. E' LO/TO phonons dominate the sidebands, and the bright-exciton lifetime is about 300 fs at 10 K.",
+   "impact": "Low relevance: optical/exciton physics of 2D materials, not thermal transport.",
+   "relevance": 1
+  },
+  "ba540b4b7ab56373": {
+   "what": "Introduces intrinsic irreducible Cartesian tensor carriers (ICTC) and the HPX implementation for fast equivariant MLIPs, with exact conversion of MACE models.",
+   "why": "Equivariant MLIPs are accurate and transferable but slower than invariant ones, because of redundant Cartesian arrays or costly Clebsch-Gordan products.",
+   "how": "Stores rank-l tensors in 2l+1 components. HPX gives median speedups of 5.17x (inference) and 2.80x (training) over cuEquivariance-accelerated MACE on one A100, with over 90% lower peak memory. It exports fine-tuned models as native MACE checkpoints and runs a 1.16-million-atom Li7P3S11 system.",
+   "impact": "Relevant to GPU-accelerated MACE use in the InGaAs, BAs and GaN/AlGaN projects: faster MACE inference and training, and native checkpoint export, could speed large-cell MD and force-constant workflows. Whether code is released is not stated in the abstract.",
+   "relevance": 4
+  },
+  "e5f4d85f792311a1": {
+   "what": "Tucker-decomposition compression of the Wannier-representation electron-phonon vertex, as an alternative to SVD-based schemes.",
+   "why": "Memory and cost of interpolating the e-ph vertex limit calculations of transport, superconductivity and polarons.",
+   "how": "A single pair of lattice-vector bases is shared by all orbitals and displacements with a small core tensor. It needs 2-7x less memory and interpolates 1.6-3.6x faster than SVD for Si, Pb and MgB2. Also tested on the LiF polaron.",
+   "impact": "Low relevance: electron-phonon interpolation, not lattice thermal transport. Possibly of interest for future e-ph work on GaN HEMT carriers.",
+   "relevance": 2
+  },
+  "8cc6ccadb6569bf9": {
+   "what": "DFT+U and AIMD study of the Gd2MnCoO6 double perovskite covering structural, electronic, magnetic, optical and thermoelectric properties.",
+   "why": "The coupled properties of rare-earth double perovskites are largely unexplored.",
+   "how": "PBEsol+U with self-consistent Hubbard parameters and AIMD at 1300 K. Boltzmann transport in the constant relaxation time approximation plus a Slack-model κ_L gives an upper-bound ZT of about 1.23 at 1300 K.",
+   "impact": "Low relevance. It uses a simple Slack model rather than first-principles anharmonic transport, so it gives little for the listed projects.",
+   "relevance": 1
+  },
+  "8b6dd17fd9cf4f9d": {
+   "what": "Integrates MLIPs with SSCHA for evolutionary crystal structure prediction on the quantum anharmonic free-energy landscape, tested on LaH10.",
+   "why": "Finite-temperature CSP with quantum anharmonic effects is hard, particularly for light-atom hydrides.",
+   "how": "Compares active-learning MLIPs, the universal Mattersim-5m (needs fine-tuning for higher accuracy), and TDEPs trained on SSCHA data. TDEPs are accurate and efficient for large cells.",
+   "impact": "Moderate: comparison of AL-MLIPs, foundation models and TDEP-style effective potentials for anharmonic lattice dynamics is transferable to MLPhonon and the BAs active-learning work, though the target is CSP rather than transport.",
+   "relevance": 3
+  },
+  "ac43ae461f54128d": {
+   "what": "Presents PRAYOGA, an open-source web platform linking DFT (Quantum ESPRESSO) to phonons (DFPT or phonopy finite displacements), tight-binding models, Berry-phase properties and Boltzmann transport.",
+   "why": "Chains of separate codes have different inputs, conventions and failure modes that make results hard to reproduce and teach.",
+   "how": "Three plain recipe files record every input. Engines agree to 0.4% or better, and the two phonon methods agree within 2 cm^-1 once the supercell contains the path points. Matches experiment for Si and MgO.",
+   "impact": "Moderate: a reproducible DFT-to-phonon workflow that uses phonopy is a reference point for MLPhonon-style automation, although it targets harmonic phonons and electronic topology rather than anharmonic κ.",
+   "relevance": 3
+  },
+  "bcf973f8989d2978": {
+   "what": "Develops an atomistic electronic potential with Holstein- and Peierls-like terms for electron-phonon coupling and phonon-limited resistivity in moiré systems with thousands of atoms per cell.",
+   "why": "First-principles e-ph calculations are limited to roughly 100 atoms per unit cell.",
+   "how": "Reproduces first-principles e-ph coupling and resistivity in graphene and large-angle twisted bilayer graphene, then studies twist angles down to 1.6° (5044 atoms). Resistivity rises by two orders of magnitude from 13.2° to 1.6°.",
+   "impact": "Low relevance to the listed projects. Only the idea of fitting a scalable atomistic model to first-principles data is loosely transferable.",
+   "relevance": 1
+  },
+  "68238263c2f2cb6e": {
+   "what": "Compares feedback types (scalar score, multiobjective vectors, LLM text feedback, or vectors with text) for LLM agents exploring the Pareto frontier in materials and molecular design.",
+   "why": "Agentic discovery workflows give solutions that scientists find hard to verify, and it is unclear what feedback an agent needs to explore Pareto frontiers.",
+   "how": "Generator-evaluator workflow with a 1,000 oracle-call budget on BCC/B2 superalloy design (8 objectives) and PMO molecular design (4-6 objectives). Multiobjective feedback beats scalarized feedback, and the agents beat NSGA-II, NSGA-III and KGB-DMOEA in every alloy experiment and 23 of 24 molecular experiments.",
+   "impact": "Moderate: relevant to the interest in agents and automated workflows for materials simulation, and the feedback design lessons may transfer to agents driving MLIP or BTE calculations. The tasks are alloy and molecule design, not thermal transport.",
+   "relevance": 3
+  },
+  "014f99a4aafc761d": {
+   "what": "Ester-Studio is a Windows-local computational chemistry workbench with native ES-DFT (CPU/CUDA), ML potentials, input preparation for Gaussian, ORCA, CP2K and PySCF, and an AI skill.",
+   "why": "Not stated in the abstract.",
+   "how": "Single-file .es projects, 170+ CLI commands, and periodic post-processing. Maturity and validation are not stated.",
+   "impact": "Low relevance: molecular-chemistry oriented, Windows desktop, and no phonon or thermal transport features are mentioned.",
+   "relevance": 1
+  },
+  "665d29b518d7bafa": {
+   "what": "Tinker-GPU is the GPU-enabled next generation of the Tinker molecular modeling package (repo from TinkerTools).",
+   "why": "Not stated in the abstract.",
+   "how": "Topics listed are biomolecular simulation, force fields, GPU computing, molecular dynamics and molecular mechanics. No further detail is given.",
+   "impact": "Low relevance: a biomolecular force-field MD code, not aimed at MLIP or phonon transport.",
+   "relevance": 1
+  },
+  "7b41697f4157b8d3": {
+   "what": "Repository claiming 72 computational anticancer small-molecule leads across 12 drug-resistant cancer mutations, with explicit-water MD runs, synthesis routes and a preprint.",
+   "why": "Not stated beyond drug discovery for resistant mutations.",
+   "how": "372 explicit-H complexes and 444 explicit-water MD runs with OpenMM. The novelty claims are unverified.",
+   "impact": "Low relevance: drug discovery, unrelated to the reader's projects.",
+   "relevance": 1
+  },
+  "0dee95cdee3caedd": {
+   "what": "The ASME Summer Heat Transfer Conference (SHTC) 2027 website was updated. It will be held August 1-4, 2027 at the Hilton Orlando, FL.",
+   "why": "A forum for heat and mass transfer research, with tracks including AI/ML and Data-Driven Thermal Sciences, Nanoscale Thermal Transport, Heat Transfer in Electronic Equipment and Computational Heat Transfer.",
+   "how": "The abstract deadline (extended) was Dec 15, 2026 and acceptance notices were due Dec 22, 2026, so both have passed. Full-length paper submission is due Feb 2, 2027. Whether late abstracts are accepted is not stated.",
+   "impact": "A good fit for the phonon BTE / JAX-BTE and GaN HEMT multiscale thermal modeling work (Nanoscale Thermal Transport and Electronic Equipment tracks). Worth submitting to only if an abstract was already submitted, since the abstract deadline has passed. Check the page for the paper deadline.",
+   "relevance": 3
+  },
+  "a40e668abb23a07d": {
+   "what": "The ASME InterPACK page was updated. The 2026 edition (San Diego, October 26-29, 2026) is shown, with the technical session schedule announced.",
+   "why": "InterPACK is the flagship forum of the ASME Electronic and Photonic Packaging Division, covering packaging, heterogeneous integration, power electronics and thermal management.",
+   "how": "No deadline was found on the page, and the displayed edition has already taken place. The 2027 dates are not stated.",
+   "impact": "Fits the GaN HEMT thermal modeling work and industry-oriented interests in device and package thermal modeling, but nothing is open to submit to now. Watch for the next call.",
+   "relevance": 2
+  },
+  "081fa8555033ccd0": {
+   "what": "The ASME IMECE 2027 page was updated. The congress will be held October 31 - November 4, 2027 in Orlando, FL.",
+   "why": "A large multidisciplinary mechanical engineering congress with nearly 20 technical tracks.",
+   "how": "Abstract submission is due March 2, 2027, with author notification March 16, 2027, draft submission April 27, 2027 and draft acceptance June 15, 2027.",
+   "impact": "A possible venue for the GaN/AlGaN HEMT multiscale or JAX-BTE band discretization work, via its heat transfer tracks. The abstract deadline of March 2, 2027 is worth noting. Track details are not stated here.",
+   "relevance": 3
+  },
+  "f3555fd09c853e63": {
+   "what": "The ASTFE homepage was updated. It lists the 8th Micro/Nanoscale Heat & Mass Transfer International Conference (MNHMT2027), January 9-11, 2027 in Napoli, Italy, and another event starting March 14-17, 2027 (its name is cut off in the excerpt).",
+   "why": "ASTFE promotes thermal and fluids engineering research through its regular conferences.",
+   "how": "No submission deadlines were found. MNHMT2027 is outside the US and begins in days.",
+   "impact": "MNHMT is relevant to nanoscale thermal transport but is held in Italy and is too soon to submit to. The March 14-17, 2027 ASTFE conference (presumably TFEC, location not stated) may be worth checking for dates and deadlines.",
+   "relevance": 2
+  }
+ },
+ "new_items": []
+}

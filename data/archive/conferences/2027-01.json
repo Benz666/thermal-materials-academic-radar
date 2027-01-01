@@ -1,0 +1,149 @@
+[
+ {
+  "abstract": "Large ASME venue with nano/micro-scale heat transfer tracks; abstracts usually due Feb–Mar. No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "ASME IMECE",
+  "doi": "",
+  "first_seen": "2027-01-01",
+  "fit": "submit",
+  "focus": "",
+  "id": "081fa8555033ccd0",
+  "kind": "conference",
+  "kw_score": 3,
+  "matched": [],
+  "mytools": [],
+  "page_excerpt": "2027 IMECE® International Mechanical Engineering Congress & Exposition® Skip to content ASME International® Authors/Organizers LOGIN Menu International Mechanical Engineering Congress & Exposition® In-Person Event Orange County Convention Center Orlando, Florida, USA October 31 – November 4, 2027 Conference: October 31 - November 4, 2027 Exhibition: November 1 - 3, 2027 Need Help? Submit Abstract IMECE 2027 ASME's International Mechanical Engineering Congress & Exposition (IMECE) is the only event where research leaders from academia, government, and industry converge to make connections and share insights for innovation across engineering disciplines. Present Your Research or Attend to: Meet your next R&D partner or employer in academia, industry, or government Unlock new research ideas and deepen your expertise across nearly 20 technical tracks Build your résumé and your organization's brand Share your insights with ASME’s largest and most diverse conference community Don't miss your chance to connect with 2,000+ research leaders, advance your career, and innovate at the intersection of engineering disciplines. Important Dates Mar 02 March 02, 2027 Abstract Submission Mar 16 March 16, 2027 Author Notification of Abstract Decision Apr 27 April 27, 2027 Copyright Opens Apr 27 April 27, 2027 Submission of Draft Jun 01 June 01, 2027 Draft Reviews Completed Jun 15 June 15, 2027 Notification of Draft Acceptance Jun 29 June 29, 2027 Abstract Submission (Presentation Only & Posters",
+  "published": "2027-01-01",
+  "relevance": 3,
+  "score": 3,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "Abstract submission is due March 2, 2027, with author notification March 16, 2027, draft submission April 27, 2027 and draft acceptance June 15, 2027.",
+   "impact": "A possible venue for the GaN/AlGaN HEMT multiscale or JAX-BTE band discretization work, via its heat transfer tracks. The abstract deadline of March 2, 2027 is worth noting. Track details are not stated here.",
+   "what": "The ASME IMECE 2027 page was updated. The congress will be held October 31 - November 4, 2027 in Orlando, FL.",
+   "why": "A large multidisciplinary mechanical engineering congress with nearly 20 technical tracks."
+  },
+  "themes": [],
+  "title": "ASME IMECE — website updated",
+  "url": "https://event.asme.org/IMECE",
+  "venue": "Mechanical engineering congress (heat transfer tracks)",
+  "watched": []
+ },
+ {
+  "abstract": "Mid-size thermal sciences meeting; usually held in the US in spring. No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "ASTFE Thermal and Fluids Engineering Conference (TFEC)",
+  "doi": "",
+  "first_seen": "2027-01-01",
+  "fit": "submit",
+  "focus": "",
+  "id": "f3555fd09c853e63",
+  "kind": "conference",
+  "kw_score": 3,
+  "matched": [
+   "thermal"
+  ],
+  "mytools": [],
+  "page_excerpt": "American Society of Thermal and Fluids Engineers (ASTFE) ASTFE American Society of Thermal and Fluids Engineers Home Honors & Awards Conferences Membership Career Publications Donate Contact us About ASTFE Login Register Contact us About ASTFE Login Register ASTFE American Society of Thermal and Fluids Engineers Honors & Awards Conferences Membership Career Publications Donate Advancing Thermal and Fluids Engineering for a Sustainable Future Join Astfe Mission statement Raise Fund to Support Our Young Research Leaders Donate Go Fund Me ASTFE received NSF Grant supporting student leadership training --> --> ASTFE Digital Library THERMOPEDIA TEC TALK Mission statement Raise Fund to Support Our Young Research Leaders Donate ASTFE received NSF Grant supporting student leadership training Becoming an ASTFE Member Being an ASTFE member is an association with a dynamic global community of researchers and engineers contributing positive societal and environmental impacts through open forum of regular meetings and discussions on challenges and technological advances and solutions. Membership Events 8th Micro/Nanoscale Heat & Mass Transfer International Conference (MNHMT2027) January 9 – 11, 2027 Learn More ASTFE Newsletter 2020 FALL ISSUE Workshop Virtual Workshop on COVID-19: Challenges in Research and Education Learn More Events Conferences January 9 – 11, 2027 8th Micro/Nanoscale Heat & Mass Transfer International Conference (MNHMT2027) Napoli, Italy Conferences March 14 – 17, 2027",
+  "published": "2027-01-01",
+  "relevance": 2,
+  "score": 0,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "No submission deadlines were found. MNHMT2027 is outside the US and begins in days.",
+   "impact": "MNHMT is relevant to nanoscale thermal transport but is held in Italy and is too soon to submit to. The March 14-17, 2027 ASTFE conference (presumably TFEC, location not stated) may be worth checking for dates and deadlines.",
+   "what": "The ASTFE homepage was updated. It lists the 8th Micro/Nanoscale Heat & Mass Transfer International Conference (MNHMT2027), January 9-11, 2027 in Napoli, Italy, and another event starting March 14-17, 2027 (its name is cut off in the excerpt).",
+   "why": "ASTFE promotes thermal and fluids engineering research through its regular conferences."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "ASTFE Thermal and Fluids Engineering Conference (TFEC) — website updated",
+  "url": "https://www.astfe.org/",
+  "venue": "Thermal-fluid sciences",
+  "watched": []
+ },
+ {
+  "abstract": "Device/package thermal modeling, cooling; strong industry attendance (Intel, AMD, Meta, NVIDIA). No deadline sentences found on the page.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "ASME InterPACK",
+  "doi": "",
+  "first_seen": "2027-01-01",
+  "fit": "submit",
+  "focus": "",
+  "id": "a40e668abb23a07d",
+  "kind": "conference",
+  "kw_score": 4,
+  "matched": [
+   "cooling",
+   "thermal"
+  ],
+  "mytools": [],
+  "page_excerpt": "2026 InterPACK® Conference & Exhibition | October 2026 Skip to content ASME International® Authors/Organizers LOGIN Menu The International Technical Conference on Packaging and Integration of Electronic and Photonic Microsystems In-Person Event San Diego Marriott Mission Valley San Diego, California October 26–29, 2026 Need Help? Register Now Technical Session Schedule Announced Get a detailed overview of the sessions and presentations taking place at InterPACK 2026 in San Diego, CA. View Technical Sessions InterPACK 2026 InterPACK is the leading global forum for cutting‑edge research, development, manufacturing, and applications in electronics packaging and heterogeneous integration. As the flagship conference of the ASME Electronic and Photonic Packaging Division (EPPD), InterPACK brings together the full systems ecosystem — from advanced materials and thermal management to next‑generation computing architectures and intelligent, connected devices. The program spans Heterogeneous Integration, Servers of the Future, Edge and Cloud Computing, Internet of Things, Additive and Printed Electronics, Flexible and Wearable Electronics, Photonics and Optics, Power Electronics, Energy Conversion and Storage, and Autonomous, Hybrid, and Electric Vehicles. InterPACK's international community is one of its greatest strengths. The conference fosters meaningful collaboration among industry leaders, academic researchers, national laboratories, funding agencies, start‑ups, and entrepreneurs",
+  "published": "2027-01-01",
+  "relevance": 2,
+  "score": 1,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "No deadline was found on the page, and the displayed edition has already taken place. The 2027 dates are not stated.",
+   "impact": "Fits the GaN HEMT thermal modeling work and industry-oriented interests in device and package thermal modeling, but nothing is open to submit to now. Watch for the next call.",
+   "what": "The ASME InterPACK page was updated. The 2026 edition (San Diego, October 26-29, 2026) is shown, with the technical session schedule announced.",
+   "why": "InterPACK is the flagship forum of the ASME Electronic and Photonic Packaging Division, covering packaging, heterogeneous integration, power electronics and thermal management."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "ASME InterPACK — website updated",
+  "url": "https://event.asme.org/InterPACK",
+  "venue": "Electronic packaging & thermal management",
+  "watched": []
+ },
+ {
+  "abstract": "You presented at SHTC 2025; core venue for phonon transport and device thermal modeling. Deadline-related text on the page: Submit Abstract Join your colleagues at the 2027 Summer Heat Transfer Conference The conference will bring together international researchers and engineers focusing on heat and mass transfer in a variety of applications.",
+  "always": true,
+  "authors": [],
+  "cat": "conferences",
+  "conf_name": "ASME Summer Heat Transfer Conference (SHTC)",
+  "doi": "",
+  "first_seen": "2027-01-01",
+  "fit": "submit",
+  "focus": "",
+  "id": "0dee95cdee3caedd",
+  "kind": "conference",
+  "kw_score": 6,
+  "matched": [
+   "phonon",
+   "heat",
+   "thermal"
+  ],
+  "mytools": [],
+  "page_excerpt": "SHTC 2027 | Summer Heat Transfer Conference Skip to content FEDSM ES Authors/Organizers LOGIN Menu Summer Heat Transfer Conference In-Person Event Hilton Orlando Orlando, FL, USA August 1–4, 2027 Need Help? Submit Abstract Join your colleagues at the 2027 Summer Heat Transfer Conference The conference will bring together international researchers and engineers focusing on heat and mass transfer in a variety of applications. The program of SHTC 2027 will include technical paper sessions, plenary lectures, committee meetings and social events. The objectives of the meeting are to provide a forum for presentation of state-of-the-art research and opportunities for technical interactions among participants. Tracks AI/ML & Data-Driven Thermal Sciences Data Center/Buildings Thermal Management Phase Change Phenomena Thermal Energy Storage & Waste Heat Recovery Heat Transfer in Energy Systems Thermophysical Properties Theory and Fundamental Research Nanoscale Thermal Transport Heat Transfer Equipment Aerospace Heat Transfer Gas Turbine Heat Transfer Transport Phenomena in Manufacturing and Materials Processing Heat Transfer in Electronic Equipment Heat and Mass Transfer in Biotechnology Computational Heat Transfer ASME Symposium Celebrating Professor Yildiz Bayazitoglu Posters Important Dates Dec 15 December 15, 2026 Abstract Submission DEADLINE EXTENDED Dec 22 December 22, 2026 Notification of Abstract Acceptance Feb 02 February 02, 2027 Submission of Full-Length Paper for Review & E",
+  "published": "2027-01-01",
+  "relevance": 3,
+  "score": 6,
+  "source": "Conference watch",
+  "summary": {
+   "by": "claude",
+   "how": "The abstract deadline (extended) was Dec 15, 2026 and acceptance notices were due Dec 22, 2026, so both have passed. Full-length paper submission is due Feb 2, 2027. Whether late abstracts are accepted is not stated.",
+   "impact": "A good fit for the phonon BTE / JAX-BTE and GaN HEMT multiscale thermal modeling work (Nanoscale Thermal Transport and Electronic Equipment tracks). Worth submitting to only if an abstract was already submitted, since the abstract deadline has passed. Check the page for the paper deadline.",
+   "what": "The ASME Summer Heat Transfer Conference (SHTC) 2027 website was updated. It will be held August 1-4, 2027 at the Hilton Orlando, FL.",
+   "why": "A forum for heat and mass transfer research, with tracks including AI/ML and Data-Driven Thermal Sciences, Nanoscale Thermal Transport, Heat Transfer in Electronic Equipment and Computational Heat Transfer."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "ASME Summer Heat Transfer Conference (SHTC) — website updated",
+  "url": "https://event.asme.org/SHTC",
+  "venue": "Heat transfer · nanoscale thermal transport",
+  "watched": []
+ }
+]

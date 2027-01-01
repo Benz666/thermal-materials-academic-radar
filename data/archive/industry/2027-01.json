@@ -1,0 +1,121 @@
+[
+ {
+  "abstract": "72 new computational anticancer small-molecule leads across 12 drug-resistant human cancer mutations (0/72 in PubChem 119M+ or patents): 372 explicit-H 0.001 A complexes, 444 explicit-water MD runs, 2-step synthesis routes, offline 3D viewer, OpenMM & preprint. Topics: biophysics, cancer-research, drug-discovery, egfr, kras-g12d, medicinal-chemistry, molecular-dynamics, oncology, openmm, small-molecules, structural-biology, tp53.",
+  "authors": [
+   "anton-shuravin"
+  ],
+  "cat": "industry",
+  "created": "2026-12-31",
+  "doi": "",
+  "first_seen": "2027-01-01",
+  "focus": "",
+  "id": "7b41697f4157b8d3",
+  "kind": "repo",
+  "kw_score": 1,
+  "matched": [
+   "chemistry"
+  ],
+  "mytools": [],
+  "published": "2026-12-31",
+  "relevance": 1,
+  "score": -5,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 120,
+  "summary": {
+   "by": "claude",
+   "how": "372 explicit-H complexes and 444 explicit-water MD runs with OpenMM. The novelty claims are unverified.",
+   "impact": "Low relevance: drug discovery, unrelated to the reader's projects.",
+   "what": "Repository claiming 72 computational anticancer small-molecule leads across 12 drug-resistant cancer mutations, with explicit-water MD runs, synthesis routes and a preprint.",
+   "why": "Not stated beyond drug discovery for resistant mutations."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "anton-shuravin/anticancer-molecules-72",
+  "url": "https://github.com/anton-shuravin/anticancer-molecules-72",
+  "venue": "GitHub · HTML",
+  "watched": []
+ },
+ {
+  "abstract": "Tinker-GPU: Next Generation of Tinker with GPU Support Topics: biomolecular-simulation, force-fields, gpu-computing, molecular-dynamics, molecular-mechanics, molecular-modeling.",
+  "authors": [
+   "TinkerTools"
+  ],
+  "cat": "industry",
+  "created": "2019-05-13",
+  "doi": "",
+  "first_seen": "2027-01-01",
+  "focus": "",
+  "id": "665d29b518d7bafa",
+  "kind": "repo",
+  "kw_score": 2,
+  "matched": [
+   "simulation",
+   "GPU"
+  ],
+  "mytools": [],
+  "published": "2027-01-01",
+  "relevance": 1,
+  "score": -4,
+  "source": "GitHub search",
+  "star_delta": null,
+  "stars": 57,
+  "summary": {
+   "by": "claude",
+   "how": "Topics listed are biomolecular simulation, force fields, GPU computing, molecular dynamics and molecular mechanics. No further detail is given.",
+   "impact": "Low relevance: a biomolecular force-field MD code, not aimed at MLIP or phonon transport.",
+   "what": "Tinker-GPU is the GPU-enabled next generation of the Tinker molecular modeling package (repo from TinkerTools).",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "TinkerTools/tinker-gpu",
+  "url": "https://github.com/TinkerTools/tinker-gpu",
+  "venue": "GitHub · Arc",
+  "watched": []
+ },
+ {
+  "abstract": "Windows-local workbench for computational chemistry: native ES-DFT (CPU/CUDA), self-contained molecular & periodic post-processing, millisecond ML potentials, 4-code input prep (Gaussian/ORCA/CP2K/PySCF), single-file .es projects, 170+ es CLI commands & bundled AI Skill. Topics: ai-agent-skill, aicd, computational-chemistry, cp2k, dft, electronic-structure, electrostatic-potential, gaussian, machine-learning-potentials, molecular-visualization, nmr, non-covalent-interactions, orca, periodic-systems, pyscf, quantum-chemistry, tddft, windows-desktop.",
+  "authors": [
+   "Ahey1"
+  ],
+  "cat": "industry",
+  "created": "2026-10-29",
+  "doi": "",
+  "first_seen": "2027-01-01",
+  "focus": "",
+  "id": "014f99a4aafc761d",
+  "kind": "repo",
+  "kw_score": 9,
+  "matched": [
+   "DFT",
+   "chemistry",
+   "agent"
+  ],
+  "mytools": [
+   "CUDA"
+  ],
+  "published": "2027-01-01",
+  "relevance": 1,
+  "score": 3,
+  "source": "GitHub search",
+  "star_delta": 14,
+  "stars": 133,
+  "summary": {
+   "by": "claude",
+   "how": "Single-file .es projects, 170+ CLI commands, and periodic post-processing. Maturity and validation are not stated.",
+   "impact": "Low relevance: molecular-chemistry oriented, Windows desktop, and no phonon or thermal transport features are mentioned.",
+   "what": "Ester-Studio is a Windows-local computational chemistry workbench with native ES-DFT (CPU/CUDA), ML potentials, input preparation for Gaussian, ORCA, CP2K and PySCF, and an AI skill.",
+   "why": "Not stated in the abstract."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "Ahey1/Ester-Studio",
+  "url": "https://github.com/Ahey1/Ester-Studio",
+  "venue": "GitHub",
+  "watched": []
+ }
+]
