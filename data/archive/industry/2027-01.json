@@ -7,6 +7,44 @@
   "cat": "industry",
   "created": "2026-12-31",
   "doi": "",
+  "first_seen": "2027-01-02",
+  "focus": "",
+  "id": "3ac46f634a8e1298",
+  "kind": "repo",
+  "kw_score": 1,
+  "matched": [
+   "chemistry"
+  ],
+  "mytools": [],
+  "published": "2026-12-31",
+  "relevance": 1,
+  "score": -5,
+  "source": "GitHub search",
+  "star_delta": 395,
+  "stars": 515,
+  "summary": {
+   "by": "claude",
+   "how": "Explicit-water molecular dynamics with OpenMM on explicit-H complexes (0.001 A), plus proposed 2-step synthesis routes.",
+   "impact": "Low relevance. It is a drug-discovery MD study, not phonon or thermal transport work. It has no clear link to the GaN, InGaAs, BAs or JAX-BTE projects, and the claims are unverified.",
+   "what": "A GitHub repository presenting 72 computational anticancer small-molecule leads across 12 drug-resistant human cancer mutations, with 372 explicit-hydrogen complexes, 444 explicit-water MD runs, 2-step synthesis routes, an offline 3D viewer and a preprint.",
+   "why": "Not stated in the abstract beyond targeting drug-resistant cancer mutations; the abstract claims none of the 72 leads appear in PubChem or patents."
+  },
+  "themes": [
+   "industry"
+  ],
+  "title": "anton-shuravin/anticancer-molecules-72",
+  "url": "https://github.com/anton-shuravin/anticancer-molecules-72",
+  "venue": "GitHub · HTML",
+  "watched": []
+ },
+ {
+  "abstract": "72 new computational anticancer small-molecule leads across 12 drug-resistant human cancer mutations (0/72 in PubChem 119M+ or patents): 372 explicit-H 0.001 A complexes, 444 explicit-water MD runs, 2-step synthesis routes, offline 3D viewer, OpenMM & preprint. Topics: biophysics, cancer-research, drug-discovery, egfr, kras-g12d, medicinal-chemistry, molecular-dynamics, oncology, openmm, small-molecules, structural-biology, tp53.",
+  "authors": [
+   "anton-shuravin"
+  ],
+  "cat": "industry",
+  "created": "2026-12-31",
+  "doi": "",
   "first_seen": "2027-01-01",
   "focus": "",
   "id": "7b41697f4157b8d3",
